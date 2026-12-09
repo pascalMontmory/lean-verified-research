@@ -20,7 +20,7 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "3b50f8d094489315c8092cdfeac1cc5a8db7f3cffe973278b62bb47760bf06c4",
-      "published_sha256": "5729f87d0da7e195a281da20607288e71f31c58d487378e1ec77e1d14ada135b",
+      "published_sha256": "1d2e0ed0cf9dda62e80c3f7bed75bff4011602931741ee5e614637cd38633752",
       "byte_identical": false,
       "publication_change": "Packaging-only adaptation: combined programme roots, complete theorem inventory and axiom audit including the PRNG/TACM and TwinTransfer update."
     },
@@ -2095,7 +2095,7 @@
       "file": "lean/PRNG.lean",
       "source_kind": "New Lean formalization in this public archive",
       "formalization_date": "2026-12-09",
-      "published_sha256": "730a9bdcea34cc90c158bca836979a3bf11bada90c05d39d09711053d5b2e931",
+      "published_sha256": "f4bc125ca7c321c6c3d3d1fa3342f7f2740f47e13845ae57244a990e8c71289e",
       "inspiration_index": "provenance/prng-tacm-sources.json",
       "historical_timestamp_coverage": false
     },
@@ -2425,6 +2425,38 @@
       "formalization_date": "2026-12-09",
       "published_sha256": "fe8728ba1b0e0e904fdd63d6eb7c3887f50e1404ab71e9ea9b219977042bea5b",
       "inspiration_index": "provenance/collatz-montmory-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/CertifiedControl.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "e03919ab7260398f409cf7d6e309f3483af239054b16069cb9e6a73ad2c53fb9",
+      "scope_document": "docs/monte-carlo-controls.md",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/PredictableControl.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "6be02f27f7332b78d8cd08b646ae1030f520d53cc166a8aefc05ecebb932ee9b",
+      "scope_document": "docs/monte-carlo-controls.md",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/KernelControlBias.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "0b809ce6f786c58fe988d6205e06d2071ffe9a938130ec5a91b63367a4bd72f7",
+      "scope_document": "docs/monte-carlo-controls.md",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/ControlExamples.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "08e1bddf476f77aa39ce79d706436ddc33e323bda0fda332f2c68365fd96a01f",
+      "scope_document": "docs/monte-carlo-controls.md",
       "historical_timestamp_coverage": false
     }
   ],

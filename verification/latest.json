@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-09T20:51:18.834438+00:00",
+  "started_at": "2026-12-09T21:46:54.439436+00:00",
   "status": "passed",
   "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
   "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
@@ -35,7 +35,7 @@
     }
   ],
   "source_hashes": {
-    "lean/Audit.lean": "5729f87d0da7e195a281da20607288e71f31c58d487378e1ec77e1d14ada135b",
+    "lean/Audit.lean": "1d2e0ed0cf9dda62e80c3f7bed75bff4011602931741ee5e614637cd38633752",
     "lean/CollatzMontmory.lean": "fe8728ba1b0e0e904fdd63d6eb7c3887f50e1404ab71e9ea9b219977042bea5b",
     "lean/Complexity.lean": "445d6027ff119c20483d5d9b9441c83292d5427082408fee6a32f42f2a381f92",
     "lean/EnincaFinance.lean": "2d5d31d3029ec5fa7d75753a6e5818a60aa4391fe419ec09642727e8c0776899",
@@ -45,7 +45,7 @@
     "lean/JanusAudit.lean": "7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e",
     "lean/Montmory.lean": "804065027d3999d8d5035402840bad22032b10a7e1a6e15ea9a54645837ed8a5",
     "lean/OpenContributions.lean": "4b0ba8bda4767cd747163e50e730f8c7389bc7f4fb2cfa8204061d8dc1e7b6d1",
-    "lean/PRNG.lean": "730a9bdcea34cc90c158bca836979a3bf11bada90c05d39d09711053d5b2e931",
+    "lean/PRNG.lean": "f4bc125ca7c321c6c3d3d1fa3342f7f2740f47e13845ae57244a990e8c71289e",
     "lean/SchwarzschildHilbert.lean": "2c838b086d78eb854cb4439e2cea1f8947e3a5975d26f4f397eeb7d2a1d982cc",
     "lean/SpectralTransfer.lean": "78abe0ae27d4a97b8f9a2ddb1c1d46b217f43f400afdf6ff4ab02d5328547f7d",
     "lean/Transfer.lean": "7cb8bb65a87386dd74ea613edd63cc88e0ed3879999b5b00acc4966994137ab1",
@@ -157,6 +157,8 @@
     "lean/PRNG/Allocation.lean": "bc7d7195ea44d295008242a21cf655ceeb2bd5fcdf230e20d5b040676cccbde2",
     "lean/PRNG/BenchmarkSpan.lean": "3299407d4fbadab0da36aed1954798f49e0096ad119608acf8e5b7a154d3579c",
     "lean/PRNG/CalibrationIntervals.lean": "323f4b4f32ee511c47b904e300f7132eef579a4b6559df8d687cdbdedac921b1",
+    "lean/PRNG/CertifiedControl.lean": "e03919ab7260398f409cf7d6e309f3483af239054b16069cb9e6a73ad2c53fb9",
+    "lean/PRNG/ControlExamples.lean": "08e1bddf476f77aa39ce79d706436ddc33e323bda0fda332f2c68365fd96a01f",
     "lean/PRNG/Counter.lean": "197f21c60e7c6da3a4762437c4e89851ca40de9f5cae15a394a5efca5025493e",
     "lean/PRNG/DiagnosticObstructions.lean": "cfb1001d2ce5ac95240d5c61a1d5b6cf4b6b970d91da5dfbc6f57ca3f3653bf3",
     "lean/PRNG/DropoutIndex.lean": "8bb21f85a5599bc1fc3e9a8a293330b1aca4a60e675cbe0521474f081b4d487f",
@@ -171,6 +173,7 @@
     "lean/PRNG/FlowMSE.lean": "2cf67a1b9121bb97c549ff71274d76aad471f642793a4d4d0ff7d5954db1744a",
     "lean/PRNG/HistogramCamouflage.lean": "a13dd2a3fc084d4e621cf89750cf66e257409fb4c0f32ad81c580d3c7d3c28a3",
     "lean/PRNG/HistogramCounterexample.lean": "9e74895d4d900d90f3d12a14a06dc5c679155087d707209731a739b37ba7a7f3",
+    "lean/PRNG/KernelControlBias.lean": "0b809ce6f786c58fe988d6205e06d2071ffe9a938130ec5a91b63367a4bd72f7",
     "lean/PRNG/LCGRecovery.lean": "f6ac0cc1438654cef6393107b620736c2dbcf9e3dc4cd7bf946f1c7e18c0acbb",
     "lean/PRNG/LagBlindSpot.lean": "9c589d0d81e7f6c81874711e5bc16df0d323226dd496bbf11deb9f4e8f90c8d9",
     "lean/PRNG/LawOperations.lean": "96de5431db34357b072684843d16542d8d0bc1a808281289432308d61e21f47a",
@@ -181,6 +184,7 @@
     "lean/PRNG/OverlapCovariance.lean": "bf29d522220301238bffed547ccb1062c47593e1df4937a6d1af981f5d93ecda",
     "lean/PRNG/PallasArithmetic.lean": "6bf03e275716ca79a15a3bcd110d8da3554a10c5d69be99dcb9d74a48f4fd429",
     "lean/PRNG/Pearson.lean": "a2e718c4bb81e6d151c9edaa8c52fba8bf2173ee211af86bd25446a37670adfc",
+    "lean/PRNG/PredictableControl.lean": "6be02f27f7332b78d8cd08b646ae1030f520d53cc166a8aefc05ecebb932ee9b",
     "lean/PRNG/RadarDiagnostics.lean": "dfb9aeb3a0da9596326b3834764abb6893f80222564c41933c2ad728e148ab99",
     "lean/PRNG/ReplicatedEstimates.lean": "a898bcc24fb2aadbc96e4f9a601a8a9d8cb59ff78dc38306f8e10e0c7e155658",
     "lean/PRNG/Threefry.lean": "47dca51eb8a4988cd927888ed95f40e4eaf37a501ca8a1e06f1762f4d757b4cc",
@@ -197,12 +201,12 @@
     "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
     "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12",
     "lean/programs.json": "802f9bc77f9211d7ff94d705469658a5806ef4c296a341e7d974d1f5b670867f",
-    "lean/declarations.json": "da20aee0efd9cb589d780034c2fa1101db8e1cec7c0697fde4ef141a516b6c18",
+    "lean/declarations.json": "7b198283ded2c38573559a8243c7dc4f9c7a5e98f2ad128dfb553b306db78ce4",
     "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
     "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
   },
-  "theorem_count": 1000,
-  "module_count": 157,
+  "theorem_count": 1033,
+  "module_count": 161,
   "compiled_modules": [
     "JanusAudit/Lorentz",
     "JanusAudit/MomentumAction",
@@ -326,6 +330,9 @@
     "PRNG/LagBlindSpot",
     "PRNG/BenchmarkSpan",
     "PRNG/CalibrationIntervals",
+    "PRNG/CertifiedControl",
+    "PRNG/PredictableControl",
+    "PRNG/ControlExamples",
     "PRNG/Counter",
     "PRNG/DiagnosticObstructions",
     "PRNG/MarkovOptimization",
@@ -342,6 +349,7 @@
     "PRNG/Pearson",
     "PRNG/HistogramCamouflage",
     "PRNG/HistogramCounterexample",
+    "PRNG/KernelControlBias",
     "PRNG/LCGRecovery",
     "PRNG/MixerCollision",
     "PRNG/MomentReduction",
@@ -3300,6 +3308,116 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "PRNG.CertifiedControl.centered_mse": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.CertifiedControl.centering_error": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.CertifiedControl.centering_error_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.CertifiedControl.cross_moment_target_independent": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.CertifiedControl.expectation_corrected": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.CertifiedControl.mse_expansion": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.CertifiedControl.preserves_mean": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.CertifiedControl.robust_gain": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.CertifiedControl.robust_quadratic_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.CertifiedControl.robust_variance_gain": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.CertifiedControl.robust_weight_minimizes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.CertifiedControl.robust_weight_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.CertifiedControl.rounded_weight_gain": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.CertifiedControl.safe_weight_nonincrease": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.CertifiedControl.work_normalized_improvement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.ControlExamples.conservative_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.ControlExamples.corrected_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.ControlExamples.exact_reduction_same_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.ControlExamples.overfit_bias_and_zero_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.ControlExamples.overfit_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.ControlExamples.target_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.ControlExamples.target_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "PRNG.Counter.evaluation_order": [
       "propext",
       "Quot.sound"
@@ -3830,6 +3948,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "PRNG.KernelControlBias.conditional_bias_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.KernelControlBias.conditional_centering_bias": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
     "PRNG.LCGRecovery.gap_certificate": [
       "propext",
       "Classical.choice",
@@ -4049,6 +4177,51 @@
       "Quot.sound"
     ],
     "PRNG.Pearson.zero_iff": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.PredictableControl.conditional_mse_gain": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.PredictableControl.expectation_joint": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.PredictableControl.independent_pilot_preserves_mean": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.PredictableControl.innovation_centered": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.PredictableControl.path_control_zero": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.PredictableControl.path_preserves_mean": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.PredictableControl.predictable_control_zero": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.PredictableControl.predictable_preserves_mean": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.PredictableControl.raw_trace_law_preserved": [
       "propext",
       "Quot.sound",
       "Classical.choice"
@@ -5330,6 +5503,9 @@
     "PRNG/LagBlindSpot": "b6f079f883b87d804be1042977b49d9f946754e0671c29315fe77aefe0abee02",
     "PRNG/BenchmarkSpan": "51bb6bcabb0ef71a5d4c4a2dede795bec855b2ec8b1f09bb55bcd370f425854f",
     "PRNG/CalibrationIntervals": "16848408672c545a376811a641b6245b3473cb9fe53275f469f9270dec9fe37e",
+    "PRNG/CertifiedControl": "92f39537ac822f3bcbaa733b3c2d36f709a232f470d92ecabfa5690c4857e5dc",
+    "PRNG/PredictableControl": "e1f7e6206beb6ee1b4ae62e870ac6e0372f0b1da343c55b04eecd7c2740307af",
+    "PRNG/ControlExamples": "1c2aafcb047d1c586b45bcde3024d0afc7c5d4f94185cce0dda543ab16031873",
     "PRNG/Counter": "509419498352003a21630b667c9c92df62b996caec73c6b7c1bbf0823af05402",
     "PRNG/DiagnosticObstructions": "bc5be0d687b580a5093f65f5c0617c3c43e7b06993b7a7732e88c53fe5b7439d",
     "PRNG/MarkovOptimization": "73931b42c9761a539be443b720610f9c3ef6a2ccf47e90d8eda88d329bab53c6",
@@ -5346,6 +5522,7 @@
     "PRNG/Pearson": "37620659faee29e35a3fc52b83a2e991bdd110aab1356826eb4a0ce4d213b013",
     "PRNG/HistogramCamouflage": "4b26b4ca9c8b421c686869bc38a9cfb417e9764b0390b0fc76e92b6e296be04a",
     "PRNG/HistogramCounterexample": "b8fb594de5a702d1e807edabe4bbc13da4fa26d6873f8a051cf617aace915e01",
+    "PRNG/KernelControlBias": "29c83fe9cb015f576be4ac2e54966fe7ee8d418f95308d35b0fd561cc1cb2e3d",
     "PRNG/LCGRecovery": "e3cc5f03115195b191635dfc687da89372d82cc4b6a7b65f8cb64c4db2332949",
     "PRNG/MixerCollision": "a42e60eb09575a2c86303485a8620899831cc12397e381b4595131a34437aca7",
     "PRNG/MomentReduction": "40b35e214ddc631ae7f2b96e2e2835871af3b08f53fee991bd66e98c6d7803ab",
@@ -5357,7 +5534,7 @@
     "PRNG/TransitionFlow": "3147f7bf2697e3dcab936c2f72967eb633535e4811ab171df30804eeeda14b52",
     "PRNG/VarianceBounds": "11175c5f829465d0b4c108fe51103d8165fc55ac9e8464bbc0e4effd16247cb9",
     "PRNG/WideMultiply": "be364f516b82ef5066eb1fb76870e239c53d7a40f188ec8c85b367f475c5f41f",
-    "PRNG": "5d24a2130cf88219451c3ab0a8827b10e3edfd94c73f45969b432b5f2c2a1089",
+    "PRNG": "ae6f1e9eebe3dbba92072b03f0a08fd3423f16baccee2377cd8f9ad69ec27584",
     "CollatzMontmory/OddDynamics": "b1b064954f69c842ed3840fd216b99e06b743a278b2f24b80b790c2c6a06d912",
     "CollatzMontmory/ArithmeticMemory": "9f58188e0155dc5ea42ce83988c4214006ea838286c2bd42782aa905c07a4002",
     "CollatzMontmory/BoundChange": "659f6270404c9b5cc7618d2bec10ba2876fff1c128e650737293bffd710cab3f",
@@ -5366,5 +5543,5 @@
     "CollatzMontmory/Rebounds": "a8b14f63ad9984bf0911b4c97f32ced92c06f0e9065dddb3ee2ca2ed655ddc5e",
     "CollatzMontmory": "66bc1de5f0b49c01a57fefa9c5058cc164e76bd231380cfe921567c7cd7c2863"
   },
-  "finished_at": "2026-12-09T21:13:52.523642+00:00"
+  "finished_at": "2026-12-09T22:09:27.982642+00:00"
 }

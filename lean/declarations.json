@@ -8385,6 +8385,67 @@
         "CollatzMontmory.relative_limit_bounds",
         "CollatzMontmory.uniform_mixed_product"
       ]
+    },
+    {
+      "file": "lean/PRNG/CertifiedControl.lean",
+      "program_id": "prng-tacm",
+      "scope": "Finite-law control corrections preserve the mean when the control has exact mean zero. MSE expansion, conservative moment certificate, optimal coefficient for its quadratic upper bound, rounding tolerance, fallback to zero and a work-normalized variance criterion. Moment bounds and coefficient-error bounds are explicit hypotheses, not empirical estimates.",
+      "declarations": [
+        "PRNG.CertifiedControl.centered_mse",
+        "PRNG.CertifiedControl.centering_error",
+        "PRNG.CertifiedControl.centering_error_bound",
+        "PRNG.CertifiedControl.cross_moment_target_independent",
+        "PRNG.CertifiedControl.expectation_corrected",
+        "PRNG.CertifiedControl.mse_expansion",
+        "PRNG.CertifiedControl.preserves_mean",
+        "PRNG.CertifiedControl.robust_gain",
+        "PRNG.CertifiedControl.robust_quadratic_bound",
+        "PRNG.CertifiedControl.robust_variance_gain",
+        "PRNG.CertifiedControl.robust_weight_minimizes",
+        "PRNG.CertifiedControl.robust_weight_optimal",
+        "PRNG.CertifiedControl.rounded_weight_gain",
+        "PRNG.CertifiedControl.safe_weight_nonincrease",
+        "PRNG.CertifiedControl.work_normalized_improvement"
+      ]
+    },
+    {
+      "file": "lean/PRNG/PredictableControl.lean",
+      "program_id": "prng-tacm",
+      "scope": "Exact conditional kernels give centered innovations and unbiased corrections with coefficients determined by the conditioning state. Independent-pilot and finite-path mean-preservation results, a one-transition conditional MSE bound, and preservation of the raw-trace pushforward by a postprocessing interface. No claim that a fitted Markov matrix is exact, that successive PRNG outputs are independent, or that local gains imply a whole-path variance gain.",
+      "declarations": [
+        "PRNG.PredictableControl.conditional_mse_gain",
+        "PRNG.PredictableControl.expectation_joint",
+        "PRNG.PredictableControl.independent_pilot_preserves_mean",
+        "PRNG.PredictableControl.innovation_centered",
+        "PRNG.PredictableControl.path_control_zero",
+        "PRNG.PredictableControl.path_preserves_mean",
+        "PRNG.PredictableControl.predictable_control_zero",
+        "PRNG.PredictableControl.predictable_preserves_mean",
+        "PRNG.PredictableControl.raw_trace_law_preserved"
+      ]
+    },
+    {
+      "file": "lean/PRNG/KernelControlBias.lean",
+      "program_id": "prng-tacm",
+      "scope": "Exact bias identity and total-variation bound when an innovation is centered with an approximate conditional kernel. The underlying sampling law is unchanged. No empirical kernel-error bound or asymptotic approximation is supplied.",
+      "declarations": [
+        "PRNG.KernelControlBias.conditional_bias_bound",
+        "PRNG.KernelControlBias.conditional_centering_bias"
+      ]
+    },
+    {
+      "file": "lean/PRNG/ControlExamples.lean",
+      "program_id": "prng-tacm",
+      "scope": "Exact four-seed witnesses: a fixed control preserves mean zero and reduces variance from 10 to 1; conservative certified coefficients also reduce variance. A coefficient fitted to the corrected observation produces variance zero but changes the mean from 0 to -1. These are finite mathematical examples, not measured gains on a deployed generator.",
+      "declarations": [
+        "PRNG.ControlExamples.conservative_certificate",
+        "PRNG.ControlExamples.corrected_identity",
+        "PRNG.ControlExamples.exact_reduction_same_law",
+        "PRNG.ControlExamples.overfit_bias_and_zero_variance",
+        "PRNG.ControlExamples.overfit_constant",
+        "PRNG.ControlExamples.target_mean",
+        "PRNG.ControlExamples.target_variance"
+      ]
     }
   ],
   "scope_note": "Only the precise Lean declarations are kernel-checked; equation references are contextual and do not certify every statement in the referenced source."

@@ -16,10 +16,10 @@
     "prng-tacm": "PRNG",
     "collatz-montmory": "CollatzMontmory"
   },
-  "theorem_count": 1000,
+  "theorem_count": 1033,
   "meaning": "Only the precise theorem statements under their explicit hypotheses are certified. The final verification receipt must match these source hashes.",
   "source_sha256": {
-    "lean/Audit.lean": "5729f87d0da7e195a281da20607288e71f31c58d487378e1ec77e1d14ada135b",
+    "lean/Audit.lean": "1d2e0ed0cf9dda62e80c3f7bed75bff4011602931741ee5e614637cd38633752",
     "lean/Complexity/AdaptiveBranchCounterexample.lean": "bc9814e1b68e9dc800bdd342b14c40cb6506bf6ae495d464ea27ae0558455d37",
     "lean/Complexity/AffineBallQuotaObstruction.lean": "a6b5df157d9daf03233372543a51816a4d8bc1af54639d15e677f3b47ebb8d28",
     "lean/Complexity/CenteredVersatileLift.lean": "d3aa668ae5009235ed220796767709852c37621ce89dd5e6f5fa071c89801440",
@@ -141,7 +141,7 @@
     "lean/PRNG/TimeBudget.lean": "259e383107644f8cb9af66232ab9fb7d29954985da7c9882a5d7a544b836d260",
     "lean/PRNG/TransitionFlow.lean": "0312b03085b184704118dbc4ac1c5c28f8bb2789b598ed2131a76574127ff4b6",
     "lean/PRNG/VarianceBounds.lean": "3460b77eeeacbf3f735a077036f33ca3d6da6797e1bcb74cc3dad25360e11d07",
-    "lean/PRNG.lean": "730a9bdcea34cc90c158bca836979a3bf11bada90c05d39d09711053d5b2e931",
+    "lean/PRNG.lean": "f4bc125ca7c321c6c3d3d1fa3342f7f2740f47e13845ae57244a990e8c71289e",
     "lean/SchwarzschildHilbert/DrosteRadialAcceleration.lean": "7a018081f5f134ec1ee2f65d4feadd4027973abb163b40f91c2519eeb4b03335",
     "lean/SchwarzschildHilbert/ExteriorInverseDifferential.lean": "3fbebf2eb68fa63704d5eb658c6945f7bb4f276f45e4be325f5d23251adc9078",
     "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean": "b9b8690305b9f66cc49dd229aed6ae0059ace9d28df562d7bf2b8f75b1dadb73",
@@ -177,12 +177,16 @@
     "lean/CollatzMontmory/BoundCertificates.lean": "c7ebfc899ff74a174c7d642a84806a2b093a87bf12f1ba2ff50d48a1a11bf2b6",
     "lean/CollatzMontmory/ArithmeticMemory.lean": "0bc794191a1175e999bea8a64fc95435fc41b930dc33cf139fad138452808b41",
     "lean/CollatzMontmory/FilteredNormalization.lean": "6cf35cee1736f86c3ab7e7727424566c542d5d810d16f8293ca58eb9c916154e",
-    "lean/CollatzMontmory.lean": "fe8728ba1b0e0e904fdd63d6eb7c3887f50e1404ab71e9ea9b219977042bea5b"
+    "lean/CollatzMontmory.lean": "fe8728ba1b0e0e904fdd63d6eb7c3887f50e1404ab71e9ea9b219977042bea5b",
+    "lean/PRNG/CertifiedControl.lean": "e03919ab7260398f409cf7d6e309f3483af239054b16069cb9e6a73ad2c53fb9",
+    "lean/PRNG/PredictableControl.lean": "6be02f27f7332b78d8cd08b646ae1030f520d53cc166a8aefc05ecebb932ee9b",
+    "lean/PRNG/KernelControlBias.lean": "0b809ce6f786c58fe988d6205e06d2071ffe9a938130ec5a91b63367a4bd72f7",
+    "lean/PRNG/ControlExamples.lean": "08e1bddf476f77aa39ce79d706436ddc33e323bda0fda332f2c68365fd96a01f"
   },
-  "version": "2026.12.09.4",
-  "module_count": 157,
+  "version": "2026.12.09.5",
+  "module_count": 161,
   "metadata_sha256": {
-    "lean/declarations.json": "da20aee0efd9cb589d780034c2fa1101db8e1cec7c0697fde4ef141a516b6c18",
+    "lean/declarations.json": "7b198283ded2c38573559a8243c7dc4f9c7a5e98f2ad128dfb553b306db78ce4",
     "lean/programs.json": "802f9bc77f9211d7ff94d705469658a5806ef4c296a341e7d974d1f5b670867f",
     "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
     "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12"

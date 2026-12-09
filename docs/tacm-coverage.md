@@ -1,9 +1,9 @@
 # TACM — couverture des formules et limites de la formalisation
 
-[Accueil](../README.fr.md) · [Catalogue des 227 énoncés PRNG/TACM](prng-tacm.md) · [Sources](../provenance/prng-tacm-sources.json)
+[Accueil](../README.fr.md) · [Catalogue des 260 énoncés PRNG/TACM](prng-tacm.md) · [Sources](../provenance/prng-tacm-sources.json)
 
 **État du 9 décembre 2026 : audit des familles retrouvées, formalisation partielle du corpus complet.**
-Les 227 théorèmes et lemmes PRNG/TACM publiés sont contrôlés par Lean. Ce nombre
+Les 260 théorèmes et lemmes PRNG/TACM publiés sont contrôlés par Lean. Ce nombre
 ne signifie pas que les 19 familles TACM 2.0, les 23 sections v1.1 ou les
 15 formules v1.0b sont intégralement démontrées en Lean. Plusieurs anciennes
 garanties sont fausses ; d’autres nécessitent encore une formalisation
@@ -151,3 +151,5 @@ Leur date de publication est celle de cette version GitHub, sans rétrodatation.
 Les [modules Pallas/Threefry, multiplication, dropout et radar](prng-pallas-and-tests.md) étendent ce corpus avec leurs hypothèses propres. La preuve du bloc Threefry ne concerne pas la sécurité de sa sortie tronquée.
 
 Les [trois extensions du 9 décembre 2026](prng-research-extensions.md) ajoutent un certificat par moments croisés et des contre-exemples sur les décalages et les histogrammes. Elles ne remplissent pas automatiquement les hypothèses statistiques ou les lacunes restantes de cette matrice.
+
+Les [certificats de correction Monte Carlo](monte-carlo-controls.md) ajoutent 33 énoncés sous une loi inchangée. Les bornes de moments, le centrage exact et la correspondance avec les noyaux de production restent des hypothèses à établir pour chaque application.

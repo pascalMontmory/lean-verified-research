@@ -1,6 +1,8 @@
 import PRNG.Allocation
 import PRNG.BenchmarkSpan
 import PRNG.CalibrationIntervals
+import PRNG.CertifiedControl
+import PRNG.ControlExamples
 import PRNG.Counter
 import PRNG.DiagnosticObstructions
 import PRNG.DropoutIndex
@@ -15,6 +17,7 @@ import PRNG.FiniteSupport
 import PRNG.FlowMSE
 import PRNG.HistogramCamouflage
 import PRNG.HistogramCounterexample
+import PRNG.KernelControlBias
 import PRNG.LCGRecovery
 import PRNG.LagBlindSpot
 import PRNG.LawOperations
@@ -25,6 +28,7 @@ import PRNG.NonNormalChain
 import PRNG.OverlapCovariance
 import PRNG.PallasArithmetic
 import PRNG.Pearson
+import PRNG.PredictableControl
 import PRNG.RadarDiagnostics
 import PRNG.ReplicatedEstimates
 import PRNG.Threefry

@@ -2,9 +2,9 @@
 
 [Accueil](../README.fr.md) · [English overview](../README.md) · [Vérification](../verification/latest.json)
 
-227 théorèmes. Les types Lean définissent les domaines et hypothèses exacts.
+260 théorèmes et lemmes. Les types Lean définissent les domaines et hypothèses exacts.
 
-La [matrice TACM](tacm-coverage.md) distingue les formules vérifiées et les parties restantes. Voir les [résultats Pallas, Threefry, χ² et radar](prng-pallas-and-tests.md) et les [trois extensions avec preuves Lean](prng-research-extensions.md). Aucun générateur n’est certifié indépendant ou sûr par ce catalogue.
+La [matrice TACM](tacm-coverage.md) distingue les formules vérifiées et les parties restantes. Voir les [résultats Pallas, Threefry, χ² et radar](prng-pallas-and-tests.md), les [extensions de diagnostic](prng-research-extensions.md) et les [corrections Monte Carlo conservant le flux brut](monte-carlo-controls.md). Aucun générateur n’est certifié indépendant ou sûr par ce catalogue.
 
 ## Allocation
 
@@ -45,6 +45,42 @@ Finite partition-of-[0,1] CDF identity for randomized discrete PIT. The actual a
 - [`PRNG.CalibrationIntervals.intervalCDF_bounds`](../lean/PRNG/CalibrationIntervals.lean#L42)
 - [`PRNG.CalibrationIntervals.randomized_pit_mixture`](../lean/PRNG/CalibrationIntervals.lean#L60)
 - [`PRNG.CalibrationIntervals.weighted_intervalCDF`](../lean/PRNG/CalibrationIntervals.lean#L33)
+
+## CertifiedControl
+
+Finite-law control corrections preserve the mean when the control has exact mean zero. MSE expansion, conservative moment certificate, optimal coefficient for its quadratic upper bound, rounding tolerance, fallback to zero and a work-normalized variance criterion. Moment bounds and coefficient-error bounds are explicit hypotheses, not empirical estimates.
+
+[Source intégrale](../lean/PRNG/CertifiedControl.lean)
+
+- [`PRNG.CertifiedControl.centered_mse`](../lean/PRNG/CertifiedControl.lean#L46)
+- [`PRNG.CertifiedControl.centering_error`](../lean/PRNG/CertifiedControl.lean#L90)
+- [`PRNG.CertifiedControl.centering_error_bound`](../lean/PRNG/CertifiedControl.lean#L100)
+- [`PRNG.CertifiedControl.cross_moment_target_independent`](../lean/PRNG/CertifiedControl.lean#L38)
+- [`PRNG.CertifiedControl.expectation_corrected`](../lean/PRNG/CertifiedControl.lean#L17)
+- [`PRNG.CertifiedControl.mse_expansion`](../lean/PRNG/CertifiedControl.lean#L27)
+- [`PRNG.CertifiedControl.preserves_mean`](../lean/PRNG/CertifiedControl.lean#L22)
+- [`PRNG.CertifiedControl.robust_gain`](../lean/PRNG/CertifiedControl.lean#L66)
+- [`PRNG.CertifiedControl.robust_quadratic_bound`](../lean/PRNG/CertifiedControl.lean#L49)
+- [`PRNG.CertifiedControl.robust_variance_gain`](../lean/PRNG/CertifiedControl.lean#L78)
+- [`PRNG.CertifiedControl.robust_weight_minimizes`](../lean/PRNG/CertifiedControl.lean#L61)
+- [`PRNG.CertifiedControl.robust_weight_optimal`](../lean/PRNG/CertifiedControl.lean#L56)
+- [`PRNG.CertifiedControl.rounded_weight_gain`](../lean/PRNG/CertifiedControl.lean#L107)
+- [`PRNG.CertifiedControl.safe_weight_nonincrease`](../lean/PRNG/CertifiedControl.lean#L125)
+- [`PRNG.CertifiedControl.work_normalized_improvement`](../lean/PRNG/CertifiedControl.lean#L139)
+
+## ControlExamples
+
+Exact four-seed witnesses: a fixed control preserves mean zero and reduces variance from 10 to 1; conservative certified coefficients also reduce variance. A coefficient fitted to the corrected observation produces variance zero but changes the mean from 0 to -1. These are finite mathematical examples, not measured gains on a deployed generator.
+
+[Source intégrale](../lean/PRNG/ControlExamples.lean)
+
+- [`PRNG.ControlExamples.conservative_certificate`](../lean/PRNG/ControlExamples.lean#L37)
+- [`PRNG.ControlExamples.corrected_identity`](../lean/PRNG/ControlExamples.lean#L22)
+- [`PRNG.ControlExamples.exact_reduction_same_law`](../lean/PRNG/ControlExamples.lean#L26)
+- [`PRNG.ControlExamples.overfit_bias_and_zero_variance`](../lean/PRNG/ControlExamples.lean#L56)
+- [`PRNG.ControlExamples.overfit_constant`](../lean/PRNG/ControlExamples.lean#L53)
+- [`PRNG.ControlExamples.target_mean`](../lean/PRNG/ControlExamples.lean#L12)
+- [`PRNG.ControlExamples.target_variance`](../lean/PRNG/ControlExamples.lean#L16)
 
 ## Counter
 
@@ -252,6 +288,15 @@ Explicit three-seed law with estimator variance 1/24 and a positive-probability 
 - [`PRNG.HistogramCounterexample.historical_variance_bound_false`](../lean/PRNG/HistogramCounterexample.lean#L80)
 - [`PRNG.HistogramCounterexample.seed_variance_exact`](../lean/PRNG/HistogramCounterexample.lean#L49)
 
+## KernelControlBias
+
+Exact bias identity and total-variation bound when an innovation is centered with an approximate conditional kernel. The underlying sampling law is unchanged. No empirical kernel-error bound or asymptotic approximation is supplied.
+
+[Source intégrale](../lean/PRNG/KernelControlBias.lean)
+
+- [`PRNG.KernelControlBias.conditional_bias_bound`](../lean/PRNG/KernelControlBias.lean#L28)
+- [`PRNG.KernelControlBias.conditional_centering_bias`](../lean/PRNG/KernelControlBias.lean#L9)
+
 ## LCGRecovery
 
 Kernel-evaluated exhaustive certificate for all 2047 low-bit differences and universal injectivity of two exact consecutive high-bit outputs for the V2.03 constants. Not the counter/Feistel engine.
@@ -373,6 +418,22 @@ Pearson statistic nonnegativity, zero characterization with strictly positive ex
 - [`PRNG.Pearson.nonneg`](../lean/PRNG/Pearson.lean#L12)
 - [`PRNG.Pearson.uniform_expansion`](../lean/PRNG/Pearson.lean#L38)
 - [`PRNG.Pearson.zero_iff`](../lean/PRNG/Pearson.lean#L15)
+
+## PredictableControl
+
+Exact conditional kernels give centered innovations and unbiased corrections with coefficients determined by the conditioning state. Independent-pilot and finite-path mean-preservation results, a one-transition conditional MSE bound, and preservation of the raw-trace pushforward by a postprocessing interface. No claim that a fitted Markov matrix is exact, that successive PRNG outputs are independent, or that local gains imply a whole-path variance gain.
+
+[Source intégrale](../lean/PRNG/PredictableControl.lean)
+
+- [`PRNG.PredictableControl.conditional_mse_gain`](../lean/PRNG/PredictableControl.lean#L64)
+- [`PRNG.PredictableControl.expectation_joint`](../lean/PRNG/PredictableControl.lean#L18)
+- [`PRNG.PredictableControl.independent_pilot_preserves_mean`](../lean/PRNG/PredictableControl.lean#L49)
+- [`PRNG.PredictableControl.innovation_centered`](../lean/PRNG/PredictableControl.lean#L29)
+- [`PRNG.PredictableControl.path_control_zero`](../lean/PRNG/PredictableControl.lean#L87)
+- [`PRNG.PredictableControl.path_preserves_mean`](../lean/PRNG/PredictableControl.lean#L101)
+- [`PRNG.PredictableControl.predictable_control_zero`](../lean/PRNG/PredictableControl.lean#L33)
+- [`PRNG.PredictableControl.predictable_preserves_mean`](../lean/PRNG/PredictableControl.lean#L40)
+- [`PRNG.PredictableControl.raw_trace_law_preserved`](../lean/PRNG/PredictableControl.lean#L114)
 
 ## RadarDiagnostics
 
