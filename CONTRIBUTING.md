@@ -39,6 +39,12 @@ conditional implications, counterexamples and finite computations distinctly.
 Keep the exhaustive declaration catalogue available. A notation-only edit is
 not a new theorem. See [the scope and witness guide](docs/proof-scope.md).
 
+After updating checked sources, the verification receipt or a project guide,
+run `python3 tools/render_markdown.py`, then `python3 tools/render_markdown.py --check`.
+This refreshes the complete source companions, folder READMEs and readable logs.
+The CI checks these copies before starting a new compilation. Do not edit the
+generated copies independently of their sources.
+
 The existing timestamp receipts and source metadata are historical records.
 Corrections should be documented without rewriting those records or implying an
 earlier publication date. This repository’s initial publication does not grant

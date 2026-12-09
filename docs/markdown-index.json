@@ -1,0 +1,1020 @@
+{
+  "schema_version": 1,
+  "verification_receipt_sha256": "35ee3b8ed21a05a5b825bf894875ee56e1a6ae22b312dbd14a5829b26eb13d53",
+  "sources": [
+    {
+      "source": "lean/Audit.lean",
+      "markdown": "lean/Audit.md",
+      "source_sha256": "81d1a5eeb8d88180fded942186276c8f4eac3ae5ba13345f6b2e8c2cdd735083",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/CollatzMontmory.lean",
+      "markdown": "lean/CollatzMontmory.md",
+      "source_sha256": "fe8728ba1b0e0e904fdd63d6eb7c3887f50e1404ab71e9ea9b219977042bea5b",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/Complexity.lean",
+      "markdown": "lean/Complexity.md",
+      "source_sha256": "445d6027ff119c20483d5d9b9441c83292d5427082408fee6a32f42f2a381f92",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/EnincaFinance.lean",
+      "markdown": "lean/EnincaFinance.md",
+      "source_sha256": "2d5d31d3029ec5fa7d75753a6e5818a60aa4391fe419ec09642727e8c0776899",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/EnincaMath.lean",
+      "markdown": "lean/EnincaMath.md",
+      "source_sha256": "bbe6864d2e843e0b3f03b06f2b60ad81a144be0d59b24b8fc73a4e2d1cf855f1",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/EnincaVortex.lean",
+      "markdown": "lean/EnincaVortex.md",
+      "source_sha256": "a307b88041e2a63f6f556868c16bcb0a1e342f5f08719e9883620b8ad04aeae1",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/Exact.lean",
+      "markdown": "lean/Exact.md",
+      "source_sha256": "3fa2e2433815affc3e940db11cd08dc1bc743e5191b18e1fed76a7928d77b4e4",
+      "declaration_count": 9
+    },
+    {
+      "source": "lean/JanusAudit.lean",
+      "markdown": "lean/JanusAudit.md",
+      "source_sha256": "7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/Montmory.lean",
+      "markdown": "lean/Montmory.md",
+      "source_sha256": "804065027d3999d8d5035402840bad22032b10a7e1a6e15ea9a54645837ed8a5",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/OpenContributions.lean",
+      "markdown": "lean/OpenContributions.md",
+      "source_sha256": "4b0ba8bda4767cd747163e50e730f8c7389bc7f4fb2cfa8204061d8dc1e7b6d1",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/PRNG.lean",
+      "markdown": "lean/PRNG.md",
+      "source_sha256": "24be6721909199cb23d7bbd5f408620a1557f9e6b41dad485937f61e50bc0545",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/SchwarzschildHilbert.lean",
+      "markdown": "lean/SchwarzschildHilbert.md",
+      "source_sha256": "2c838b086d78eb854cb4439e2cea1f8947e3a5975d26f4f397eeb7d2a1d982cc",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/SpectralTransfer.lean",
+      "markdown": "lean/SpectralTransfer.md",
+      "source_sha256": "78abe0ae27d4a97b8f9a2ddb1c1d46b217f43f400afdf6ff4ab02d5328547f7d",
+      "declaration_count": 25
+    },
+    {
+      "source": "lean/Transfer.lean",
+      "markdown": "lean/Transfer.md",
+      "source_sha256": "7cb8bb65a87386dd74ea613edd63cc88e0ed3879999b5b00acc4966994137ab1",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/lakefile.lean",
+      "markdown": "lean/lakefile.md",
+      "source_sha256": "c9da1037a5917fbbbde82c5b773075d0095f241cf2f1c920a34a6c46b6b1be9a",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/JanusAudit/Acceleration.lean",
+      "markdown": "lean/JanusAudit/Acceleration.md",
+      "source_sha256": "c6ee6ff7581418c473789296170c94494c45b8f577bc5358abfed420ce66ef72",
+      "declaration_count": 2
+    },
+    {
+      "source": "lean/JanusAudit/ChargeConjugation.lean",
+      "markdown": "lean/JanusAudit/ChargeConjugation.md",
+      "source_sha256": "ec2becb533016c1f9a4b2b2a76c45ea326e333b161bcaf0ed904243e9af0ab6e",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/JanusAudit/DustConstraints.lean",
+      "markdown": "lean/JanusAudit/DustConstraints.md",
+      "source_sha256": "db6b4d28370dced3b640e58586b72127e4fca764ab8bd28af7c51e6a2ce0ddc3",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/JanusAudit/FLRW.lean",
+      "markdown": "lean/JanusAudit/FLRW.md",
+      "source_sha256": "a701a0899664b6fd35b22a8adaf285198503893caae65dbb00ca198fa391986b",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/JanusAudit/FLRWCurvature.lean",
+      "markdown": "lean/JanusAudit/FLRWCurvature.md",
+      "source_sha256": "11a76a7557745e31c65ba012fdd2ab8b1ea8e7eb34e8a0cdcc3fb9041fdcdd62",
+      "declaration_count": 9
+    },
+    {
+      "source": "lean/JanusAudit/FLRWDivergence.lean",
+      "markdown": "lean/JanusAudit/FLRWDivergence.md",
+      "source_sha256": "521d39dd97292176b09135db235629a66b85587f5c17a87a2d9aae1e22df7992",
+      "declaration_count": 8
+    },
+    {
+      "source": "lean/JanusAudit/FLRWEinstein.lean",
+      "markdown": "lean/JanusAudit/FLRWEinstein.md",
+      "source_sha256": "7321a76127c648408af8c783cc8ab6a04507085092d39ca83472f0cf478e3cf6",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/JanusAudit/FLRWEinsteinDivergence.lean",
+      "markdown": "lean/JanusAudit/FLRWEinsteinDivergence.md",
+      "source_sha256": "004cc6c6a57c31fe34395a5b6b2d4236e895737f234a300c8c26e87ceaa14b7b",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/JanusAudit/FLRWIndexContraction.lean",
+      "markdown": "lean/JanusAudit/FLRWIndexContraction.md",
+      "source_sha256": "923f205af9d89c64902edf2a77c6c53d8b96b448744f77e4d00996341e57d1a4",
+      "declaration_count": 10
+    },
+    {
+      "source": "lean/JanusAudit/FLRWLocal.lean",
+      "markdown": "lean/JanusAudit/FLRWLocal.md",
+      "source_sha256": "0b998d8c9c4a3deb78e0edb239031fec1ed8c2b0e557d1e7ce14d8f4f91b06f4",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/JanusAudit/FLRWNegativeVolume.lean",
+      "markdown": "lean/JanusAudit/FLRWNegativeVolume.md",
+      "source_sha256": "3070ded56e457731d2587c9fe0294673052d96ae7ada415311e3622237c285e4",
+      "declaration_count": 1
+    },
+    {
+      "source": "lean/JanusAudit/FLRWRegularity.lean",
+      "markdown": "lean/JanusAudit/FLRWRegularity.md",
+      "source_sha256": "cd1e284df872bc08dbccef8c5a36d8194b9427b8e4713476fc48dd8b19a61ab1",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/JanusAudit/FLRWRicci22.lean",
+      "markdown": "lean/JanusAudit/FLRWRicci22.md",
+      "source_sha256": "5fe253c7ef6adbcbbf1693d22633c6cd12a895bf5a67bd56ef9303e5021d1441",
+      "declaration_count": 13
+    },
+    {
+      "source": "lean/JanusAudit/FLRWRicci22Witness.lean",
+      "markdown": "lean/JanusAudit/FLRWRicci22Witness.md",
+      "source_sha256": "07a97ed4c6f79a8d3c77059f3312d147830584cde3bf5ac9b747e1e6e341d4ed",
+      "declaration_count": 1
+    },
+    {
+      "source": "lean/JanusAudit/FLRWRicciCompletion.lean",
+      "markdown": "lean/JanusAudit/FLRWRicciCompletion.md",
+      "source_sha256": "ee99a20e9f353f94074c1974942d4e1ffacb5691e9c42b2ff26c1397bea73eb1",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/JanusAudit/FLRWVolume.lean",
+      "markdown": "lean/JanusAudit/FLRWVolume.md",
+      "source_sha256": "a31b3717d760010b99d0258c2e7852cdac50022271ae248a4cc9dce8e552f801",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/JanusAudit/FirstIntegral.lean",
+      "markdown": "lean/JanusAudit/FirstIntegral.md",
+      "source_sha256": "bcbe30ba91886ff1de3db474fa3ec7f9e08b0cabdb1096f87e5b01564d4248e7",
+      "declaration_count": 7
+    },
+    {
+      "source": "lean/JanusAudit/GeometricMass.lean",
+      "markdown": "lean/JanusAudit/GeometricMass.md",
+      "source_sha256": "90a54c97d8bf7b3bc33fbeed3bb6666a5bf60a271fc6f12cfca2111c984ae667",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/JanusAudit/HilbertBiVolume.lean",
+      "markdown": "lean/JanusAudit/HilbertBiVolume.md",
+      "source_sha256": "9b9ea86dc098a5feae6d8a6f30548563e1ce8328c8cea8ac214be989c9163e0f",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/JanusAudit/HilbertCompact.lean",
+      "markdown": "lean/JanusAudit/HilbertCompact.md",
+      "source_sha256": "facdf3e595ba3666ac38fec94fe56ba592a3de9ecda4cc58a26fc8af526a1957",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/JanusAudit/HilbertComponents.lean",
+      "markdown": "lean/JanusAudit/HilbertComponents.md",
+      "source_sha256": "aecc4a2b6440239a79ee74db63d89182940465476046f36603aaa063bf9cea9d",
+      "declaration_count": 13
+    },
+    {
+      "source": "lean/JanusAudit/HilbertCoordinates.lean",
+      "markdown": "lean/JanusAudit/HilbertCoordinates.md",
+      "source_sha256": "3bf8fd9d7b034eb05680a78927607cbf706f6e568d2517412e3daa027f4652ca",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/JanusAudit/HilbertIntegral.lean",
+      "markdown": "lean/JanusAudit/HilbertIntegral.md",
+      "source_sha256": "da8de4ee2ac70188783eb4a640df018fceb11f51d1bf739cf8b233f1bffcc093",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/JanusAudit/HilbertRelative.lean",
+      "markdown": "lean/JanusAudit/HilbertRelative.md",
+      "source_sha256": "5eb145614bdbb10e304013e5d970b1e597ec383df5bd1e1938b3e5b3db50ceaf",
+      "declaration_count": 2
+    },
+    {
+      "source": "lean/JanusAudit/HilbertVolume.lean",
+      "markdown": "lean/JanusAudit/HilbertVolume.md",
+      "source_sha256": "79c59051b6c816f63d06d0ba2cf6e64313bd4b5df56c893c6c0b818fbdeb68f0",
+      "declaration_count": 13
+    },
+    {
+      "source": "lean/JanusAudit/Hydrostatic.lean",
+      "markdown": "lean/JanusAudit/Hydrostatic.md",
+      "source_sha256": "4d9defe8469dd1f8a89a68f80949867d036e529d7f723d903ac85b7cfff152a6",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/JanusAudit/KineticGaussian.lean",
+      "markdown": "lean/JanusAudit/KineticGaussian.md",
+      "source_sha256": "bd861f42ce174d01b8d62b02fe7fc9f4f55101951fbb9225d87e7c768b6e5a48",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/JanusAudit/KineticLocal.lean",
+      "markdown": "lean/JanusAudit/KineticLocal.md",
+      "source_sha256": "c1a2683ac7a84f3c13549ad7caf67be3c102cf363a31fb59316b4a4a2a4544ca",
+      "declaration_count": 7
+    },
+    {
+      "source": "lean/JanusAudit/KineticMeasure.lean",
+      "markdown": "lean/JanusAudit/KineticMeasure.md",
+      "source_sha256": "708aa92d72fede50b393d5a9fef4b09e2aa387789f1e6f0616c0383fcbfc72d2",
+      "declaration_count": 9
+    },
+    {
+      "source": "lean/JanusAudit/KineticNormalization.lean",
+      "markdown": "lean/JanusAudit/KineticNormalization.md",
+      "source_sha256": "fc6494651aad74f2b3678ff166bd2ef2b01d2179e98bcea4b163421a702f32af",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/JanusAudit/LinkedVariationLocalization.lean",
+      "markdown": "lean/JanusAudit/LinkedVariationLocalization.md",
+      "source_sha256": "1ad5b9e26ed1bacb73a11cdc546ba8038bbc7d6e36e7251861acffbc9722e946",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/JanusAudit/LinkedVariationTests.lean",
+      "markdown": "lean/JanusAudit/LinkedVariationTests.md",
+      "source_sha256": "1663478e9c15dfc3052b44a34e553cb3ac0a35106408355860d2e9fe216c9032",
+      "declaration_count": 8
+    },
+    {
+      "source": "lean/JanusAudit/Lorentz.lean",
+      "markdown": "lean/JanusAudit/Lorentz.md",
+      "source_sha256": "a8964529fdb9ad1ff28f73e4e99518d1633d893ddbf336686ddec88ce277a730",
+      "declaration_count": 8
+    },
+    {
+      "source": "lean/JanusAudit/MomentumAction.lean",
+      "markdown": "lean/JanusAudit/MomentumAction.md",
+      "source_sha256": "27760b60459d7cabfe0f7888ee1ff01fc6839ce2288b5da3c3dbf0cee0125b19",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/JanusAudit/PressureEquivariance.lean",
+      "markdown": "lean/JanusAudit/PressureEquivariance.md",
+      "source_sha256": "c6e984b6e7143bb54d5adc51125e0fea64cd9b9b6147ddd77d830056b4b4ae4e",
+      "declaration_count": 11
+    },
+    {
+      "source": "lean/JanusAudit/StaticConnection.lean",
+      "markdown": "lean/JanusAudit/StaticConnection.md",
+      "source_sha256": "8e7f8c5d55477f58b1223d2eb9adf2ba718a5734ca5b06c05476e047bcb10464",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/JanusAudit/StaticDivergence.lean",
+      "markdown": "lean/JanusAudit/StaticDivergence.md",
+      "source_sha256": "88206e28bb5ed8a7d139ed6953665d041eaf5cb0bdbc0520b1230a6067d9a3ae",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/JanusAudit/StaticEinstein.lean",
+      "markdown": "lean/JanusAudit/StaticEinstein.md",
+      "source_sha256": "9f25ad986a41040dd5596401c61efbcfb8f36dfdb1d82c51641b97476e477da1",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/JanusAudit/StaticEinsteinWitness.lean",
+      "markdown": "lean/JanusAudit/StaticEinsteinWitness.md",
+      "source_sha256": "21dce35e30e4060e415edeeb37502f49b5db68cc74a11e5d1ff0face203c9fcd",
+      "declaration_count": 1
+    },
+    {
+      "source": "lean/JanusAudit/StaticMassCentral.lean",
+      "markdown": "lean/JanusAudit/StaticMassCentral.md",
+      "source_sha256": "975b156c39195b7a059da0ef4c2507a3269488298a9f452b3d21bb0f4e8f622e",
+      "declaration_count": 12
+    },
+    {
+      "source": "lean/JanusAudit/StaticMetrics.lean",
+      "markdown": "lean/JanusAudit/StaticMetrics.md",
+      "source_sha256": "14717107aa9a684d8829972b3791add756d4da4d8b491083221bf6bd8ac2e508",
+      "declaration_count": 11
+    },
+    {
+      "source": "lean/JanusAudit/StaticRadialEinstein.lean",
+      "markdown": "lean/JanusAudit/StaticRadialEinstein.md",
+      "source_sha256": "7a2b09288010e425795801dccf80e137711bd330131c3029319c05e113a0e4d3",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/JanusAudit/TOVComparison.lean",
+      "markdown": "lean/JanusAudit/TOVComparison.md",
+      "source_sha256": "604f2c904d43422d3dad35dcd58aa886c435165095e6c775a928b07a9a093e89",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/JanusAudit/TimeChange.lean",
+      "markdown": "lean/JanusAudit/TimeChange.md",
+      "source_sha256": "e13c7705201b4c14dfb585ea4fd24d839c8fcab8f3fcfe2e6976dff96f9a02e3",
+      "declaration_count": 8
+    },
+    {
+      "source": "lean/JanusAudit/WeightedConservation.lean",
+      "markdown": "lean/JanusAudit/WeightedConservation.md",
+      "source_sha256": "c41b61b13412b3c0996c0d953c25ff94b54798dc56787220aeacae83d0d9623c",
+      "declaration_count": 11
+    },
+    {
+      "source": "lean/SchwarzschildHilbert/DrosteRadialAcceleration.lean",
+      "markdown": "lean/SchwarzschildHilbert/DrosteRadialAcceleration.md",
+      "source_sha256": "7a018081f5f134ec1ee2f65d4feadd4027973abb163b40f91c2519eeb4b03335",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/SchwarzschildHilbert/ExteriorInverseDifferential.lean",
+      "markdown": "lean/SchwarzschildHilbert/ExteriorInverseDifferential.md",
+      "source_sha256": "3fbebf2eb68fa63704d5eb658c6945f7bb4f276f45e4be325f5d23251adc9078",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean",
+      "markdown": "lean/SchwarzschildHilbert/ExteriorInverseRegularity.md",
+      "source_sha256": "b9b8690305b9f66cc49dd229aed6ae0059ace9d28df562d7bf2b8f75b1dadb73",
+      "declaration_count": 10
+    },
+    {
+      "source": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "markdown": "lean/SchwarzschildHilbert/ExteriorPullback.md",
+      "source_sha256": "4903cf8999bda78ccf87c8d3a1f49f8c20954af15f1b37d35d805cc6c9071946",
+      "declaration_count": 16
+    },
+    {
+      "source": "lean/SchwarzschildHilbert/FirstIntegralNonconstant.lean",
+      "markdown": "lean/SchwarzschildHilbert/FirstIntegralNonconstant.md",
+      "source_sha256": "96baebfacf31ccdd8c10c8fead0631560ff2ff6a8dd18d6cdedf0a94192336a4",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "markdown": "lean/SchwarzschildHilbert/KruskalBranches.md",
+      "source_sha256": "1906f65a9cc8fbdef3d745adaf5ab3e879e0769c6db372f6c4e035e742467785",
+      "declaration_count": 15
+    },
+    {
+      "source": "lean/SchwarzschildHilbert/RadialRegularity.lean",
+      "markdown": "lean/SchwarzschildHilbert/RadialRegularity.md",
+      "source_sha256": "55a6fe01c2f2b56c8a2601141ed6f7e4748d82493ff77a789c5c697bf4640e79",
+      "declaration_count": 8
+    },
+    {
+      "source": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "markdown": "lean/SchwarzschildHilbert/TimePreserved.md",
+      "source_sha256": "ab3380283132c43d81c445b9c2508a1956b90428aea0b6f11d3bc3fabe46f479",
+      "declaration_count": 14
+    },
+    {
+      "source": "lean/EnincaMath/EffectiveProfile.lean",
+      "markdown": "lean/EnincaMath/EffectiveProfile.md",
+      "source_sha256": "3c266aa169128a308b36e0629fa945b5bd8e229066d692290180824cef81150b",
+      "declaration_count": 11
+    },
+    {
+      "source": "lean/EnincaMath/EffectiveProfileSignedBounds.lean",
+      "markdown": "lean/EnincaMath/EffectiveProfileSignedBounds.md",
+      "source_sha256": "555571945a7aa3165e50367b65ea2fa809bfd751a78e9e19739124fcd2999906",
+      "declaration_count": 1
+    },
+    {
+      "source": "lean/EnincaMath/GlobalAmplitudeThreshold.lean",
+      "markdown": "lean/EnincaMath/GlobalAmplitudeThreshold.md",
+      "source_sha256": "904c305c8bd9e3c902dee865ad0210545a64fb96edde13d1e21f14bcdd22a548",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/EnincaMath/GlobalC1Profile.lean",
+      "markdown": "lean/EnincaMath/GlobalC1Profile.md",
+      "source_sha256": "570ae7e018cf33192a0d8b7b7092047e73ff41cb92bef22073dacdf9cf7c2b1e",
+      "declaration_count": 7
+    },
+    {
+      "source": "lean/EnincaMath/GlobalProfileBounds.lean",
+      "markdown": "lean/EnincaMath/GlobalProfileBounds.md",
+      "source_sha256": "1fee4e874b84b09156aadd90bbb5f956612d90cbfbcc936c2230f230ce5532f7",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/EnincaMath/PositiveWeightControl.lean",
+      "markdown": "lean/EnincaMath/PositiveWeightControl.md",
+      "source_sha256": "4030b8734aace470679fb443cf97b1b31020c745d9a4e3b8f82da8046b6afd6e",
+      "declaration_count": 2
+    },
+    {
+      "source": "lean/EnincaMath/PositiveWeightDeviation.lean",
+      "markdown": "lean/EnincaMath/PositiveWeightDeviation.md",
+      "source_sha256": "8123091be56702ff7ca94e5b0361309ccefe888c5f49da8c938c4d80e208578b",
+      "declaration_count": 1
+    },
+    {
+      "source": "lean/EnincaMath/PrescribedKAttainment.lean",
+      "markdown": "lean/EnincaMath/PrescribedKAttainment.md",
+      "source_sha256": "5753be08fea7b79a7349b2eb05fbece71ab9bbb1d387ec37119da5b710cbdb27",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/EnincaMath/StrictEnergyBound.lean",
+      "markdown": "lean/EnincaMath/StrictEnergyBound.md",
+      "source_sha256": "20f9207d034486c1a91d22fe6e7e84492af1253cc3bcd2b635a084fb48018c46",
+      "declaration_count": 1
+    },
+    {
+      "source": "lean/EnincaMath/SuperthresholdAttainment.lean",
+      "markdown": "lean/EnincaMath/SuperthresholdAttainment.md",
+      "source_sha256": "3470961282ce19b3a8a7c5c4684205df8cc4db797a12949c2f46d28c6476636b",
+      "declaration_count": 7
+    },
+    {
+      "source": "lean/EnincaMath/SuperthresholdBound.lean",
+      "markdown": "lean/EnincaMath/SuperthresholdBound.md",
+      "source_sha256": "575bc712fe39a1c3cae492734d1f4b1665c97741d6314195d349f54db04c3502",
+      "declaration_count": 1
+    },
+    {
+      "source": "lean/EnincaMath/TerminalEnergyGap.lean",
+      "markdown": "lean/EnincaMath/TerminalEnergyGap.md",
+      "source_sha256": "32e69dc6a4a526c52935d8969b3d9a3587addee4b124c5731b5848d2a12836a1",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/EnincaMath/TerminalSupremum.lean",
+      "markdown": "lean/EnincaMath/TerminalSupremum.md",
+      "source_sha256": "e160f2191372c65ffa9ec6ca269c0a21326524a05f13cb23dfdb90f2379a62f1",
+      "declaration_count": 8
+    },
+    {
+      "source": "lean/EnincaFinance/FullRelease.lean",
+      "markdown": "lean/EnincaFinance/FullRelease.md",
+      "source_sha256": "dbaf99ac5fcda1538493a00e76044fe11bf5a195dd6b01cdf6e3dcd3cd83f1a8",
+      "declaration_count": 15
+    },
+    {
+      "source": "lean/EnincaFinance/FullReleaseChecks.lean",
+      "markdown": "lean/EnincaFinance/FullReleaseChecks.md",
+      "source_sha256": "3569cef2f5b0a1000e90f6f0a824f25b630c1a23981e2a798d70af0b6f9bfc36",
+      "declaration_count": 10
+    },
+    {
+      "source": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "markdown": "lean/EnincaFinance/IdentifiedReservation.md",
+      "source_sha256": "4f0693c4f3feea58b7126c26d59f8c533dd0fe7a764c10f92cb77e260ec351e4",
+      "declaration_count": 15
+    },
+    {
+      "source": "lean/EnincaFinance/NetFee.lean",
+      "markdown": "lean/EnincaFinance/NetFee.md",
+      "source_sha256": "02d56a574ebb61a4865ff41b388bd618a1fcb00e0d542cbf82a0c5c5102a43db",
+      "declaration_count": 1
+    },
+    {
+      "source": "lean/EnincaFinance/Reservation.lean",
+      "markdown": "lean/EnincaFinance/Reservation.md",
+      "source_sha256": "ebe560f14641a9c8a739fe71fdae8cdc311eecd5b1618a93a9c272c28ed27056",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/EnincaFinance/ReservationCapacity.lean",
+      "markdown": "lean/EnincaFinance/ReservationCapacity.md",
+      "source_sha256": "a4eaa51307bae636b0adb1d0553543bb75838f51ba6ff9e0cc05668a7b1933c8",
+      "declaration_count": 1
+    },
+    {
+      "source": "lean/EnincaFinance/ReservationOwnership.lean",
+      "markdown": "lean/EnincaFinance/ReservationOwnership.md",
+      "source_sha256": "60565e1bae9083fd09d8122f1658b4939feae50e1aab794e9e81a057e35af982",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/EnincaFinance/SpotLedger.lean",
+      "markdown": "lean/EnincaFinance/SpotLedger.md",
+      "source_sha256": "a2dced90740cc0360bebd083e32ffe3a6caa049c1a49ece121e9ad2f879864d4",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "markdown": "lean/EnincaVortex/BaroclinicGeometry.md",
+      "source_sha256": "1fa7297a10498fcf875063b41d3fab29be4141fb21b55e73972abc65575e93d2",
+      "declaration_count": 13
+    },
+    {
+      "source": "lean/EnincaVortex/CaloricPhase.lean",
+      "markdown": "lean/EnincaVortex/CaloricPhase.md",
+      "source_sha256": "75b3d74215aefcb9acaf5cb3831aa8d0d5cbc8e456b2c3951bdd4d07add6c087",
+      "declaration_count": 13
+    },
+    {
+      "source": "lean/EnincaVortex/EnergyEnthalpy.lean",
+      "markdown": "lean/EnincaVortex/EnergyEnthalpy.md",
+      "source_sha256": "1670f92f2f1f2640c993d5b9828a87e4785510cf73a3c7000b6cbcf31f572df0",
+      "declaration_count": 8
+    },
+    {
+      "source": "lean/EnincaVortex/EnthalpyTransport.lean",
+      "markdown": "lean/EnincaVortex/EnthalpyTransport.md",
+      "source_sha256": "7d91e9f609811389c0b90f5e115187cfeb03e95a112fbe4a12197dc0cd4cc66e",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/EnincaVortex/RadialComparison.lean",
+      "markdown": "lean/EnincaVortex/RadialComparison.md",
+      "source_sha256": "0435cb6f408ee0797ce13e479ec26ea21ff2f11a5c13ae11ddd7f8dadd4f8b57",
+      "declaration_count": 19
+    },
+    {
+      "source": "lean/EnincaVortex/SpeciesBalance.lean",
+      "markdown": "lean/EnincaVortex/SpeciesBalance.md",
+      "source_sha256": "1b0c80c648b045d92dcf847a7ab143e3795eb9eb30f992b6d6dd19f772ce6689",
+      "declaration_count": 16
+    },
+    {
+      "source": "lean/EnincaVortex/TemperatureEquivalence.lean",
+      "markdown": "lean/EnincaVortex/TemperatureEquivalence.md",
+      "source_sha256": "ac6166f7a3c6aabb009fd9453c36a36a09228d6f25d10c70a962035b6619059a",
+      "declaration_count": 8
+    },
+    {
+      "source": "lean/OpenContributions/Erdos1160FilteredSum.lean",
+      "markdown": "lean/OpenContributions/Erdos1160FilteredSum.md",
+      "source_sha256": "2ec15dd455664d15c99e0c6ae877c77615e473b60e39199782054f5286167969",
+      "declaration_count": 1
+    },
+    {
+      "source": "lean/Montmory/Basic.lean",
+      "markdown": "lean/Montmory/Basic.md",
+      "source_sha256": "069f9fd8eb691da4014c283c5a6e23f1efd0acbed14252d4056163d2c3f82e4c",
+      "declaration_count": 12
+    },
+    {
+      "source": "lean/Montmory/CollatzFarey.lean",
+      "markdown": "lean/Montmory/CollatzFarey.md",
+      "source_sha256": "ae11ac74d1458c066de845371a0d2ac3a21159fc503de2bd1dfbe1da0f365339",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/Montmory/ProjectionArithmetic.lean",
+      "markdown": "lean/Montmory/ProjectionArithmetic.md",
+      "source_sha256": "24bc5a82c62a977d6bc5daa0f0c2dfade665f5f3bcf6ab5a97b85f5dab28733d",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/Montmory/Series.lean",
+      "markdown": "lean/Montmory/Series.md",
+      "source_sha256": "0a8032d78d0c3006fb1a96900908f7126a95020354203392b3528eb51f1e76e8",
+      "declaration_count": 10
+    },
+    {
+      "source": "lean/Complexity/AdaptiveBranchCounterexample.lean",
+      "markdown": "lean/Complexity/AdaptiveBranchCounterexample.md",
+      "source_sha256": "bc9814e1b68e9dc800bdd342b14c40cb6506bf6ae495d464ea27ae0558455d37",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/Complexity/AffineBallQuotaObstruction.lean",
+      "markdown": "lean/Complexity/AffineBallQuotaObstruction.md",
+      "source_sha256": "a6b5df157d9daf03233372543a51816a4d8bc1af54639d15e677f3b47ebb8d28",
+      "declaration_count": 1
+    },
+    {
+      "source": "lean/Complexity/CenteredVersatileLift.lean",
+      "markdown": "lean/Complexity/CenteredVersatileLift.md",
+      "source_sha256": "d3aa668ae5009235ed220796767709852c37621ce89dd5e6f5fa071c89801440",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/Complexity/DirectionObstruction.lean",
+      "markdown": "lean/Complexity/DirectionObstruction.md",
+      "source_sha256": "44e3c540cb4c24faca5338b5c4f6960e74527e7b5830ccb456abb8726d781a4f",
+      "declaration_count": 9
+    },
+    {
+      "source": "lean/Complexity/LocalTreeLogOverhead.lean",
+      "markdown": "lean/Complexity/LocalTreeLogOverhead.md",
+      "source_sha256": "fcc47a5512e4fefedc7a0852bc8a8a0327a03cda3bc708c15e24f88005db2612",
+      "declaration_count": 2
+    },
+    {
+      "source": "lean/Complexity/MedianAffineWalshQuota.lean",
+      "markdown": "lean/Complexity/MedianAffineWalshQuota.md",
+      "source_sha256": "8c1754c6fc34d669f26af0b4ee2f1e91ea3d65aad6f6ca46496c1632e95204eb",
+      "declaration_count": 13
+    },
+    {
+      "source": "lean/Complexity/PairBlockThreshold.lean",
+      "markdown": "lean/Complexity/PairBlockThreshold.md",
+      "source_sha256": "0d9e39b31ed5713efb93aac984a6f0670805c74cccd40c246dd7240e4fc7122e",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/Complexity/QuadraticTreeGranularity.lean",
+      "markdown": "lean/Complexity/QuadraticTreeGranularity.md",
+      "source_sha256": "25c941537cfacd183df9f019530dbcf47c16445d534483c80eb88f582e1b343e",
+      "declaration_count": 7
+    },
+    {
+      "source": "lean/Complexity/QuotaBallBinomialIdentity.lean",
+      "markdown": "lean/Complexity/QuotaBallBinomialIdentity.md",
+      "source_sha256": "2945680c1d53f46e2a71aa2b8bffc07b54c0405ba2465c74f9e2996b86776af6",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/Complexity/SparseZeroCutoff.lean",
+      "markdown": "lean/Complexity/SparseZeroCutoff.md",
+      "source_sha256": "62eac73c00491fbde21af984d09c30303d11c7e2993b6517b21114e5f70a5900",
+      "declaration_count": 2
+    },
+    {
+      "source": "lean/Complexity/ThresholdAbelSummation.lean",
+      "markdown": "lean/Complexity/ThresholdAbelSummation.md",
+      "source_sha256": "f6f8be3d55dcc07fc4be276b43f4f5f98be615db2dc923b687e562e5b0f03df4",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/Complexity/ThresholdQuadraticRankBound.lean",
+      "markdown": "lean/Complexity/ThresholdQuadraticRankBound.md",
+      "source_sha256": "1b33783de76ac495bd4a045b0a877c42f05bced32c63f88b27d780eba146e871",
+      "declaration_count": 2
+    },
+    {
+      "source": "lean/Complexity/TransferEncodingObstructions.lean",
+      "markdown": "lean/Complexity/TransferEncodingObstructions.md",
+      "source_sha256": "0a1db451b5663e674141bb5fc3014af1c1af13d8cffae7bf3ccabef18825d23e",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/Transfer/Basic.lean",
+      "markdown": "lean/Transfer/Basic.md",
+      "source_sha256": "0b9fb41bcf227aa455eb7087f3a4fdaba480a7527e433fef9127490403aac0fe",
+      "declaration_count": 12
+    },
+    {
+      "source": "lean/Transfer/CollatzCutoff.lean",
+      "markdown": "lean/Transfer/CollatzCutoff.md",
+      "source_sha256": "edfd7eff626c06ec1c6a8619992b82df1afb0eeaa056013682cda13d95024bd2",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/Transfer/Interpolation.lean",
+      "markdown": "lean/Transfer/Interpolation.md",
+      "source_sha256": "161eede3f8c2f8eae34f7fea0d219b5db3ffada02d87251a8d73a8ce4fbb2c59",
+      "declaration_count": 9
+    },
+    {
+      "source": "lean/Transfer/Limits.lean",
+      "markdown": "lean/Transfer/Limits.md",
+      "source_sha256": "6e142bf06cc7d4a35319caa0d869c7e740329d566189c454198b47bcfc863fca",
+      "declaration_count": 2
+    },
+    {
+      "source": "lean/Transfer/SparseThreshold.lean",
+      "markdown": "lean/Transfer/SparseThreshold.md",
+      "source_sha256": "1e35440bbec34b825346414789d7b740bd7ccfea08c9940c4a518050cd8efc05",
+      "declaration_count": 23
+    },
+    {
+      "source": "lean/PRNG/Allocation.lean",
+      "markdown": "lean/PRNG/Allocation.md",
+      "source_sha256": "bc7d7195ea44d295008242a21cf655ceeb2bd5fcdf230e20d5b040676cccbde2",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/PRNG/BenchmarkSpan.lean",
+      "markdown": "lean/PRNG/BenchmarkSpan.md",
+      "source_sha256": "3299407d4fbadab0da36aed1954798f49e0096ad119608acf8e5b7a154d3579c",
+      "declaration_count": 9
+    },
+    {
+      "source": "lean/PRNG/CalibrationIntervals.lean",
+      "markdown": "lean/PRNG/CalibrationIntervals.md",
+      "source_sha256": "323f4b4f32ee511c47b904e300f7132eef579a4b6559df8d687cdbdedac921b1",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/PRNG/CertifiedControl.lean",
+      "markdown": "lean/PRNG/CertifiedControl.md",
+      "source_sha256": "e03919ab7260398f409cf7d6e309f3483af239054b16069cb9e6a73ad2c53fb9",
+      "declaration_count": 15
+    },
+    {
+      "source": "lean/PRNG/CoarseControlCounterexample.lean",
+      "markdown": "lean/PRNG/CoarseControlCounterexample.md",
+      "source_sha256": "d60f1022498c6bd1bbad66b0f1a8eb79afb178ee495bb6686c158028cd128ce2",
+      "declaration_count": 9
+    },
+    {
+      "source": "lean/PRNG/ConditionalAveraging.lean",
+      "markdown": "lean/PRNG/ConditionalAveraging.md",
+      "source_sha256": "3cd9c25966ea50bd13d8cc91d99f66d11e3286fb41f008bbbc514c401d7c6fdd",
+      "declaration_count": 7
+    },
+    {
+      "source": "lean/PRNG/ControlExamples.lean",
+      "markdown": "lean/PRNG/ControlExamples.md",
+      "source_sha256": "08e1bddf476f77aa39ce79d706436ddc33e323bda0fda332f2c68365fd96a01f",
+      "declaration_count": 7
+    },
+    {
+      "source": "lean/PRNG/Counter.lean",
+      "markdown": "lean/PRNG/Counter.md",
+      "source_sha256": "197f21c60e7c6da3a4762437c4e89851ca40de9f5cae15a394a5efca5025493e",
+      "declaration_count": 8
+    },
+    {
+      "source": "lean/PRNG/DiagnosticObstructions.lean",
+      "markdown": "lean/PRNG/DiagnosticObstructions.md",
+      "source_sha256": "cfb1001d2ce5ac95240d5c61a1d5b6cf4b6b970d91da5dfbc6f57ca3f3653bf3",
+      "declaration_count": 12
+    },
+    {
+      "source": "lean/PRNG/DrawBudget.lean",
+      "markdown": "lean/PRNG/DrawBudget.md",
+      "source_sha256": "af0ef6e877c67458c93d703942c4896eb03b42d7bcdf4cc2f869b3da9490c74d",
+      "declaration_count": 14
+    },
+    {
+      "source": "lean/PRNG/DropoutIndex.lean",
+      "markdown": "lean/PRNG/DropoutIndex.md",
+      "source_sha256": "8bb21f85a5599bc1fc3e9a8a293330b1aca4a60e675cbe0521474f081b4d487f",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/PRNG/Entropy.lean",
+      "markdown": "lean/PRNG/Entropy.md",
+      "source_sha256": "8452cd1e71b66e4efce85888621c1d53df828927094a748291670ae2e9e6c957",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/PRNG/ExpectedShortfall.lean",
+      "markdown": "lean/PRNG/ExpectedShortfall.md",
+      "source_sha256": "e3455948ba5c892c3807b4f5a5144d00b017d92340922e46a331f6b61f8d7928",
+      "declaration_count": 11
+    },
+    {
+      "source": "lean/PRNG/Feistel.lean",
+      "markdown": "lean/PRNG/Feistel.md",
+      "source_sha256": "2d3055b612e4dee16a48d1b5d20f1dfd62741d0c61f8aca72745d0f68bf336e3",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/PRNG/FiniteDynamics.lean",
+      "markdown": "lean/PRNG/FiniteDynamics.md",
+      "source_sha256": "531e27015c3989895a98f682825c0044a13d8f963cc92a3a5af74022318512a5",
+      "declaration_count": 7
+    },
+    {
+      "source": "lean/PRNG/FiniteKernel.lean",
+      "markdown": "lean/PRNG/FiniteKernel.md",
+      "source_sha256": "6da49fb65ed4543520e731427c39fd81be7b4cd6bb5d27c610c0eb9057128829",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/PRNG/FiniteLaw.lean",
+      "markdown": "lean/PRNG/FiniteLaw.md",
+      "source_sha256": "84b89bdf9d121af932b6b756d176fbd88dd7fa4820c86cae654d6682c1116afb",
+      "declaration_count": 15
+    },
+    {
+      "source": "lean/PRNG/FiniteProbability.lean",
+      "markdown": "lean/PRNG/FiniteProbability.md",
+      "source_sha256": "6928007228b54813454b4642da1cf6c8483a9c63ef4c9f3684a40938df071d4e",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/PRNG/FiniteSupport.lean",
+      "markdown": "lean/PRNG/FiniteSupport.md",
+      "source_sha256": "69755fa0122778974ec6971aa5faa2f7a675478e8df159f9e8a99d2a73b4d89a",
+      "declaration_count": 7
+    },
+    {
+      "source": "lean/PRNG/FlowMSE.lean",
+      "markdown": "lean/PRNG/FlowMSE.md",
+      "source_sha256": "2cf67a1b9121bb97c549ff71274d76aad471f642793a4d4d0ff7d5954db1744a",
+      "declaration_count": 7
+    },
+    {
+      "source": "lean/PRNG/HistogramCamouflage.lean",
+      "markdown": "lean/PRNG/HistogramCamouflage.md",
+      "source_sha256": "a13dd2a3fc084d4e621cf89750cf66e257409fb4c0f32ad81c580d3c7d3c28a3",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/PRNG/HistogramCounterexample.lean",
+      "markdown": "lean/PRNG/HistogramCounterexample.md",
+      "source_sha256": "9e74895d4d900d90f3d12a14a06dc5c679155087d707209731a739b37ba7a7f3",
+      "declaration_count": 10
+    },
+    {
+      "source": "lean/PRNG/KernelControlBias.lean",
+      "markdown": "lean/PRNG/KernelControlBias.md",
+      "source_sha256": "0b809ce6f786c58fe988d6205e06d2071ffe9a938130ec5a91b63367a4bd72f7",
+      "declaration_count": 2
+    },
+    {
+      "source": "lean/PRNG/LCGRecovery.lean",
+      "markdown": "lean/PRNG/LCGRecovery.md",
+      "source_sha256": "f6ac0cc1438654cef6393107b620736c2dbcf9e3dc4cd7bf946f1c7e18c0acbb",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/PRNG/LagBlindSpot.lean",
+      "markdown": "lean/PRNG/LagBlindSpot.md",
+      "source_sha256": "9c589d0d81e7f6c81874711e5bc16df0d323226dd496bbf11deb9f4e8f90c8d9",
+      "declaration_count": 12
+    },
+    {
+      "source": "lean/PRNG/LawOperations.lean",
+      "markdown": "lean/PRNG/LawOperations.md",
+      "source_sha256": "96de5431db34357b072684843d16542d8d0bc1a808281289432308d61e21f47a",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/PRNG/MarkovDrawBudget.lean",
+      "markdown": "lean/PRNG/MarkovDrawBudget.md",
+      "source_sha256": "01ab30c2f6d0e8e2bded844780e6978d486472e29d28a3d2584d9deaf781955f",
+      "declaration_count": 10
+    },
+    {
+      "source": "lean/PRNG/MarkovOptimization.lean",
+      "markdown": "lean/PRNG/MarkovOptimization.md",
+      "source_sha256": "bbf22ffd261805c8d86eb4b5dd5feda13c9d575720502c4cad78b9a2ce8ec2a8",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/PRNG/MeanSquareSampling.lean",
+      "markdown": "lean/PRNG/MeanSquareSampling.md",
+      "source_sha256": "c97b638e423309b5088cd69932bd7fd73df8e46bd2d185935eba8308fce57ca1",
+      "declaration_count": 7
+    },
+    {
+      "source": "lean/PRNG/MixerCollision.lean",
+      "markdown": "lean/PRNG/MixerCollision.md",
+      "source_sha256": "026f55b23a3ba3e938c808092a3b36797036bfeecd41d29a5350fa9d915369f9",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/PRNG/MomentReduction.lean",
+      "markdown": "lean/PRNG/MomentReduction.md",
+      "source_sha256": "80726f89e579819512bf1502f08d6bfcff52919a937bbb76fb02224577c85734",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/PRNG/NonNormalChain.lean",
+      "markdown": "lean/PRNG/NonNormalChain.md",
+      "source_sha256": "5b086b9dc0ecae89ba1a3d037a790abad9128bdfb87633a9964dcaf2c57493cb",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/PRNG/OverlapCovariance.lean",
+      "markdown": "lean/PRNG/OverlapCovariance.md",
+      "source_sha256": "bf29d522220301238bffed547ccb1062c47593e1df4937a6d1af981f5d93ecda",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/PRNG/PallasArithmetic.lean",
+      "markdown": "lean/PRNG/PallasArithmetic.md",
+      "source_sha256": "6bf03e275716ca79a15a3bcd110d8da3554a10c5d69be99dcb9d74a48f4fd429",
+      "declaration_count": 3
+    },
+    {
+      "source": "lean/PRNG/Pearson.lean",
+      "markdown": "lean/PRNG/Pearson.md",
+      "source_sha256": "a2e718c4bb81e6d151c9edaa8c52fba8bf2173ee211af86bd25446a37670adfc",
+      "declaration_count": 7
+    },
+    {
+      "source": "lean/PRNG/PredictableControl.lean",
+      "markdown": "lean/PRNG/PredictableControl.md",
+      "source_sha256": "6be02f27f7332b78d8cd08b646ae1030f520d53cc166a8aefc05ecebb932ee9b",
+      "declaration_count": 9
+    },
+    {
+      "source": "lean/PRNG/RadarDiagnostics.lean",
+      "markdown": "lean/PRNG/RadarDiagnostics.md",
+      "source_sha256": "dfb9aeb3a0da9596326b3834764abb6893f80222564c41933c2ad728e148ab99",
+      "declaration_count": 11
+    },
+    {
+      "source": "lean/PRNG/ReplicatedEstimates.lean",
+      "markdown": "lean/PRNG/ReplicatedEstimates.md",
+      "source_sha256": "a898bcc24fb2aadbc96e4f9a601a8a9d8cb59ff78dc38306f8e10e0c7e155658",
+      "declaration_count": 10
+    },
+    {
+      "source": "lean/PRNG/RiskConditioning.lean",
+      "markdown": "lean/PRNG/RiskConditioning.md",
+      "source_sha256": "afd0d4529b129e1e2ecdb692fdebd47b08ce1d572392dd696b0d5ad9aa8cbf0e",
+      "declaration_count": 10
+    },
+    {
+      "source": "lean/PRNG/Threefry.lean",
+      "markdown": "lean/PRNG/Threefry.md",
+      "source_sha256": "47dca51eb8a4988cd927888ed95f40e4eaf37a501ca8a1e06f1762f4d757b4cc",
+      "declaration_count": 10
+    },
+    {
+      "source": "lean/PRNG/TimeBudget.lean",
+      "markdown": "lean/PRNG/TimeBudget.md",
+      "source_sha256": "259e383107644f8cb9af66232ab9fb7d29954985da7c9882a5d7a544b836d260",
+      "declaration_count": 2
+    },
+    {
+      "source": "lean/PRNG/TransitionFlow.lean",
+      "markdown": "lean/PRNG/TransitionFlow.md",
+      "source_sha256": "0312b03085b184704118dbc4ac1c5c28f8bb2789b598ed2131a76574127ff4b6",
+      "declaration_count": 6
+    },
+    {
+      "source": "lean/PRNG/VarianceBounds.lean",
+      "markdown": "lean/PRNG/VarianceBounds.md",
+      "source_sha256": "3460b77eeeacbf3f735a077036f33ca3d6da6797e1bcb74cc3dad25360e11d07",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/PRNG/WideMultiply.lean",
+      "markdown": "lean/PRNG/WideMultiply.md",
+      "source_sha256": "70d2822da5832e8fc13874a6ef82e940c0630c53be7debad2f4f7055417f36e9",
+      "declaration_count": 4
+    },
+    {
+      "source": "lean/CollatzMontmory/ArithmeticMemory.lean",
+      "markdown": "lean/CollatzMontmory/ArithmeticMemory.md",
+      "source_sha256": "0bc794191a1175e999bea8a64fc95435fc41b930dc33cf139fad138452808b41",
+      "declaration_count": 8
+    },
+    {
+      "source": "lean/CollatzMontmory/BoundCertificates.lean",
+      "markdown": "lean/CollatzMontmory/BoundCertificates.md",
+      "source_sha256": "c7ebfc899ff74a174c7d642a84806a2b093a87bf12f1ba2ff50d48a1a11bf2b6",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/CollatzMontmory/BoundChange.lean",
+      "markdown": "lean/CollatzMontmory/BoundChange.md",
+      "source_sha256": "9687a9960cef2c47321a21fc931dc4d4bc9f55f1824e7f6671822e69c5c0d0db",
+      "declaration_count": 15
+    },
+    {
+      "source": "lean/CollatzMontmory/FilteredNormalization.lean",
+      "markdown": "lean/CollatzMontmory/FilteredNormalization.md",
+      "source_sha256": "6cf35cee1736f86c3ab7e7727424566c542d5d810d16f8293ca58eb9c916154e",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/CollatzMontmory/OddDynamics.lean",
+      "markdown": "lean/CollatzMontmory/OddDynamics.md",
+      "source_sha256": "678e7f7689337d2af52fa915ad7e4d7d368704250f5e4baf4a49e5055fc765fb",
+      "declaration_count": 12
+    },
+    {
+      "source": "lean/CollatzMontmory/Rebounds.lean",
+      "markdown": "lean/CollatzMontmory/Rebounds.md",
+      "source_sha256": "35beb072f0590a8f749e4e7a372a6088b7c184e63dd9d69d131a19186ac66174",
+      "declaration_count": 12
+    }
+  ]
+}

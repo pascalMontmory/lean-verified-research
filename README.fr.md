@@ -35,7 +35,7 @@ Les résultats élémentaires, contre-exemples et obstructions conservent leur p
 Le nombre de théorèmes ne mesure ni le nombre de découvertes ni leur importance.
 Les définitions et lemmes auxiliaires nécessaires sont inclus dans les sources.
 
-Chaque page de projet présente les équations principales en notation mathématique, leurs hypothèses et les liens vers les preuves. Les catalogues complets restent accessibles dans les volets dépliables. Voir [la fidélité des énoncés, les témoins et les limites des contrôles](docs/proof-scope.md).
+Chaque page de projet présente les équations principales en notation mathématique, leurs hypothèses et les liens vers les preuves. Les catalogues complets restent accessibles dans les volets dépliables. [Chaque dossier de preuves dispose d'un guide Markdown et chaque fichier Lean d'un compagnon Markdown intégral](lean/README.md) : les énoncés et les preuves peuvent être relus sans ouvrir de `.lean`. Le [vérificateur](scripts/README.md), les [journaux et le reçu](verification/README.md) sont également lisibles en Markdown. Voir [la fidélité des énoncés, les témoins et les limites des contrôles](docs/proof-scope.md).
 
 ## Nombre de simulations et gain certifié
 
