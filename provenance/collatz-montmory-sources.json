@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-09",
+  "formalization_date": "2026-12-09",
+  "scope": "Odd-only and half-step Collatz dynamics, finite bound certificates, arithmetic memory and conditional filtered-count normalization. Original research files remain separate from the new public proofs.",
+  "files": [
+    {
+      "repository": "pascalMontmory/FondamentalWork",
+      "path": "Math/Collatz-Montmory/definitions.md",
+      "containing_checkout_revision": "449b53c43df01e45cac538fb7ce6cf585725659f",
+      "sha256": "44f4f29d1f65f7e7a1e30165bd8f1923df8ae45db452dfa4f6c618ddaa0ff9a2",
+      "role": "Written source inspected; exact local bytes are identified by SHA-256. The checkout revision is not asserted to contain every working-file byte. The source document as a whole is not Lean-verified."
+    },
+    {
+      "repository": "pascalMontmory/FondamentalWork",
+      "path": "Math/Collatz-Montmory/verified-lemmas.md",
+      "containing_checkout_revision": "449b53c43df01e45cac538fb7ce6cf585725659f",
+      "sha256": "48fd06dd5c575cfcc126ff71c6eba3a3162835faef176a401dd0d6014dc0bfb3",
+      "role": "Written source inspected; exact local bytes are identified by SHA-256. The checkout revision is not asserted to contain every working-file byte. The source document as a whole is not Lean-verified."
+    },
+    {
+      "repository": "pascalMontmory/FondamentalWork",
+      "path": "Math/Collatz-Montmory/bound-correction-identities.md",
+      "containing_checkout_revision": "449b53c43df01e45cac538fb7ce6cf585725659f",
+      "sha256": "e298fcf9253367c4c46d77336c30568896eac9c2d63ebdeb8d8e62c534b2b493",
+      "role": "Written source inspected; exact local bytes are identified by SHA-256. The checkout revision is not asserted to contain every working-file byte. The source document as a whole is not Lean-verified."
+    },
+    {
+      "repository": "pascalMontmory/FondamentalWork",
+      "path": "Math/Collatz-Montmory/conditional-normalization.md",
+      "containing_checkout_revision": "449b53c43df01e45cac538fb7ce6cf585725659f",
+      "sha256": "a20971c3548e5a869e7431a99c7a6acab5ff0cb8ed5a3703382152dc027237d9",
+      "role": "Written source inspected; exact local bytes are identified by SHA-256. The checkout revision is not asserted to contain every working-file byte. The source document as a whole is not Lean-verified."
+    },
+    {
+      "repository": "pascalMontmory/FondamentalWork",
+      "path": "Math/Collatz-Montmory/work/rebound-zones/README.md",
+      "containing_checkout_revision": "6f41b2b7fbac6f7ac2e411b4918808e5362e8993",
+      "sha256": "a0fa7bf985225193284ce73d6d6bfe8ff9d7a36ba0a69bc2f0bc3bd64c993d6a",
+      "role": "Written source inspected; exact local bytes are identified by SHA-256. The checkout revision is not asserted to contain every working-file byte. The source document as a whole is not Lean-verified."
+    },
+    {
+      "repository": "pascalMontmory/FondamentalWork",
+      "path": "Math/Collatz-Montmory/work/arithmetic-memory/PROOFS.md",
+      "containing_checkout_revision": "6f41b2b7fbac6f7ac2e411b4918808e5362e8993",
+      "sha256": "83cf84131f539b0f6935f5c713ae5a340150bccb4722ea9b95396ea90866b8d3",
+      "role": "Written source inspected; exact local bytes are identified by SHA-256. The checkout revision is not asserted to contain every working-file byte. The source document as a whole is not Lean-verified."
+    },
+    {
+      "repository": "pascalMontmory/montmory-riemann",
+      "path": "research/collatz-memory/PROOFS.md",
+      "containing_checkout_revision": "f4cb35ceaa098515d7a1f12e798937f355961f51",
+      "sha256": "77bed81d6a0d40731d121cf927148492cf0aaa6eb0340bf62c86949c4b2d37c5",
+      "role": "Written source inspected; exact local bytes are identified by SHA-256. The checkout revision is not asserted to contain every working-file byte. The source document as a whole is not Lean-verified."
+    },
+    {
+      "repository": "pascalMontmory/montmory-riemann",
+      "path": "research/collatz-memory/PROGRESS.md",
+      "containing_checkout_revision": "f4cb35ceaa098515d7a1f12e798937f355961f51",
+      "sha256": "55aed71846cf233f0ae20ec3837951fd76ad7961b042f5c85e2f32ace21e96ad",
+      "role": "Written source inspected; exact local bytes are identified by SHA-256. The checkout revision is not asserted to contain every working-file byte. The source document as a whole is not Lean-verified."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-09T20:20:55.385660+00:00",
+  "started_at": "2026-12-09T20:51:18.834438+00:00",
   "status": "passed",
   "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
   "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
@@ -35,7 +35,8 @@
     }
   ],
   "source_hashes": {
-    "lean/Audit.lean": "261a0e2d34ed8bde3cbe73a38ac4a59725449694875246804b5656828905747c",
+    "lean/Audit.lean": "5729f87d0da7e195a281da20607288e71f31c58d487378e1ec77e1d14ada135b",
+    "lean/CollatzMontmory.lean": "fe8728ba1b0e0e904fdd63d6eb7c3887f50e1404ab71e9ea9b219977042bea5b",
     "lean/Complexity.lean": "445d6027ff119c20483d5d9b9441c83292d5427082408fee6a32f42f2a381f92",
     "lean/EnincaFinance.lean": "2d5d31d3029ec5fa7d75753a6e5818a60aa4391fe419ec09642727e8c0776899",
     "lean/EnincaMath.lean": "bbe6864d2e843e0b3f03b06f2b60ad81a144be0d59b24b8fc73a4e2d1cf855f1",
@@ -48,7 +49,7 @@
     "lean/SchwarzschildHilbert.lean": "2c838b086d78eb854cb4439e2cea1f8947e3a5975d26f4f397eeb7d2a1d982cc",
     "lean/SpectralTransfer.lean": "78abe0ae27d4a97b8f9a2ddb1c1d46b217f43f400afdf6ff4ab02d5328547f7d",
     "lean/Transfer.lean": "7cb8bb65a87386dd74ea613edd63cc88e0ed3879999b5b00acc4966994137ab1",
-    "lean/lakefile.lean": "e24d06bc8f9325af014fe26889b2121acc3a14d1fdf5b43dc1e766d7b7632b7e",
+    "lean/lakefile.lean": "c9da1037a5917fbbbde82c5b773075d0095f241cf2f1c920a34a6c46b6b1be9a",
     "lean/JanusAudit/Acceleration.lean": "c6ee6ff7581418c473789296170c94494c45b8f577bc5358abfed420ce66ef72",
     "lean/JanusAudit/ChargeConjugation.lean": "ec2becb533016c1f9a4b2b2a76c45ea326e333b161bcaf0ed904243e9af0ab6e",
     "lean/JanusAudit/DustConstraints.lean": "db6b4d28370dced3b640e58586b72127e4fca764ab8bd28af7c51e6a2ce0ddc3",
@@ -187,15 +188,21 @@
     "lean/PRNG/TransitionFlow.lean": "0312b03085b184704118dbc4ac1c5c28f8bb2789b598ed2131a76574127ff4b6",
     "lean/PRNG/VarianceBounds.lean": "3460b77eeeacbf3f735a077036f33ca3d6da6797e1bcb74cc3dad25360e11d07",
     "lean/PRNG/WideMultiply.lean": "70d2822da5832e8fc13874a6ef82e940c0630c53be7debad2f4f7055417f36e9",
+    "lean/CollatzMontmory/ArithmeticMemory.lean": "0bc794191a1175e999bea8a64fc95435fc41b930dc33cf139fad138452808b41",
+    "lean/CollatzMontmory/BoundCertificates.lean": "c7ebfc899ff74a174c7d642a84806a2b093a87bf12f1ba2ff50d48a1a11bf2b6",
+    "lean/CollatzMontmory/BoundChange.lean": "9687a9960cef2c47321a21fc931dc4d4bc9f55f1824e7f6671822e69c5c0d0db",
+    "lean/CollatzMontmory/FilteredNormalization.lean": "6cf35cee1736f86c3ab7e7727424566c542d5d810d16f8293ca58eb9c916154e",
+    "lean/CollatzMontmory/OddDynamics.lean": "678e7f7689337d2af52fa915ad7e4d7d368704250f5e4baf4a49e5055fc765fb",
+    "lean/CollatzMontmory/Rebounds.lean": "35beb072f0590a8f749e4e7a372a6088b7c184e63dd9d69d131a19186ac66174",
     "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
     "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12",
-    "lean/programs.json": "74eb1e369174b7b5f655785e1cc50bd970b49d91b54392dbd9912eb9f092bdde",
-    "lean/declarations.json": "b4a605c9f2519811eaff39b8c93b7823e0fce7f0929ad3025970dfb16b5a202c",
+    "lean/programs.json": "802f9bc77f9211d7ff94d705469658a5806ef4c296a341e7d974d1f5b670867f",
+    "lean/declarations.json": "da20aee0efd9cb589d780034c2fa1101db8e1cec7c0697fde4ef141a516b6c18",
     "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
     "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
   },
-  "theorem_count": 943,
-  "module_count": 150,
+  "theorem_count": 1000,
+  "module_count": 157,
   "compiled_modules": [
     "JanusAudit/Lorentz",
     "JanusAudit/MomentumAction",
@@ -346,7 +353,14 @@
     "PRNG/TransitionFlow",
     "PRNG/VarianceBounds",
     "PRNG/WideMultiply",
-    "PRNG"
+    "PRNG",
+    "CollatzMontmory/OddDynamics",
+    "CollatzMontmory/ArithmeticMemory",
+    "CollatzMontmory/BoundChange",
+    "CollatzMontmory/BoundCertificates",
+    "CollatzMontmory/FilteredNormalization",
+    "CollatzMontmory/Rebounds",
+    "CollatzMontmory"
   ],
   "command": "python3 scripts/verify.py",
   "dependency_mode": "explicit pinned offline cache",
@@ -406,6 +420,275 @@
       "Quot.sound"
     ],
     "CollatzFarey.selected_interval_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "CollatzMontmory.below89_certificate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.below89_firstHit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.bound89_sharp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.bound89_transfer": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "CollatzMontmory.conditional_normalized_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.descent_iff_affine": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "CollatzMontmory.descent_mod_four": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "CollatzMontmory.descent_mod_sixteen": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "CollatzMontmory.descent_requires_crossing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.filtered_count_bounds": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "CollatzMontmory.firstHit_at_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.firstHit_bound_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.firstHit_concat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.firstHit_correction_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.firstHit_decomposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.firstHit_entrance_bounds": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "CollatzMontmory.firstHit_suffix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.firstHit_unique": [
+      "propext"
+    ],
+    "CollatzMontmory.halfStep_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.halfStep_orbit_positive": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "CollatzMontmory.halfStep_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.halving_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.local_HL_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.no_descent_before_crossing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.non_descent_start_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.oddStep_descends": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "CollatzMontmory.oddStep_is_first_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.oddStep_not_dvd_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.oddStep_of_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.oddStep_pos_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.oddStep_power_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.odd_factor_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.pair_score_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.parityCount_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.peak_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.peak_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.reachesWithin_iff": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "CollatzMontmory.rebound_affine_identity": [
+      "propext"
+    ],
+    "CollatzMontmory.rebound_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.rebound_descent_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.relative_limit_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.rising_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.rising_prefix_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.score_correction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.score_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.score_remainder_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.score_scaling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.stripTwos_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.stripTwos_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.stripTwos_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.stripTwos_pos_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.stripTwos_pow_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzMontmory.trajectory_affine": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "CollatzMontmory.trajectory_congruence": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "CollatzMontmory.uniform_mixed_product": [
       "propext",
       "Quot.sound",
       "Classical.choice"
@@ -4912,6 +5195,8 @@
     "AdaptiveBranchCounterexample.adaptive_transcripts_differ_on_pair": [],
     "AdaptiveBranchCounterexample.frozen_branch_agreement_does_not_imply_adaptive_agreement": [],
     "AdaptiveBranchCounterexample.frozen_branch_map_agrees_on_pair": [],
+    "CollatzMontmory.firstHit_of_reachable": [],
+    "CollatzMontmory.orbit_add": [],
     "Exact.bitplane_exact": [],
     "Exact.duplicate_cancels": [],
     "Exact.packed_partition_exact": [],
@@ -5072,7 +5357,14 @@
     "PRNG/TransitionFlow": "3147f7bf2697e3dcab936c2f72967eb633535e4811ab171df30804eeeda14b52",
     "PRNG/VarianceBounds": "11175c5f829465d0b4c108fe51103d8165fc55ac9e8464bbc0e4effd16247cb9",
     "PRNG/WideMultiply": "be364f516b82ef5066eb1fb76870e239c53d7a40f188ec8c85b367f475c5f41f",
-    "PRNG": "5d24a2130cf88219451c3ab0a8827b10e3edfd94c73f45969b432b5f2c2a1089"
+    "PRNG": "5d24a2130cf88219451c3ab0a8827b10e3edfd94c73f45969b432b5f2c2a1089",
+    "CollatzMontmory/OddDynamics": "b1b064954f69c842ed3840fd216b99e06b743a278b2f24b80b790c2c6a06d912",
+    "CollatzMontmory/ArithmeticMemory": "9f58188e0155dc5ea42ce83988c4214006ea838286c2bd42782aa905c07a4002",
+    "CollatzMontmory/BoundChange": "659f6270404c9b5cc7618d2bec10ba2876fff1c128e650737293bffd710cab3f",
+    "CollatzMontmory/BoundCertificates": "0c841c5ac630f962e0e153a97bda8335e42dc6051a19200fa6c2d670a43ab879",
+    "CollatzMontmory/FilteredNormalization": "b9946459de1c0417af42dc16750f44bc06e97426264cf29a67f0fbb67e3dad59",
+    "CollatzMontmory/Rebounds": "a8b14f63ad9984bf0911b4c97f32ced92c06f0e9065dddb3ee2ca2ed655ddc5e",
+    "CollatzMontmory": "66bc1de5f0b49c01a57fefa9c5058cc164e76bd231380cfe921567c7cd7c2863"
   },
-  "finished_at": "2026-12-09T20:42:58.443639+00:00"
+  "finished_at": "2026-12-09T21:13:52.523642+00:00"
 }

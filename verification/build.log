@@ -1,99 +1,99 @@
 Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
-[1/150] JanusAudit/Lorentz.lean
-[2/150] JanusAudit/MomentumAction.lean
-[3/150] JanusAudit/ChargeConjugation.lean
-[4/150] JanusAudit/FLRW.lean
-[5/150] JanusAudit/FLRWVolume.lean
-[6/150] JanusAudit/FLRWNegativeVolume.lean
-[7/150] JanusAudit/Acceleration.lean
-[8/150] JanusAudit/TOVComparison.lean
-[9/150] JanusAudit/GeometricMass.lean
-[10/150] JanusAudit/Hydrostatic.lean
-[11/150] JanusAudit/StaticMetrics.lean
-[12/150] JanusAudit/WeightedConservation.lean
-[13/150] JanusAudit/FirstIntegral.lean
-[14/150] JanusAudit/TimeChange.lean
-[15/150] JanusAudit/DustConstraints.lean
-[16/150] JanusAudit/FLRWCurvature.lean
-[17/150] JanusAudit/FLRWLocal.lean
-[18/150] JanusAudit/FLRWRegularity.lean
-[19/150] JanusAudit/FLRWRicci22.lean
-[20/150] JanusAudit/FLRWRicci22Witness.lean
-[21/150] JanusAudit/FLRWDivergence.lean
-[22/150] JanusAudit/StaticConnection.lean
-[23/150] JanusAudit/StaticEinstein.lean
-[24/150] JanusAudit/StaticRadialEinstein.lean
-[25/150] JanusAudit/StaticEinsteinWitness.lean
-[26/150] JanusAudit/FLRWRicciCompletion.lean
-[27/150] JanusAudit/FLRWEinstein.lean
-[28/150] JanusAudit/FLRWEinsteinDivergence.lean
-[29/150] JanusAudit/FLRWIndexContraction.lean
-[30/150] JanusAudit/StaticMassCentral.lean
-[31/150] JanusAudit/HilbertVolume.lean
+[1/157] JanusAudit/Lorentz.lean
+[2/157] JanusAudit/MomentumAction.lean
+[3/157] JanusAudit/ChargeConjugation.lean
+[4/157] JanusAudit/FLRW.lean
+[5/157] JanusAudit/FLRWVolume.lean
+[6/157] JanusAudit/FLRWNegativeVolume.lean
+[7/157] JanusAudit/Acceleration.lean
+[8/157] JanusAudit/TOVComparison.lean
+[9/157] JanusAudit/GeometricMass.lean
+[10/157] JanusAudit/Hydrostatic.lean
+[11/157] JanusAudit/StaticMetrics.lean
+[12/157] JanusAudit/WeightedConservation.lean
+[13/157] JanusAudit/FirstIntegral.lean
+[14/157] JanusAudit/TimeChange.lean
+[15/157] JanusAudit/DustConstraints.lean
+[16/157] JanusAudit/FLRWCurvature.lean
+[17/157] JanusAudit/FLRWLocal.lean
+[18/157] JanusAudit/FLRWRegularity.lean
+[19/157] JanusAudit/FLRWRicci22.lean
+[20/157] JanusAudit/FLRWRicci22Witness.lean
+[21/157] JanusAudit/FLRWDivergence.lean
+[22/157] JanusAudit/StaticConnection.lean
+[23/157] JanusAudit/StaticEinstein.lean
+[24/157] JanusAudit/StaticRadialEinstein.lean
+[25/157] JanusAudit/StaticEinsteinWitness.lean
+[26/157] JanusAudit/FLRWRicciCompletion.lean
+[27/157] JanusAudit/FLRWEinstein.lean
+[28/157] JanusAudit/FLRWEinsteinDivergence.lean
+[29/157] JanusAudit/FLRWIndexContraction.lean
+[30/157] JanusAudit/StaticMassCentral.lean
+[31/157] JanusAudit/HilbertVolume.lean
 Try this: ring_nf
-[32/150] JanusAudit/LinkedVariationTests.lean
-[33/150] JanusAudit/LinkedVariationLocalization.lean
-[34/150] JanusAudit/HilbertComponents.lean
-[35/150] JanusAudit/HilbertIntegral.lean
-[36/150] JanusAudit/HilbertCompact.lean
-[37/150] JanusAudit/HilbertCoordinates.lean
-[38/150] JanusAudit/HilbertRelative.lean
-[39/150] JanusAudit/KineticLocal.lean
-[40/150] JanusAudit/PressureEquivariance.lean
-[41/150] JanusAudit/HilbertBiVolume.lean
-[42/150] JanusAudit/KineticNormalization.lean
-[43/150] JanusAudit/KineticGaussian.lean
-[44/150] JanusAudit/KineticMeasure.lean
-[45/150] JanusAudit/StaticDivergence.lean
-[46/150] JanusAudit.lean
-[47/150] SchwarzschildHilbert/RadialRegularity.lean
-[48/150] SchwarzschildHilbert/FirstIntegralNonconstant.lean
-[49/150] SchwarzschildHilbert/DrosteRadialAcceleration.lean
-[50/150] SchwarzschildHilbert/TimePreserved.lean
-[51/150] SchwarzschildHilbert/ExteriorPullback.lean
-[52/150] SchwarzschildHilbert/ExteriorInverseRegularity.lean
-[53/150] SchwarzschildHilbert/ExteriorInverseDifferential.lean
-[54/150] SchwarzschildHilbert/KruskalBranches.lean
-[55/150] SchwarzschildHilbert.lean
-[56/150] EnincaMath/PrescribedKAttainment.lean
-[57/150] EnincaMath/GlobalAmplitudeThreshold.lean
-[58/150] EnincaMath/StrictEnergyBound.lean
-[59/150] EnincaMath/GlobalC1Profile.lean
-[60/150] EnincaMath/GlobalProfileBounds.lean
-[61/150] EnincaMath/EffectiveProfile.lean
-[62/150] EnincaMath/EffectiveProfileSignedBounds.lean
-[63/150] EnincaMath/TerminalEnergyGap.lean
-[64/150] EnincaMath/TerminalSupremum.lean
-[65/150] EnincaMath/PositiveWeightControl.lean
-[66/150] EnincaMath/PositiveWeightDeviation.lean
-[67/150] EnincaMath/SuperthresholdAttainment.lean
-[68/150] EnincaMath/SuperthresholdBound.lean
-[69/150] EnincaMath.lean
-[70/150] EnincaFinance/SpotLedger.lean
-[71/150] EnincaFinance/NetFee.lean
-[72/150] EnincaFinance/Reservation.lean
-[73/150] EnincaFinance/ReservationCapacity.lean
-[74/150] EnincaFinance/IdentifiedReservation.lean
-[75/150] EnincaFinance/ReservationOwnership.lean
-[76/150] EnincaFinance/FullRelease.lean
-[77/150] EnincaFinance/FullReleaseChecks.lean
-[78/150] EnincaFinance.lean
-[79/150] EnincaVortex/RadialComparison.lean
-[80/150] EnincaVortex/BaroclinicGeometry.lean
-[81/150] EnincaVortex/SpeciesBalance.lean
-[82/150] EnincaVortex/EnthalpyTransport.lean
-[83/150] EnincaVortex/EnergyEnthalpy.lean
-[84/150] EnincaVortex/TemperatureEquivalence.lean
-[85/150] EnincaVortex/CaloricPhase.lean
-[86/150] EnincaVortex.lean
-[87/150] OpenContributions/Erdos1160FilteredSum.lean
-[88/150] OpenContributions.lean
-[89/150] Montmory/Basic.lean
-[90/150] Montmory/Series.lean
-[91/150] Montmory/CollatzFarey.lean
-[92/150] Montmory/ProjectionArithmetic.lean
-[93/150] Montmory.lean
-[94/150] SpectralTransfer.lean
+[32/157] JanusAudit/LinkedVariationTests.lean
+[33/157] JanusAudit/LinkedVariationLocalization.lean
+[34/157] JanusAudit/HilbertComponents.lean
+[35/157] JanusAudit/HilbertIntegral.lean
+[36/157] JanusAudit/HilbertCompact.lean
+[37/157] JanusAudit/HilbertCoordinates.lean
+[38/157] JanusAudit/HilbertRelative.lean
+[39/157] JanusAudit/KineticLocal.lean
+[40/157] JanusAudit/PressureEquivariance.lean
+[41/157] JanusAudit/HilbertBiVolume.lean
+[42/157] JanusAudit/KineticNormalization.lean
+[43/157] JanusAudit/KineticGaussian.lean
+[44/157] JanusAudit/KineticMeasure.lean
+[45/157] JanusAudit/StaticDivergence.lean
+[46/157] JanusAudit.lean
+[47/157] SchwarzschildHilbert/RadialRegularity.lean
+[48/157] SchwarzschildHilbert/FirstIntegralNonconstant.lean
+[49/157] SchwarzschildHilbert/DrosteRadialAcceleration.lean
+[50/157] SchwarzschildHilbert/TimePreserved.lean
+[51/157] SchwarzschildHilbert/ExteriorPullback.lean
+[52/157] SchwarzschildHilbert/ExteriorInverseRegularity.lean
+[53/157] SchwarzschildHilbert/ExteriorInverseDifferential.lean
+[54/157] SchwarzschildHilbert/KruskalBranches.lean
+[55/157] SchwarzschildHilbert.lean
+[56/157] EnincaMath/PrescribedKAttainment.lean
+[57/157] EnincaMath/GlobalAmplitudeThreshold.lean
+[58/157] EnincaMath/StrictEnergyBound.lean
+[59/157] EnincaMath/GlobalC1Profile.lean
+[60/157] EnincaMath/GlobalProfileBounds.lean
+[61/157] EnincaMath/EffectiveProfile.lean
+[62/157] EnincaMath/EffectiveProfileSignedBounds.lean
+[63/157] EnincaMath/TerminalEnergyGap.lean
+[64/157] EnincaMath/TerminalSupremum.lean
+[65/157] EnincaMath/PositiveWeightControl.lean
+[66/157] EnincaMath/PositiveWeightDeviation.lean
+[67/157] EnincaMath/SuperthresholdAttainment.lean
+[68/157] EnincaMath/SuperthresholdBound.lean
+[69/157] EnincaMath.lean
+[70/157] EnincaFinance/SpotLedger.lean
+[71/157] EnincaFinance/NetFee.lean
+[72/157] EnincaFinance/Reservation.lean
+[73/157] EnincaFinance/ReservationCapacity.lean
+[74/157] EnincaFinance/IdentifiedReservation.lean
+[75/157] EnincaFinance/ReservationOwnership.lean
+[76/157] EnincaFinance/FullRelease.lean
+[77/157] EnincaFinance/FullReleaseChecks.lean
+[78/157] EnincaFinance.lean
+[79/157] EnincaVortex/RadialComparison.lean
+[80/157] EnincaVortex/BaroclinicGeometry.lean
+[81/157] EnincaVortex/SpeciesBalance.lean
+[82/157] EnincaVortex/EnthalpyTransport.lean
+[83/157] EnincaVortex/EnergyEnthalpy.lean
+[84/157] EnincaVortex/TemperatureEquivalence.lean
+[85/157] EnincaVortex/CaloricPhase.lean
+[86/157] EnincaVortex.lean
+[87/157] OpenContributions/Erdos1160FilteredSum.lean
+[88/157] OpenContributions.lean
+[89/157] Montmory/Basic.lean
+[90/157] Montmory/Series.lean
+[91/157] Montmory/CollatzFarey.lean
+[92/157] Montmory/ProjectionArithmetic.lean
+[93/157] Montmory.lean
+[94/157] SpectralTransfer.lean
 'SpectralTransfer.variance_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'SpectralTransfer.variance_eq_second_moment' depends on axioms: [propext, Quot.sound, Classical.choice]
@@ -146,15 +146,15 @@ Try this: ring_nf
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'SpectralTransfer.contamination_no_exponential_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[95/150] Complexity/AdaptiveBranchCounterexample.lean
+[95/157] Complexity/AdaptiveBranchCounterexample.lean
 'AdaptiveBranchCounterexample.frozen_branch_map_agrees_on_pair' does not depend on any axioms
 'AdaptiveBranchCounterexample.adaptive_transcripts_differ_on_pair' does not depend on any axioms
 'AdaptiveBranchCounterexample.frozen_branch_agreement_does_not_imply_adaptive_agreement' does not depend on any axioms
-[96/150] Complexity/AffineBallQuotaObstruction.lean
+[96/157] Complexity/AffineBallQuotaObstruction.lean
 'AffineBallQuotaObstruction.quota_pair_forces_midpoint_and_flip' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-[97/150] Complexity/CenteredVersatileLift.lean
+[97/157] Complexity/CenteredVersatileLift.lean
 'CenteredVersatileLift.balanced_zero_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'CenteredVersatileLift.low_fiber_phase_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -167,7 +167,7 @@ Try this: ring_nf
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'CenteredVersatileLift.centered_sign_covariance_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[98/150] Complexity/DirectionObstruction.lean
+[98/157] Complexity/DirectionObstruction.lean
 'DirectionObstruction.witness_at_one' depends on axioms: [propext, Quot.sound, Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'DirectionObstruction.witness_nonzero' depends on axioms: [propext, Quot.sound, Classical.choice]
@@ -186,24 +186,24 @@ Try this: ring_nf
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'DirectionObstruction.annihilating_coefficients' depends on axioms: [propext, Quot.sound, Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[99/150] Complexity/LocalTreeLogOverhead.lean
+[99/157] Complexity/LocalTreeLogOverhead.lean
 'LocalTreeLogOverhead.log_div_rpow_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'LocalTreeLogOverhead.rpow_tendsto_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[100/150] Complexity/MedianAffineWalshQuota.lean
+[100/157] Complexity/MedianAffineWalshQuota.lean
 'MedianAffineWalshQuota.ratioLowerBound_gt_three_fifths' depends on axioms: [propext, Quot.sound, Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'MedianAffineWalshQuota.ratioLowerBound_lt_one' depends on axioms: [propext, Quot.sound, Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[101/150] Complexity/PairBlockThreshold.lean
+[101/157] Complexity/PairBlockThreshold.lean
 'PairBlockThreshold.prod_sub_pow_eq_centered_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'PairBlockThreshold.pair_local_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'PairBlockThreshold.abs_pair_local_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[102/150] Complexity/QuadraticTreeGranularity.lean
+[102/157] Complexity/QuadraticTreeGranularity.lean
 'QuadraticTreeGranularity.gran_weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'QuadraticTreeGranularity.coefficient_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -218,7 +218,7 @@ Try this: ring_nf
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'QuadraticTreeGranularity.gran_tree_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[103/150] Complexity/QuotaBallBinomialIdentity.lean
+[103/157] Complexity/QuotaBallBinomialIdentity.lean
 'QuotaBallBinomialIdentity.V_zero' depends on axioms: [propext, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'QuotaBallBinomialIdentity.V_succ' depends on axioms: [propext, Quot.sound]
@@ -229,22 +229,22 @@ Try this: ring_nf
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'QuotaBallBinomialIdentity.weightedSquare' depends on axioms: [propext, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[104/150] Complexity/SparseZeroCutoff.lean
+[104/157] Complexity/SparseZeroCutoff.lean
 'SparseZeroCutoff.rank_one_product' depends on axioms: [propext, Quot.sound, Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'SparseZeroCutoff.left_sketch_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[105/150] Complexity/ThresholdAbelSummation.lean
+[105/157] Complexity/ThresholdAbelSummation.lean
 'ThresholdAbelSummation.abel_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'ThresholdAbelSummation.abs_weighted_sum_le_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[106/150] Complexity/ThresholdQuadraticRankBound.lean
+[106/157] Complexity/ThresholdQuadraticRankBound.lean
 'ThresholdQuadraticRankBound.flat_spectrum_sum_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'ThresholdQuadraticRankBound.bit_covariance_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[107/150] Complexity/TransferEncodingObstructions.lean
+[107/157] Complexity/TransferEncodingObstructions.lean
 'TransferEncodingObstructions.scalar_path_cancellation' depends on axioms: [propext, Quot.sound, Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'TransferEncodingObstructions.edge_tagging_breaks_cancellation' depends on axioms: [propext,
@@ -259,8 +259,8 @@ Try this: ring_nf
  Quot.sound,
  Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[108/150] Complexity.lean
-[109/150] Exact.lean
+[108/157] Complexity.lean
+[109/157] Exact.lean
 'Exact.encode_xor' depends on axioms: [propext, Quot.sound, Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'Exact.reduce_correct' depends on axioms: [propext, Quot.sound, Classical.choice]
@@ -279,47 +279,54 @@ Try this: ring_nf
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'Exact.packed_partition_exact' does not depend on any axioms
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[110/150] Transfer/Basic.lean
-[111/150] Transfer/Limits.lean
-[112/150] Transfer/CollatzCutoff.lean
-[113/150] Transfer/SparseThreshold.lean
-[114/150] Transfer/Interpolation.lean
-[115/150] Transfer.lean
-[116/150] PRNG/Allocation.lean
-[117/150] PRNG/FiniteLaw.lean
-[118/150] PRNG/FiniteKernel.lean
-[119/150] PRNG/LawOperations.lean
-[120/150] PRNG/LagBlindSpot.lean
-[121/150] PRNG/BenchmarkSpan.lean
-[122/150] PRNG/CalibrationIntervals.lean
-[123/150] PRNG/Counter.lean
-[124/150] PRNG/DiagnosticObstructions.lean
-[125/150] PRNG/MarkovOptimization.lean
-[126/150] PRNG/Threefry.lean
-[127/150] PRNG/DropoutIndex.lean
-[128/150] PRNG/Entropy.lean
-[129/150] PRNG/FiniteProbability.lean
-[130/150] PRNG/ExpectedShortfall.lean
-[131/150] PRNG/Feistel.lean
-[132/150] PRNG/FiniteSupport.lean
-[133/150] PRNG/FiniteDynamics.lean
-[134/150] PRNG/ReplicatedEstimates.lean
-[135/150] PRNG/FlowMSE.lean
-[136/150] PRNG/Pearson.lean
-[137/150] PRNG/HistogramCamouflage.lean
-[138/150] PRNG/HistogramCounterexample.lean
-[139/150] PRNG/LCGRecovery.lean
-[140/150] PRNG/MixerCollision.lean
-[141/150] PRNG/MomentReduction.lean
-[142/150] PRNG/NonNormalChain.lean
-[143/150] PRNG/OverlapCovariance.lean
-[144/150] PRNG/PallasArithmetic.lean
-[145/150] PRNG/RadarDiagnostics.lean
-[146/150] PRNG/TimeBudget.lean
-[147/150] PRNG/TransitionFlow.lean
-[148/150] PRNG/VarianceBounds.lean
-[149/150] PRNG/WideMultiply.lean
-[150/150] PRNG.lean
+[110/157] Transfer/Basic.lean
+[111/157] Transfer/Limits.lean
+[112/157] Transfer/CollatzCutoff.lean
+[113/157] Transfer/SparseThreshold.lean
+[114/157] Transfer/Interpolation.lean
+[115/157] Transfer.lean
+[116/157] PRNG/Allocation.lean
+[117/157] PRNG/FiniteLaw.lean
+[118/157] PRNG/FiniteKernel.lean
+[119/157] PRNG/LawOperations.lean
+[120/157] PRNG/LagBlindSpot.lean
+[121/157] PRNG/BenchmarkSpan.lean
+[122/157] PRNG/CalibrationIntervals.lean
+[123/157] PRNG/Counter.lean
+[124/157] PRNG/DiagnosticObstructions.lean
+[125/157] PRNG/MarkovOptimization.lean
+[126/157] PRNG/Threefry.lean
+[127/157] PRNG/DropoutIndex.lean
+[128/157] PRNG/Entropy.lean
+[129/157] PRNG/FiniteProbability.lean
+[130/157] PRNG/ExpectedShortfall.lean
+[131/157] PRNG/Feistel.lean
+[132/157] PRNG/FiniteSupport.lean
+[133/157] PRNG/FiniteDynamics.lean
+[134/157] PRNG/ReplicatedEstimates.lean
+[135/157] PRNG/FlowMSE.lean
+[136/157] PRNG/Pearson.lean
+[137/157] PRNG/HistogramCamouflage.lean
+[138/157] PRNG/HistogramCounterexample.lean
+[139/157] PRNG/LCGRecovery.lean
+[140/157] PRNG/MixerCollision.lean
+[141/157] PRNG/MomentReduction.lean
+[142/157] PRNG/NonNormalChain.lean
+[143/157] PRNG/OverlapCovariance.lean
+[144/157] PRNG/PallasArithmetic.lean
+[145/157] PRNG/RadarDiagnostics.lean
+[146/157] PRNG/TimeBudget.lean
+[147/157] PRNG/TransitionFlow.lean
+[148/157] PRNG/VarianceBounds.lean
+[149/157] PRNG/WideMultiply.lean
+[150/157] PRNG.lean
+[151/157] CollatzMontmory/OddDynamics.lean
+[152/157] CollatzMontmory/ArithmeticMemory.lean
+[153/157] CollatzMontmory/BoundChange.lean
+[154/157] CollatzMontmory/BoundCertificates.lean
+[155/157] CollatzMontmory/FilteredNormalization.lean
+[156/157] CollatzMontmory/Rebounds.lean
+[157/157] CollatzMontmory.lean
 'AdaptiveBranchCounterexample.adaptive_transcripts_differ_on_pair' does not depend on any axioms
 'AdaptiveBranchCounterexample.frozen_branch_agreement_does_not_imply_adaptive_agreement' does not depend on any axioms
 'AdaptiveBranchCounterexample.frozen_branch_map_agrees_on_pair' does not depend on any axioms
@@ -337,6 +344,63 @@ Try this: ring_nf
 'CollatzFarey.numerator_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
 'CollatzFarey.numerator_identity' depends on axioms: [propext, Quot.sound]
 'CollatzFarey.selected_interval_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CollatzMontmory.below89_certificate' depends on axioms: [propext, Quot.sound]
+'CollatzMontmory.below89_firstHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.bound89_sharp' depends on axioms: [propext, Quot.sound]
+'CollatzMontmory.bound89_transfer' depends on axioms: [Quot.sound, propext, Classical.choice]
+'CollatzMontmory.conditional_normalized_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.descent_iff_affine' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CollatzMontmory.descent_mod_four' depends on axioms: [Quot.sound, propext, Classical.choice]
+'CollatzMontmory.descent_mod_sixteen' depends on axioms: [Quot.sound, propext, Classical.choice]
+'CollatzMontmory.descent_requires_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.filtered_count_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CollatzMontmory.firstHit_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.firstHit_bound_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.firstHit_concat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.firstHit_correction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.firstHit_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.firstHit_entrance_bounds' depends on axioms: [Quot.sound, propext, Classical.choice]
+'CollatzMontmory.firstHit_of_reachable' does not depend on any axioms
+'CollatzMontmory.firstHit_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.firstHit_unique' depends on axioms: [propext]
+'CollatzMontmory.halfStep_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.halfStep_orbit_positive' depends on axioms: [Quot.sound, propext, Classical.choice]
+'CollatzMontmory.halfStep_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.halving_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.local_HL_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.no_descent_before_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.non_descent_start_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.oddStep_descends' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CollatzMontmory.oddStep_is_first_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.oddStep_not_dvd_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.oddStep_of_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.oddStep_pos_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.oddStep_power_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.odd_factor_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.orbit_add' does not depend on any axioms
+'CollatzMontmory.pair_score_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.parityCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.peak_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.peak_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.reachesWithin_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CollatzMontmory.rebound_affine_identity' depends on axioms: [propext]
+'CollatzMontmory.rebound_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.rebound_descent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.relative_limit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.rising_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.rising_prefix_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.score_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.score_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.score_remainder_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.score_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.stripTwos_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.stripTwos_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.stripTwos_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.stripTwos_pos_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.stripTwos_pow_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzMontmory.trajectory_affine' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CollatzMontmory.trajectory_congruence' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CollatzMontmory.uniform_mixed_product' depends on axioms: [propext, Quot.sound, Classical.choice]
 'DirectionObstruction.annihilating_coefficients' depends on axioms: [propext, Quot.sound, Classical.choice]
 'DirectionObstruction.compressed_test_not_complete' depends on axioms: [propext, Quot.sound, Classical.choice]
 'DirectionObstruction.gradient_on_axis' depends on axioms: [propext, Quot.sound, Classical.choice]

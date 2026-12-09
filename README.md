@@ -1,6 +1,6 @@
 # Verified Lean Research
 
-**943 theorems · 150 modules · 12 research areas**
+**1000 theorems · 157 modules · 13 research areas**
 
 [Français](README.fr.md) · [Verification report](verification/latest.json) · [Timestamp evidence](timestamps/README.md) · [Citation](CITATION.cff)
 
@@ -16,8 +16,8 @@ validity, experimental confirmation, financial profitability or originality.
 
 | Check | Result and evidence |
 | --- | --- |
-| Project compilation | **150 / 150 modules passed**, in a fresh build directory — [log](verification/build.log) |
-| Theorem audit | **943 / 943 passed** — [axiom reports](verification/axioms.txt) |
+| Project compilation | **157 / 157 modules passed**, in a fresh build directory — [log](verification/build.log) |
+| Theorem audit | **1000 / 1000 passed** — [axiom reports](verification/axioms.txt) |
 | Allowed axioms | Only `propext`, `Classical.choice` and `Quot.sound` |
 | Lean | `4.8.0`, compiler commit `df668f00e6c0` |
 | Mathlib | Pinned to `b5eba595428809e96f3ed113bc7ba776c5f801ac` |
@@ -43,11 +43,16 @@ source hashes, dependency revisions, compiler identity and per-theorem axioms.
 | Exact binary algebra | 9 | [Statements and sources](docs/binary-linear-algebra.md) |
 | Filtered twin-prime transfer | 50 | [Statements and sources](docs/filtered-twin-primes.md) |
 | PRNG, TACM and Monte Carlo | 227 | [Statements and sources](docs/prng-tacm.md) · [Coverage and remaining gaps](docs/tacm-coverage.md) |
+| Collatz–Montmory: dynamics, bounds and conditional normalization | 57 | [Statements](docs/collatz-montmory.md) · [Exact scope](docs/collatz-montmory-scope.en.md) |
 
 The catalogues link every theorem to its source declaration. They retain the
 original scope notes in English within a French navigation framework. Definitions
 and supporting lemmas are included. The theorem count is an inventory count,
 not a count of discoveries or a measure of mathematical significance.
+
+## New Collatz formalizations
+
+[Six modules](docs/collatz-montmory-scope.en.md) add 57 declarations on the odd-only map, exact rebound blocks, stopping-bound corrections, affine trajectory memory and conditional filtered-count normalization. Lean checks that every start from 1 through 89 reaches 1 within 73 half-step iterations, with equality at start 73. Global convergence and the proposed numerical value of C_Montmory are outside the verified claims.
 
 ## New PRNG diagnostic results
 
@@ -85,7 +90,7 @@ and Mempool on 9 December 2026.
 
 For the batch, OTS commits to the **TimeChain block hash**. The association between
 that block and the scientific manifest is attested by Securaw. It is not a direct
-OTS commitment to the manifest. The additional 403 theorems are not covered by
+OTS commitment to the manifest. The additional 460 theorems are not covered by
 that historical batch.
 
 The [evidence index and verification instructions](timestamps/README.md) state
@@ -117,7 +122,7 @@ file hashes. Historical Git dates are metadata, not independent public timestamp
 attestations. This archive is published on 9 December 2026 without backdating.
 
 Use [CITATION.cff](CITATION.cff) and include the version or commit consulted when
-citing a result. This snapshot is tagged `v2026.12.09.3`; the initial snapshot remains at `v2026.12.09`.
+citing a result. This snapshot is tagged `v2026.12.09.4`; the initial snapshot remains at `v2026.12.09`.
 See [CONTRIBUTING.md](CONTRIBUTING.md) for proof and documentation requirements.
 
 | Directory | Contents |

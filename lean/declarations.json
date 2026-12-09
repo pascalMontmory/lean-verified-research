@@ -8286,6 +8286,105 @@
         "PRNG.HistogramCamouflage.tv_invariant",
         "PRNG.HistogramCamouflage.uniform_invariant"
       ]
+    },
+    {
+      "file": "lean/CollatzMontmory/OddDynamics.lean",
+      "program_id": "collatz-montmory",
+      "scope": "Total removal of powers of two, positive odd outputs, exact factorization and odd-only Collatz map U(n); nondivisibility by three and a sufficient descent condition. Positive half-step T trajectories. No global convergence.",
+      "declarations": [
+        "CollatzMontmory.halfStep_orbit_positive",
+        "CollatzMontmory.halfStep_positive",
+        "CollatzMontmory.oddStep_descends",
+        "CollatzMontmory.oddStep_not_dvd_three",
+        "CollatzMontmory.oddStep_of_factor",
+        "CollatzMontmory.oddStep_pos_odd",
+        "CollatzMontmory.oddStep_power_factor",
+        "CollatzMontmory.stripTwos_factor",
+        "CollatzMontmory.stripTwos_le",
+        "CollatzMontmory.stripTwos_odd",
+        "CollatzMontmory.stripTwos_pos_odd",
+        "CollatzMontmory.stripTwos_pow_mul"
+      ]
+    },
+    {
+      "file": "lean/CollatzMontmory/BoundChange.lean",
+      "program_id": "collatz-montmory",
+      "scope": "Uniqueness, existence from a reachability witness, monotonicity, concatenation and suffix identities for first entrances below nested bounds. Exact score corrections, a nonnegative remainder bounded by L*d^2/t^3 under L>=0,t>0,d>=0, and pair-score min/max bounds. No assumption that every orbit reaches a bound.",
+      "declarations": [
+        "CollatzMontmory.firstHit_at_zero",
+        "CollatzMontmory.firstHit_bound_order",
+        "CollatzMontmory.firstHit_concat",
+        "CollatzMontmory.firstHit_correction_bound",
+        "CollatzMontmory.firstHit_decomposition",
+        "CollatzMontmory.firstHit_entrance_bounds",
+        "CollatzMontmory.firstHit_of_reachable",
+        "CollatzMontmory.firstHit_suffix",
+        "CollatzMontmory.firstHit_unique",
+        "CollatzMontmory.orbit_add",
+        "CollatzMontmory.pair_score_bounds",
+        "CollatzMontmory.score_correction",
+        "CollatzMontmory.score_remainder",
+        "CollatzMontmory.score_remainder_bounds",
+        "CollatzMontmory.score_scaling"
+      ]
+    },
+    {
+      "file": "lean/CollatzMontmory/Rebounds.lean",
+      "program_id": "collatz-montmory",
+      "scope": "Exact rising and halving blocks tied to half-step Collatz iterates, their composition and affine descent criterion. The odd-only map is proved to be the first subsequent odd value of the half-step orbit. Universal descents for n=1 mod 4 with n>1 and n=3 mod 16. No primality inference or global descent.",
+      "declarations": [
+        "CollatzMontmory.descent_mod_four",
+        "CollatzMontmory.descent_mod_sixteen",
+        "CollatzMontmory.halving_block",
+        "CollatzMontmory.oddStep_is_first_odd",
+        "CollatzMontmory.odd_factor_orbit",
+        "CollatzMontmory.peak_even",
+        "CollatzMontmory.peak_value",
+        "CollatzMontmory.rebound_affine_identity",
+        "CollatzMontmory.rebound_block",
+        "CollatzMontmory.rebound_descent_iff",
+        "CollatzMontmory.rising_block",
+        "CollatzMontmory.rising_prefix_odd"
+      ]
+    },
+    {
+      "file": "lean/CollatzMontmory/BoundCertificates.lean",
+      "program_id": "collatz-montmory",
+      "scope": "Ordinary Lean-kernel evaluation verifies that every start 1..89 reaches 1 in at most 73 half-step T iterations; start 73 attains that bound. An orbit entering <=89 at time k reaches 1 by k+73. The assertion that all starts enter <=89 is not assumed or proved.",
+      "declarations": [
+        "CollatzMontmory.below89_certificate",
+        "CollatzMontmory.below89_firstHit",
+        "CollatzMontmory.bound89_sharp",
+        "CollatzMontmory.bound89_transfer",
+        "CollatzMontmory.reachesWithin_iff"
+      ]
+    },
+    {
+      "file": "lean/CollatzMontmory/ArithmeticMemory.lean",
+      "program_id": "collatz-montmory",
+      "scope": "Exact affine memory identity 2^k*T^k(n)=3^s*n+Q, with s and Q computed along the actual half-step orbit. Congruence, necessary coefficient crossing for descent, and the bound n<=Q/(2^k-3^s) on a non-descending trajectory when the denominator is positive. No logarithmic enclosure or external computational theorem is imported.",
+      "declarations": [
+        "CollatzMontmory.descent_iff_affine",
+        "CollatzMontmory.descent_requires_crossing",
+        "CollatzMontmory.halfStep_affine",
+        "CollatzMontmory.no_descent_before_crossing",
+        "CollatzMontmory.non_descent_start_bound",
+        "CollatzMontmory.parityCount_le",
+        "CollatzMontmory.trajectory_affine",
+        "CollatzMontmory.trajectory_congruence"
+      ]
+    },
+    {
+      "file": "lean/CollatzMontmory/FilteredNormalization.lean",
+      "program_id": "collatz-montmory",
+      "scope": "Finite filtered twin-count bounds; a normalized-limit product theorem conditional on both stated limits and eventual nonzero base counts; relative-density bounds; exact Hardy-Littlewood local-factor algebra and uniform finite-product reduction. No proof of the existence or numerical value of C_Montmory, Hardy-Littlewood, or infinitely many twin primes.",
+      "declarations": [
+        "CollatzMontmory.conditional_normalized_limit",
+        "CollatzMontmory.filtered_count_bounds",
+        "CollatzMontmory.local_HL_factor",
+        "CollatzMontmory.relative_limit_bounds",
+        "CollatzMontmory.uniform_mixed_product"
+      ]
     }
   ],
   "scope_note": "Only the precise Lean declarations are kernel-checked; equation references are contextual and do not certify every statement in the referenced source."

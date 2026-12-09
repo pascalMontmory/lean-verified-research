@@ -10,6 +10,7 @@ import Complexity
 import Exact
 import Transfer
 import PRNG
+import CollatzMontmory
 
 set_option linter.hashCommand false
 
@@ -28,6 +29,63 @@ set_option linter.hashCommand false
 #print axioms CollatzFarey.numerator_bound
 #print axioms CollatzFarey.numerator_identity
 #print axioms CollatzFarey.selected_interval_bound
+#print axioms CollatzMontmory.below89_certificate
+#print axioms CollatzMontmory.below89_firstHit
+#print axioms CollatzMontmory.bound89_sharp
+#print axioms CollatzMontmory.bound89_transfer
+#print axioms CollatzMontmory.conditional_normalized_limit
+#print axioms CollatzMontmory.descent_iff_affine
+#print axioms CollatzMontmory.descent_mod_four
+#print axioms CollatzMontmory.descent_mod_sixteen
+#print axioms CollatzMontmory.descent_requires_crossing
+#print axioms CollatzMontmory.filtered_count_bounds
+#print axioms CollatzMontmory.firstHit_at_zero
+#print axioms CollatzMontmory.firstHit_bound_order
+#print axioms CollatzMontmory.firstHit_concat
+#print axioms CollatzMontmory.firstHit_correction_bound
+#print axioms CollatzMontmory.firstHit_decomposition
+#print axioms CollatzMontmory.firstHit_entrance_bounds
+#print axioms CollatzMontmory.firstHit_of_reachable
+#print axioms CollatzMontmory.firstHit_suffix
+#print axioms CollatzMontmory.firstHit_unique
+#print axioms CollatzMontmory.halfStep_affine
+#print axioms CollatzMontmory.halfStep_orbit_positive
+#print axioms CollatzMontmory.halfStep_positive
+#print axioms CollatzMontmory.halving_block
+#print axioms CollatzMontmory.local_HL_factor
+#print axioms CollatzMontmory.no_descent_before_crossing
+#print axioms CollatzMontmory.non_descent_start_bound
+#print axioms CollatzMontmory.oddStep_descends
+#print axioms CollatzMontmory.oddStep_is_first_odd
+#print axioms CollatzMontmory.oddStep_not_dvd_three
+#print axioms CollatzMontmory.oddStep_of_factor
+#print axioms CollatzMontmory.oddStep_pos_odd
+#print axioms CollatzMontmory.oddStep_power_factor
+#print axioms CollatzMontmory.odd_factor_orbit
+#print axioms CollatzMontmory.orbit_add
+#print axioms CollatzMontmory.pair_score_bounds
+#print axioms CollatzMontmory.parityCount_le
+#print axioms CollatzMontmory.peak_even
+#print axioms CollatzMontmory.peak_value
+#print axioms CollatzMontmory.reachesWithin_iff
+#print axioms CollatzMontmory.rebound_affine_identity
+#print axioms CollatzMontmory.rebound_block
+#print axioms CollatzMontmory.rebound_descent_iff
+#print axioms CollatzMontmory.relative_limit_bounds
+#print axioms CollatzMontmory.rising_block
+#print axioms CollatzMontmory.rising_prefix_odd
+#print axioms CollatzMontmory.score_correction
+#print axioms CollatzMontmory.score_remainder
+#print axioms CollatzMontmory.score_remainder_bounds
+#print axioms CollatzMontmory.score_scaling
+#print axioms CollatzMontmory.stripTwos_factor
+#print axioms CollatzMontmory.stripTwos_le
+#print axioms CollatzMontmory.stripTwos_odd
+#print axioms CollatzMontmory.stripTwos_pos_odd
+#print axioms CollatzMontmory.stripTwos_pow_mul
+#print axioms CollatzMontmory.trajectory_affine
+#print axioms CollatzMontmory.trajectory_congruence
+#print axioms CollatzMontmory.uniform_mixed_product
 #print axioms DirectionObstruction.annihilating_coefficients
 #print axioms DirectionObstruction.compressed_test_not_complete
 #print axioms DirectionObstruction.gradient_on_axis

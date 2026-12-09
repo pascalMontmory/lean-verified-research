@@ -20,7 +20,7 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "3b50f8d094489315c8092cdfeac1cc5a8db7f3cffe973278b62bb47760bf06c4",
-      "published_sha256": "261a0e2d34ed8bde3cbe73a38ac4a59725449694875246804b5656828905747c",
+      "published_sha256": "5729f87d0da7e195a281da20607288e71f31c58d487378e1ec77e1d14ada135b",
       "byte_identical": false,
       "publication_change": "Packaging-only adaptation: combined programme roots, complete theorem inventory and axiom audit including the PRNG/TACM and TwinTransfer update."
     },
@@ -1552,7 +1552,7 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "baeec6da39e71a2361928a336aa8e849b4ebc1276b96676c43e8771b5d00017b",
-      "published_sha256": "e24d06bc8f9325af014fe26889b2121acc3a14d1fdf5b43dc1e766d7b7632b7e",
+      "published_sha256": "c9da1037a5917fbbbde82c5b773075d0095f241cf2f1c920a34a6c46b6b1be9a",
       "byte_identical": false,
       "publication_change": "Packaging-only adaptation: combined programme roots, complete theorem inventory and axiom audit including the PRNG/TACM and TwinTransfer update."
     },
@@ -1587,7 +1587,7 @@
         "2026-11-26T11:18:25+00:00"
       ],
       "source_sha256": "61e4ad5a9f512c46d6caa39d3c54351299ebeee96713c266a1ef2ce2ffbdcc91",
-      "published_sha256": "74eb1e369174b7b5f655785e1cc50bd970b49d91b54392dbd9912eb9f092bdde",
+      "published_sha256": "802f9bc77f9211d7ff94d705469658a5806ef4c296a341e7d974d1f5b670867f",
       "byte_identical": false,
       "publication_change": "Packaging-only adaptation: combined programme roots, complete theorem inventory and axiom audit including the PRNG/TACM and TwinTransfer update."
     },
@@ -2369,6 +2369,62 @@
       "formalization_date": "2026-12-09",
       "published_sha256": "a13dd2a3fc084d4e621cf89750cf66e257409fb4c0f32ad81c580d3c7d3c28a3",
       "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/CollatzMontmory/OddDynamics.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "678e7f7689337d2af52fa915ad7e4d7d368704250f5e4baf4a49e5055fc765fb",
+      "inspiration_index": "provenance/collatz-montmory-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/CollatzMontmory/BoundChange.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "9687a9960cef2c47321a21fc931dc4d4bc9f55f1824e7f6671822e69c5c0d0db",
+      "inspiration_index": "provenance/collatz-montmory-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/CollatzMontmory/Rebounds.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "35beb072f0590a8f749e4e7a372a6088b7c184e63dd9d69d131a19186ac66174",
+      "inspiration_index": "provenance/collatz-montmory-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/CollatzMontmory/BoundCertificates.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "c7ebfc899ff74a174c7d642a84806a2b093a87bf12f1ba2ff50d48a1a11bf2b6",
+      "inspiration_index": "provenance/collatz-montmory-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/CollatzMontmory/ArithmeticMemory.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "0bc794191a1175e999bea8a64fc95435fc41b930dc33cf139fad138452808b41",
+      "inspiration_index": "provenance/collatz-montmory-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/CollatzMontmory/FilteredNormalization.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "6cf35cee1736f86c3ab7e7727424566c542d5d810d16f8293ca58eb9c916154e",
+      "inspiration_index": "provenance/collatz-montmory-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/CollatzMontmory.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "fe8728ba1b0e0e904fdd63d6eb7c3887f50e1404ab71e9ea9b219977042bea5b",
+      "inspiration_index": "provenance/collatz-montmory-sources.json",
       "historical_timestamp_coverage": false
     }
   ],

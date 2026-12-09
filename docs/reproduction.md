@@ -3,8 +3,8 @@
 [Accueil](../README.fr.md) · [English overview](../README.md) · [Vérification](../verification/latest.json)
 
 Le chemin standard est donné dans le README. `lake exe cache get` récupère
-les dépendances épinglées ; `python3 scripts/verify.py` compile les 150 modules
-publics dans un répertoire neuf et contrôle les 943 théorèmes.
+les dépendances épinglées ; `python3 scripts/verify.py` compile les 157 modules
+publics dans un répertoire neuf et contrôle les 1000 théorèmes.
 
 Pour un environnement hors ligne déjà préparé :
 

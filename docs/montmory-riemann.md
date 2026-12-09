@@ -8,6 +8,12 @@ Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte s
 
 Ce dossier vérifie la convergence et des bornes de restes de séries de premiers jumeaux, des identités arithmétiques, des bornes Collatz/Farey et des obstructions de projection. Il ne démontre ni RH, ni Hardy–Littlewood, ni l’infinitude des premiers jumeaux, ni la convergence globale de Collatz, ni une accélération cryptanalytique.
 
+Les nouvelles preuves sur les applications accélérées de Collatz, les changements
+de borne et la mémoire des trajectoires figurent dans le
+[catalogue Collatz–Montmory](collatz-montmory.md). Leur
+[portée détaillée](collatz-montmory-scope.md) distingue ces résultats des grandes
+bornes de temps encore conditionnelles dans les notes historiques.
+
 ## Basic
 
 [Source intégrale](../lean/Montmory/Basic.lean)

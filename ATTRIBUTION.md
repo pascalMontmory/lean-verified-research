@@ -40,3 +40,5 @@ The Threefry2x32 constants and 20-round design are credited to Salmon, Moraes, D
 Pearson's statistic and Cauchy–Schwarz are classical results. The radar module follows the archive's explicit absolute-amplitude ISLR convention. The Sobol-related lemma is only invertibility of a digital XOR shift; no credit for inventing Sobol sequences or Threefry is claimed.
 
 The workload-span certificate uses classical positive-semidefinite quadratic forms; the permutation result uses classical total-variation invariance. The finite witnesses and their Lean development are presented as additions to this project, without a worldwide priority claim. References and exact scope are in [PRNG research extensions](docs/prng-research-extensions.md).
+
+The Collatz–Montmory modules formalize classical parity and affine-memory identities, finite first-hit certificates, and conditional normalizations. They do not establish mathematical priority or a numerical Montmory constant. [Scope and references](docs/collatz-montmory-scope.en.md) distinguish the half-step and odd-only maps and identify the unformalized claims.
