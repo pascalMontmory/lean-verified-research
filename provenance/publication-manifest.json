@@ -15,10 +15,10 @@
     "filtered-twin-primes": "Transfer",
     "prng-tacm": "PRNG"
   },
-  "theorem_count": 916,
+  "theorem_count": 943,
   "meaning": "Only the precise theorem statements under their explicit hypotheses are certified. The final verification receipt must match these source hashes.",
   "source_sha256": {
-    "lean/Audit.lean": "064838099ab009c7931d0501cf9b69bef0b8a95da1a7b60001f6ab7f346add70",
+    "lean/Audit.lean": "261a0e2d34ed8bde3cbe73a38ac4a59725449694875246804b5656828905747c",
     "lean/Complexity/AdaptiveBranchCounterexample.lean": "bc9814e1b68e9dc800bdd342b14c40cb6506bf6ae495d464ea27ae0558455d37",
     "lean/Complexity/AffineBallQuotaObstruction.lean": "a6b5df157d9daf03233372543a51816a4d8bc1af54639d15e677f3b47ebb8d28",
     "lean/Complexity/CenteredVersatileLift.lean": "d3aa668ae5009235ed220796767709852c37621ce89dd5e6f5fa071c89801440",
@@ -140,7 +140,7 @@
     "lean/PRNG/TimeBudget.lean": "259e383107644f8cb9af66232ab9fb7d29954985da7c9882a5d7a544b836d260",
     "lean/PRNG/TransitionFlow.lean": "0312b03085b184704118dbc4ac1c5c28f8bb2789b598ed2131a76574127ff4b6",
     "lean/PRNG/VarianceBounds.lean": "3460b77eeeacbf3f735a077036f33ca3d6da6797e1bcb74cc3dad25360e11d07",
-    "lean/PRNG.lean": "68a68e739dfb6041f131c26adb958f9d3c6e774ab4923dfc573e154ec0e2fedd",
+    "lean/PRNG.lean": "730a9bdcea34cc90c158bca836979a3bf11bada90c05d39d09711053d5b2e931",
     "lean/SchwarzschildHilbert/DrosteRadialAcceleration.lean": "7a018081f5f134ec1ee2f65d4feadd4027973abb163b40f91c2519eeb4b03335",
     "lean/SchwarzschildHilbert/ExteriorInverseDifferential.lean": "3fbebf2eb68fa63704d5eb658c6945f7bb4f276f45e4be325f5d23251adc9078",
     "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean": "b9b8690305b9f66cc49dd229aed6ae0059ace9d28df562d7bf2b8f75b1dadb73",
@@ -166,12 +166,15 @@
     "lean/PRNG/WideMultiply.lean": "70d2822da5832e8fc13874a6ef82e940c0630c53be7debad2f4f7055417f36e9",
     "lean/PRNG/Pearson.lean": "a2e718c4bb81e6d151c9edaa8c52fba8bf2173ee211af86bd25446a37670adfc",
     "lean/PRNG/RadarDiagnostics.lean": "dfb9aeb3a0da9596326b3834764abb6893f80222564c41933c2ad728e148ab99",
-    "lean/PRNG/DropoutIndex.lean": "8bb21f85a5599bc1fc3e9a8a293330b1aca4a60e675cbe0521474f081b4d487f"
+    "lean/PRNG/DropoutIndex.lean": "8bb21f85a5599bc1fc3e9a8a293330b1aca4a60e675cbe0521474f081b4d487f",
+    "lean/PRNG/LagBlindSpot.lean": "9c589d0d81e7f6c81874711e5bc16df0d323226dd496bbf11deb9f4e8f90c8d9",
+    "lean/PRNG/BenchmarkSpan.lean": "3299407d4fbadab0da36aed1954798f49e0096ad119608acf8e5b7a154d3579c",
+    "lean/PRNG/HistogramCamouflage.lean": "a13dd2a3fc084d4e621cf89750cf66e257409fb4c0f32ad81c580d3c7d3c28a3"
   },
-  "version": "2026.12.09.2",
-  "module_count": 147,
+  "version": "2026.12.09.3",
+  "module_count": 150,
   "metadata_sha256": {
-    "lean/declarations.json": "fc12ce29e45fbe93db845a62314290a6573c32e28fc6b93f88d5ecc23bac3c7b",
+    "lean/declarations.json": "b4a605c9f2519811eaff39b8c93b7823e0fce7f0929ad3025970dfb16b5a202c",
     "lean/programs.json": "74eb1e369174b7b5f655785e1cc50bd970b49d91b54392dbd9912eb9f092bdde",
     "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
     "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12"

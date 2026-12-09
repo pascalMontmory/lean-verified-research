@@ -1,4 +1,5 @@
 import PRNG.Allocation
+import PRNG.BenchmarkSpan
 import PRNG.CalibrationIntervals
 import PRNG.Counter
 import PRNG.DiagnosticObstructions
@@ -12,8 +13,10 @@ import PRNG.FiniteLaw
 import PRNG.FiniteProbability
 import PRNG.FiniteSupport
 import PRNG.FlowMSE
+import PRNG.HistogramCamouflage
 import PRNG.HistogramCounterexample
 import PRNG.LCGRecovery
+import PRNG.LagBlindSpot
 import PRNG.LawOperations
 import PRNG.MarkovOptimization
 import PRNG.MixerCollision

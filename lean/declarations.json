@@ -8238,6 +8238,54 @@
         "PRNG.DropoutIndex.no_uint64_wrap",
         "PRNG.DropoutIndex.reserved_address_injective"
       ]
+    },
+    {
+      "file": "lean/PRNG/LagBlindSpot.lean",
+      "program_id": "prng-tacm",
+      "scope": "Four equally likely two-bit seeds, repeated with period two. Exact uniform marginals and independent pair laws at every odd lag coexist with MSE and variance 1/8 for every positive even horizon. Lag two is a deterministic copy. This is a finite-law counterexample, not a measured defect in Montmory or Threefry.",
+      "declarations": [
+        "PRNG.LagBlindSpot.average_two_bits",
+        "PRNG.LagBlindSpot.bit_parity",
+        "PRNG.LagBlindSpot.every_odd_lag_pair_exact",
+        "PRNG.LagBlindSpot.iid_variance_inflation",
+        "PRNG.LagBlindSpot.lag_two_copy",
+        "PRNG.LagBlindSpot.law_ext",
+        "PRNG.LagBlindSpot.marginal_exact",
+        "PRNG.LagBlindSpot.mean_exact",
+        "PRNG.LagBlindSpot.mse_exact",
+        "PRNG.LagBlindSpot.opposite_parity_pair_exact",
+        "PRNG.LagBlindSpot.sum_even_horizon",
+        "PRNG.LagBlindSpot.variance_exact"
+      ]
+    },
+    {
+      "file": "lean/PRNG/BenchmarkSpan.lean",
+      "program_id": "prng-tacm",
+      "scope": "Exact expansion of MSE for linear combinations of two workload errors; a sufficient 2x2 positive-semidefinite moment certificate and a conservative interval version. Explicit unbiased four-seed errors improve both separate benchmarks but worsen their sum. The criterion requires true moments or valid simultaneous bounds, not uncalibrated sample estimates.",
+      "declarations": [
+        "PRNG.BenchmarkSpan.all_combinations_improve",
+        "PRNG.BenchmarkSpan.all_errors_unbiased",
+        "PRNG.BenchmarkSpan.both_benchmarks_improve",
+        "PRNG.BenchmarkSpan.modified_risk",
+        "PRNG.BenchmarkSpan.old_risk",
+        "PRNG.BenchmarkSpan.quadratic_certificate",
+        "PRNG.BenchmarkSpan.risk_expansion",
+        "PRNG.BenchmarkSpan.robust_quadratic_certificate",
+        "PRNG.BenchmarkSpan.sum_workload_worsens"
+      ]
+    },
+    {
+      "file": "lean/PRNG/HistogramCamouflage.lean",
+      "program_id": "prng-tacm",
+      "scope": "Total variation is invariant under bijective relabeling, including distance to the finite uniform law. An explicit four-state permutation reduces a normalized coarse Pearson discrepancy from 1 to 0 while full-state total variation stays 1/2. Neither statistical p-values nor a real PRNG implementation are certified.",
+      "declarations": [
+        "PRNG.HistogramCamouflage.coarse_law_becomes_uniform",
+        "PRNG.HistogramCamouflage.coarse_pearson_before_after",
+        "PRNG.HistogramCamouflage.distance_uniform_invariant",
+        "PRNG.HistogramCamouflage.full_distance_stays_half",
+        "PRNG.HistogramCamouflage.tv_invariant",
+        "PRNG.HistogramCamouflage.uniform_invariant"
+      ]
     }
   ],
   "scope_note": "Only the precise Lean declarations are kernel-checked; equation references are contextual and do not certify every statement in the referenced source."

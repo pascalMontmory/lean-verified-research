@@ -2,9 +2,9 @@
 
 [Accueil](../README.fr.md) · [English overview](../README.md) · [Vérification](../verification/latest.json)
 
-200 théorèmes. Les types Lean définissent les domaines et hypothèses exacts.
+227 théorèmes. Les types Lean définissent les domaines et hypothèses exacts.
 
-La [matrice TACM](tacm-coverage.md) distingue les formules vérifiées et les parties restantes. Voir aussi les [résultats Pallas, Threefry, χ² et radar](prng-pallas-and-tests.md). Aucun générateur n’est certifié indépendant ou sûr par ce catalogue.
+La [matrice TACM](tacm-coverage.md) distingue les formules vérifiées et les parties restantes. Voir les [résultats Pallas, Threefry, χ² et radar](prng-pallas-and-tests.md) et les [trois extensions avec preuves Lean](prng-research-extensions.md). Aucun générateur n’est certifié indépendant ou sûr par ce catalogue.
 
 ## Allocation
 
@@ -17,6 +17,22 @@ Continuous positive allocation: square certificate, global lower bound, attained
 - [`PRNG.Allocation.allocation_square_certificate`](../lean/PRNG/Allocation.lean#L19)
 - [`PRNG.Allocation.optimal_budget`](../lean/PRNG/Allocation.lean#L63)
 - [`PRNG.Allocation.optimal_objective`](../lean/PRNG/Allocation.lean#L77)
+
+## BenchmarkSpan
+
+Exact expansion of MSE for linear combinations of two workload errors; a sufficient 2x2 positive-semidefinite moment certificate and a conservative interval version. Explicit unbiased four-seed errors improve both separate benchmarks but worsen their sum. The criterion requires true moments or valid simultaneous bounds, not uncalibrated sample estimates.
+
+[Source intégrale](../lean/PRNG/BenchmarkSpan.lean)
+
+- [`PRNG.BenchmarkSpan.all_combinations_improve`](../lean/PRNG/BenchmarkSpan.lean#L52)
+- [`PRNG.BenchmarkSpan.all_errors_unbiased`](../lean/PRNG/BenchmarkSpan.lean#L90)
+- [`PRNG.BenchmarkSpan.both_benchmarks_improve`](../lean/PRNG/BenchmarkSpan.lean#L78)
+- [`PRNG.BenchmarkSpan.modified_risk`](../lean/PRNG/BenchmarkSpan.lean#L73)
+- [`PRNG.BenchmarkSpan.old_risk`](../lean/PRNG/BenchmarkSpan.lean#L68)
+- [`PRNG.BenchmarkSpan.quadratic_certificate`](../lean/PRNG/BenchmarkSpan.lean#L24)
+- [`PRNG.BenchmarkSpan.risk_expansion`](../lean/PRNG/BenchmarkSpan.lean#L14)
+- [`PRNG.BenchmarkSpan.robust_quadratic_certificate`](../lean/PRNG/BenchmarkSpan.lean#L39)
+- [`PRNG.BenchmarkSpan.sum_workload_worsens`](../lean/PRNG/BenchmarkSpan.lean#L84)
 
 ## CalibrationIntervals
 
@@ -206,6 +222,19 @@ Full finite seed-law mean-bias and MSE guarantees using every marginal and every
 - [`PRNG.FlowMSE.mse_expansion`](../lean/PRNG/FlowMSE.lean#L123)
 - [`PRNG.FlowMSE.rectangle_product_bounds`](../lean/PRNG/FlowMSE.lean#L11)
 
+## HistogramCamouflage
+
+Total variation is invariant under bijective relabeling, including distance to the finite uniform law. An explicit four-state permutation reduces a normalized coarse Pearson discrepancy from 1 to 0 while full-state total variation stays 1/2. Neither statistical p-values nor a real PRNG implementation are certified.
+
+[Source intégrale](../lean/PRNG/HistogramCamouflage.lean)
+
+- [`PRNG.HistogramCamouflage.coarse_law_becomes_uniform`](../lean/PRNG/HistogramCamouflage.lean#L44)
+- [`PRNG.HistogramCamouflage.coarse_pearson_before_after`](../lean/PRNG/HistogramCamouflage.lean#L56)
+- [`PRNG.HistogramCamouflage.distance_uniform_invariant`](../lean/PRNG/HistogramCamouflage.lean#L31)
+- [`PRNG.HistogramCamouflage.full_distance_stays_half`](../lean/PRNG/HistogramCamouflage.lean#L50)
+- [`PRNG.HistogramCamouflage.tv_invariant`](../lean/PRNG/HistogramCamouflage.lean#L20)
+- [`PRNG.HistogramCamouflage.uniform_invariant`](../lean/PRNG/HistogramCamouflage.lean#L26)
+
 ## HistogramCounterexample
 
 Explicit three-seed law with estimator variance 1/24 and a positive-probability balanced histogram; exact transition counts/rows and polynomial giving gap 5/6. Refutes the historical universal chi-square/gap variance bound.
@@ -234,6 +263,25 @@ Kernel-evaluated exhaustive certificate for all 2047 low-bit differences and uni
 - [`PRNG.LCGRecovery.minimum_witness`](../lean/PRNG/LCGRecovery.lean#L41)
 - [`PRNG.LCGRecovery.ordered_collision_impossible`](../lean/PRNG/LCGRecovery.lean#L45)
 - [`PRNG.LCGRecovery.two_outputs_injective`](../lean/PRNG/LCGRecovery.lean#L69)
+
+## LagBlindSpot
+
+Four equally likely two-bit seeds, repeated with period two. Exact uniform marginals and independent pair laws at every odd lag coexist with MSE and variance 1/8 for every positive even horizon. Lag two is a deterministic copy. This is a finite-law counterexample, not a measured defect in Montmory or Threefry.
+
+[Source intégrale](../lean/PRNG/LagBlindSpot.lean)
+
+- [`PRNG.LagBlindSpot.average_two_bits`](../lean/PRNG/LagBlindSpot.lean#L83)
+- [`PRNG.LagBlindSpot.bit_parity`](../lean/PRNG/LagBlindSpot.lean#L40)
+- [`PRNG.LagBlindSpot.every_odd_lag_pair_exact`](../lean/PRNG/LagBlindSpot.lean#L62)
+- [`PRNG.LagBlindSpot.iid_variance_inflation`](../lean/PRNG/LagBlindSpot.lean#L105)
+- [`PRNG.LagBlindSpot.lag_two_copy`](../lean/PRNG/LagBlindSpot.lean#L68)
+- [`PRNG.LagBlindSpot.law_ext`](../lean/PRNG/LagBlindSpot.lean#L16)
+- [`PRNG.LagBlindSpot.marginal_exact`](../lean/PRNG/LagBlindSpot.lean#L43)
+- [`PRNG.LagBlindSpot.mean_exact`](../lean/PRNG/LagBlindSpot.lean#L90)
+- [`PRNG.LagBlindSpot.mse_exact`](../lean/PRNG/LagBlindSpot.lean#L95)
+- [`PRNG.LagBlindSpot.opposite_parity_pair_exact`](../lean/PRNG/LagBlindSpot.lean#L50)
+- [`PRNG.LagBlindSpot.sum_even_horizon`](../lean/PRNG/LagBlindSpot.lean#L71)
+- [`PRNG.LagBlindSpot.variance_exact`](../lean/PRNG/LagBlindSpot.lean#L100)
 
 ## LawOperations
 

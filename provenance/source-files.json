@@ -20,7 +20,7 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "3b50f8d094489315c8092cdfeac1cc5a8db7f3cffe973278b62bb47760bf06c4",
-      "published_sha256": "064838099ab009c7931d0501cf9b69bef0b8a95da1a7b60001f6ab7f346add70",
+      "published_sha256": "261a0e2d34ed8bde3cbe73a38ac4a59725449694875246804b5656828905747c",
       "byte_identical": false,
       "publication_change": "Packaging-only adaptation: combined programme roots, complete theorem inventory and axiom audit including the PRNG/TACM and TwinTransfer update."
     },
@@ -2095,7 +2095,7 @@
       "file": "lean/PRNG.lean",
       "source_kind": "New Lean formalization in this public archive",
       "formalization_date": "2026-12-09",
-      "published_sha256": "68a68e739dfb6041f131c26adb958f9d3c6e774ab4923dfc573e154ec0e2fedd",
+      "published_sha256": "730a9bdcea34cc90c158bca836979a3bf11bada90c05d39d09711053d5b2e931",
       "inspiration_index": "provenance/prng-tacm-sources.json",
       "historical_timestamp_coverage": false
     },
@@ -2344,6 +2344,30 @@
       "source_kind": "New Lean formalization in this public archive",
       "formalization_date": "2026-12-09",
       "published_sha256": "8bb21f85a5599bc1fc3e9a8a293330b1aca4a60e675cbe0521474f081b4d487f",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/LagBlindSpot.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "9c589d0d81e7f6c81874711e5bc16df0d323226dd496bbf11deb9f4e8f90c8d9",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/BenchmarkSpan.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "3299407d4fbadab0da36aed1954798f49e0096ad119608acf8e5b7a154d3579c",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/HistogramCamouflage.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "a13dd2a3fc084d4e621cf89750cf66e257409fb4c0f32ad81c580d3c7d3c28a3",
       "inspiration_index": "provenance/prng-tacm-sources.json",
       "historical_timestamp_coverage": false
     }

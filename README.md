@@ -1,6 +1,6 @@
 # Verified Lean Research
 
-**916 theorems · 147 modules · 12 research areas**
+**943 theorems · 150 modules · 12 research areas**
 
 [Français](README.fr.md) · [Verification report](verification/latest.json) · [Timestamp evidence](timestamps/README.md) · [Citation](CITATION.cff)
 
@@ -16,8 +16,8 @@ validity, experimental confirmation, financial profitability or originality.
 
 | Check | Result and evidence |
 | --- | --- |
-| Project compilation | **147 / 147 modules passed**, in a fresh build directory — [log](verification/build.log) |
-| Theorem audit | **916 / 916 passed** — [axiom reports](verification/axioms.txt) |
+| Project compilation | **150 / 150 modules passed**, in a fresh build directory — [log](verification/build.log) |
+| Theorem audit | **943 / 943 passed** — [axiom reports](verification/axioms.txt) |
 | Allowed axioms | Only `propext`, `Classical.choice` and `Quot.sound` |
 | Lean | `4.8.0`, compiler commit `df668f00e6c0` |
 | Mathlib | Pinned to `b5eba595428809e96f3ed113bc7ba776c5f801ac` |
@@ -42,12 +42,16 @@ source hashes, dependency revisions, compiler identity and per-theorem axioms.
 | Complexity obstructions | 62 | [Statements and sources](docs/complexity.md) |
 | Exact binary algebra | 9 | [Statements and sources](docs/binary-linear-algebra.md) |
 | Filtered twin-prime transfer | 50 | [Statements and sources](docs/filtered-twin-primes.md) |
-| PRNG, TACM and Monte Carlo | 200 | [Statements and sources](docs/prng-tacm.md) · [Coverage and remaining gaps](docs/tacm-coverage.md) |
+| PRNG, TACM and Monte Carlo | 227 | [Statements and sources](docs/prng-tacm.md) · [Coverage and remaining gaps](docs/tacm-coverage.md) |
 
 The catalogues link every theorem to its source declaration. They retain the
 original scope notes in English within a French navigation framework. Definitions
 and supporting lemmas are included. The theorem count is an inventory count,
 not a count of discoveries or a measure of mathematical significance.
+
+## New PRNG diagnostic results
+
+[Three proof-backed extensions](docs/prng-research-extensions.en.md) add 27 declarations: an odd-lag blind spot with non-decaying Monte Carlo error, a certificate for every linear combination of two workload errors, and a histogram-improving permutation that preserves full-state total variation. These are new formal developments in this project, using classical mathematics; no worldwide novelty or real-engine superiority is asserted.
 
 ## Reproduce the verification
 
@@ -81,7 +85,7 @@ and Mempool on 9 December 2026.
 
 For the batch, OTS commits to the **TimeChain block hash**. The association between
 that block and the scientific manifest is attested by Securaw. It is not a direct
-OTS commitment to the manifest. The additional 376 theorems are not covered by
+OTS commitment to the manifest. The additional 403 theorems are not covered by
 that historical batch.
 
 The [evidence index and verification instructions](timestamps/README.md) state
@@ -113,7 +117,7 @@ file hashes. Historical Git dates are metadata, not independent public timestamp
 attestations. This archive is published on 9 December 2026 without backdating.
 
 Use [CITATION.cff](CITATION.cff) and include the version or commit consulted when
-citing a result. This snapshot is tagged `v2026.12.09.2`; the initial snapshot remains at `v2026.12.09`.
+citing a result. This snapshot is tagged `v2026.12.09.3`; the initial snapshot remains at `v2026.12.09`.
 See [CONTRIBUTING.md](CONTRIBUTING.md) for proof and documentation requirements.
 
 | Directory | Contents |

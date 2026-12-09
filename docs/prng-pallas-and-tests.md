@@ -1,6 +1,6 @@
 # Pallas, Threefry et diagnostics statistiques
 
-[Catalogue des 200 théorèmes PRNG/TACM](prng-tacm.md) · [Portée TACM](tacm-coverage.md) · [Sources exactes](../provenance/prng-tacm-sources.json)
+[Catalogue des 227 théorèmes PRNG/TACM](prng-tacm.md) · [Portée TACM](tacm-coverage.md) · [Sources exactes](../provenance/prng-tacm-sources.json)
 
 Les 55 énoncés ajoutés dans cette extension sont des preuves mathématiques
 nouvelles du 9 décembre 2026. Ils formalisent des propriétés tirées des travaux
