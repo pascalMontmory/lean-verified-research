@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-09T21:46:54.439436+00:00",
+  "started_at": "2026-12-09T23:09:21.614080+00:00",
   "status": "passed",
   "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
   "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
@@ -35,7 +35,7 @@
     }
   ],
   "source_hashes": {
-    "lean/Audit.lean": "1d2e0ed0cf9dda62e80c3f7bed75bff4011602931741ee5e614637cd38633752",
+    "lean/Audit.lean": "81d1a5eeb8d88180fded942186276c8f4eac3ae5ba13345f6b2e8c2cdd735083",
     "lean/CollatzMontmory.lean": "fe8728ba1b0e0e904fdd63d6eb7c3887f50e1404ab71e9ea9b219977042bea5b",
     "lean/Complexity.lean": "445d6027ff119c20483d5d9b9441c83292d5427082408fee6a32f42f2a381f92",
     "lean/EnincaFinance.lean": "2d5d31d3029ec5fa7d75753a6e5818a60aa4391fe419ec09642727e8c0776899",
@@ -45,7 +45,7 @@
     "lean/JanusAudit.lean": "7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e",
     "lean/Montmory.lean": "804065027d3999d8d5035402840bad22032b10a7e1a6e15ea9a54645837ed8a5",
     "lean/OpenContributions.lean": "4b0ba8bda4767cd747163e50e730f8c7389bc7f4fb2cfa8204061d8dc1e7b6d1",
-    "lean/PRNG.lean": "f4bc125ca7c321c6c3d3d1fa3342f7f2740f47e13845ae57244a990e8c71289e",
+    "lean/PRNG.lean": "24be6721909199cb23d7bbd5f408620a1557f9e6b41dad485937f61e50bc0545",
     "lean/SchwarzschildHilbert.lean": "2c838b086d78eb854cb4439e2cea1f8947e3a5975d26f4f397eeb7d2a1d982cc",
     "lean/SpectralTransfer.lean": "78abe0ae27d4a97b8f9a2ddb1c1d46b217f43f400afdf6ff4ab02d5328547f7d",
     "lean/Transfer.lean": "7cb8bb65a87386dd74ea613edd63cc88e0ed3879999b5b00acc4966994137ab1",
@@ -158,9 +158,12 @@
     "lean/PRNG/BenchmarkSpan.lean": "3299407d4fbadab0da36aed1954798f49e0096ad119608acf8e5b7a154d3579c",
     "lean/PRNG/CalibrationIntervals.lean": "323f4b4f32ee511c47b904e300f7132eef579a4b6559df8d687cdbdedac921b1",
     "lean/PRNG/CertifiedControl.lean": "e03919ab7260398f409cf7d6e309f3483af239054b16069cb9e6a73ad2c53fb9",
+    "lean/PRNG/CoarseControlCounterexample.lean": "d60f1022498c6bd1bbad66b0f1a8eb79afb178ee495bb6686c158028cd128ce2",
+    "lean/PRNG/ConditionalAveraging.lean": "3cd9c25966ea50bd13d8cc91d99f66d11e3286fb41f008bbbc514c401d7c6fdd",
     "lean/PRNG/ControlExamples.lean": "08e1bddf476f77aa39ce79d706436ddc33e323bda0fda332f2c68365fd96a01f",
     "lean/PRNG/Counter.lean": "197f21c60e7c6da3a4762437c4e89851ca40de9f5cae15a394a5efca5025493e",
     "lean/PRNG/DiagnosticObstructions.lean": "cfb1001d2ce5ac95240d5c61a1d5b6cf4b6b970d91da5dfbc6f57ca3f3653bf3",
+    "lean/PRNG/DrawBudget.lean": "af0ef6e877c67458c93d703942c4896eb03b42d7bcdf4cc2f869b3da9490c74d",
     "lean/PRNG/DropoutIndex.lean": "8bb21f85a5599bc1fc3e9a8a293330b1aca4a60e675cbe0521474f081b4d487f",
     "lean/PRNG/Entropy.lean": "8452cd1e71b66e4efce85888621c1d53df828927094a748291670ae2e9e6c957",
     "lean/PRNG/ExpectedShortfall.lean": "e3455948ba5c892c3807b4f5a5144d00b017d92340922e46a331f6b61f8d7928",
@@ -177,7 +180,9 @@
     "lean/PRNG/LCGRecovery.lean": "f6ac0cc1438654cef6393107b620736c2dbcf9e3dc4cd7bf946f1c7e18c0acbb",
     "lean/PRNG/LagBlindSpot.lean": "9c589d0d81e7f6c81874711e5bc16df0d323226dd496bbf11deb9f4e8f90c8d9",
     "lean/PRNG/LawOperations.lean": "96de5431db34357b072684843d16542d8d0bc1a808281289432308d61e21f47a",
+    "lean/PRNG/MarkovDrawBudget.lean": "01ab30c2f6d0e8e2bded844780e6978d486472e29d28a3d2584d9deaf781955f",
     "lean/PRNG/MarkovOptimization.lean": "bbf22ffd261805c8d86eb4b5dd5feda13c9d575720502c4cad78b9a2ce8ec2a8",
+    "lean/PRNG/MeanSquareSampling.lean": "c97b638e423309b5088cd69932bd7fd73df8e46bd2d185935eba8308fce57ca1",
     "lean/PRNG/MixerCollision.lean": "026f55b23a3ba3e938c808092a3b36797036bfeecd41d29a5350fa9d915369f9",
     "lean/PRNG/MomentReduction.lean": "80726f89e579819512bf1502f08d6bfcff52919a937bbb76fb02224577c85734",
     "lean/PRNG/NonNormalChain.lean": "5b086b9dc0ecae89ba1a3d037a790abad9128bdfb87633a9964dcaf2c57493cb",
@@ -187,6 +192,7 @@
     "lean/PRNG/PredictableControl.lean": "6be02f27f7332b78d8cd08b646ae1030f520d53cc166a8aefc05ecebb932ee9b",
     "lean/PRNG/RadarDiagnostics.lean": "dfb9aeb3a0da9596326b3834764abb6893f80222564c41933c2ad728e148ab99",
     "lean/PRNG/ReplicatedEstimates.lean": "a898bcc24fb2aadbc96e4f9a601a8a9d8cb59ff78dc38306f8e10e0c7e155658",
+    "lean/PRNG/RiskConditioning.lean": "afd0d4529b129e1e2ecdb692fdebd47b08ce1d572392dd696b0d5ad9aa8cbf0e",
     "lean/PRNG/Threefry.lean": "47dca51eb8a4988cd927888ed95f40e4eaf37a501ca8a1e06f1762f4d757b4cc",
     "lean/PRNG/TimeBudget.lean": "259e383107644f8cb9af66232ab9fb7d29954985da7c9882a5d7a544b836d260",
     "lean/PRNG/TransitionFlow.lean": "0312b03085b184704118dbc4ac1c5c28f8bb2789b598ed2131a76574127ff4b6",
@@ -201,12 +207,12 @@
     "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
     "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12",
     "lean/programs.json": "802f9bc77f9211d7ff94d705469658a5806ef4c296a341e7d974d1f5b670867f",
-    "lean/declarations.json": "7b198283ded2c38573559a8243c7dc4f9c7a5e98f2ad128dfb553b306db78ce4",
+    "lean/declarations.json": "5567cf84a7565f26269de901a20697b8669ddf7d6015da63987a678cf422bafc",
     "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
     "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
   },
-  "theorem_count": 1033,
-  "module_count": 161,
+  "theorem_count": 1090,
+  "module_count": 167,
   "compiled_modules": [
     "JanusAudit/Lorentz",
     "JanusAudit/MomentumAction",
@@ -332,6 +338,11 @@
     "PRNG/CalibrationIntervals",
     "PRNG/CertifiedControl",
     "PRNG/PredictableControl",
+    "PRNG/MeanSquareSampling",
+    "PRNG/FiniteProbability",
+    "PRNG/DrawBudget",
+    "PRNG/ConditionalAveraging",
+    "PRNG/CoarseControlCounterexample",
     "PRNG/ControlExamples",
     "PRNG/Counter",
     "PRNG/DiagnosticObstructions",
@@ -339,7 +350,6 @@
     "PRNG/Threefry",
     "PRNG/DropoutIndex",
     "PRNG/Entropy",
-    "PRNG/FiniteProbability",
     "PRNG/ExpectedShortfall",
     "PRNG/Feistel",
     "PRNG/FiniteSupport",
@@ -351,15 +361,17 @@
     "PRNG/HistogramCounterexample",
     "PRNG/KernelControlBias",
     "PRNG/LCGRecovery",
+    "PRNG/VarianceBounds",
+    "PRNG/MarkovDrawBudget",
     "PRNG/MixerCollision",
     "PRNG/MomentReduction",
     "PRNG/NonNormalChain",
     "PRNG/OverlapCovariance",
     "PRNG/PallasArithmetic",
     "PRNG/RadarDiagnostics",
+    "PRNG/RiskConditioning",
     "PRNG/TimeBudget",
     "PRNG/TransitionFlow",
-    "PRNG/VarianceBounds",
     "PRNG/WideMultiply",
     "PRNG",
     "CollatzMontmory/OddDynamics",
@@ -3383,6 +3395,86 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "PRNG.CoarseControlCounterexample.detailed_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.CoarseControlCounterexample.flip_involution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.CoarseControlCounterexample.marginal_means_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.CoarseControlCounterexample.marginal_mse_reduction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.CoarseControlCounterexample.pair_means_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.CoarseControlCounterexample.pair_mse_increase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.CoarseControlCounterexample.projected_is_cell_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.CoarseControlCounterexample.transition_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.CoarseControlCounterexample.uniform_invariant": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.ConditionalAveraging.conditional_budget_formula": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.ConditionalAveraging.innovation_correction_eq": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.ConditionalAveraging.mean_preserved": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.ConditionalAveraging.mse_decomposition": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.ConditionalAveraging.mse_nonincrease": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.ConditionalAveraging.removed_variance_nonneg": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.ConditionalAveraging.variance_decomposition": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
     "PRNG.ControlExamples.conservative_certificate": [
       "propext",
       "Classical.choice",
@@ -3500,6 +3592,74 @@
       "Quot.sound"
     ],
     "PRNG.DiagnosticObstructions.product_score_does_not_imply_componentwise_improvement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.DrawBudget.gain_fraction_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.DrawBudget.match_budget_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.DrawBudget.match_budget_no_more": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.DrawBudget.match_budget_sufficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.DrawBudget.raw_draws_saved": [
+      "propext"
+    ],
+    "PRNG.DrawBudget.required_le_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.DrawBudget.required_mse": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.DrawBudget.required_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.DrawBudget.required_probability": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.DrawBudget.required_rounding_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.DrawBudget.required_sufficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.DrawBudget.sufficient_work_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.DrawBudget.tenfold_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.DrawBudget.work_improves_iff": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -4037,6 +4197,56 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "PRNG.MarkovDrawBudget.amplitude_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.MarkovDrawBudget.amplitude_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.MarkovDrawBudget.control_budget_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.MarkovDrawBudget.corrected_budget_no_more": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.MarkovDrawBudget.correlation_erases_gain_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.MarkovDrawBudget.correlation_penalty_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.MarkovDrawBudget.geometric_variance_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.MarkovDrawBudget.planned_mse_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.MarkovDrawBudget.same_rate_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.MarkovDrawBudget.same_rate_gain_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "PRNG.MarkovOptimization.encoded_count_eq": [
       "propext",
       "Quot.sound",
@@ -4056,6 +4266,41 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "PRNG.MeanSquareSampling.average_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.MeanSquareSampling.average_preserves_mean": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.MeanSquareSampling.mse_covariance_allowance": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.MeanSquareSampling.mse_double_sum": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.MeanSquareSampling.mse_row_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.MeanSquareSampling.mse_uncorrelated_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.MeanSquareSampling.robust_control_average": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
     ],
     "PRNG.MixerCollision.distinct_word_inputs": [
       "propext"
@@ -4330,6 +4575,56 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "PRNG.RiskConditioning.averaging_losses_underestimates": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RiskConditioning.collapsed_loss_risk_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.RiskConditioning.conditional_event_probability": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RiskConditioning.conditional_quantile_minimizes": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RiskConditioning.event_removed_variance": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RiskConditioning.event_variance": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RiskConditioning.hinge_of_mean_le": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RiskConditioning.inclusive_tail_is_different": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.RiskConditioning.risk_objective_preserved": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RiskConditioning.tail_mse_gain": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
     ],
     "PRNG.Threefry.add_key_injective": [
       "propext"
@@ -5505,6 +5800,11 @@
     "PRNG/CalibrationIntervals": "16848408672c545a376811a641b6245b3473cb9fe53275f469f9270dec9fe37e",
     "PRNG/CertifiedControl": "92f39537ac822f3bcbaa733b3c2d36f709a232f470d92ecabfa5690c4857e5dc",
     "PRNG/PredictableControl": "e1f7e6206beb6ee1b4ae62e870ac6e0372f0b1da343c55b04eecd7c2740307af",
+    "PRNG/MeanSquareSampling": "1d9f3a66ae4dded050394695163dee6b7fbe596270d98d334a185f9b1858f8eb",
+    "PRNG/FiniteProbability": "979f2daf087178370e3d8252e05d4c4e2d766803d594418cc68f160dda72a838",
+    "PRNG/DrawBudget": "7b41f3b0986d0177e258b11b21df5f00c0d1d0e2732d9c547ddfb98834d49b85",
+    "PRNG/ConditionalAveraging": "07f182e8ea7acccdc2392b5c0191e4d2b3600315ac16fa5d4ec1433aed3e4302",
+    "PRNG/CoarseControlCounterexample": "958a074eded045d9c5bd02ef533df218de06b4bd8687c49a23f33d45403e0e94",
     "PRNG/ControlExamples": "1c2aafcb047d1c586b45bcde3024d0afc7c5d4f94185cce0dda543ab16031873",
     "PRNG/Counter": "509419498352003a21630b667c9c92df62b996caec73c6b7c1bbf0823af05402",
     "PRNG/DiagnosticObstructions": "bc5be0d687b580a5093f65f5c0617c3c43e7b06993b7a7732e88c53fe5b7439d",
@@ -5512,7 +5812,6 @@
     "PRNG/Threefry": "c75d82c94f998bbbdfbd5da3e8ba3a5ab9eb64b3b6b4a2a47b6a4489fcf066ad",
     "PRNG/DropoutIndex": "f08b43320d08a94c61ea1e59d650253c2eae193b5cf5273471a9ff4b7fd1a6d1",
     "PRNG/Entropy": "fa5c1a7dadb0381bf8a05470ecc4c11a4aff0c1612ad87709c5e552e0986ad26",
-    "PRNG/FiniteProbability": "979f2daf087178370e3d8252e05d4c4e2d766803d594418cc68f160dda72a838",
     "PRNG/ExpectedShortfall": "d6d781233703fa348050f6ddabb984fa1570ca0fc3c50a20db94dd5ca618c3de",
     "PRNG/Feistel": "e63cce9b92043193716402b0cd7d03ccf83dd59fa0f67b604d87f5a186a6b5ac",
     "PRNG/FiniteSupport": "b62288f15da34052ac909f57880bc9e44c90abb5214c62625a2837e941ba0ff6",
@@ -5524,17 +5823,19 @@
     "PRNG/HistogramCounterexample": "b8fb594de5a702d1e807edabe4bbc13da4fa26d6873f8a051cf617aace915e01",
     "PRNG/KernelControlBias": "29c83fe9cb015f576be4ac2e54966fe7ee8d418f95308d35b0fd561cc1cb2e3d",
     "PRNG/LCGRecovery": "e3cc5f03115195b191635dfc687da89372d82cc4b6a7b65f8cb64c4db2332949",
+    "PRNG/VarianceBounds": "11175c5f829465d0b4c108fe51103d8165fc55ac9e8464bbc0e4effd16247cb9",
+    "PRNG/MarkovDrawBudget": "8992d1c891f1b3e99111559e60bacecede28f2d39ab51f5f7c12cbbbef1804cf",
     "PRNG/MixerCollision": "a42e60eb09575a2c86303485a8620899831cc12397e381b4595131a34437aca7",
     "PRNG/MomentReduction": "40b35e214ddc631ae7f2b96e2e2835871af3b08f53fee991bd66e98c6d7803ab",
     "PRNG/NonNormalChain": "df6b8c3982517fe72e5edadc64302efa218a6c083e4207c89eeba70b15e42cac",
     "PRNG/OverlapCovariance": "004b3408b9b05a44a8afbd13ccc30ff860f58f675f617b779c8a9c70532cc638",
     "PRNG/PallasArithmetic": "1b3c7fc41bc3d33f134842794df8fb9411c72eb1f0be264aa3a8c1e23127e985",
     "PRNG/RadarDiagnostics": "9b7d4542e6a56a078019eea4d4490df4d3c6e1b0fccfbaf69ff206c21bf44d97",
+    "PRNG/RiskConditioning": "23b31b300a697b0729ac4c2fee602f8209223e61c5869301ffc89a750285b6a8",
     "PRNG/TimeBudget": "39d9f0a6f69c03c137c6d407d8eb309394af172da20530fbea4e9ae15ec33e36",
     "PRNG/TransitionFlow": "3147f7bf2697e3dcab936c2f72967eb633535e4811ab171df30804eeeda14b52",
-    "PRNG/VarianceBounds": "11175c5f829465d0b4c108fe51103d8165fc55ac9e8464bbc0e4effd16247cb9",
     "PRNG/WideMultiply": "be364f516b82ef5066eb1fb76870e239c53d7a40f188ec8c85b367f475c5f41f",
-    "PRNG": "ae6f1e9eebe3dbba92072b03f0a08fd3423f16baccee2377cd8f9ad69ec27584",
+    "PRNG": "6c235d577c0fc300040db43bb41c213db766429d3637cc44b10ded1f3b5ce762",
     "CollatzMontmory/OddDynamics": "b1b064954f69c842ed3840fd216b99e06b743a278b2f24b80b790c2c6a06d912",
     "CollatzMontmory/ArithmeticMemory": "9f58188e0155dc5ea42ce83988c4214006ea838286c2bd42782aa905c07a4002",
     "CollatzMontmory/BoundChange": "659f6270404c9b5cc7618d2bec10ba2876fff1c128e650737293bffd710cab3f",
@@ -5543,5 +5844,5 @@
     "CollatzMontmory/Rebounds": "a8b14f63ad9984bf0911b4c97f32ced92c06f0e9065dddb3ee2ca2ed655ddc5e",
     "CollatzMontmory": "66bc1de5f0b49c01a57fefa9c5058cc164e76bd231380cfe921567c7cd7c2863"
   },
-  "finished_at": "2026-12-09T22:09:27.982642+00:00"
+  "finished_at": "2026-12-09T23:31:54.892339+00:00"
 }

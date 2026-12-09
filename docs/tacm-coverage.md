@@ -1,9 +1,9 @@
 # TACM — couverture des formules et limites de la formalisation
 
-[Accueil](../README.fr.md) · [Catalogue des 260 énoncés PRNG/TACM](prng-tacm.md) · [Sources](../provenance/prng-tacm-sources.json)
+[Accueil](../README.fr.md) · [Catalogue des 317 énoncés PRNG/TACM](prng-tacm.md) · [Sources](../provenance/prng-tacm-sources.json)
 
 **État du 9 décembre 2026 : audit des familles retrouvées, formalisation partielle du corpus complet.**
-Les 260 théorèmes et lemmes PRNG/TACM publiés sont contrôlés par Lean. Ce nombre
+Les 317 théorèmes et lemmes PRNG/TACM publiés sont contrôlés par Lean. Ce nombre
 ne signifie pas que les 19 familles TACM 2.0, les 23 sections v1.1 ou les
 15 formules v1.0b sont intégralement démontrées en Lean. Plusieurs anciennes
 garanties sont fausses ; d’autres nécessitent encore une formalisation
@@ -47,7 +47,7 @@ Lean vérifie les déductions ; ces fichiers ne démontrent pas les hypothèses
 | T5 — Flux empiriques | **Vérifié pour les comptages.** [Sommes de lignes/colonnes, identité des extrémités, borne TV normalisée](../lean/PRNG/TransitionFlow.lean) ; [bridge_gap identiquement nul](../lean/PRNG/DiagnosticObstructions.lean). | La quasi-invariance de ces comptages ne prouve aucun mélange du flux. Une matrice normalisée avec complétion des lignes vides n’est pas construite dans Lean. |
 | T6 — Mémoire cachée et non-normalité | **Certificats finis vérifiés.** [Cycle 0011 : paires uniformes et défaut d’indépendance des triplets](../lean/PRNG/DiagnosticObstructions.lean) ; [opérateur à quatre états, moyenne en deux pas mais pas en un](../lean/PRNG/NonNormalChain.lean). | Pas de développement général des processus conditionnels ni de formalisation séparée du spectre de cet opérateur. |
 | T7 — Approximation markovienne | **Partiel.** [Contraction des noyaux, perturbation, somme des erreurs entre lois intermédiaires, borne sur les observables](../lean/PRNG/FiniteKernel.lean). | Construction des lois de chemins et démonstration que les défauts conditionnels du texte donnent les hypothèses de chaque étape non formalisées. |
-| T8 — Variance sous dépendance contrôlée | **Partiel.** [Somme géométrique pondérée et borne issue d’une identité/décroissance des covariances](../lean/PRNG/VarianceBounds.lean), [Popoviciu](../lean/PRNG/FiniteLaw.lean), [Chebyshev avec biais](../lean/PRNG/FiniteProbability.lean). | Déduction depuis une chaîne stationnaire et une contraction L², identification spectrale réversible, contraction de Dobrushin et budget complet d’échantillonnage non formalisés. |
+| T8 — Variance sous dépendance contrôlée | **Partiel.** [Somme géométrique pondérée et borne issue d’une identité/décroissance des covariances](../lean/PRNG/VarianceBounds.lean), [Popoviciu](../lean/PRNG/FiniteLaw.lean), [Chebyshev avec biais](../lean/PRNG/FiniteProbability.lean). | Le [budget entier sous enveloppe justifiée](monte-carlo-draw-budget.md) est désormais formalisé. La déduction de cette enveloppe depuis une chaîne stationnaire, une contraction L² ou de Dobrushin et une identification spectrale réversible reste à établir. |
 | T9 — Biais et MSE via les lois du flux | **Vérifié pour un espace fini de seeds et de sorties.** [Construction des marginales et lois de paires](../lean/PRNG/LawOperations.lean), [biais, développement exact de MSE et borne utilisant toutes les paires](../lean/PRNG/FlowMSE.lean). | Les distances TV doivent être établies sur les vraies lois ; un histogramme observé ne les fournit pas. Extension aux sorties continues et terme de diamètre des bacs non formalisés. |
 | T10 — Paires chevauchantes | **Partiel.** [Quatre identités de sous-espaces pour l’opérateur de covariance écrit](../lean/PRNG/OverlapCovariance.lean). | Dérivation de cette covariance, dimensions et complétude, TCL, loi limite en mélange de χ² et espérance finie non formalisés. Aucune loi asymptotique n’est présentée comme une loi exacte à taille finie. |
 | T11 — Variance d’une variance | **Partiel.** [Réduction algébrique depuis les identités de moments explicitement supposées](../lean/PRNG/MomentReduction.lean) ; [identités descriptives des réplications](../lean/PRNG/ReplicatedEstimates.lean). | Déduction des moments depuis l’indépendance IID et lois continues non formalisées. |
@@ -62,10 +62,10 @@ Lean vérifie les déductions ; ces fichiers ne démontrent pas les hypothèses
 
 ## Les 15 formules historiques v1.0b
 
-La formule historique 1, `Var ≤ c χ²/(N gap)`, est conservée ici seulement
+La formule historique 1, $\operatorname{Var}\le\frac{c\chi^2}{N\,\mathrm{gap}}$, est conservée ici seulement
 pour identifier l’affirmation réfutée. Le [contre-exemple Lean](../lean/PRNG/HistogramCounterexample.lean)
-utilise trois seeds équiprobables, une variance de l’estimateur de `1/24`,
-et une seed de masse `1/3` donnant χ² nul et un gap empirique `5/6`.
+utilise trois seeds équiprobables, une variance de l’estimateur de $1/24$,
+et une seed de masse $1/3$ donnant χ² nul et un gap empirique $5/6$.
 Les sept transitions du mot observé sont comptées explicitement.
 Ce témoin diffère de l’ancien exemple à huit bits IID : il suffit à réfuter
 la garantie universelle sur les lois de seeds, sans prétendre être lui-même IID.
@@ -86,7 +86,7 @@ la garantie universelle sur les lois de seeds, sans prétendre être lui-même I
 | 12 — Entropie directionnelle | **Partiel.** | Bornes marginales vérifiées ; loi des projections et lien supposé au gap non certifiés. |
 | 13 — Score réglementaire | **Descriptif, non validé.** | Aucune conformité réglementaire ou interprétation en probabilité certifiée. |
 | 14 — Temps de décroissance | **Modèle conditionnel non formalisé.** | Résoudre une exponentielle supposée n’établit pas le comportement du flux. |
-| 15 — Produit de performances | **Domination conjointe réfutée.** | Exemple exact `2 × 2 × 0,4 > 1` alors que la troisième composante est inférieure à 1. |
+| 15 — Produit de performances | **Domination conjointe réfutée.** | Exemple exact $2\times2\times0.4>1$ alors que la troisième composante est inférieure à 1. |
 
 ## Les 23 sections historiques v1.1
 
@@ -153,3 +153,7 @@ Les [modules Pallas/Threefry, multiplication, dropout et radar](prng-pallas-and-
 Les [trois extensions du 9 décembre 2026](prng-research-extensions.md) ajoutent un certificat par moments croisés et des contre-exemples sur les décalages et les histogrammes. Elles ne remplissent pas automatiquement les hypothèses statistiques ou les lacunes restantes de cette matrice.
 
 Les [certificats de correction Monte Carlo](monte-carlo-controls.md) ajoutent 33 énoncés sous une loi inchangée. Les bornes de moments, le centrage exact et la correspondance avec les noyaux de production restent des hypothèses à établir pour chaque application.
+
+Les [budgets de simulations](monte-carlo-draw-budget.md) ajoutent 47 énoncés : nombres entiers sous une enveloppe de MSE, coûts, biais, intégration conditionnelle et contre-exemple de dépendance. Ils ne convertissent pas le proxy structurel N_eff en borne garantie.
+
+Les [dix énoncés de conditionnement du risque](risk-conditioning.md) préservent les probabilités de perte et l’objectif ES. Ils incluent un contre-exemple à la moyenne inclusive de queue, sans certifier la copule gaussienne ni l’implémentation de l’API.

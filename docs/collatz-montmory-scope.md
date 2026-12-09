@@ -26,13 +26,13 @@ U(n)=\frac{3n+1}{2^a},\qquad
 
 `stripTwos` est une fonction récursive totale qui effectue ces divisions.
 Lean prouve la positivité et l'imparité de son résultat pour une entrée positive,
-l'existence d'une factorisation exacte, puis le lien avec les itérations de `T` :
-`U(n)` est le premier impair rencontré après le départ. Ce lien inclut la parité
-paire de toutes les étapes intermédiaires. Le cas `n=1` est inclus : le cycle
-de `T` est `1 → 2 → 1`, et `U(1)=1`.
+l'existence d'une factorisation exacte, puis le lien avec les itérations de $T$ :
+$U(n)$ est le premier impair rencontré après le départ. Ce lien inclut la parité
+paire de toutes les étapes intermédiaires. Le cas $n=1$ est inclus : le cycle
+de $T$ est $1 \to  2 \to  1$, et $U(1)=1$.
 
-Les modules prouvent aussi que `3` ne divise pas `U(n)` et que, pour `n>1`,
-une factorisation avec `a≥2` implique `U(n)<n`. Ils ne prouvent pas que chaque
+Les modules prouvent aussi que $3$ ne divise pas $U(n)$ et que, pour $n>1$,
+une factorisation avec $a\ge 2$ implique $U(n)<n$. Ils ne prouvent pas que chaque
 itération impaire descend.
 
 Sources : [OddDynamics](../lean/CollatzMontmory/OddDynamics.lean) et
@@ -41,19 +41,19 @@ Sources : [OddDynamics](../lean/CollatzMontmory/OddDynamics.lean) et
 ## Borne 89 : certificat fini et transfert exact
 
 Le noyau Lean vérifie directement les **89 départs de 1 à 89** : chacun atteint
-1 en au plus **73 itérations de `T`**. Le départ 73 atteint 1 pour la première
+1 en au plus **73 itérations de $T$**. Le départ 73 atteint 1 pour la première
 fois à l'étape 73 ; ce majorant uniforme est donc atteint.
 
 Pour un départ positif quelconque dont la première entrée sous 89 a lieu à
-l'étape `k`, il existe une première entrée en 1 à une étape `t≤k+73` :
+l'étape $k$, il existe une première entrée en 1 à une étape $t\le k+73$ :
 
 ```math
 \tau_{89}(n)=k<\infty\quad\Longrightarrow\quad\tau_1(n)\le k+73.
 ```
 
 La prémisse est indispensable : le certificat ne prouve pas que tous les
-entiers entrent sous 89. Le nombre 73 compte les itérations de `T`, et non les
-sauts de `U` ni les étapes de la convention non accélérée `3n+1`.
+entiers entrent sous 89. Le nombre 73 compte les itérations de $T$, et non les
+sauts de $U$ ni les étapes de la convention non accélérée $3n+1$.
 
 Les vérifications finies utilisent `decide`, avec réduction contrôlée par le
 noyau Lean. Elles ne s'appuient sur aucun fichier de résultats Python, aucune
@@ -65,12 +65,12 @@ Source : [BoundCertificates](../lean/CollatzMontmory/BoundCertificates.lean),
 
 ## Changement de borne et correction des scores
 
-Un témoin `firstHit B n k` signifie que `T^k(n)≤B` et que toutes les étapes
-précédentes sont strictement au-dessus de `B`. Aucun temps fini n'est postulé
+Un témoin `firstHit B n k` signifie que $T^k(n)\le B$ et que toutes les étapes
+précédentes sont strictement au-dessus de $B$. Aucun temps fini n'est postulé
 pour chaque entier. À partir d'une étape d'entrée connue, Lean construit un
 premier instant et en prouve l'unicité.
 
-Pour `B₁≤B₂`, la décomposition exacte des témoins donne :
+Pour $B_{1}\le B_{2}$, la décomposition exacte des témoins donne :
 
 ```math
 \tau_{B_1}(n)=\tau_{B_2}(n)+\tau_{B_1}(E_{B_2}(n)),\qquad
@@ -82,7 +82,7 @@ de suffixe construit le témoin terminal à partir des deux premières entrées.
 La concaténation est vérifiée avec la minimalité, pas seulement avec l'égalité
 des états finaux.
 
-Pour le score `K=L/t`, les identités sont :
+Pour le score $K=L/t$, les identités sont :
 
 ```math
 \frac{L}{t+\Delta}-\frac Lt
@@ -91,7 +91,7 @@ Pour le score `K=L/t`, les identités sont :
 =\frac{L\Delta^2}{t^2(t+\Delta)}.
 ```
 
-Les identités imposent les dénominateurs non nuls. Sous `L≥0`, `t>0`, `Δ≥0`,
+Les identités imposent les dénominateurs non nuls. Sous $L\ge 0$, $t>0$, $\Delta \ge 0$,
 Lean vérifie en outre la borne explicite :
 
 ```math
@@ -99,32 +99,32 @@ Lean vérifie en outre la borne explicite :
 \le\frac{L\Delta^2}{t^3}.
 ```
 
-On peut substituer `L=log₂ n` lorsque les hypothèses correspondantes sont
+On peut substituer $L=\log_2 n$ lorsque les hypothèses correspondantes sont
 satisfaites. Le score n'est pas interprété comme un quotient de temps pour
-`t=0`. Pour un score de paire défini par un minimum, les corrections sont
+$t=0$. Pour un score de paire défini par un minimum, les corrections sont
 encadrées par le minimum et le maximum des deux corrections individuelles.
 
 Source : [BoundChange](../lean/CollatzMontmory/BoundChange.lean).
 
 ## Rebonds et familles de descente
 
-Pour des entiers naturels satisfaisant `n+1=2^ℓu`, la formule suivante est
-vérifiée pour chaque `0≤j≤ℓ` :
+Pour des entiers naturels satisfaisant $n+1=2^\ell u$, la formule suivante est
+vérifiée pour chaque $0\le j\le \ell$ :
 
 ```math
 T^j(n)+1=3^j2^{\ell-j}u.
 ```
 
-Les étapes précédant `ℓ` sont impaires. Si `u` est impair, l'état à l'étape `ℓ`
-est pair. Si `3^ℓu=2^dm+1`, la composition avec les divisions par deux donne :
+Les étapes précédant $\ell$ sont impaires. Si $u$ est impair, l'état à l'étape $\ell$
+est pair. Si $3^\ell u=2^d m+1$, la composition avec les divisions par deux donne :
 
 ```math
 T^{\ell+d}(n)=m,\qquad
 2^{\ell+d}m+2^\ell=3^\ell(n+1).
 ```
 
-Pour décrire une montée puis une descente **maximales**, on choisit `ℓ,d≥1`
-et `u,m` impairs. L'identité formelle de blocs reste valable sous les seules
+Pour décrire une montée puis une descente **maximales**, on choisit $\ell ,d\ge 1$
+et $u,m$ impairs. L'identité formelle de blocs reste valable sous les seules
 égalités indiquées dans son type, même sans exiger la maximalité.
 
 Le critère exact de descente est :
@@ -148,8 +148,8 @@ Source : [Rebounds](../lean/CollatzMontmory/Rebounds.lean).
 
 ## Mémoire affine et bornes sur un échec de descente
 
-Le nombre `sₖ` de branches impaires et la mémoire entière `Qₖ` sont calculés le
-long de la **trajectoire effective**, avec `εₖ=T^k(n) mod 2` :
+Le nombre $s_{k}$ de branches impaires et la mémoire entière $Q_{k}$ sont calculés le
+long de la **trajectoire effective**, avec $\varepsilon_k=T^k(n)\bmod2$ :
 
 ```math
 s_0=Q_0=0,\qquad s_{k+1}=s_k+\varepsilon_k,\qquad
@@ -162,8 +162,8 @@ Lean prouve par récurrence :
 2^kT^k(n)=3^{s_k}n+Q_k.
 ```
 
-Cela fournit la congruence modulo `2^k`, la condition nécessaire
-`T^k(n)<n ⇒ 3^sₖ<2^k`, et le majorant exact suivant :
+Cela fournit la congruence modulo $2^k$, la condition nécessaire
+$T^k(n)<n\Longrightarrow3^{s_k}<2^k$, et le majorant exact suivant :
 
 ```math
 3^{s_k}<2^k,\quad T^k(n)\ge n
@@ -180,7 +180,7 @@ Source : [ArithmeticMemory](../lean/CollatzMontmory/ArithmeticMemory.lean).
 ## Ce qui est vérifié pour la normalisation de C_Montmory
 
 Pour une population finie, le nombre de jumeaux filtrés est compris entre zéro
-et le nombre total de jumeaux. Pour des suites réelles `N,P,A`, Lean démontre :
+et le nombre total de jumeaux. Pour des suites réelles $N,P,A$, Lean démontre :
 
 ```math
 \frac{N(x)}{P(x)}\longrightarrow\rho,\quad
@@ -189,13 +189,13 @@ et le nombre total de jumeaux. Pour des suites réelles `N,P,A`, Lean démontre 
 \frac{N(x)}{A(x)}\longrightarrow\rho H.
 ```
 
-La lecture `H=2C₂`, `A(x)=x/log²x` reste conditionnelle aux deux limites.
-Le théorème ne fournit pas ces limites. Si `0≤N≤P` et `P>0` à partir d'un rang,
-la limite relative vérifiée satisfait `0≤ρ≤1`. L'identité algébrique du facteur
+La lecture $H=2C_2$, $A(x)=x/(\log x)^2$ reste conditionnelle aux deux limites.
+Le théorème ne fournit pas ces limites. Si $0\le N\le P$ et $P>0$ à partir d'un rang,
+la limite relative vérifiée satisfait $0\le \rho \le 1$. L'identité algébrique du facteur
 local de Hardy–Littlewood et la réduction d'un produit fini de biais uniformes
 sont aussi formalisées.
 
-**Le coefficient filtré `C_Montmory` est distinct de la série `M` sur les
+**Le coefficient filtré $C_{\mathrm{Montmory}}$ est distinct de la série $M$ sur les
 premiers jumeaux, étudiée dans le dossier Montmory/Riemann.** Aucune égalité entre
 ces objets n'est introduite.
 
@@ -205,7 +205,7 @@ Source : [FilteredNormalization](../lean/CollatzMontmory/FilteredNormalization.l
 
 | Affirmation des travaux antérieurs | Statut dans cette archive |
 | --- | --- |
-| Valeur numérique proposée de `C_Montmory`, existence de sa limite | Non démontrée ; aucune preuve de cette valeur n'est publiée. |
+| Valeur numérique proposée de $C_{\mathrm{Montmory}}$, existence de sa limite | Non démontrée ; aucune preuve de cette valeur n'est publiée. |
 | 89 serait une borne fondamentale unique, ou un centre de résonance des jumeaux | Non démontré. Le certificat fini ne justifie pas cette interprétation. |
 | Lois limites des points d'entrée et des scores, décorrélation avec la primalité | Non formalisées ; elles ne sont pas déduites des identités finies. |
 | Convergence de Collatz pour tous les départs | Non démontrée. |
@@ -222,7 +222,7 @@ un calcul fini ; ils ne sont pas assimilés automatiquement à une preuve Lean.
 Les transformations et les identités de parité appartiennent à l'arithmétique
 classique de Collatz. Voir Bernstein et Lagarias,
 [*The 3x+1 Conjugacy Map*](https://websites.umich.edu/lagarias/doc/bernstein.pdf),
-notamment la convention de `T` et le codage des parités. Le contexte des
+notamment la convention de $T$ et le codage des parités. Le contexte des
 coefficients et temps d'arrêt est également étudié par Rozier et Terracol,
 [*Paradoxical behavior in Collatz sequences*, version 5](https://arxiv.org/abs/2502.00948v5).
 Ces publications ne sont pas importées comme axiomes des nouvelles preuves.

@@ -4,6 +4,90 @@
 
 57 théorèmes et lemmes. Les domaines et hypothèses exacts sont ceux des types Lean. Aucune convergence globale de Collatz ni valeur numérique de C_Montmory n’est affirmée.
 
+## Dynamique impaire, mémoire et bornes
+
+La convention d'itération utilisée pour les temps est :
+
+$$
+T(n)=\begin{cases}n/2,&n\text{ pair},\\(3n+1)/2,&n\text{ impair}.
+\end{cases}
+$$
+
+### Accélération jusqu'au prochain impair
+
+Pour $n$ impair, le module définit $U(n)$ en retirant tous les facteurs $2$
+de $3n+1$ et démontre :
+
+$$
+3n+1=2^aU(n),\qquad a\ge1,\qquad U(n)>0,\qquad U(n)\text{ impair}.
+$$
+
+La correspondance avec le premier impair suivant de l'orbite de $T$ est
+également établie. [Lean : oddStep_power_factor](../lean/CollatzMontmory/OddDynamics.lean#L66) ·
+[Lean : oddStep_pos_odd](../lean/CollatzMontmory/OddDynamics.lean#L63) ·
+[Lean : oddStep_is_first_odd](../lean/CollatzMontmory/Rebounds.lean#L82).
+
+### Mémoire affine d'une trajectoire
+
+Avec $\varepsilon_k=T^k(n)\bmod2$, $s_0=Q_0=0$,
+$s_{k+1}=s_k+\varepsilon_k$ et
+$Q_{k+1}=3^{\varepsilon_k}Q_k+\varepsilon_k2^k$ :
+
+$$
+2^kT^k(n)=3^{s_k}n+Q_k.
+$$
+
+Si $3^{s_k}<2^k$ et $T^k(n)\ge n$, alors :
+
+$$
+n\le\left\lfloor\frac{Q_k}{2^k-3^{s_k}}\right\rfloor.
+$$
+
+Le franchissement $3^{s_k}<2^k$ et les valeurs de $Q_k$ dépendent de la
+trajectoire ; leur comportement universel n'est pas déduit de cette identité.
+[Lean : trajectory_affine](../lean/CollatzMontmory/ArithmeticMemory.lean#L29) ·
+[Lean : non_descent_start_bound](../lean/CollatzMontmory/ArithmeticMemory.lean#L70).
+
+### Rebonds et classes de descente
+
+Si $n+1=2^\ell u$ et $0\le j\le\ell$ :
+
+$$
+T^j(n)+1=3^j2^{\ell-j}u.
+$$
+
+Deux classes possèdent une descente vérifiée :
+
+$$
+n>1,\ n\equiv1\pmod4\Longrightarrow T^2(n)<n,
+\qquad n\equiv3\pmod{16}\Longrightarrow T^4(n)<n.
+$$
+
+[Lean : rising_block](../lean/CollatzMontmory/Rebounds.lean#L8) ·
+[Lean : descent_mod_four](../lean/CollatzMontmory/Rebounds.lean#L112) ·
+[Lean : descent_mod_sixteen](../lean/CollatzMontmory/Rebounds.lean#L117).
+
+### Certificat fini jusqu'à 89
+
+$$
+1\le n\le89\quad\Longrightarrow\quad
+\exists k\le73,\ T^k(n)=1.
+$$
+
+La borne est atteinte par $n=73$. Elle compte des itérations de $T$,
+et non des sauts impairs $U$. L'entrée de toute orbite dans cet ensemble
+reste non démontrée. [Lean : below89_firstHit](../lean/CollatzMontmory/BoundCertificates.lean#L31) ·
+[Lean : bound89_sharp](../lean/CollatzMontmory/BoundCertificates.lean#L42).
+
+Voir aussi [les équations détaillées et leur portée](collatz-montmory-scope.md).
+
+## Catalogue exhaustif des preuves
+
+Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **57 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
+
+<details>
+<summary>Ouvrir les 57 déclarations et leurs sources Lean</summary>
+
 ## ArithmeticMemory
 
 Exact affine memory identity 2^k*T^k(n)=3^s*n+Q, with s and Q computed along the actual half-step orbit. Congruence, necessary coefficient crossing for descent, and the bound n<=Q/(2^k-3^s) on a non-descending trajectory when the denominator is positive. No logarithmic enclosure or external computational theorem is imported.
@@ -102,3 +186,5 @@ Exact rising and halving blocks tied to half-step Collatz iterates, their compos
 - [`CollatzMontmory.rebound_descent_iff`](../lean/CollatzMontmory/Rebounds.lean#L106)
 - [`CollatzMontmory.rising_block`](../lean/CollatzMontmory/Rebounds.lean#L8)
 - [`CollatzMontmory.rising_prefix_odd`](../lean/CollatzMontmory/Rebounds.lean#L24)
+
+</details>

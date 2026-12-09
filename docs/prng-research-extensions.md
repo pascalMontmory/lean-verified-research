@@ -32,17 +32,17 @@ théorème ne garantit qu'une batterie finie de diagnostics détecte tous les d�
 formules exactes ci-dessous ; elles ne représentent pas des mesures de performance.
 Le [script de rendu](../tools/prng_research_figure.py) se lance avec
 `python3 tools/prng_research_figure.py` et Matplotlib (rendu initial : 3.6.3).
-Le panneau central utilise `a = cos θ`, `b = sin θ` ; à 45°, il représente la
-somme normalisée, dont la MSE vaut `9/8` au lieu de `1`.
+Le panneau central utilise $a=\cos\theta$, $b=\sin\theta$ ; à 45°, il représente la
+somme normalisée, dont la MSE vaut $9/8$ au lieu de $1$.
 
 ## 1. Décalages impairs parfaits, variance qui ne décroît pas
 
-On tire une seule fois deux bits indépendants équitables `A` et `B`, puis on
-produit la suite `A, B, A, B, …`. L'espace des seeds est exactement `{0,1,2,3}`,
-muni de la loi uniforme. Chaque sortie est équitable. Pour tout instant `t` et
-tout décalage impair `ℓ`, la loi de `(Xₜ, Xₜ₊ℓ)` est exactement la loi produit.
+On tire une seule fois deux bits indépendants équitables $A$ et $B$, puis on
+produit la suite $A, B, A, B, \ldots$. L'espace des seeds est exactement $\{0,1,2,3\}$,
+muni de la loi uniforme. Chaque sortie est équitable. Pour tout instant $t$ et
+tout décalage impair $\ell$, la loi de $(X_t,X_{t+\ell})$ est exactement la loi produit.
 
-Pour un horizon `N = 2m`, avec `m > 0`, la moyenne est `(A+B)/2`. Ainsi :
+Pour un horizon $N = 2m$, avec $m > 0$, la moyenne est $(A+B)/2$. Ainsi :
 
 ```math
 \mathbb E[\bar X_{2m}]=\frac12,\qquad
@@ -51,10 +51,10 @@ Pour un horizon `N = 2m`, avec `m > 0`, la moyenne est `(A+B)/2`. Ainsi :
 =m\,\frac{1}{4(2m)}.
 ```
 
-Le dernier terme compare à la référence IID de variance `1/(4N)`. Le facteur
-d'inflation est `m`. La preuve couvre tous les entiers positifs `m`, et pas
+Le dernier terme compare à la référence IID de variance $1/(4N)$. Le facteur
+d'inflation est $m$. La preuve couvre tous les entiers positifs $m$, et pas
 seulement une liste d'horizons simulés. Le décalage 2 expose la copie exacte
-`Xₜ₊₂ = Xₜ`.
+$X_{t+2}=X_t$.
 
 **Preuves :** [LagBlindSpot.lean](../lean/PRNG/LagBlindSpot.lean), notamment
 `every_odd_lag_pair_exact`, `lag_two_copy`, `mse_exact` et
@@ -68,8 +68,8 @@ hypothèse plus forte. Il n'identifie aucun défaut de Montmory ou de Threefry.
 
 ## 2. Certifier les combinaisons de fonctions
 
-Soient `e₀` et `e₁` les erreurs de deux estimateurs, définies sur une loi finie de
-seeds `μ`. L'erreur quadratique d'une combinaison est :
+Soient $e_{0}$ et $e_{1}$ les erreurs de deux estimateurs, définies sur une loi finie de
+seeds $\mu$. L'erreur quadratique d'une combinaison est :
 
 ```math
 R(a,b)=\mathbb E_\mu[(ae_0+be_1)^2]
@@ -100,15 +100,15 @@ L'interprétation en combinaisons de fonctions requiert que leurs estimateurs
 se combinent linéairement, comme une moyenne Monte-Carlo sur le même flux.
 
 Une version robuste suffit lorsque des bornes valides sont disponibles :
-`0 ≤ lowerA ≤ A`, `0 ≤ lowerC ≤ C`, `|B| ≤ upperB` et
-`upperB² ≤ lowerA · lowerC`. La construction de telles bornes simultanées à
+$0\le\underline A\le A$, $0\le\underline C\le C$, $\vert B\vert \le\overline B$ et
+$\overline B^2\le\underline A\,\underline C$. La construction de telles bornes simultanées à
 partir d'observations n'est pas démontrée ici. Substituer des moments empiriques
 aux vrais moments ne donne pas automatiquement un certificat statistique.
 
 ### Pourquoi les résultats séparés ne suffisent pas
 
-Soient `U,V` deux signes indépendants uniformes dans `{−1,+1}`. On compare les
-erreurs anciennes `(U,V)` aux erreurs nouvelles `(3U/4,3U/4)`. Elles sont toutes
+Soient $U,V$ deux signes indépendants uniformes dans $\{-1,+1\}$. On compare les
+erreurs anciennes $(U,V)$ aux erreurs nouvelles $(3U/4,3U/4)$. Elles sont toutes
 sans biais, mais les nouvelles erreurs sont identiques :
 
 ```math
@@ -134,27 +134,27 @@ modèles de seed.
 
 ## 3. Améliorer un histogramme sans améliorer la loi complète
 
-Pour une permutation `π` d'un espace fini, Lean vérifie :
+Pour une permutation $\pi$ d'un espace fini, Lean vérifie :
 
 ```math
 \operatorname{TV}(\pi_*\mu,\pi_*\nu)=\operatorname{TV}(\mu,\nu).
 ```
 
-En particulier, une permutation conserve la loi uniforme `u`, donc
-`TV(π_*μ,u)=TV(μ,u)`. Une transformation bijective fixe peut déplacer un défaut
+En particulier, une permutation conserve la loi uniforme $u$, donc
+$\operatorname{TV}(\pi_*\mu,u)=\operatorname{TV}(\mu,u)$. Une transformation bijective fixe peut déplacer un défaut
 marginal entre les valeurs ; elle ne réduit pas cette distance à l'uniformité.
 
-Le témoin utilise la loi `(1/2,1/2,0,0)` sur `{0,1,2,3}`, les deux classes
-`{0,1}` et `{2,3}`, puis la permutation qui échange `1` et `2` :
+Le témoin utilise la loi $(1/2,1/2,0,0)$ sur $\{0,1,2,3\}$, les deux classes
+$\{0,1\}$ et $\{2,3\}$, puis la permutation qui échange $1$ et $2$ :
 
 | Quantité | Avant | Après |
 | --- | --- | --- |
-| Loi complète | `(1/2,1/2,0,0)` | `(1/2,0,1/2,0)` |
-| Loi des deux classes | `(1,0)` | `(1/2,1/2)` |
+| Loi complète | $(1/2,1/2,0,0)$ | $(1/2,0,1/2,0)$ |
+| Loi des deux classes | $(1,0)$ | $(1/2,1/2)$ |
 | Pearson normalisé des classes | 1 | 0 |
 | TV à l'uniforme sur les quatre valeurs | 1/2 | 1/2 |
 
-Ici « Pearson normalisé » désigne `Σ(pᵢ−qᵢ)²/qᵢ` sur des probabilités exactes.
+Ici « Pearson normalisé » désigne $\sum_i(p_i-q_i)^2/q_i$ sur des probabilités exactes.
 Ce n'est ni une p-valeur ni une conclusion d'un test d'échantillon.
 
 **Preuves :** [HistogramCamouflage.lean](../lean/PRNG/HistogramCamouflage.lean),

@@ -6,6 +6,68 @@
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
+## Moments et taux effectif
+
+Pour un ensemble fini de modes, on définit :
+
+$$
+M_k(t)=\sum_iw_ie_i^ke^{-te_i},\qquad M_k'(t)=-M_{k+1}(t).
+$$
+
+Lorsque $M_0(t)\ne0$, les poids normalisés sont
+$p_i(t)=w_ie^{-te_i}/M_0(t)$. Le taux effectif vérifie :
+
+$$
+\frac{d}{dt}\frac{M_1(t)}{M_0(t)}
+=-\left[\frac{M_2(t)}{M_0(t)}-
+\left(\frac{M_1(t)}{M_0(t)}\right)^2\right]
+=-\operatorname{Var}_{p(t)}(e).
+$$
+
+Pour interpréter cette expression comme une variance probabiliste, les poids
+doivent être positifs ou nuls et normalisés. Le théorème algébrique distingue
+ces hypothèses de la condition de dénominateur non nul.
+[Lean : moment_derivative](../lean/SpectralTransfer.lean#L90) ·
+[Lean : finite_rate_derivative_eq_neg_variance](../lean/SpectralTransfer.lean#L134).
+
+### Une variance nulle contraint les modes portés
+
+Pour $p_i\ge0$ et $\sum_i p_i=1$ :
+
+$$
+\operatorname{Var}_p(e)=\sum_i p_i e_i^2-
+\left(\sum_i p_i e_i\right)^2.
+$$
+
+Si cette variance est nulle, chaque mode de poids strictement positif est
+égal à la moyenne.
+[Lean : variance_eq_second_moment](../lean/SpectralTransfer.lean#L29) ·
+[Lean : zero_variance_forces_supported_mode](../lean/SpectralTransfer.lean#L46).
+
+### Quatre valeurs ne certifient pas une décroissance exponentielle
+
+Le module construit une suite à deux modes $A_n$ et $B_n=1/(n+1)$ telles que :
+
+$$
+A_n=B_n\quad(0\le n\le3),\qquad
+\exists q\in(0,1),\ \forall n,\ A_n\le q^n,
+$$
+
+$$
+\nexists C\in\mathbb R,\ q\in[0,1),\ \forall n,\ B_n\le Cq^n.
+$$
+
+Ce contre-exemple est exact ; l'accord des premiers échantillons ne détermine
+pas le comportement de la suite entière.
+[Lean : four_samples_do_not_determine_exponential_decay](../lean/SpectralTransfer.lean#L210).
+
+## Catalogue exhaustif des preuves
+
+Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **25 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
+
+<details>
+<summary>Ouvrir les 25 déclarations et leurs sources Lean</summary>
+
 ## SpectralTransfer
 
 [Source intégrale](../lean/SpectralTransfer.lean)
@@ -37,3 +99,5 @@ Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte s
 - [`SpectralTransfer.zero_variance_forces_supported_mode`](../lean/SpectralTransfer.lean#L46)
 
 Finite spectral identities and counterexamples to inferring a positive spectral gap from finitely many moments. No resolution of Riemann, Yang–Mills or Navier–Stokes.
+
+</details>

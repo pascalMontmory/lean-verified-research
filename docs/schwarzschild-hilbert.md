@@ -6,6 +6,119 @@
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
+## Équations vérifiées et domaines
+
+### Prolongement d'un coefficient radial
+
+Pour $\rho\ne0$, le quotient
+$q(\rho)=\tanh^2\rho/\log(\cosh\rho)$ possède un prolongement
+$C^\infty$ avec $q(0)=2$. Le coefficient radial prolongé vérifie :
+
+$$
+A_R(\rho)=R^2\frac{1+\log(\cosh\rho)}{\log(\cosh\rho)}\tanh^2\rho
+\quad(\rho\ne0),\qquad A_R(0)=2R^2.
+$$
+
+[Lean : radialQuotientExtension_zero](../lean/SchwarzschildHilbert/RadialRegularity.lean#L57) ·
+[Lean : contDiff_radialQuotientExtension](../lean/SchwarzschildHilbert/RadialRegularity.lean#L60) ·
+[Lean : radialCoefficientExtension_eq](../lean/SchwarzschildHilbert/RadialRegularity.lean#L86) ·
+[Lean : radialCoefficientExtension_zero](../lean/SchwarzschildHilbert/RadialRegularity.lean#L82).
+
+La régularité des coefficients ne suffit pas à rendre une métrique non
+dégénérée. Pour le prolongement de la matrice de l'équation (16) étudiée :
+
+$$
+\det g_{\mathrm{ext}}(0,\theta)=0.
+$$
+
+[Lean : eq16_det_zero](../lean/SchwarzschildHilbert/TimePreserved.lean#L51).
+
+### Changement de rayon extérieur
+
+Pour $R>0$, le changement
+
+$$
+r(\rho)=R\bigl(1+\log(\cosh\rho)\bigr)
+$$
+
+vérifie $r(\rho)>R$ lorsque $\rho\ne0$ et :
+
+$$
+\frac{dr}{d\rho}=R\tanh\rho.
+$$
+
+Les deux branches $\rho>0$ et $\rho<0$ ont des inverses étudiés séparément.
+Le point $\rho=0$ ne peut pas être traité comme une carte inversible par
+simple continuité de la formule.
+[Lean : exteriorRadius_hasDerivAt](../lean/SchwarzschildHilbert/ExteriorPullback.lean#L24) ·
+[Lean : exteriorRadius_domain](../lean/SchwarzschildHilbert/ExteriorPullback.lean#L31).
+
+### Facteur de Kruskal : distinguer intérieur et extérieur
+
+Posons, pour $m>0$, $r>0$ et $r\ne2m$ :
+
+$$
+\xi=r+2m\log\left|\frac r{2m}-1\right|,\qquad
+k_-=\frac{32m^3}{r}e^{-r/(2m)},\qquad
+F_-=\frac{1-2m/r}{k_-}.
+$$
+
+Lean vérifie les deux branches :
+
+$$
+F_-=\begin{cases}
+\displaystyle\frac{e^{\xi/(2m)}}{16m^2},&r>2m,\\[6pt]
+\displaystyle-\frac{e^{\xi/(2m)}}{16m^2},&0<r<2m.
+\end{cases}
+$$
+
+En particulier :
+
+$$
+F_-(m)=-\frac{e^{1/2}}{32m^2}<0.
+$$
+
+Ce résultat réfute l'emploi du signe positif sur la branche intérieure
+considérée. Il ne valide ni ne réfute à lui seul l'ensemble de l'argument
+historique ou physique du document.
+[Lean : kruskalFMinus_exterior](../lean/SchwarzschildHilbert/KruskalBranches.lean#L73) ·
+[Lean : kruskalFMinus_interior](../lean/SchwarzschildHilbert/KruskalBranches.lean#L87) ·
+[Lean : kruskalFMinus_at_mass](../lean/SchwarzschildHilbert/KruskalBranches.lean#L114).
+
+## Catalogue exhaustif des preuves
+
+Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **77 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
+
+<details>
+<summary>Ouvrir les 77 déclarations et leurs sources Lean</summary>
+
+## Couverture du document de Petit sur Hilbert
+
+Le PDF de 71 pages [*Quand le mathématicien David Hilbert tente en 1916 de construire la première Théorie du Tout*](https://www.jp-petit.org/papers/cosmo/2021-Hilbert-fr.pdf)
+est identifié par l’empreinte SHA-256
+`eef42fe9adf89308209a94dfacf953ece8085fd12a1767ebf37c0f3749c1b151`.
+Le nom du fichier contient « 2021 » ; il ne suffit pas à établir sa date de publication.
+**L’extraction de toutes ses formules, notamment celles en images, et sa vérification intégrale restent incomplètes.**
+
+Les 15 théorèmes de [KruskalBranches](../lean/SchwarzschildHilbert/KruskalBranches.lean)
+traitent certains calculs du bloc (82)–(96), pages 53–56, après transcription
+visuelle des pages. Ils ne constituent pas une validation des 15 équations
+imprimées : plusieurs sont des définitions, d’autres demandent des hypothèses
+de domaine, et une application intérieure est réfutée.
+
+En particulier, `kruskalFMinus_exterior` établit la relation positive de (92)
+sur r > 2m avec le facteur de Kruskal à exposant négatif.
+`kruskalFMinus_interior` donne son opposé sur 0 < r < 2m, et
+`petit92_interior_counterexample` démontre que la relation positive échoue
+au point r = m. Cela invalide cette utilisation intérieure de (92) dans
+l’argument examiné ; aucune erreur générale de Schwarzschild ou de Hilbert
+n’en est déduite. Le logarithme complexe, la géométrie globale et les autres
+objections du document ne sont pas certifiés par ce module.
+
+Le total de 77 théorèmes ci-dessous couvre plusieurs textes et problèmes,
+dont l’article Petit–D’Agostini de 2015. Il ne mesure pas la couverture de ce
+seul PDF.
+
 ## RadialRegularity
 
 [Source intégrale](../lean/SchwarzschildHilbert/RadialRegularity.lean)
@@ -345,3 +458,5 @@ m>0,r>2m, x real, h arbitrary real function. Common amplitude times h(eta*x) nor
 - [`SchwarzschildHilbert.kruskalKMinus_lt_plus`](../lean/SchwarzschildHilbert/KruskalBranches.lean#L160)
 
 m>0,r>0. kMinus<kPlus: exact separation of exponent variants; independent of the interior branch sign. Scalar mathematics only; no global or empirical validation.
+
+</details>

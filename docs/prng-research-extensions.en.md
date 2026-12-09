@@ -11,23 +11,23 @@ that any existing PRNG implementation is superior.
 
 [PDF figure](figures/prng-research-extensions.pdf). These are analytical
 illustrations of the formal models, not measured PRNG performance. The central
-panel uses coefficients `a = cos θ`, `b = sin θ`, so the 45° point is the
+panel uses coefficients $a=\cos\theta$, $b=\sin\theta$, so the 45° point is the
 normalized sum. The optional [rendering script](../tools/prng_research_figure.py)
 uses Python and Matplotlib; it is not part of the proof checker.
 
 ## Independent pairs at all odd lags do not ensure decreasing MSE
 
-Draw two independent fair bits `A,B` once, then repeat `A,B,A,B,…`.
+Draw two independent fair bits $A,B$ once, then repeat $A,B,A,B,\ldots$.
 Every output is fair. At any fixed time and every odd lag, the two-output law is
 exactly the product of two fair Bernoulli laws. Yet, for every positive integer
-`m`, the average over `N = 2m` outputs is `(A+B)/2`, and:
+$m$, the average over $N = 2m$ outputs is $(A+B)/2$, and:
 
 ```math
 \mathbb E[\bar X_{2m}]=1/2,\qquad
 \operatorname{MSE}(\bar X_{2m};1/2)=\operatorname{Var}(\bar X_{2m})=1/8.
 ```
 
-The MSE is `m` times the IID reference `1/(4N)`. Lag two detects an exact copy.
+The MSE is $m$ times the IID reference $1/(4N)$. Lag two detects an exact copy.
 The statement concerns population pair laws over the four equally likely seeds;
 it does not assert that every realized trajectory passes empirical serial tests.
 It also does not assume pairwise independence at even lags.
@@ -39,8 +39,8 @@ Source: [LagBlindSpot.lean](../lean/PRNG/LagBlindSpot.lean), especially
 ## Certify combinations using cross-moments
 
 For two workload errors on a finite seed law, write
-`R(a,b) = E[(a e₀ + b e₁)²]`. Define the old-minus-new second-moment differences
-`A = ΔE[e₀²]`, `B = ΔE[e₀e₁]`, and `C = ΔE[e₁²]`. Lean proves:
+$R(a,b)=\mathbb E[(ae_0+be_1)^2]$. Define the old-minus-new second-moment differences
+$A=\Delta\mathbb E[e_0^2]$, $B=\Delta\mathbb E[e_0e_1]$, and $C=\Delta\mathbb E[e_1^2]$. Lean proves:
 
 ```math
 A\ge0,\ C\ge0,\ AC-B^2\ge0
@@ -54,12 +54,12 @@ independence between the two errors are not required. The interpretation as
 combinations of integrands requires a linear estimator, such as a Monte Carlo
 average on the same stream.
 
-Conservative bounds also suffice: `0 ≤ lowerA ≤ A`, `0 ≤ lowerC ≤ C`,
-`|B| ≤ upperB`, and `upperB² ≤ lowerA · lowerC`. The construction of valid
+Conservative bounds also suffice: $0\le\underline A\le A$, $0\le\underline C\le C$,
+$\vert B\vert \le\overline B$, and $\overline B^2\le\underline A\,\underline C$. The construction of valid
 simultaneous bounds from sampled data is outside this formalization. Raw sample
 moments do not automatically certify the underlying population moments.
 
-The exact counterexample compares errors `(U,V)` with `(3U/4,3U/4)`, where `U,V`
+The exact counterexample compares errors $(U,V)$ with $(3U/4,3U/4)$, where $U,V$
 are independent uniform signs. All errors are unbiased:
 
 | Workload | Old MSE | New MSE |
@@ -78,17 +78,17 @@ implementation claim about Montmory or Threefry.
 ## A permutation can perfect a coarse histogram without reducing full TV
 
 Lean proves invariance of total variation under bijective relabeling, including
-distance to a finite uniform law. Consider the distribution `(1/2,1/2,0,0)` on
-four values, with bins `{0,1}` and `{2,3}`. Swapping outputs `1` and `2` gives:
+distance to a finite uniform law. Consider the distribution $(1/2,1/2,0,0)$ on
+four values, with bins $\{0,1\}$ and $\{2,3\}$. Swapping outputs $1$ and $2$ gives:
 
 | Quantity | Before | After |
 | --- | --- | --- |
-| Full law | `(1/2,1/2,0,0)` | `(1/2,0,1/2,0)` |
-| Two-bin law | `(1,0)` | `(1/2,1/2)` |
+| Full law | $(1/2,1/2,0,0)$ | $(1/2,0,1/2,0)$ |
+| Two-bin law | $(1,0)$ | $(1/2,1/2)$ |
 | Normalized coarse Pearson discrepancy | 1 | 0 |
 | TV to the uniform four-value law | 1/2 | 1/2 |
 
-Pearson here means `Σ(pᵢ−qᵢ)²/qᵢ` on exact probabilities, not a p-value.
+Pearson here means $\sum_i(p_i-q_i)^2/q_i$ on exact probabilities, not a p-value.
 The result concerns a fixed bijection of the entire output space. It does not
 cover transformations using additional randomness or state, and does not imply
 that bijective mixers are useless for other criteria.

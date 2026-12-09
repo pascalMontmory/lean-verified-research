@@ -2,9 +2,12 @@ import PRNG.Allocation
 import PRNG.BenchmarkSpan
 import PRNG.CalibrationIntervals
 import PRNG.CertifiedControl
+import PRNG.CoarseControlCounterexample
+import PRNG.ConditionalAveraging
 import PRNG.ControlExamples
 import PRNG.Counter
 import PRNG.DiagnosticObstructions
+import PRNG.DrawBudget
 import PRNG.DropoutIndex
 import PRNG.Entropy
 import PRNG.ExpectedShortfall
@@ -21,7 +24,9 @@ import PRNG.KernelControlBias
 import PRNG.LCGRecovery
 import PRNG.LagBlindSpot
 import PRNG.LawOperations
+import PRNG.MarkovDrawBudget
 import PRNG.MarkovOptimization
+import PRNG.MeanSquareSampling
 import PRNG.MixerCollision
 import PRNG.MomentReduction
 import PRNG.NonNormalChain
@@ -31,6 +36,7 @@ import PRNG.Pearson
 import PRNG.PredictableControl
 import PRNG.RadarDiagnostics
 import PRNG.ReplicatedEstimates
+import PRNG.RiskConditioning
 import PRNG.Threefry
 import PRNG.TimeBudget
 import PRNG.TransitionFlow

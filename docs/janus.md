@@ -6,6 +6,236 @@
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
+## Lire les résultats en notation mathématique
+
+Les équations suivantes sont des reformulations lisibles de résultats déjà
+formalisés. Chaque encadré précise ce qui est supposé et ce qui est démontré.
+Le catalogue détaillé des 274 déclarations se trouve en bas de page.
+
+### Symétries de Lorentz
+
+Pour la métrique de Minkowski et les deux matrices indiquées :
+
+$$
+\eta=\operatorname{diag}(1,-1,-1,-1),\qquad
+T=\operatorname{diag}(-1,1,1,1),\qquad S=-I_4,
+$$
+
+$$
+T^{\mathsf T}\eta T=\eta,\qquad \det T=-1,
+\qquad S^{\mathsf T}\eta S=\eta,\qquad \det S=1.
+$$
+
+Ce sont des calculs matriciels exacts. Ils mettent en évidence l'incompatibilité
+avec les signes de déterminant imprimés pour ces représentants dans l'article
+EPJC de 2024, p. 4 ; ils ne tranchent pas les équations de champ.
+[Lean : timeReversal_det](../lean/JanusAudit/Lorentz.lean#L34) ·
+[Lean : spacetimeReversal_det](../lean/JanusAudit/Lorentz.lean#L37) ·
+[Lean : timeReversal_preserves](../lean/JanusAudit/Lorentz.lean#L40) ·
+[Lean : spacetimeReversal_preserves](../lean/JanusAudit/Lorentz.lean#L47).
+
+### Déterminant FLRW et rapport des volumes
+
+Avec les coordonnées communes $(t,u,\theta,\varphi)$ et $s=\sin\theta$ :
+
+$$
+g(a)=\operatorname{diag}\!\left(1,-\frac{a^2}{1-ku^2},-a^2u^2,-a^2u^2s^2\right),
+\qquad \det g(a)=-\frac{a^6u^4s^2}{1-ku^2}.
+$$
+
+Si $a,u,s$ et $1-ku^2$ sont non nuls, et si les deux métriques utilisent le
+même $k$, alors :
+
+$$
+\frac{\det g(b)}{\det g(a)}=\left(\frac ba\right)^6,
+\qquad
+\sqrt{\frac{|\det g(b)|}{|\det g(a)|}}=\left|\frac ba\right|^3.
+$$
+
+Pour $a,b>0$, la dernière expression devient $(b/a)^3$. La valeur absolue
+et les conditions de carte ne peuvent pas être supprimées en général.
+[Lean : flrw_determinant](../lean/JanusAudit/FLRW.lean#L20) ·
+[Lean : flrw_determinant_ratio](../lean/JanusAudit/FLRW.lean#L35) ·
+[Lean : flrw_volume_factor_eq_abs_cube](../lean/JanusAudit/FLRWVolume.lean#L24).
+
+### Courbure et tenseur d'Einstein FLRW
+
+Pour $a\in C^2(I)$, sur une carte régulière avec $a\ne0$, les conventions
+de courbure du module donnent :
+
+$$
+R=-6\frac{aa''+(a')^2+k}{a^2},\qquad
+G^{\mu}{}_{\nu}=\operatorname{diag}(A,B,B,B),
+$$
+
+$$
+A=3\frac{(a')^2+k}{a^2},\qquad
+B=\frac{2aa''+(a')^2+k}{a^2}.
+$$
+
+Les contractions calculées depuis la métrique s'annulent :
+
+$$
+\nabla_{\mu}G^{\mu}{}_{\nu}=0.
+$$
+
+Ici $\nabla$ abrège les expressions de dérivation et de contraction en
+coordonnées définies dans Lean. Le résultat concerne cette famille FLRW ;
+il ne suppose pas ni ne démontre à lui seul l'identification des sources matérielles.
+[Lean : flrw_scalar_from_metric_of_contDiffOn_Ioo](../lean/JanusAudit/FLRWEinstein.lean#L33) ·
+[Lean : flrw_einstein_mixed_from_metric_of_contDiffOn_Ioo](../lean/JanusAudit/FLRWEinstein.lean#L47) ·
+[Lean : flrw_einstein_divergence_from_metric_of_contDiffOn_Ioo](../lean/JanusAudit/FLRWEinsteinDivergence.lean#L155).
+
+### Conservation d'un fluide isotrope
+
+Pour $T^{\mu}{}_{\nu}=\operatorname{diag}(\varepsilon,-P,-P,-P)$,
+avec $a$ et $\varepsilon$ dérivables et les mêmes conditions de carte :
+
+$$
+\nabla_{\mu}T^{\mu}{}_{0}
+=\varepsilon'+3\frac{a'}a(\varepsilon+P),
+\qquad
+(a^3\varepsilon)'=a^3\nabla_{\mu}T^{\mu}{}_{0}-3a^2a'P.
+$$
+
+Pour une poussière, $P=0$, la divergence nulle équivaut donc à la constance
+de $a^3\varepsilon$ sur l'intervalle. La conservation séparée des deux secteurs
+Janus n'est pas une conséquence automatique de cette identité.
+[Lean : flrw_isotropic_divergence_time_from_metric](../lean/JanusAudit/FLRWDivergence.lean#L56) ·
+[Lean : flrw_isotropic_energy_balance](../lean/JanusAudit/FLRWDivergence.lean#L71) ·
+[Lean : flrw_dust_divergence_iff_energy_constant_on_Ioo](../lean/JanusAudit/FLRWDivergence.lean#L100).
+
+### Équation d'accélération et intégrale première
+
+Pour $K$ constant et $a>0$ deux fois dérivable sur un intervalle :
+
+$$
+a^2a''=K
+\quad\Longrightarrow\quad
+(a')^2+\frac{2K}{a}=C.
+$$
+
+La réciproque est démontrée aux points où $a'\ne0$. Sans cette condition,
+elle est fausse en général : $a=1$, $K=1$, $C=2$ vérifie l'intégrale première
+mais pas l'équation d'accélération.
+[Lean : dust_first_integral_on_Ioo](../lean/JanusAudit/FirstIntegral.lean#L59) ·
+[Lean : dust_first_integral_converse_at](../lean/JanusAudit/FirstIntegral.lean#L101) ·
+[Lean : dust_first_integral_constant_counterexample](../lean/JanusAudit/FirstIntegral.lean#L135).
+
+Si l'on suppose les deux contraintes scalaires, avec $\lambda\ne0$,
+$a\in C^2(I)$, $E\in C^1(I)$ et $a>0$ :
+
+$$
+\begin{aligned}
+3a\bigl((a')^2+k\bigr)&=\lambda E,\\
+2aa''+(a')^2+k&=0
+\end{aligned}
+\quad\Longrightarrow\quad
+E=E_0,\qquad K=-\frac{\lambda E_0}{6},\qquad C=-k.
+$$
+
+La déduction est prouvée ; ces contraintes restent les hypothèses du théorème.
+[Lean : dust_constraints_C3_on_Ioo](../lean/JanusAudit/DustConstraints.lean#L104).
+
+### Changement de temps
+
+Pour des fonctions deux fois dérivables, la composition satisfait :
+
+$$
+\frac{d^2}{dt^2}a(\chi(t))
+=a''(\chi(t))\bigl(\chi'(t)\bigr)^2
++a'(\chi(t))\chi''(t).
+$$
+
+Le terme en $\chi''$ est essentiel pour un changement de temps non affine.
+[Lean : time_change_second_deriv](../lean/JanusAudit/TimeChange.lean#L47).
+
+### Masse et pression dans le calcul statique
+
+Pour une densité constante $\rho$ et $c\ne0$, la masse géométrique définie
+par l'intégrale vaut :
+
+$$
+m(r)=\frac{G\rho}{c^2}\int_0^r4\pi s^2\,ds
+=\frac{4\pi G\rho r^3}{3c^2}.
+$$
+
+Sous l'équation hydrostatique indiquée dans le module, la continuité sur
+$[0,R]$ et la condition supplémentaire $p(R)=0$ :
+
+$$
+p(r)=\frac{2\pi G\rho^2}{3}\left(R^2-r^2\right),\qquad 0\le r\le R.
+$$
+
+Le premier résultat est un calcul intégral ; le second est une résolution
+conditionnelle de l'équation hydrostatique newtonienne. Le raccord entre masse
+définie par la métrique et masse intégrée possède ses propres hypothèses,
+notamment une borne au centre, détaillées dans `StaticMassCentral`.
+[Lean : geometricMass_eq](../lean/JanusAudit/GeometricMass.lean#L44) ·
+[Lean : pressure_eq_of_hydrostatic](../lean/JanusAudit/Hydrostatic.lean#L68) ·
+[Lean : static_mass_eq_geometricMass](../lean/JanusAudit/StaticMassCentral.lean#L122).
+
+### Conservation pondérée : un terme à conserver
+
+Pour $Q\ne0$, $Q$ et $P$ dérivables, la divergence radiale isotrope
+définie en coordonnées s'annule exactement lorsque :
+
+$$
+P'=-\frac{\nu'}2(E+P)-P\frac{Q'}Q.
+$$
+
+Le facteur volumique statique et sa dérivée logarithmique sont :
+
+$$
+Q=\exp\!\left(\frac{\nu+\lambda-\bar\nu-\bar\lambda}{2}\right),
+\qquad
+\frac{Q'}Q=\frac{\nu'+\lambda'-\bar\nu'-\bar\lambda'}2.
+$$
+
+Le rayon et le sinus angulaire sont non nuls pour l'interprétation métrique.
+La stationnarité temporelle n'autorise pas à omettre la dérivée radiale de $Q$.
+[Lean : weighted_isotropic_conservation_iff](../lean/JanusAudit/WeightedConservation.lean#L108) ·
+[Lean : radial_volume_logDeriv](../lean/JanusAudit/WeightedConservation.lean#L39).
+
+### Variation de volume
+
+Pour une matrice réelle inversible $N$ et une direction $H$, poser
+$V(N)=|\det N|^{-1/2}$. Alors :
+
+$$
+\left.\frac{d}{dt}V(N+tH)\right|_{t=0}
+=-\frac{V(N)}2\operatorname{tr}(N^{-1}H).
+$$
+
+Ici $N$ représente les composantes inverses de la métrique : cette convention
+explique le signe moins. Le calcul variationnel fini est vérifié ; toute
+l'action bimétrique et ses équations de champ ne le sont pas encore.
+[Lean : hilbert_volume_hasDerivAt](../lean/JanusAudit/HilbertVolume.lean#L148).
+
+### Normalisation cinétique gaussienne
+
+À position spatiale fixée, pour $t,P,Q>0$ :
+
+$$
+f(v)=f_0e^{-t(v_r^2+Pv_p^2+Qv_q^2)},\qquad
+f_0=n\left(\frac t\pi\right)^{3/2}\sqrt P\sqrt Q,
+\qquad
+\int_{\mathbb R^3}f(v)\,dv=n.
+$$
+
+L'intégrabilité et l'intégrale sont établies pour la mesure de Lebesgue produit.
+Cette normalisation seule ne prouve pas l'équation de transport complète,
+la fermeture de Poisson ou la validité du modèle galactique.
+[Lean : kinetic88_integrable](../lean/JanusAudit/KineticGaussian.lean#L17) ·
+[Lean : kinetic88_normalized](../lean/JanusAudit/KineticGaussian.lean#L37).
+
+## Catalogue exhaustif des preuves
+
+Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **274 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
+
+<details>
+<summary>Ouvrir les 274 déclarations et leurs sources Lean</summary>
+
 ## Lorentz
 
 [Source intégrale](../lean/JanusAudit/Lorentz.lean)
@@ -1215,3 +1445,5 @@ Same assumptions as positive divergence. Proves D_r=0 iff epsilon*dp=-nu_prime*(
 - [`JanusAudit.static_positive_zero_parameter_iff`](../lean/JanusAudit/StaticDivergence.lean#L113)
 
 At epsilon=0, only pointwise metric differentiability and regular chart needed: D_r=0 iff nu_prime=0 or rho=0 or c=0. Pressure arbitrary, no differentiability assumed. Fixed-metric specialization, not a Newtonian limit. Coordinates x0,r,theta,phi; signature +---. Physical interpretation r>0, 0<theta<pi. Centre and axes excluded without physical singularity claim. No action-derived conservation, epsilon-mass normalization, full TOV or empirical validation. Candidate pending fresh common compilation and two independent reviews.
+
+</details>

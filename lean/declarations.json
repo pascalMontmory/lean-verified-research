@@ -8446,6 +8446,105 @@
         "PRNG.ControlExamples.target_mean",
         "PRNG.ControlExamples.target_variance"
       ]
+    },
+    {
+      "file": "lean/PRNG/MeanSquareSampling.lean",
+      "program_id": "prng-tacm",
+      "scope": "Exact finite joint-law MSE of an average, complete cross-moment row bounds, the uncorrelated special case, and the connection to conservative control corrections. No independence or covariance estimate is inferred from diagnostic scores.",
+      "declarations": [
+        "PRNG.MeanSquareSampling.average_error",
+        "PRNG.MeanSquareSampling.average_preserves_mean",
+        "PRNG.MeanSquareSampling.mse_covariance_allowance",
+        "PRNG.MeanSquareSampling.mse_double_sum",
+        "PRNG.MeanSquareSampling.mse_row_bound",
+        "PRNG.MeanSquareSampling.mse_uncorrelated_bound",
+        "PRNG.MeanSquareSampling.robust_control_average"
+      ]
+    },
+    {
+      "file": "lean/PRNG/DrawBudget.lean",
+      "program_id": "prng-tacm",
+      "scope": "Minimal positive integer budget for a supplied A/n MSE envelope, rounding, equal-envelope sample savings, a failure-probability bound, and costs including setup and per-replicate raw draw counts. The budget is fixed before sampling. Equal envelopes do not imply equal unknown actual errors.",
+      "declarations": [
+        "PRNG.DrawBudget.gain_fraction_formula",
+        "PRNG.DrawBudget.match_budget_formula",
+        "PRNG.DrawBudget.match_budget_no_more",
+        "PRNG.DrawBudget.match_budget_sufficient",
+        "PRNG.DrawBudget.raw_draws_saved",
+        "PRNG.DrawBudget.required_le_iff",
+        "PRNG.DrawBudget.required_mse",
+        "PRNG.DrawBudget.required_positive",
+        "PRNG.DrawBudget.required_probability",
+        "PRNG.DrawBudget.required_rounding_bound",
+        "PRNG.DrawBudget.required_sufficient",
+        "PRNG.DrawBudget.sufficient_work_gain",
+        "PRNG.DrawBudget.tenfold_example",
+        "PRNG.DrawBudget.work_improves_iff"
+      ]
+    },
+    {
+      "file": "lean/PRNG/MarkovDrawBudget.lean",
+      "program_id": "prng-tacm",
+      "scope": "Geometric covariance envelope connected to integer budgets, bias allowance and comparisons with distinct before/after covariance rates. Exact numerical parameter witnesses show that stronger dependence can erase a marginal variance gain. Empirical gaps are not covariance certificates.",
+      "declarations": [
+        "PRNG.MarkovDrawBudget.amplitude_nonneg",
+        "PRNG.MarkovDrawBudget.amplitude_positive",
+        "PRNG.MarkovDrawBudget.control_budget_formula",
+        "PRNG.MarkovDrawBudget.corrected_budget_no_more",
+        "PRNG.MarkovDrawBudget.correlation_erases_gain_example",
+        "PRNG.MarkovDrawBudget.correlation_penalty_example",
+        "PRNG.MarkovDrawBudget.geometric_variance_bound",
+        "PRNG.MarkovDrawBudget.planned_mse_bound",
+        "PRNG.MarkovDrawBudget.same_rate_example",
+        "PRNG.MarkovDrawBudget.same_rate_gain_formula"
+      ]
+    },
+    {
+      "file": "lean/PRNG/ConditionalAveraging.lean",
+      "program_id": "prng-tacm",
+      "scope": "Classical finite conditional Monte Carlo: exact mean preservation, MSE and variance decomposition, nonnegative removed conditional variance, relation to an innovation control, and integer budget formula for uncorrelated replications. No automatic whole-chain variance reduction.",
+      "declarations": [
+        "PRNG.ConditionalAveraging.conditional_budget_formula",
+        "PRNG.ConditionalAveraging.innovation_correction_eq",
+        "PRNG.ConditionalAveraging.mean_preserved",
+        "PRNG.ConditionalAveraging.mse_decomposition",
+        "PRNG.ConditionalAveraging.mse_nonincrease",
+        "PRNG.ConditionalAveraging.removed_variance_nonneg",
+        "PRNG.ConditionalAveraging.variance_decomposition"
+      ]
+    },
+    {
+      "file": "lean/PRNG/CoarseControlCounterexample.lean",
+      "program_id": "prng-tacm",
+      "scope": "Exact four-state positive reversible kernel with invariant uniform law. Conditional averaging over two cells reduces marginal MSE from 2 to 4/3 but increases two-observation mean MSE from 1/10 to 7/15. This formal witness illustrates a known conditioning pitfall, not a novelty or production claim.",
+      "declarations": [
+        "PRNG.CoarseControlCounterexample.detailed_balance",
+        "PRNG.CoarseControlCounterexample.flip_involution",
+        "PRNG.CoarseControlCounterexample.marginal_means_zero",
+        "PRNG.CoarseControlCounterexample.marginal_mse_reduction",
+        "PRNG.CoarseControlCounterexample.pair_means_zero",
+        "PRNG.CoarseControlCounterexample.pair_mse_increase",
+        "PRNG.CoarseControlCounterexample.projected_is_cell_mean",
+        "PRNG.CoarseControlCounterexample.transition_positive",
+        "PRNG.CoarseControlCounterexample.uniform_invariant"
+      ]
+    },
+    {
+      "file": "lean/PRNG/RiskConditioning.lean",
+      "program_id": "prng-tacm",
+      "scope": "Conditional integration preserves the original loss-event probabilities and Expected Shortfall hinge objective, including quantile atoms. Exact conditional MSE gains for fixed-threshold statistics and event-variance formula. Averaging losses before measuring risk can understate risk; an inclusive-tail-mean counterexample is verified. No Gaussian copula, floating-point implementation or adaptive quantile-error theorem is certified.",
+      "declarations": [
+        "PRNG.RiskConditioning.averaging_losses_underestimates",
+        "PRNG.RiskConditioning.collapsed_loss_risk_example",
+        "PRNG.RiskConditioning.conditional_event_probability",
+        "PRNG.RiskConditioning.conditional_quantile_minimizes",
+        "PRNG.RiskConditioning.event_removed_variance",
+        "PRNG.RiskConditioning.event_variance",
+        "PRNG.RiskConditioning.hinge_of_mean_le",
+        "PRNG.RiskConditioning.inclusive_tail_is_different",
+        "PRNG.RiskConditioning.risk_objective_preserved",
+        "PRNG.RiskConditioning.tail_mse_gain"
+      ]
     }
   ],
   "scope_note": "Only the precise Lean declarations are kernel-checked; equation references are contextual and do not certify every statement in the referenced source."

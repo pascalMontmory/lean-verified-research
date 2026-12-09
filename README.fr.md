@@ -6,7 +6,7 @@ Publication : **Pascal Montmory** · instantané du **9 décembre 2026**.
 
 Cette collection réunit les énoncés formels, leurs preuves, leurs hypothèses,
 les références de portée et les contrôles reproductibles de nos recherches.
-Elle contient **1033 théorèmes dans 161 modules**, avec Lean **4.8.0** et Mathlib
+Elle contient **1090 théorèmes dans 167 modules**, avec Lean **4.8.0** et Mathlib
 fixé au commit `b5eba595428809e96f3ed113bc7ba776c5f801ac`.
 
 Le contrôle formel atteste chaque énoncé **sous ses hypothèses explicites**.
@@ -28,12 +28,18 @@ une découverte originale, un résultat expérimental ou une rentabilité financ
 | Obstructions de complexité | 62 | [Lire](docs/complexity.md) |
 | Algèbre binaire exacte | 9 | [Lire](docs/binary-linear-algebra.md) |
 | Transfert sur les premiers jumeaux filtrés | 50 | [Lire](docs/filtered-twin-primes.md) |
-| PRNG, TACM et Monte Carlo | 260 | [Lire](docs/prng-tacm.md) · [Couverture et limites](docs/tacm-coverage.md) |
+| PRNG, TACM et Monte Carlo | 317 | [Lire](docs/prng-tacm.md) · [Couverture et limites](docs/tacm-coverage.md) |
 | Collatz–Montmory : dynamique, bornes et normalisation conditionnelle | 57 | [Lire](docs/collatz-montmory.md) · [Portée](docs/collatz-montmory-scope.md) |
 
 Les résultats élémentaires, contre-exemples et obstructions conservent leur portée.
 Le nombre de théorèmes ne mesure ni le nombre de découvertes ni leur importance.
 Les définitions et lemmes auxiliaires nécessaires sont inclus dans les sources.
+
+Chaque page de projet présente les équations principales en notation mathématique, leurs hypothèses et les liens vers les preuves. Les catalogues complets restent accessibles dans les volets dépliables. Voir [la fidélité des énoncés, les témoins et les limites des contrôles](docs/proof-scope.md).
+
+## Nombre de simulations et gain certifié
+
+[Six modules](docs/monte-carlo-draw-budget.md) ajoutent 57 énoncés : budgets entiers issus de bornes de MSE, covariances complètes, biais, coût, intégration conditionnelle des probabilités de perte et de l’Expected Shortfall, et contre-exemple exact à quatre états. Ils évitent de déduire une économie de tirages de la seule variance marginale. Les antériorités sont documentées ; aucune nouveauté scientifique ni accélération de production n’est revendiquée.
 
 ## Monte Carlo avec les mêmes tirages bruts
 
@@ -49,7 +55,7 @@ Les définitions et lemmes auxiliaires nécessaires sont inclus dans les sources
 
 ## Vérification
 
-**Contrôle réussi le 9 décembre 2026 : 161 modules recompilés et 1033 théorèmes audités.**
+**Contrôle réussi le 9 décembre 2026 : 167 modules recompilés et 1090 théorèmes audités.**
 
 Le [reçu complet](verification/latest.json) indique les heures, les modules
 recompilés, les empreintes des sources, les versions et les axiomes de chaque
@@ -87,12 +93,11 @@ d’un engagement sur un contenu ; il ne remplace pas une preuve mathématique.
 
 ## Portée de Riemann et d’Andrica
 
-Le dossier Montmory/Riemann formalise des résultats sur les séries de premiers
+Le dossier des séries arithmétiques formalise des résultats sur les séries de premiers
 jumeaux et des estimations élémentaires. Le dossier spectral formalise des
 obstructions à des inférences à partir de données finies. **Cette collection
-ne revendique aucune preuve de RH ni de sa version étendue.** La borne 0,65532
-sur des zéros isolés, présentée dans un document de recherche séparé, n’est pas
-présentée ici comme vérifiée en Lean.
+ne revendique aucune preuve de RH ni de sa version étendue.** Les affirmations
+de manuscrits séparés non vérifiées ici ne figurent pas parmi les résultats de l'archive.
 
 Les travaux Andrica du 25 novembre 2026 comportent des preuves écrites,
 des certificats entiers et un contrôle exhaustif jusqu’à 10⁸, mais leur audit
@@ -111,7 +116,7 @@ Les crédits et limites sont précisés dans [ATTRIBUTION.md](ATTRIBUTION.md).
 Les dépôts de recherche privés et leurs historiques opérationnels ne sont pas
 nécessaires pour reproduire les preuves publiées.
 
-Cette version porte le tag `v2026.12.09.5`. La version initiale reste identifiée par `v2026.12.09`.
+Cette version porte le tag `v2026.12.09.6`. La version initiale reste identifiée par `v2026.12.09`.
 Pour citer un résultat, utiliser [CITATION.cff](CITATION.cff) en précisant la version
 ou le commit consulté. Les [consignes de contribution](CONTRIBUTING.md) décrivent
 les exigences de preuve, de documentation et de conservation des pièces historiques.

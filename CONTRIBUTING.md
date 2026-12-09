@@ -27,6 +27,18 @@ an interpretation of it, and finite verification from a universal result. Cite
 prior work and disclose relevant tool assistance. Keep the English and French
 entry pages consistent when changing counts, scope or reproduction instructions.
 
+Present the main results of every scientific page in rendered mathematics,
+using `$...$` inline and either `$$` display blocks or fenced `math` blocks.
+See [GitHub's mathematical-expression syntax](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions).
+Keep code identifiers and commands in code spans. Avoid `\(...\)` and `\[...\]`
+as Markdown delimiters. Use `\vert` for a vertical bar in a table cell.
+
+For each displayed result, give its hypotheses, explain the notation, link to
+the exact Lean declaration and state any material limitation. Label definitions,
+conditional implications, counterexamples and finite computations distinctly.
+Keep the exhaustive declaration catalogue available. A notation-only edit is
+not a new theorem. See [the scope and witness guide](docs/proof-scope.md).
+
 The existing timestamp receipts and source metadata are historical records.
 Corrections should be documented without rewriting those records or implying an
 earlier publication date. This repository’s initial publication does not grant

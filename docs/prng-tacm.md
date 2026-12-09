@@ -2,9 +2,195 @@
 
 [Accueil](../README.fr.md) · [English overview](../README.md) · [Vérification](../verification/latest.json)
 
-260 théorèmes et lemmes. Les types Lean définissent les domaines et hypothèses exacts.
+317 théorèmes et lemmes. Les types Lean définissent les domaines et hypothèses exacts.
 
-La [matrice TACM](tacm-coverage.md) distingue les formules vérifiées et les parties restantes. Voir les [résultats Pallas, Threefry, χ² et radar](prng-pallas-and-tests.md), les [extensions de diagnostic](prng-research-extensions.md) et les [corrections Monte Carlo conservant le flux brut](monte-carlo-controls.md). Aucun générateur n’est certifié indépendant ou sûr par ce catalogue.
+La [matrice TACM](tacm-coverage.md) distingue les formules vérifiées et les parties restantes. Voir les [résultats Pallas, Threefry, χ² et radar](prng-pallas-and-tests.md), les [extensions de diagnostic](prng-research-extensions.md), les [corrections Monte Carlo conservant le flux brut](monte-carlo-controls.md) et les [budgets de simulations avec dépendances et coût](monte-carlo-draw-budget.md). Aucun générateur n’est certifié indépendant ou sûr par ce catalogue.
+
+## Formules, diagnostics et estimation Monte Carlo
+
+Les lois de probabilité de cette présentation sont **finies**. Les hypothèses
+sur leurs moments ou leurs covariances doivent être établies pour chaque
+application. Un score empirique ne les fournit pas automatiquement.
+
+### Biais, variance et erreur quadratique
+
+Pour une variable $F$ et une cible $a$ :
+
+$$
+\operatorname{MSE}(F,a)=\mathbb E[(F-a)^2]
+=\operatorname{Var}(F)+(\mathbb E[F]-a)^2.
+$$
+
+Si $l\le F\le u$, et pour $\varepsilon>0$ :
+
+$$
+\operatorname{Var}(F)\le\frac{(u-l)^2}{4},\qquad
+\Pr(|F-a|\ge\varepsilon)\le
+\frac{\operatorname{MSE}(F,a)}{\varepsilon^2}.
+$$
+
+[Lean : mse_bias_variance](../lean/PRNG/FiniteLaw.lean#L116) ·
+[Lean : variance_bounded](../lean/PRNG/FiniteLaw.lean#L133) ·
+[Lean : chebyshev_mse](../lean/PRNG/FiniteProbability.lean#L41).
+
+### Comparer deux lois
+
+Pour $l\le f\le u$, la distance en variation totale contrôle l'espérance :
+
+$$
+\operatorname{TV}(\mu,\nu)=\frac12\sum_x|\mu(x)-\nu(x)|,
+\qquad
+|\mathbb E_\mu f-\mathbb E_\nu f|
+\le(u-l)\operatorname{TV}(\mu,\nu).
+$$
+
+Il s'agit des lois effectives, pas de leur seule estimation par histogramme.
+[Lean : expectation_tv_bound](../lean/PRNG/FiniteLaw.lean#L93).
+
+### Moyennes dépendantes : conserver tous les termes croisés
+
+Avec $n>0$ et $\bar X=n^{-1}\sum_iX_i$ sous une loi jointe finie :
+
+$$
+\operatorname{MSE}(\bar X,a)
+=\frac1{n^2}\sum_{i,j}\mathbb E[(X_i-a)(X_j-a)].
+$$
+
+Si chaque somme complète de ligne est au plus $A$, alors :
+
+$$
+\sum_j\mathbb E[(X_i-a)(X_j-a)]\le A\quad\text{pour tout }i
+\quad\Longrightarrow\quad
+\operatorname{MSE}(\bar X,a)\le\frac An.
+$$
+
+[Lean : mse_double_sum](../lean/PRNG/MeanSquareSampling.lean#L30) ·
+[Lean : mse_row_bound](../lean/PRNG/MeanSquareSampling.lean#L46).
+
+### Correction sans changer la moyenne
+
+Pour un coefficient fixé $b$, poser $F_b=F-bZ$,
+$C=\mathbb E[(F-a)Z]$, $V=\mathbb E[Z^2]$. Alors :
+
+$$
+\operatorname{MSE}(F_b,a)=\operatorname{MSE}(F,a)-2bC+b^2V.
+$$
+
+Si $\mathbb E[Z]=0$, la moyenne est conservée. Avec des bornes justifiées
+$0\le\ell\le C$, $V\le u$ et $u>0$, le choix $b=\ell/u$ donne :
+
+$$
+\operatorname{MSE}(F_{\ell/u},a)
+\le\operatorname{MSE}(F,a)-\frac{\ell^2}{u}.
+$$
+
+[Lean : mse_expansion](../lean/PRNG/CertifiedControl.lean#L27) ·
+[Lean : preserves_mean](../lean/PRNG/CertifiedControl.lean#L22) ·
+[Lean : robust_gain](../lean/PRNG/CertifiedControl.lean#L66).
+
+### Budget entier de simulations
+
+Pour une borne valide $\operatorname{MSE}\le A/n$ et une tolérance
+quadratique $\delta>0$, le plus petit entier positif satisfaisant cette borne est :
+
+$$
+n_{\min}=\max\!\left(1,\left\lceil\frac A\delta\right\rceil\right).
+$$
+
+Pour égaler la tolérance certifiée $A_0/N$, avec $A_0>0$ et $N>0$ :
+
+$$
+M=\max\!\left(1,\left\lceil N\frac{A_1}{A_0}\right\rceil\right),
+\qquad (N,A_0,A_1)=(1000,10,1)\Longrightarrow M=100.
+$$
+
+C'est un gain sur une borne d'erreur, pas une mesure de vitesse en production.
+[Lean : required_le_iff](../lean/PRNG/DrawBudget.lean#L27) ·
+[Lean : match_budget_formula](../lean/PRNG/DrawBudget.lean#L79) ·
+[Lean : tenfold_example](../lean/PRNG/DrawBudget.lean#L123).
+Voir les [équations et conditions complètes](monte-carlo-draw-budget.md).
+
+### Conditionnement et risque
+
+Pour la loi jointe construite avec un noyau conditionnel $K$, poser
+$g(x)=\mathbb E[f(X,Y)\mid X=x]$. Lean prouve :
+
+$$
+\mathbb E[g(X)]=\mathbb E[f(X,Y)],\qquad
+\operatorname{MSE}(f,a)=\operatorname{MSE}(g,a)
++\mathbb E\!\left[\operatorname{Var}(f\mid X)\right].
+$$
+
+[Lean : mean_preserved](../lean/PRNG/ConditionalAveraging.lean#L18) ·
+[Lean : mse_decomposition](../lean/PRNG/ConditionalAveraging.lean#L28).
+
+Pour le risque de perte $L$, le conditionnement conserve aussi l'objectif
+d'Expected Shortfall, pour un niveau $0<p<1$ et tout seuil fixé $t$ :
+
+$$
+\Phi_p(t)=t+\frac{\mathbb E[(L-t)_+]}{1-p}
+=t+\frac{\mathbb E\!\left[\mathbb E[(L-t)_+\mid X]\right]}{1-p}.
+$$
+
+On conditionne la perte au-delà du seuil ; remplacer $L$ par sa moyenne
+conditionnelle avant d'appliquer la partie positive peut sous-estimer le risque.
+[Lean : risk_objective_preserved](../lean/PRNG/RiskConditioning.lean#L23) ·
+[Lean : averaging_losses_underestimates](../lean/PRNG/RiskConditioning.lean#L92).
+Voir [la portée des preuves de risque](risk-conditioning.md).
+
+### Statistique de Pearson
+
+Pour des effectifs attendus $e_i>0$ :
+
+$$
+X^2=\sum_i\frac{(c_i-e_i)^2}{e_i}\ge0,
+\qquad X^2=0\ \Longleftrightarrow\ \forall i,\ c_i=e_i.
+$$
+
+Pour $q>0$ classes, $N\ne0$, $\sum_i c_i=N$ et $e_i=N/q$ :
+
+$$
+X^2=\frac qN\sum_i c_i^2-N.
+$$
+
+Ces identités ne certifient pas une p-valeur ni une loi asymptotique sous dépendance.
+[Lean : nonneg](../lean/PRNG/Pearson.lean#L12) · [Lean : zero_iff](../lean/PRNG/Pearson.lean#L15) ·
+[Lean : uniform_expansion](../lean/PRNG/Pearson.lean#L38).
+
+### Compteur et Threefry
+
+Pour l'état $s_n=s_0+nd\pmod m$, avec $d$ inversible modulo $m$ :
+
+$$
+s_n=s_0\ \Longleftrightarrow\ m\mid n.
+$$
+
+Cela certifie la période de l'état, pas celle d'une projection de sortie.
+[Lean : return_iff_dvd](../lean/PRNG/Counter.lean#L28).
+
+Pour chaque clé fixée, le bloc Threefry2x32 à 20 tours formalisé est injectif :
+
+$$
+B_k(x)=B_k(y)\ \Longrightarrow\ x=y.
+$$
+
+La réduction de deux mots par XOR ne l'est pas :
+
+$$
+0\mathbin{\mathrm{xor}}0=1\mathbin{\mathrm{xor}}1=0.
+$$
+
+[Lean : block20_injective](../lean/PRNG/Threefry.lean#L99) ·
+[Lean : xor_fold_collision](../lean/PRNG/Threefry.lean#L105).
+La compilation Pallas/JAX, le débit matériel et l'indépendance des sorties
+ne sont pas établis par ces théorèmes. Voir [Pallas, Threefry et tests](prng-pallas-and-tests.md).
+
+## Catalogue exhaustif des preuves
+
+Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **317 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
+
+<details>
+<summary>Ouvrir les 317 déclarations et leurs sources Lean</summary>
 
 ## Allocation
 
@@ -68,6 +254,36 @@ Finite-law control corrections preserve the mean when the control has exact mean
 - [`PRNG.CertifiedControl.safe_weight_nonincrease`](../lean/PRNG/CertifiedControl.lean#L125)
 - [`PRNG.CertifiedControl.work_normalized_improvement`](../lean/PRNG/CertifiedControl.lean#L139)
 
+## CoarseControlCounterexample
+
+Exact four-state positive reversible kernel with invariant uniform law. Conditional averaging over two cells reduces marginal MSE from 2 to 4/3 but increases two-observation mean MSE from 1/10 to 7/15. This formal witness illustrates a known conditioning pitfall, not a novelty or production claim.
+
+[Source intégrale](../lean/PRNG/CoarseControlCounterexample.lean)
+
+- [`PRNG.CoarseControlCounterexample.detailed_balance`](../lean/PRNG/CoarseControlCounterexample.lean#L34)
+- [`PRNG.CoarseControlCounterexample.flip_involution`](../lean/PRNG/CoarseControlCounterexample.lean#L21)
+- [`PRNG.CoarseControlCounterexample.marginal_means_zero`](../lean/PRNG/CoarseControlCounterexample.lean#L46)
+- [`PRNG.CoarseControlCounterexample.marginal_mse_reduction`](../lean/PRNG/CoarseControlCounterexample.lean#L51)
+- [`PRNG.CoarseControlCounterexample.pair_means_zero`](../lean/PRNG/CoarseControlCounterexample.lean#L60)
+- [`PRNG.CoarseControlCounterexample.pair_mse_increase`](../lean/PRNG/CoarseControlCounterexample.lean#L66)
+- [`PRNG.CoarseControlCounterexample.projected_is_cell_mean`](../lean/PRNG/CoarseControlCounterexample.lean#L40)
+- [`PRNG.CoarseControlCounterexample.transition_positive`](../lean/PRNG/CoarseControlCounterexample.lean#L24)
+- [`PRNG.CoarseControlCounterexample.uniform_invariant`](../lean/PRNG/CoarseControlCounterexample.lean#L29)
+
+## ConditionalAveraging
+
+Classical finite conditional Monte Carlo: exact mean preservation, MSE and variance decomposition, nonnegative removed conditional variance, relation to an innovation control, and integer budget formula for uncorrelated replications. No automatic whole-chain variance reduction.
+
+[Source intégrale](../lean/PRNG/ConditionalAveraging.lean)
+
+- [`PRNG.ConditionalAveraging.conditional_budget_formula`](../lean/PRNG/ConditionalAveraging.lean#L58)
+- [`PRNG.ConditionalAveraging.innovation_correction_eq`](../lean/PRNG/ConditionalAveraging.lean#L50)
+- [`PRNG.ConditionalAveraging.mean_preserved`](../lean/PRNG/ConditionalAveraging.lean#L18)
+- [`PRNG.ConditionalAveraging.mse_decomposition`](../lean/PRNG/ConditionalAveraging.lean#L28)
+- [`PRNG.ConditionalAveraging.mse_nonincrease`](../lean/PRNG/ConditionalAveraging.lean#L43)
+- [`PRNG.ConditionalAveraging.removed_variance_nonneg`](../lean/PRNG/ConditionalAveraging.lean#L23)
+- [`PRNG.ConditionalAveraging.variance_decomposition`](../lean/PRNG/ConditionalAveraging.lean#L36)
+
 ## ControlExamples
 
 Exact four-seed witnesses: a fixed control preserves mean zero and reduces variance from 10 to 1; conservative certified coefficients also reduce variance. A coefficient fitted to the corrected observation produces variance zero but changes the mean from 0 to -1. These are finite mathematical examples, not measured gains on a deployed generator.
@@ -115,6 +331,27 @@ Exact bridge-gap cancellation, failure of product-score domination, failure of h
 - [`PRNG.DiagnosticObstructions.historicalMax_monotone`](../lean/PRNG/DiagnosticObstructions.lean#L42)
 - [`PRNG.DiagnosticObstructions.historicalMax_step`](../lean/PRNG/DiagnosticObstructions.lean#L33)
 - [`PRNG.DiagnosticObstructions.product_score_does_not_imply_componentwise_improvement`](../lean/PRNG/DiagnosticObstructions.lean#L22)
+
+## DrawBudget
+
+Minimal positive integer budget for a supplied A/n MSE envelope, rounding, equal-envelope sample savings, a failure-probability bound, and costs including setup and per-replicate raw draw counts. The budget is fixed before sampling. Equal envelopes do not imply equal unknown actual errors.
+
+[Source intégrale](../lean/PRNG/DrawBudget.lean)
+
+- [`PRNG.DrawBudget.gain_fraction_formula`](../lean/PRNG/DrawBudget.lean#L98)
+- [`PRNG.DrawBudget.match_budget_formula`](../lean/PRNG/DrawBudget.lean#L79)
+- [`PRNG.DrawBudget.match_budget_no_more`](../lean/PRNG/DrawBudget.lean#L92)
+- [`PRNG.DrawBudget.match_budget_sufficient`](../lean/PRNG/DrawBudget.lean#L86)
+- [`PRNG.DrawBudget.raw_draws_saved`](../lean/PRNG/DrawBudget.lean#L118)
+- [`PRNG.DrawBudget.required_le_iff`](../lean/PRNG/DrawBudget.lean#L27)
+- [`PRNG.DrawBudget.required_mse`](../lean/PRNG/DrawBudget.lean#L54)
+- [`PRNG.DrawBudget.required_positive`](../lean/PRNG/DrawBudget.lean#L14)
+- [`PRNG.DrawBudget.required_probability`](../lean/PRNG/DrawBudget.lean#L62)
+- [`PRNG.DrawBudget.required_rounding_bound`](../lean/PRNG/DrawBudget.lean#L42)
+- [`PRNG.DrawBudget.required_sufficient`](../lean/PRNG/DrawBudget.lean#L18)
+- [`PRNG.DrawBudget.sufficient_work_gain`](../lean/PRNG/DrawBudget.lean#L110)
+- [`PRNG.DrawBudget.tenfold_example`](../lean/PRNG/DrawBudget.lean#L123)
+- [`PRNG.DrawBudget.work_improves_iff`](../lean/PRNG/DrawBudget.lean#L104)
 
 ## DropoutIndex
 
@@ -340,6 +577,23 @@ Finite pushforward and product laws, with exact expectation identities. No assum
 - [`PRNG.FiniteLaw.expectation_product`](../lean/PRNG/LawOperations.lean#L49)
 - [`PRNG.FiniteLaw.expectation_sum`](../lean/PRNG/LawOperations.lean#L61)
 
+## MarkovDrawBudget
+
+Geometric covariance envelope connected to integer budgets, bias allowance and comparisons with distinct before/after covariance rates. Exact numerical parameter witnesses show that stronger dependence can erase a marginal variance gain. Empirical gaps are not covariance certificates.
+
+[Source intégrale](../lean/PRNG/MarkovDrawBudget.lean)
+
+- [`PRNG.MarkovDrawBudget.amplitude_nonneg`](../lean/PRNG/MarkovDrawBudget.lean#L13)
+- [`PRNG.MarkovDrawBudget.amplitude_positive`](../lean/PRNG/MarkovDrawBudget.lean#L18)
+- [`PRNG.MarkovDrawBudget.control_budget_formula`](../lean/PRNG/MarkovDrawBudget.lean#L52)
+- [`PRNG.MarkovDrawBudget.corrected_budget_no_more`](../lean/PRNG/MarkovDrawBudget.lean#L70)
+- [`PRNG.MarkovDrawBudget.correlation_erases_gain_example`](../lean/PRNG/MarkovDrawBudget.lean#L89)
+- [`PRNG.MarkovDrawBudget.correlation_penalty_example`](../lean/PRNG/MarkovDrawBudget.lean#L83)
+- [`PRNG.MarkovDrawBudget.geometric_variance_bound`](../lean/PRNG/MarkovDrawBudget.lean#L23)
+- [`PRNG.MarkovDrawBudget.planned_mse_bound`](../lean/PRNG/MarkovDrawBudget.lean#L37)
+- [`PRNG.MarkovDrawBudget.same_rate_example`](../lean/PRNG/MarkovDrawBudget.lean#L77)
+- [`PRNG.MarkovDrawBudget.same_rate_gain_formula`](../lean/PRNG/MarkovDrawBudget.lean#L59)
+
 ## MarkovOptimization
 
 Injective encoding of transition pairs and equality of finite histogram counts; uniform propagation identity; exact proof that appending negatives then truncating to the original length adds no antithetic samples. No floating-point/runtime guarantee.
@@ -350,6 +604,20 @@ Injective encoding of transition pairs and equality of finite histogram counts; 
 - [`PRNG.MarkovOptimization.full_length_antithetic_noop`](../lean/PRNG/MarkovOptimization.lean#L39)
 - [`PRNG.MarkovOptimization.pair_code_injective`](../lean/PRNG/MarkovOptimization.lean#L11)
 - [`PRNG.MarkovOptimization.uniform_propagation_row_sum`](../lean/PRNG/MarkovOptimization.lean#L33)
+
+## MeanSquareSampling
+
+Exact finite joint-law MSE of an average, complete cross-moment row bounds, the uncorrelated special case, and the connection to conservative control corrections. No independence or covariance estimate is inferred from diagnostic scores.
+
+[Source intégrale](../lean/PRNG/MeanSquareSampling.lean)
+
+- [`PRNG.MeanSquareSampling.average_error`](../lean/PRNG/MeanSquareSampling.lean#L12)
+- [`PRNG.MeanSquareSampling.average_preserves_mean`](../lean/PRNG/MeanSquareSampling.lean#L20)
+- [`PRNG.MeanSquareSampling.mse_covariance_allowance`](../lean/PRNG/MeanSquareSampling.lean#L78)
+- [`PRNG.MeanSquareSampling.mse_double_sum`](../lean/PRNG/MeanSquareSampling.lean#L30)
+- [`PRNG.MeanSquareSampling.mse_row_bound`](../lean/PRNG/MeanSquareSampling.lean#L46)
+- [`PRNG.MeanSquareSampling.mse_uncorrelated_bound`](../lean/PRNG/MeanSquareSampling.lean#L61)
+- [`PRNG.MeanSquareSampling.robust_control_average`](../lean/PRNG/MeanSquareSampling.lean#L93)
 
 ## MixerCollision
 
@@ -470,6 +738,23 @@ Exact descriptive mean, sample-variance and MSE formulas, affine transformation 
 - [`PRNG.ReplicatedEstimates.squared_error_decomposition`](../lean/PRNG/ReplicatedEstimates.lean#L68)
 - [`PRNG.ReplicatedEstimates.zero_variance_positive_mse`](../lean/PRNG/ReplicatedEstimates.lean#L107)
 
+## RiskConditioning
+
+Conditional integration preserves the original loss-event probabilities and Expected Shortfall hinge objective, including quantile atoms. Exact conditional MSE gains for fixed-threshold statistics and event-variance formula. Averaging losses before measuring risk can understate risk; an inclusive-tail-mean counterexample is verified. No Gaussian copula, floating-point implementation or adaptive quantile-error theorem is certified.
+
+[Source intégrale](../lean/PRNG/RiskConditioning.lean)
+
+- [`PRNG.RiskConditioning.averaging_losses_underestimates`](../lean/PRNG/RiskConditioning.lean#L92)
+- [`PRNG.RiskConditioning.collapsed_loss_risk_example`](../lean/PRNG/RiskConditioning.lean#L100)
+- [`PRNG.RiskConditioning.conditional_event_probability`](../lean/PRNG/RiskConditioning.lean#L11)
+- [`PRNG.RiskConditioning.conditional_quantile_minimizes`](../lean/PRNG/RiskConditioning.lean#L30)
+- [`PRNG.RiskConditioning.event_removed_variance`](../lean/PRNG/RiskConditioning.lean#L68)
+- [`PRNG.RiskConditioning.event_variance`](../lean/PRNG/RiskConditioning.lean#L49)
+- [`PRNG.RiskConditioning.hinge_of_mean_le`](../lean/PRNG/RiskConditioning.lean#L80)
+- [`PRNG.RiskConditioning.inclusive_tail_is_different`](../lean/PRNG/RiskConditioning.lean#L109)
+- [`PRNG.RiskConditioning.risk_objective_preserved`](../lean/PRNG/RiskConditioning.lean#L23)
+- [`PRNG.RiskConditioning.tail_mse_gain`](../lean/PRNG/RiskConditioning.lean#L42)
+
 ## Threefry
 
 BitVec32 inverse of the ARX mix for the archived rotations, injectivity of key additions and of the 20-round 64-bit block with explicit subkeys. The 32-bit XOR fold has a collision; block injectivity does not certify the folded PRNG or cryptographic quality. Threefry is credited to Random123.
@@ -531,3 +816,5 @@ Exact natural-number decomposition of portable 16-bit partial products, high-wor
 - [`PRNG.WideMultiply.intermediate_bounds`](../lean/PRNG/WideMultiply.lean#L32)
 - [`PRNG.WideMultiply.low_part_bound`](../lean/PRNG/WideMultiply.lean#L23)
 - [`PRNG.WideMultiply.partial_product_decomposition`](../lean/PRNG/WideMultiply.lean#L12)
+
+</details>

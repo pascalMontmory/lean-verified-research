@@ -1,6 +1,6 @@
 # Verified Lean Research
 
-**1033 theorems · 161 modules · 13 research areas**
+**1090 theorems · 167 modules · 13 research areas**
 
 [Français](README.fr.md) · [Verification report](verification/latest.json) · [Timestamp evidence](timestamps/README.md) · [Citation](CITATION.cff)
 
@@ -16,8 +16,8 @@ validity, experimental confirmation, financial profitability or originality.
 
 | Check | Result and evidence |
 | --- | --- |
-| Project compilation | **161 / 161 modules passed**, in a fresh build directory — [log](verification/build.log) |
-| Theorem audit | **1033 / 1033 passed** — [axiom reports](verification/axioms.txt) |
+| Project compilation | **167 / 167 modules passed**, in a fresh build directory — [log](verification/build.log) |
+| Theorem audit | **1090 / 1090 passed** — [axiom reports](verification/axioms.txt) |
 | Allowed axioms | Only `propext`, `Classical.choice` and `Quot.sound` |
 | Lean | `4.8.0`, compiler commit `df668f00e6c0` |
 | Mathlib | Pinned to `b5eba595428809e96f3ed113bc7ba776c5f801ac` |
@@ -42,13 +42,19 @@ source hashes, dependency revisions, compiler identity and per-theorem axioms.
 | Complexity obstructions | 62 | [Statements and sources](docs/complexity.md) |
 | Exact binary algebra | 9 | [Statements and sources](docs/binary-linear-algebra.md) |
 | Filtered twin-prime transfer | 50 | [Statements and sources](docs/filtered-twin-primes.md) |
-| PRNG, TACM and Monte Carlo | 260 | [Statements and sources](docs/prng-tacm.md) · [Coverage and remaining gaps](docs/tacm-coverage.md) |
+| PRNG, TACM and Monte Carlo | 317 | [Statements and sources](docs/prng-tacm.md) · [Coverage and remaining gaps](docs/tacm-coverage.md) |
 | Collatz–Montmory: dynamics, bounds and conditional normalization | 57 | [Statements](docs/collatz-montmory.md) · [Exact scope](docs/collatz-montmory-scope.en.md) |
 
 The catalogues link every theorem to its source declaration. They retain the
 original scope notes in English within a French navigation framework. Definitions
 and supporting lemmas are included. The theorem count is an inventory count,
 not a count of discoveries or a measure of mathematical significance.
+
+Every project page now displays its main equations in mathematical notation, with hypotheses and direct proof links. The complete declaration catalogues remain available in expandable sections. See [statement fidelity, witnesses and verification limits](docs/proof-scope.md).
+
+## Certified Monte Carlo draw budgets
+
+[Six modules](docs/monte-carlo-draw-budget.en.md) add 57 declarations: integer sample budgets from finite MSE envelopes, complete covariance checks, bias and cost allowances, conditional integration of loss probabilities and Expected Shortfall, and an exact four-state counterexample to inferring whole-chain gains from marginal variance reduction. Classical prior work is identified; no scientific novelty or production speedup is claimed.
 
 ## Monte Carlo estimation with unchanged raw draws
 
@@ -94,7 +100,7 @@ and Mempool on 9 December 2026.
 
 For the batch, OTS commits to the **TimeChain block hash**. The association between
 that block and the scientific manifest is attested by Securaw. It is not a direct
-OTS commitment to the manifest. The additional 493 theorems are not covered by
+OTS commitment to the manifest. The additional 550 theorems are not covered by
 that historical batch.
 
 The [evidence index and verification instructions](timestamps/README.md) state
@@ -103,11 +109,11 @@ they do not verify mathematical correctness or establish scientific priority.
 
 ## Scope of the Riemann and Andrica work
 
-The Montmory/Riemann files contain elementary results on twin-prime series,
+The arithmetic-series files contain elementary results on twin-prime series,
 arithmetic identities and related obstructions. Spectral certificates address
 limitations of inference from finite data. **This collection makes no claim to
-prove the Riemann Hypothesis or its extended version.** The separate paper claim
-of a 0.65532 bound on isolated zeros is outside this Lean archive.
+prove the Riemann Hypothesis or its extended version.** Claims from separate
+unverified manuscripts are not included as results of this archive.
 
 The Andrica work located during this audit contains written arguments, integer
 certificates and exhaustive checks up to 10⁸, but no Lean/Coq verification was
@@ -126,7 +132,7 @@ file hashes. Historical Git dates are metadata, not independent public timestamp
 attestations. This archive is published on 9 December 2026 without backdating.
 
 Use [CITATION.cff](CITATION.cff) and include the version or commit consulted when
-citing a result. This snapshot is tagged `v2026.12.09.5`; the initial snapshot remains at `v2026.12.09`.
+citing a result. This snapshot is tagged `v2026.12.09.6`; the initial snapshot remains at `v2026.12.09`.
 See [CONTRIBUTING.md](CONTRIBUTING.md) for proof and documentation requirements.
 
 | Directory | Contents |

@@ -6,6 +6,129 @@
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
+## Équations et portée des preuves
+
+### Vitesse radiale : critère exact de comparaison
+
+Pour deux états au même rayon $r>0$, avec $\rho_s,\rho_h>0$, $g_s>0$
+et les bilans supposés $rg_s=\rho_sv_s^2$, $rg_h=\rho_hv_h^2$ :
+
+$$
+\frac{|v_h|}{|v_s|}=\sqrt{\frac{\rho_s}{\rho_h}\frac{g_h}{g_s}},
+\qquad
+|v_h|>|v_s|\ \Longleftrightarrow
+\frac{g_h}{g_s}>\frac{\rho_h}{\rho_s}.
+$$
+
+Une densité plus faible ne suffit pas à démontrer une accélération : il faut
+aussi contrôler le gradient de pression $g$. Les vitesses sont comparées en
+valeur absolue. [Lean : radial_velocity_ratio](../lean/EnincaVortex/RadialComparison.lean#L24) ·
+[Lean : radial_amplification_iff](../lean/EnincaVortex/RadialComparison.lean#L45).
+
+### Géométrie barocline et moment angulaire
+
+Pour des composantes méridionales, la production définie par le produit
+vectoriel donne, lorsque $\rho\ne0$ :
+
+$$
+\frac{(a_r,0,a_z)\times(p_r,0,p_z)}{\rho^2}
+=\left(0,\frac{a_zp_r-a_rp_z}{\rho^2},0\right).
+$$
+
+Elle est nulle si les deux vecteurs sont parallèles. Une production non nulle
+n'implique pas une croissance universelle de la vitesse tangentielle.
+Pour $R,V$ dérivables et $R\ne0$, l'hypothèse sans couple conduit à :
+
+$$
+V'+\frac{R'V}{R}=0
+\quad\Longrightarrow\quad
+\frac{d}{dt}(RV)=0.
+$$
+
+[Lean : meridional](../lean/EnincaVortex/BaroclinicGeometry.lean#L43) ·
+[Lean : angular_momentum_derivative](../lean/EnincaVortex/BaroclinicGeometry.lean#L65) ·
+[Lean : no_universal_growth](../lean/EnincaVortex/BaroclinicGeometry.lean#L84).
+
+### Des bilans d'espèces aux fractions massiques
+
+On note $D_t=\partial_t+\mathbf v\cdot\nabla$ et
+$\mathcal C(f)=\partial_tf+\nabla\cdot(f\mathbf v)$.
+Pour des champs différentiables et une vitesse commune :
+
+$$
+\mathcal C(\rho q)=q\,\mathcal C(\rho)+\rho D_tq.
+$$
+
+Avec $\rho>0$, $q_a+q_v+q_c=1$, et les bilans d'air, de vapeur et de liquide
+$\mathcal C(\rho q_a)=0$, $\mathcal C(\rho q_v)=-m$,
+$\mathcal C(\rho q_c)=m$, Lean déduit :
+
+$$
+\mathcal C(\rho)=0,\qquad D_tq_a=0,\qquad
+D_t(q_v+q_c)=0,\qquad D_tq_c=\frac m\rho.
+$$
+
+Ces implications locales ne démontrent pas l'existence d'une solution globale
+ni la préservation globale des bornes des fractions.
+[Lean : conservative_product](../lean/EnincaVortex/SpeciesBalance.lean#L62) ·
+[Lean : species_balances_imply_fraction_rates](../lean/EnincaVortex/SpeciesBalance.lean#L134).
+
+### Enthalpie et chaleur latente
+
+Posons $h=q_ah_a(T)+q_vh_v(T)+q_ch_l(T)$,
+$c_p=q_ah_a'(T)+q_vh_v'(T)+q_ch_l'(T)$ et $L(T)=h_v(T)-h_l(T)$.
+Sous les bilans précédents et les hypothèses de différentiabilité :
+
+$$
+\rho D_th=\rho c_pD_tT-L(T)m.
+$$
+
+[Lean : species_enthalpy_balance](../lean/EnincaVortex/EnthalpyTransport.lean#L72).
+
+### De l'énergie totale à la température
+
+Sous les bilans d'espèces, l'équation de quantité de mouvement, une contrainte
+symétrique et les hypothèses de régularité des modules, le bilan d'énergie totale
+est équivalent au bilan thermique :
+
+$$
+\rho c_pD_tT
+=D_tp+\boldsymbol\tau:\nabla\mathbf v
+-\nabla\cdot\mathbf j_Q+Q+L(T)m.
+$$
+
+Pour $\rho c_p\ne0$, cette équation détermine $D_tT$ par division par
+$\rho c_p$. Le terme latent est compté une seule fois.
+La définition de l'énergie interne du mélange est celle du module lié.
+[Lean : total_iff_temperature](../lean/EnincaVortex/TemperatureEquivalence.lean#L59) ·
+[Lean : temperature_iff_rate](../lean/EnincaVortex/TemperatureEquivalence.lean#L103).
+
+### Obstruction dans une fermeture calorique
+
+À température et fraction totale $q_t$ fixées, le modèle littéral est
+$h_{\mathrm{lit}}(q)=[(1-q_t)c_{pa}+q_tc_{pv}-qL'(T)]T$.
+Sa compatibilité avec la dérivée de phase attendue satisfait :
+
+$$
+\frac{\partial h_{\mathrm{lit}}}{\partial q}=-TL'(T),
+\qquad
+\frac{\partial h_{\mathrm{lit}}}{\partial q}=-L(T)
+\ \Longleftrightarrow\ L(T)=TL'(T).
+$$
+
+C'est une condition vérifiée, et non une identité vraie pour toute chaleur
+latente. Un contre-exemple à chaleur latente constante positive est conservé.
+[Lean : phase_hasDerivAt](../lean/EnincaVortex/CaloricPhase.lean#L61) ·
+[Lean : phase_compatibility_iff](../lean/EnincaVortex/CaloricPhase.lean#L79) ·
+[Lean : constant_positive_witness](../lean/EnincaVortex/CaloricPhase.lean#L157).
+
+## Catalogue exhaustif des preuves
+
+Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **82 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
+
+<details>
+<summary>Ouvrir les 82 déclarations et leurs sources Lean</summary>
+
 ## RadialComparison
 
 [Source intégrale](../lean/EnincaVortex/RadialComparison.lean)
@@ -361,3 +484,5 @@ At T=0 the algebraic phase residual equals L, without division by T. This regula
 - [`EnincaVortex.CaloricPhase.constant_interior_witness`](../lean/EnincaVortex/CaloricPhase.lean#L188)
 
 Explicit interior witness qt=1/2,q=1/4,ca=c=2,cva=cvv=1,T=1,L=1: positive cp,cv,R and phase derivatives 0 and -1. Rational abstract witness, not experimental data.
+
+</details>

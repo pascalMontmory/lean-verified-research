@@ -6,6 +6,62 @@
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
+## Résultats en notation mathématique
+
+### Contrôler un facteur positif
+
+Soit $Q>0$, continue sur le segment entre $u$ et $v$, dérivable à l'intérieur.
+Si $\beta\ge0$ et $|Q'/Q|\le\beta$ sur cet intérieur, alors :
+
+$$
+\left|\log\frac{Q(v)}{Q(u)}\right|\le\beta|v-u|,
+\qquad
+e^{-\beta|v-u|}\le\frac{Q(v)}{Q(u)}\le e^{\beta|v-u|}.
+$$
+
+La borne logarithmique est une hypothèse sur la dérivée ; les bornes
+exponentielles sont les conclusions. Aucune dérivée aux extrémités n'est requise.
+[Lean : positive_weight_multiplicative_control](../lean/EnincaMath/PositiveWeightControl.lean#L70).
+
+### Écart relatif et écart absolu
+
+Sous les mêmes hypothèses :
+
+$$
+\left|\frac{Q(v)}{Q(u)}-1\right|\le e^{\beta|v-u|}-1,
+\qquad
+|Q(v)-Q(u)|\le Q(u)\bigl(e^{\beta|v-u|}-1\bigr).
+$$
+
+Ces inégalités peuvent contrôler une approximation par un poids constant
+une fois leurs hypothèses établies dans le programme utilisateur.
+[Lean : positive_weight_deviation_control](../lean/EnincaMath/PositiveWeightDeviation.lean#L17).
+
+### Une borne terminale strictement non atteinte
+
+Soient $h,\eta>0$, $D(0)=0$ et $D$ une fonction $\eta$-lipschitzienne
+sur $[0,h]$. Supposons $D$ dérivable en $h$ et $|D(t)|\le\eta h$
+dans un voisinage ouvert de $h$. Alors :
+
+$$
+|D(h)|<\eta h.
+$$
+
+La borne dans un voisinage de l'extrémité est nécessaire à cet énoncé ;
+une borne sur le seul segment n'a pas la même portée.
+[Lean : g2_support_strict_terminal](../lean/EnincaMath/GlobalAmplitudeThreshold.lean#L58).
+
+Les constructions de profils, d'atteinte et de supremum du catalogue ont leurs
+propres hypothèses. Ces résultats d'analyse ne valident pas implicitement
+une équation physique qui les réutilise.
+
+## Catalogue exhaustif des preuves
+
+Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **52 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
+
+<details>
+<summary>Ouvrir les 52 déclarations et leurs sources Lean</summary>
+
 ## PrescribedKAttainment
 
 [Source intégrale](../lean/EnincaMath/PrescribedKAttainment.lean)
@@ -265,3 +321,5 @@ For M,epsilon>=0, eta,h>0, delta>eta*h and lambda nonzero: exists a,E satisfying
 - [`EnincaMath.superthreshold_energy_bound`](../lean/EnincaMath/SuperthresholdBound.lean#L17)
 
 For every real k and every SuperthresholdAdmissible pair a,E, under M,epsilon>=0, eta,h>0, delta>eta*h and lambda nonzero: abs(E(h)-E(0)) <= ((3*M*epsilon+eta)*h)/abs(lambda). Includes M=0, epsilon=0 and lambda<0. No attainment premise or IsGreatest theorem. The unchanged class retains global amplitude; that clause and the strict delta condition are not needed by this upper-bound proof. No physical validation.
+
+</details>

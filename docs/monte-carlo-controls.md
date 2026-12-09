@@ -25,20 +25,20 @@ flowchart LR
 
 ## Certificat de gain
 
-Soit une loi finie explicite, un estimateur `F`, une cible `a` et un contrôle
-`Z`. On considère `F_b=F-bZ`, avec un coefficient réel fixé. Lean vérifie :
+Soit une loi finie explicite, un estimateur $F$, une cible $a$ et un contrôle
+$Z$. On considère $F_b=F-bZ$, avec un coefficient réel fixé. Lean vérifie :
 
 ```math
 \mathbb E[F_b]=\mathbb E[F]-b\mathbb E[Z],\qquad
 \operatorname{MSE}(F_b,a)=\operatorname{MSE}(F,a)-2bC+b^2V,
 ```
 
-où `C=E[(F-a)Z]` et `V=E[Z²]`. Si `E[Z]=0`, l'espérance est préservée et
-`C=E[FZ]` ne dépend pas de la cible inconnue. Cela préserve l'absence de biais
+où $C=\mathbb E[(F-a)Z]$ et $V=\mathbb E[Z^2]$. Si $\mathbb E[Z]=0$, l'espérance est préservée et
+$C=\mathbb E[FZ]$ ne dépend pas de la cible inconnue. Cela préserve l'absence de biais
 si l'estimateur initial est lui-même sans biais ; cela ne corrige pas un biais
 initial du modèle ou du générateur.
 
-Avec des **bornes valides** `0≤ℓ≤C`, `V≤u` et `u>0`, le choix conservateur est :
+Avec des **bornes valides** $0\le \ell \le C$, $V\le u$ et $u>0$, le choix conservateur est :
 
 ```math
 b=\frac{\ell}{u},\qquad
@@ -57,7 +57,7 @@ la tâche de production restent des obligations séparées.
 
 ## Tolérance sur le coefficient et coût du calcul
 
-Si le coefficient effectivement utilisé est un réel fixe `b≥0` satisfaisant
+Si le coefficient effectivement utilisé est un réel fixe $b\ge 0$ satisfaisant
 `|b-ℓ/u|≤ε`, Lean prouve :
 
 ```math
@@ -68,7 +68,7 @@ Cela quantifie l'effet d'une erreur de coefficient. Cela ne vérifie pas
 l'arithmétique flottante entière d'une implémentation Python.
 
 Une réduction de variance doit aussi compenser le coût de la correction. Pour
-un coût initial `c>0`, un surcoût `h≥0`, une variance initiale `A`, une variance
+un coût initial $c>0$, un surcoût $h\ge 0$, une variance initiale $A$, une variance
 nouvelle `B≤A-G`, le certificat suivant est vérifié :
 
 ```math
@@ -76,19 +76,19 @@ Ah<G(c+h)\quad\Longrightarrow\quad B(c+h)<Ac.
 ```
 
 Ce résultat compare les produits variance × coût. Il ne mesure aucun temps
-d'exécution et n'établit pas à lui seul une loi de variance en `1/N`.
+d'exécution et n'établit pas à lui seul une loi de variance en $1/N$.
 
 Source : [CertifiedControl](../lean/PRNG/CertifiedControl.lean).
 
 ## Coefficients déterminés avant les valeurs corrigées
 
-Pour un noyau conditionnel exact `K(x,·)`, on définit l'innovation :
+Pour un noyau conditionnel exact $K(x,\cdot)$, on définit l'innovation :
 
 ```math
 Z(x,y)=g(x,y)-\mathbb E_{Y\sim K(x,\cdot)}[g(x,Y)].
 ```
 
-Sa moyenne conditionnelle est nulle. Un coefficient `b(x)` peut donc dépendre
+Sa moyenne conditionnelle est nulle. Un coefficient $b(x)$ peut donc dépendre
 de l'état de conditionnement, qui peut contenir tout le passé. Lean vérifie
 la préservation de l'espérance, sans hypothèse de stationnarité. Il vérifie
 également le cas d'un coefficient obtenu à partir d'un échantillon pilote sous
@@ -111,14 +111,14 @@ Source : [PredictableControl](../lean/PRNG/PredictableControl.lean).
 
 ## Un noyau approché peut introduire du biais
 
-Si la transition suit `K` mais que le centrage utilise `L`, Lean vérifie :
+Si la transition suit $K$ mais que le centrage utilise $L$, Lean vérifie :
 
 ```math
 \mathbb E[F_{\mathrm{corr}}]-\mathbb E[F]
 =\mathbb E_X\!\left[b(X)\bigl(\mathbb E_L g(X,Y)-\mathbb E_K g(X,Y)\bigr)\right].
 ```
 
-Pour `l(x)≤g(x,y)≤r(x)`, le biais satisfait :
+Pour $l(x)\le g(x,y)\le r(x)$, le biais satisfait :
 
 ```math
 \left|\mathbb E[F_{\mathrm{corr}}]-\mathbb E[F]\right|
@@ -133,14 +133,14 @@ Source : [KernelControlBias](../lean/PRNG/KernelControlBias.lean).
 ## Témoins exacts et contre-exemple
 
 Sur les quatre graines équiprobables définissant deux signes indépendants
-`U,V∈{-1,1}`, Lean vérifie les cas suivants :
+$U,V\in\{-1,1\}$, Lean vérifie les cas suivants :
 
 | Cas | Résultat exact |
 | --- | --- |
-| Estimateur initial `F=3U+V` | Espérance 0, variance 10. |
-| Contrôle `Z=U`, coefficient fixe 3 | `F-3U=V`, espérance 0, variance 1. |
-| Bornes conservatrices `ℓ=2,u=2`, coefficient 1 | Variance au plus 8. |
-| Estimateur initial `U`, coefficient dépendant de la valeur `b=U+1` | `U-(U+1)U=-1` : variance nulle, mais espérance -1 au lieu de 0. |
+| Estimateur initial $F=3U+V$ | Espérance 0, variance 10. |
+| Contrôle $Z=U$, coefficient fixe 3 | `F-3U=V`, espérance 0, variance 1. |
+| Bornes conservatrices $\ell =2,u=2$, coefficient 1 | Variance au plus 8. |
+| Estimateur initial $U$, coefficient dépendant de la valeur $b=U+1$ | `U-(U+1)U=-1` : variance nulle, mais espérance -1 au lieu de 0. |
 
 Ces témoins ne sont pas des gains mesurés sur un générateur réel. Le dernier
 montre pourquoi conserver les tirages ne suffit pas à garantir l'absence de

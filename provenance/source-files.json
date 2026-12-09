@@ -20,7 +20,7 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "3b50f8d094489315c8092cdfeac1cc5a8db7f3cffe973278b62bb47760bf06c4",
-      "published_sha256": "1d2e0ed0cf9dda62e80c3f7bed75bff4011602931741ee5e614637cd38633752",
+      "published_sha256": "81d1a5eeb8d88180fded942186276c8f4eac3ae5ba13345f6b2e8c2cdd735083",
       "byte_identical": false,
       "publication_change": "Packaging-only adaptation: combined programme roots, complete theorem inventory and axiom audit including the PRNG/TACM and TwinTransfer update."
     },
@@ -2095,7 +2095,7 @@
       "file": "lean/PRNG.lean",
       "source_kind": "New Lean formalization in this public archive",
       "formalization_date": "2026-12-09",
-      "published_sha256": "f4bc125ca7c321c6c3d3d1fa3342f7f2740f47e13845ae57244a990e8c71289e",
+      "published_sha256": "24be6721909199cb23d7bbd5f408620a1557f9e6b41dad485937f61e50bc0545",
       "inspiration_index": "provenance/prng-tacm-sources.json",
       "historical_timestamp_coverage": false
     },
@@ -2457,6 +2457,54 @@
       "formalization_date": "2026-12-09",
       "published_sha256": "08e1bddf476f77aa39ce79d706436ddc33e323bda0fda332f2c68365fd96a01f",
       "scope_document": "docs/monte-carlo-controls.md",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/MeanSquareSampling.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "c97b638e423309b5088cd69932bd7fd73df8e46bd2d185935eba8308fce57ca1",
+      "scope_document": "docs/monte-carlo-draw-budget.md",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/DrawBudget.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "af0ef6e877c67458c93d703942c4896eb03b42d7bcdf4cc2f869b3da9490c74d",
+      "scope_document": "docs/monte-carlo-draw-budget.md",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/MarkovDrawBudget.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "01ab30c2f6d0e8e2bded844780e6978d486472e29d28a3d2584d9deaf781955f",
+      "scope_document": "docs/monte-carlo-draw-budget.md",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/ConditionalAveraging.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "3cd9c25966ea50bd13d8cc91d99f66d11e3286fb41f008bbbc514c401d7c6fdd",
+      "scope_document": "docs/monte-carlo-draw-budget.md",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/CoarseControlCounterexample.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "d60f1022498c6bd1bbad66b0f1a8eb79afb178ee495bb6686c158028cd128ce2",
+      "scope_document": "docs/monte-carlo-draw-budget.md",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/RiskConditioning.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "afd0d4529b129e1e2ecdb692fdebd47b08ce1d572392dd696b0d5ad9aa8cbf0e",
+      "scope_document": "docs/monte-carlo-draw-budget.md",
       "historical_timestamp_coverage": false
     }
   ],

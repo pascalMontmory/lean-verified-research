@@ -8,6 +8,66 @@ Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte s
 
 Ce dossier vérifie des identités algébriques finies et des obstructions à des schémas restreints de test d’identité polynomiale. Il ne démontre ni P≠NP, ni VP≠VNP, ni des bornes inférieures générales pour les circuits.
 
+## Identités exactes et obstructions
+
+### Volumes binomiaux
+
+Pour des entiers naturels, poser $V(s,r)=\sum_{i=0}^r\binom si$.
+Le module démontre :
+
+$$
+\sum_{m=0}^R\binom{s+1}{m+1}V(s,m)=V(s,R)V(s,R+1),
+$$
+
+$$
+\sum_{j=0}^R\binom sj V(s+1,j)=V(s,R)^2.
+$$
+
+[Lean : weightedVolume](../lean/Complexity/QuotaBallBinomialIdentity.lean#L31) ·
+[Lean : weightedSquare](../lean/Complexity/QuotaBallBinomialIdentity.lean#L46).
+
+### Obstruction à une reconstruction par projections
+
+Sur un corps, pour des matrices de dimensions compatibles :
+
+$$
+Hu=0\quad\Longrightarrow\quad H(uv^{\mathsf T})G^{\mathsf T}=0.
+$$
+
+C'est le calcul de rang un formalisé. L'existence d'un vecteur dense $u$
+dans un noyau commun et les conclusions complètes de complexité ne sont
+pas cachées dans cette implication.
+[Lean : rank_one_product](../lean/Complexity/SparseZeroCutoff.lean#L23) ·
+[Lean : left_sketch_zero](../lean/Complexity/SparseZeroCutoff.lean#L28).
+
+### Contribution locale à un seuil
+
+Pour $r,t\in\mathbb N$, définir
+$c(r,t)=\frac18\mathbf1_{r\le t}+\frac14\mathbf1_{r\le t+1}-\frac38\mathbf1_{r\le t+2}$.
+Alors :
+
+$$
+c(r,t)=\begin{cases}
+-3/8,&r=t+2,\\
+-1/8,&r=t+1,\\
+0,&\text{sinon},
+\end{cases}
+\qquad |c(r,t)|\le\frac38.
+$$
+
+[Lean : pair_local_cases](../lean/Complexity/PairBlockThreshold.lean#L41) ·
+[Lean : abs_pair_local_le](../lean/Complexity/PairBlockThreshold.lean#L83).
+
+Ces résultats sont des étapes algébriques et des contre-exemples précisément
+délimités. Ils ne constituent pas une preuve de $\mathrm P\ne\mathrm{NP}$.
+
+## Catalogue exhaustif des preuves
+
+Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **62 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
+
+<details>
+<summary>Ouvrir les 62 déclarations et leurs sources Lean</summary>
+
 ## AdaptiveBranchCounterexample
 
 [Source intégrale](../lean/Complexity/AdaptiveBranchCounterexample.lean)
@@ -134,3 +194,5 @@ Ce dossier vérifie des identités algébriques finies et des obstructions à de
 - [`TransferEncodingObstructions.mixed_lengths_cancel_at_one`](../lean/Complexity/TransferEncodingObstructions.lean#L24)
 - [`TransferEncodingObstructions.mixed_lengths_nonzero_at_two`](../lean/Complexity/TransferEncodingObstructions.lean#L27)
 - [`TransferEncodingObstructions.scalar_path_cancellation`](../lean/Complexity/TransferEncodingObstructions.lean#L14)
+
+</details>

@@ -6,6 +6,76 @@
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
+## Équations comptables et invariants
+
+### Valeur nette d'une vente
+
+Notons $q_r$ la quantité revendable après frais en actif de base, $s$ la
+quantité vendue, $p_s$ son prix, $f_s$ le taux de frais de vente dans la
+devise de cotation, $p_m$ le prix de valorisation du reliquat et $C$ les
+autres coûts définis par `Terms`. Le journal construit satisfait :
+
+$$
+V=(q_r-s)p_m+s(1-f_s)p_s-C.
+$$
+
+Pour une position entièrement revendue, avec $q_r>0$ et $f_s<1$ :
+
+$$
+V\ge0\quad\Longleftrightarrow\quad
+p_s\ge\frac{C}{q_r(1-f_s)}.
+$$
+
+Les conversions des frais en devises tierces sont incluses dans $C$. Ce sont
+des identités du journal formalisé, pas une garantie de profit ou d'exécution.
+[Lean : value_reduction](../lean/EnincaFinance/SpotLedger.lean#L94) ·
+[Lean : closed_threshold](../lean/EnincaFinance/SpotLedger.lean#L102).
+
+### Frais nets : une seule comptabilisation
+
+Pour un principal $P$ et des frais $F$ dans le même actif, remplacer un
+mouvement net par deux mouvements conserve tous les soldes et la valeur :
+
+$$
+\operatorname{solde}\bigl([P-F]\mathbin{+\!+}J\bigr)
+=\operatorname{solde}\bigl([P,-F]\mathbin{+\!+}J\bigr).
+$$
+
+La notation $+\!+$ désigne la concaténation de listes de mouvements.
+[Lean : net_fee_equivalent](../lean/EnincaFinance/NetFee.lean#L11).
+
+### Réservation et libération
+
+Pour un état valide, une réservation d'un montant entier $q$ dans l'actif
+$a$ réussit exactement lorsque :
+
+$$
+R_a+q\le B_a,
+$$
+
+où $R_a$ est le montant déjà réservé et $B_a$ le solde.
+[Lean : reserve_success_iff_capacity](../lean/EnincaFinance/ReservationCapacity.lean#L17).
+
+La transition de libération, identifiée par $k$, est idempotente sur l'état :
+
+$$
+\operatorname{next}(\operatorname{next}(S,k),k)
+=\operatorname{next}(S,k).
+$$
+
+Le statut de réponse peut distinguer la première libération d'une répétition.
+La preuve concerne l'état et conserve les soldes, sous les invariants précisés
+dans les théorèmes de correction. Elle ne certifie pas un serveur de marché.
+[Lean : state_idempotent](../lean/EnincaFinance/FullRelease.lean#L116) ·
+[Lean : release_sound](../lean/EnincaFinance/FullRelease.lean#L147).
+
+## Catalogue exhaustif des preuves
+
+Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **54 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
+
+<details>
+<summary>Ouvrir les 54 déclarations et leurs sources Lean</summary>
+
 ## SpotLedger
 
 [Source intégrale](../lean/EnincaFinance/SpotLedger.lean)
@@ -118,3 +188,5 @@ Nine closed propositions on explicit Nat-identity/Bool-asset fixtures and per-as
 - [`EnincaFinance.FullRelease.Checks.release_order_is_not_full_state_commutation`](../lean/EnincaFinance/FullReleaseChecks.lean#L95)
 
 One existing closed counterexample: the released lists differ for the two specified call orders. This refutes full-state commutation in this list representation; it asserts neither general noncommutation nor a new equality of balances/reserves. Same historical declaration, without new proof or scientific admission.
+
+</details>
