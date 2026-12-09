@@ -10,7 +10,9 @@
     "montmory-riemann": "Montmory",
     "spectral-transfer": "SpectralTransfer",
     "complexity": "Complexity",
-    "binary-linear-algebra": "Exact"
+    "binary-linear-algebra": "Exact",
+    "filtered-twin-primes": "Transfer",
+    "prng-tacm": "PRNG"
   },
   "implicit_cross_programme_hypotheses": false
 }

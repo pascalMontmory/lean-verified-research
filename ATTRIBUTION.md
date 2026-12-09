@@ -18,6 +18,15 @@ Lean et Mathlib ainsi que leurs dépendances restent soumis à leurs propres
 licences. Leurs sources ne sont pas redistribuées dans cette collection.
 Les références et révisions sont dans le manifeste Lake.
 
+Le volet PRNG/TACM reprend des résultats classiques de probabilité finie,
+d’entropie, de variance, d’allocation et de risque. La formulation de
+l’Expected Shortfall par minimisation avec atomes est attribuée à
+[Rockafellar et Uryasev](https://sites.math.washington.edu/~rtr/papers/rtr187-CVaR2.pdf).
+Les propriétés spécifiques aux constantes des moteurs et les contre-exemples
+restent limités aux modèles formels indiqués. Les [sources mathématiques
+inspectées](provenance/prng-tacm-sources.json) sont distinguées des nouvelles
+preuves Lean. Aucun avis ni soutien des auteurs cités n’est revendiqué.
+
 Les anciens certificats horodatés conservent leur crédit original « Eninca » :
 leurs octets ne sont pas modifiés pour changer une attribution ou une date.
 La publication présente n’affirme aucune antériorité scientifique nouvelle

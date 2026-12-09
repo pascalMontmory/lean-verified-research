@@ -7736,6 +7736,390 @@
         "Exact.reduce_correct",
         "Exact.sparse_row_correct"
       ]
+    },
+    {
+      "file": "lean/Transfer/Basic.lean",
+      "program_id": "filtered-twin-primes",
+      "scope": "Exact finite prime sieve, twin-prime counting, separation and reconstruction identities; residue injectivity and counterexample to reconstructing joint counts from local marginals.",
+      "declarations": [
+        "TwinTransfer.conditional_coefficient",
+        "TwinTransfer.different_joint_counts",
+        "TwinTransfer.filtered_twin_count_eq_sieve",
+        "TwinTransfer.prime_of_no_small_prime_divisor",
+        "TwinTransfer.prod_indicators",
+        "TwinTransfer.reconstruction_error",
+        "TwinTransfer.residue_summary_card",
+        "TwinTransfer.residue_summary_injective",
+        "TwinTransfer.same_local_marginals",
+        "TwinTransfer.sum_by_summary",
+        "TwinTransfer.twin_iff_survives",
+        "TwinTransfer.two_block_separation"
+      ]
+    },
+    {
+      "file": "lean/Transfer/CollatzCutoff.lean",
+      "program_id": "filtered-twin-primes",
+      "scope": "Finite decision horizon and equivalence of the rational raw Collatz score with a logarithmic score. No assumption of the full Collatz conjecture.",
+      "declarations": [
+        "TwinTransfer.firstHit_time_pos",
+        "TwinTransfer.integer_score_iff_log_score",
+        "TwinTransfer.rawFilter_iff_bounded",
+        "TwinTransfer.score_time_bound"
+      ]
+    },
+    {
+      "file": "lean/Transfer/Interpolation.lean",
+      "program_id": "filtered-twin-primes",
+      "scope": "Exact counting polynomial, degree, primality link, interpolation uniqueness and a missing joint-term counterexample.",
+      "declarations": [
+        "TwinTransfer.interpolation_missing_joint_term",
+        "TwinTransfer.interpolation_unique",
+        "TwinTransfer.sample_polynomials",
+        "TwinTransfer.sievePolynomial_degree",
+        "TwinTransfer.sievePolynomial_eval_one",
+        "TwinTransfer.sievePolynomial_eval_zero",
+        "TwinTransfer.sievePolynomial_eval_zero_twins",
+        "TwinTransfer.survival_on_primeTests",
+        "TwinTransfer.violationCount_eq_zero"
+      ]
+    },
+    {
+      "file": "lean/Transfer/Limits.lean",
+      "program_id": "filtered-twin-primes",
+      "scope": "Uniform cutoff-transfer and truncation-error statements under their explicit approximation and limit hypotheses.",
+      "declarations": [
+        "TwinTransfer.cutoff_error_bound",
+        "TwinTransfer.uniform_cutoff_transfer"
+      ]
+    },
+    {
+      "file": "lean/Transfer/SparseThreshold.lean",
+      "program_id": "filtered-twin-primes",
+      "scope": "Fixed-horizon support bounds, zero normalized limits and conditional power-saving consequences. The Inselmann source theorem remains an explicit hypothesis, not a proved Lean result here.",
+      "declarations": [
+        "TwinTransfer.boundedRawFilter_count_le",
+        "TwinTransfer.boundedRawFilter_normalized_zero",
+        "TwinTransfer.boundedRawFilter_support",
+        "TwinTransfer.collatzStep_pos",
+        "TwinTransfer.count_le_small_add_exceptions",
+        "TwinTransfer.criticalScore_bounds",
+        "TwinTransfer.fast_hit_log_bound",
+        "TwinTransfer.firstHit_start_bound",
+        "TwinTransfer.iterate_collatz_pos",
+        "TwinTransfer.le_twice_collatzStep",
+        "TwinTransfer.log_sq_div_rpow_tendsto_zero",
+        "TwinTransfer.natural_power_bound_negligible",
+        "TwinTransfer.negligible_of_exception_bound",
+        "TwinTransfer.orbitLower_of_multiplicative",
+        "TwinTransfer.power_saving_negligible",
+        "TwinTransfer.rawFilter_log_bound",
+        "TwinTransfer.raw_twins_negligible_from_orbit_input",
+        "TwinTransfer.raw_twins_zero_from_inselmann",
+        "TwinTransfer.raw_twins_zero_of_power_exceptions",
+        "TwinTransfer.sparseOrbitLower_of_inselmann_input",
+        "TwinTransfer.sqrt_three_log_rate",
+        "TwinTransfer.start_le_iterate_scale",
+        "TwinTransfer.supercritical_raw_twins_zero"
+      ]
+    },
+    {
+      "file": "lean/PRNG/Allocation.lean",
+      "program_id": "prng-tacm",
+      "scope": "Continuous positive allocation: square certificate, global lower bound, attained budget and objective. The variance objective, independence and unbiasedness are not inferred from diagnostic scores.",
+      "declarations": [
+        "PRNG.Allocation.allocation_budget_bound",
+        "PRNG.Allocation.allocation_minimum_bound",
+        "PRNG.Allocation.allocation_square_certificate",
+        "PRNG.Allocation.optimal_budget",
+        "PRNG.Allocation.optimal_objective"
+      ]
+    },
+    {
+      "file": "lean/PRNG/CalibrationIntervals.lean",
+      "program_id": "prng-tacm",
+      "scope": "Finite partition-of-[0,1] CDF identity for randomized discrete PIT. The actual atom probabilities and conditional independent uniform randomization must be supplied; no PRNG independence theorem.",
+      "declarations": [
+        "PRNG.CalibrationIntervals.clippedMass_identity",
+        "PRNG.CalibrationIntervals.cumulative_partition",
+        "PRNG.CalibrationIntervals.intervalCDF_bounds",
+        "PRNG.CalibrationIntervals.randomized_pit_mixture",
+        "PRNG.CalibrationIntervals.weighted_intervalCDF"
+      ]
+    },
+    {
+      "file": "lean/PRNG/Counter.lean",
+      "program_id": "prng-tacm",
+      "scope": "Counter-mode state recurrence and exact return times modulo 2^64 for the actual odd lane step; lane reindexing and permutation of evaluated indices. Not the LCG V2.03 or an output-period theorem.",
+      "declarations": [
+        "PRNG.Counter.evaluation_order",
+        "PRNG.Counter.lane_reindex",
+        "PRNG.Counter.montmory_counter_period",
+        "PRNG.Counter.montmory_step_odd",
+        "PRNG.Counter.odd_step_isUnit",
+        "PRNG.Counter.return_iff_dvd",
+        "PRNG.Counter.state_add",
+        "PRNG.Counter.state_recurrence"
+      ]
+    },
+    {
+      "file": "lean/PRNG/DiagnosticObstructions.lean",
+      "program_id": "prng-tacm",
+      "scope": "Exact bridge-gap cancellation, failure of product-score domination, failure of high-bit additivity, persistence of historical maxima, and uniform pairs with non-independent triples in cycle 0011.",
+      "declarations": [
+        "PRNG.DiagnosticObstructions.bridge_gap_zero",
+        "PRNG.DiagnosticObstructions.cycle_not_three_way_independent",
+        "PRNG.DiagnosticObstructions.cycle_pairs_uniform",
+        "PRNG.DiagnosticObstructions.cycle_period_four",
+        "PRNG.DiagnosticObstructions.cycle_triple_zero_count",
+        "PRNG.DiagnosticObstructions.cycle_zero_count",
+        "PRNG.DiagnosticObstructions.high_bits_not_additive",
+        "PRNG.DiagnosticObstructions.historicalMax_cannot_decay",
+        "PRNG.DiagnosticObstructions.historicalMax_initial",
+        "PRNG.DiagnosticObstructions.historicalMax_monotone",
+        "PRNG.DiagnosticObstructions.historicalMax_step",
+        "PRNG.DiagnosticObstructions.product_score_does_not_imply_componentwise_improvement"
+      ]
+    },
+    {
+      "file": "lean/PRNG/Entropy.lean",
+      "program_id": "prng-tacm",
+      "scope": "Nonnegativity and log-cardinality upper bound for a finite marginal law, and normalized bounds for at least two bins. Not an entropy-rate or independence guarantee.",
+      "declarations": [
+        "PRNG.FiniteLaw.entropy_atom_bound",
+        "PRNG.FiniteLaw.entropy_le_log_card",
+        "PRNG.FiniteLaw.entropy_nonneg",
+        "PRNG.FiniteLaw.mass_le_one",
+        "PRNG.FiniteLaw.normalized_entropy_bounds"
+      ]
+    },
+    {
+      "file": "lean/PRNG/ExpectedShortfall.lean",
+      "program_id": "prng-tacm",
+      "scope": "Finite-law quantile inequalities imply global minimization of the hinge objective; atom-corrected formula, exact discrete example, Lipschitz hinge and stability under a specified finite coupling. No DKW or CLT.",
+      "declarations": [
+        "PRNG.ExpectedShortfall.atom_corrected_formula",
+        "PRNG.ExpectedShortfall.atom_example_es",
+        "PRNG.ExpectedShortfall.atom_example_minimum",
+        "PRNG.ExpectedShortfall.atom_example_quantile",
+        "PRNG.ExpectedShortfall.conditional_tail_is_different",
+        "PRNG.ExpectedShortfall.coupled_es_bound",
+        "PRNG.ExpectedShortfall.coupled_objective_bound",
+        "PRNG.ExpectedShortfall.hinge_lipschitz",
+        "PRNG.ExpectedShortfall.hinge_lower_left",
+        "PRNG.ExpectedShortfall.hinge_lower_right",
+        "PRNG.ExpectedShortfall.quantile_minimizes"
+      ]
+    },
+    {
+      "file": "lean/PRNG/Feistel.lean",
+      "program_id": "prng-tacm",
+      "scope": "Boolean-word XOR cancellation, explicit inverse, equivalence and bijectivity of three arbitrary Feistel rounds. Not verification of a C compiler or cryptographic security.",
+      "declarations": [
+        "PRNG.Feistel.backward_forward",
+        "PRNG.Feistel.forward_backward",
+        "PRNG.Feistel.round_bijective",
+        "PRNG.Feistel.three_rounds_bijective",
+        "PRNG.Feistel.xor_cancel"
+      ]
+    },
+    {
+      "file": "lean/PRNG/FiniteDynamics.lean",
+      "program_id": "prng-tacm",
+      "scope": "Dirac expectation and exact TV to uniform; expectation invariant under permutation; affine unit inverse/injectivity and V2.03 multiplier-unit certificate. Full LCG period is not proved here.",
+      "declarations": [
+        "PRNG.FiniteDynamics.affine_injective",
+        "PRNG.FiniteDynamics.affine_inverse",
+        "PRNG.FiniteDynamics.point_expectation",
+        "PRNG.FiniteDynamics.point_tv_uniform",
+        "PRNG.FiniteDynamics.uniform_permutation_expectation",
+        "PRNG.FiniteDynamics.v203_constants",
+        "PRNG.FiniteDynamics.v203_multiplier_unit"
+      ]
+    },
+    {
+      "file": "lean/PRNG/FiniteKernel.lean",
+      "program_id": "prng-tacm",
+      "scope": "Finite stochastic-kernel contraction, perturbation and hybrid-sum bounds. Construction of full path conditionals from an arbitrary block law remains outside this module.",
+      "declarations": [
+        "PRNG.FiniteLaw.hybrid_error_sum",
+        "PRNG.FiniteLaw.hybrid_observable_bound",
+        "PRNG.FiniteLaw.kernel_l1_contraction",
+        "PRNG.FiniteLaw.tv_bind_kernel_change",
+        "PRNG.FiniteLaw.tv_bind_nonexpansive"
+      ]
+    },
+    {
+      "file": "lean/PRNG/FiniteLaw.lean",
+      "program_id": "prng-tacm",
+      "scope": "Explicit normalized finite laws, expectation, total variation and its oscillation bound, bias-variance identity and Popoviciu bound. No implicit randomness or independence.",
+      "declarations": [
+        "PRNG.FiniteLaw.centered_expectation_zero",
+        "PRNG.FiniteLaw.expectation_add",
+        "PRNG.FiniteLaw.expectation_bounds",
+        "PRNG.FiniteLaw.expectation_const",
+        "PRNG.FiniteLaw.expectation_difference_centered",
+        "PRNG.FiniteLaw.expectation_mono",
+        "PRNG.FiniteLaw.expectation_nonneg",
+        "PRNG.FiniteLaw.expectation_smul",
+        "PRNG.FiniteLaw.expectation_tv_bound",
+        "PRNG.FiniteLaw.mse_bias_variance",
+        "PRNG.FiniteLaw.tv_le_one",
+        "PRNG.FiniteLaw.tv_nonneg",
+        "PRNG.FiniteLaw.tv_triangle",
+        "PRNG.FiniteLaw.variance_bounded",
+        "PRNG.FiniteLaw.variance_nonneg"
+      ]
+    },
+    {
+      "file": "lean/PRNG/FiniteProbability.lean",
+      "program_id": "prng-tacm",
+      "scope": "Finite-law Markov inequality, Chebyshev bound including bias, union bound and Bonferroni with supplied individual error probabilities. No Gaussian calibration or Hoeffding theorem.",
+      "declarations": [
+        "PRNG.FiniteProbability.bonferroni",
+        "PRNG.FiniteProbability.chebyshev_mse",
+        "PRNG.FiniteProbability.markov_bound",
+        "PRNG.FiniteProbability.probability_le_one",
+        "PRNG.FiniteProbability.probability_nonneg",
+        "PRNG.FiniteProbability.union_bound"
+      ]
+    },
+    {
+      "file": "lean/PRNG/FiniteSupport.lean",
+      "program_id": "prng-tacm",
+      "scope": "Finite image cardinality, uniform event mass, support-dependent TV lower bound, finite hash pigeonhole obstruction and pointwise finite-stream equality. No claim of an actual SHA collision.",
+      "declarations": [
+        "PRNG.FiniteSupport.finite_stream_equality",
+        "PRNG.FiniteSupport.hash_collision",
+        "PRNG.FiniteSupport.image_card_le",
+        "PRNG.FiniteSupport.support_event",
+        "PRNG.FiniteSupport.support_tv_lower_bound",
+        "PRNG.FiniteSupport.truncated_output_collision",
+        "PRNG.FiniteSupport.uniform_event"
+      ]
+    },
+    {
+      "file": "lean/PRNG/HistogramCounterexample.lean",
+      "program_id": "prng-tacm",
+      "scope": "Explicit three-seed law with estimator variance 1/24 and a positive-probability balanced histogram; exact transition counts/rows and polynomial giving gap 5/6. Refutes the historical universal chi-square/gap variance bound.",
+      "declarations": [
+        "PRNG.HistogramCounterexample.balanced_seed_chiSquare_zero",
+        "PRNG.HistogramCounterexample.balanced_seed_counts",
+        "PRNG.HistogramCounterexample.balanced_seed_positive_probability",
+        "PRNG.HistogramCounterexample.balanced_transition_counts",
+        "PRNG.HistogramCounterexample.balanced_transition_gap",
+        "PRNG.HistogramCounterexample.balanced_transition_polynomial",
+        "PRNG.HistogramCounterexample.balanced_transition_rows",
+        "PRNG.HistogramCounterexample.estimates_exact",
+        "PRNG.HistogramCounterexample.historical_variance_bound_false",
+        "PRNG.HistogramCounterexample.seed_variance_exact"
+      ]
+    },
+    {
+      "file": "lean/PRNG/LCGRecovery.lean",
+      "program_id": "prng-tacm",
+      "scope": "Kernel-evaluated exhaustive certificate for all 2047 low-bit differences and universal injectivity of two exact consecutive high-bit outputs for the V2.03 constants. Not the counter/Feistel engine.",
+      "declarations": [
+        "PRNG.LCGRecovery.gap_certificate",
+        "PRNG.LCGRecovery.gap_certificate_parts",
+        "PRNG.LCGRecovery.minimum_witness",
+        "PRNG.LCGRecovery.ordered_collision_impossible",
+        "PRNG.LCGRecovery.two_outputs_injective"
+      ]
+    },
+    {
+      "file": "lean/PRNG/MixerCollision.lean",
+      "program_id": "prng-tacm",
+      "scope": "Four concrete 64-bit inputs map to word 7 under the counter-engine final mixer; proves noninjectivity in the natural-number word model. Does not verify the full 2066-preimage mantissa count.",
+      "declarations": [
+        "PRNG.MixerCollision.distinct_word_inputs",
+        "PRNG.MixerCollision.four_preimages",
+        "PRNG.MixerCollision.mixer_not_injective"
+      ]
+    },
+    {
+      "file": "lean/PRNG/MomentReduction.lean",
+      "program_id": "prng-tacm",
+      "scope": "Exact second-moment identity and reduction of sample-variance and kurtosis formulas from stated joint moment identities. The derivation of those identities from IID replicates is not included.",
+      "declarations": [
+        "PRNG.MomentReduction.relative_variance_reduction",
+        "PRNG.MomentReduction.sample_variance_moment_reduction",
+        "PRNG.MomentReduction.variance_second_moment"
+      ]
+    },
+    {
+      "file": "lean/PRNG/NonNormalChain.lean",
+      "program_id": "prng-tacm",
+      "scope": "Four-state shift-and-fair-bit transition operator: two steps equal uniform averaging, while a centered observable is nonzero after one step. No separate spectral theorem is imported.",
+      "declarations": [
+        "PRNG.NonNormalChain.average_preserved",
+        "PRNG.NonNormalChain.centered_two_steps",
+        "PRNG.NonNormalChain.firstBit_centered",
+        "PRNG.NonNormalChain.one_step_nonzero",
+        "PRNG.NonNormalChain.two_steps_average",
+        "PRNG.NonNormalChain.zero_factor_bound_false"
+      ]
+    },
+    {
+      "file": "lean/PRNG/OverlapCovariance.lean",
+      "program_id": "prng-tacm",
+      "scope": "Four invariant-subspace identities for the written overlapping-pair covariance operator. The covariance derivation, eigenspace dimensions/completeness and limiting distribution are not formalized.",
+      "declarations": [
+        "PRNG.OverlapCovariance.antisymmetric_eigen_zero",
+        "PRNG.OverlapCovariance.constant_eigen_zero",
+        "PRNG.OverlapCovariance.doubly_centered_eigen_one",
+        "PRNG.OverlapCovariance.symmetric_eigen_two"
+      ]
+    },
+    {
+      "file": "lean/PRNG/ReplicatedEstimates.lean",
+      "program_id": "prng-tacm",
+      "scope": "Exact descriptive mean, sample-variance and MSE formulas, affine transformation and bias invisible to variance. Replicates need not be Gaussian or independent for these identities.",
+      "declarations": [
+        "PRNG.ReplicatedEstimates.centered_sum_zero",
+        "PRNG.ReplicatedEstimates.constant_mse",
+        "PRNG.ReplicatedEstimates.constant_variance_zero",
+        "PRNG.ReplicatedEstimates.mean_affine",
+        "PRNG.ReplicatedEstimates.mse_variance_bias",
+        "PRNG.ReplicatedEstimates.sampleVariance_affine",
+        "PRNG.ReplicatedEstimates.sampleVariance_nonneg",
+        "PRNG.ReplicatedEstimates.sampleVariance_shift",
+        "PRNG.ReplicatedEstimates.squared_error_decomposition",
+        "PRNG.ReplicatedEstimates.zero_variance_positive_mse"
+      ]
+    },
+    {
+      "file": "lean/PRNG/TimeBudget.lean",
+      "program_id": "prng-tacm",
+      "scope": "Exact telescoping sum and finite upper bound for alpha/[t(t+1)] error budgets. Pointwise concentration and infinite-time probability arguments are not derived.",
+      "declarations": [
+        "PRNG.TimeBudget.finite_budget_bound",
+        "PRNG.TimeBudget.telescoping_budget"
+      ]
+    },
+    {
+      "file": "lean/PRNG/TransitionFlow.lean",
+      "program_id": "prng-tacm",
+      "scope": "Empirical transition row/column counts, endpoint cancellation, coordinate and total-variation bounds. This identity is not evidence of stochastic mixing.",
+      "declarations": [
+        "PRNG.TransitionFlow.column_sum",
+        "PRNG.TransitionFlow.endpoint_coordinate_bound",
+        "PRNG.TransitionFlow.endpoint_identity",
+        "PRNG.TransitionFlow.endpoint_l1_bound",
+        "PRNG.TransitionFlow.normalized_flow_bound",
+        "PRNG.TransitionFlow.row_sum"
+      ]
+    },
+    {
+      "file": "lean/PRNG/VarianceBounds.lean",
+      "program_id": "prng-tacm",
+      "scope": "Finite weighted geometric sums and the variance bound derived from an explicit covariance identity and decay assumptions. Establishing these from a genuine chain or an operator norm is outside this module.",
+      "declarations": [
+        "PRNG.VarianceBounds.covariance_variance_bound",
+        "PRNG.VarianceBounds.gap_rewrite",
+        "PRNG.VarianceBounds.geometric_bound",
+        "PRNG.VarianceBounds.geometric_identity",
+        "PRNG.VarianceBounds.weighted_geometric_bound"
+      ]
     }
   ],
   "scope_note": "Only the precise Lean declarations are kernel-checked; equation references are contextual and do not certify every statement in the referenced source."

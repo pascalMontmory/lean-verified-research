@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-09",
+  "new_lean_formalization_date": "2026-12-09",
+  "scope": "TACM v1.0b/v1.1 as mapped by the corrected TACM 2.0 audit; TACM 2.0 T1-T19; counter-engine P1-P7; PRNG/HAL variance calibration. Written arguments and exact Python/C certificates are not automatically Lean proofs.",
+  "files": [
+    {
+      "repository": "pascalMontmory/cryptovar",
+      "path": "docs/calibration/tacm-v2/MATHEMATICS.md",
+      "local_checkout_revision": "d63ca6b7eece1e17c7746361d1728d262e668942",
+      "sha256": "408e009f9f224f6fde3d1643f7328081511aec079126a61a5c8bed5203fce18f",
+      "last_git_change": [],
+      "working_file_modified": true,
+      "role": "Mathematical source used for new Lean formalization; not itself a Lean proof."
+    },
+    {
+      "repository": "pascalMontmory/cryptovar",
+      "path": "docs/calibration/tacm-v2/AUDIT.md",
+      "local_checkout_revision": "d63ca6b7eece1e17c7746361d1728d262e668942",
+      "sha256": "dc536c1473fbb55999fd9ce051bee3ac882c6042d3c132529f5a5b4b3fc9592f",
+      "last_git_change": [],
+      "working_file_modified": true,
+      "role": "Mathematical source used for new Lean formalization; not itself a Lean proof."
+    },
+    {
+      "repository": "pascalMontmory/cryptovar",
+      "path": "MONTMORY_TACM/MATHS/Fichier_FORMULES_V1.0b.md",
+      "local_checkout_revision": "d63ca6b7eece1e17c7746361d1728d262e668942",
+      "sha256": "44b0566626a0022da0b4ec2f3a76b4397b448de9e2a67cd9bb7064df8c6f1242",
+      "last_git_change": [
+        "128ab8ba92cc9de8bd0d432b511ace9b7617d87d",
+        "2025-11-05T19:39:36+01:00",
+        "2025-11-05T19:39:36+01:00"
+      ],
+      "working_file_modified": true,
+      "role": "Mathematical source used for new Lean formalization; not itself a Lean proof."
+    },
+    {
+      "repository": "pascalMontmory/montmory-prng",
+      "path": "studies/audit-2026-10-21/MATHEMATIQUES.md",
+      "local_checkout_revision": "4d8a1a9316f6672d32949e8a4d7022006433fdcf",
+      "sha256": "a04543198769f80926c113eeac5340f01cb5a7fe704d2c03070dc49723e2c7c4",
+      "last_git_change": [
+        "d898d68019be36aa35b7f70809a422d8060d0adc",
+        "2026-10-21T19:38:47+00:00",
+        "2026-10-21T19:38:47+00:00"
+      ],
+      "working_file_modified": false,
+      "role": "Mathematical source used for new Lean formalization; not itself a Lean proof."
+    },
+    {
+      "repository": "pascalMontmory/montmory-prng-research",
+      "path": "studies/audit-2026-10-21/MATHEMATIQUES.md",
+      "local_checkout_revision": "4a6e898c0488063d548636c90ff4ef3340f87a60",
+      "sha256": "a04543198769f80926c113eeac5340f01cb5a7fe704d2c03070dc49723e2c7c4",
+      "last_git_change": [
+        "b31cb51268938034c8311a03426f0f8bb707d5bf",
+        "2026-10-21T21:15:07+00:00",
+        "2026-10-21T21:15:07+00:00"
+      ],
+      "working_file_modified": false,
+      "role": "Mathematical source used for new Lean formalization; not itself a Lean proof.",
+      "public_revision_checked": "fa3ab8758d651792570ddc20f3f9a927679e343f",
+      "public_git_blob_sha": "078c4c364a0459dac35075f6858fdc3a069a92f7",
+      "public_blob_matches_local": true,
+      "public_source_url": "https://github.com/pascalMontmory/montmory-prng-research/blob/fa3ab8758d651792570ddc20f3f9a927679e343f/studies/audit-2026-10-21/MATHEMATIQUES.md"
+    },
+    {
+      "repository": "pascalMontmory/FondamentalWork",
+      "path": "Math/PRNG/publication/hal/hal-05633702v1/tacm-prng-structural-diagnostics-hal-05633702v1.tex",
+      "local_checkout_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "sha256": "41712f8e78df44371ae72b8c007843af179c1c2fc9a6159442bec9f5c8822108",
+      "last_git_change": [
+        "c7a94c325d638ca4a0eb52979c4bc57a8420458d",
+        "2026-05-26T20:52:52+00:00",
+        "2026-05-26T20:54:51+00:00"
+      ],
+      "working_file_modified": false,
+      "role": "Mathematical source used for new Lean formalization; not itself a Lean proof."
+    },
+    {
+      "repository": "pascalMontmory/cryptovar",
+      "path": "docs/calibration/notes/tacm_diagnostic_formulas_v1_1.md",
+      "local_checkout_revision": "d63ca6b7eece1e17c7746361d1728d262e668942",
+      "sha256": "07d3d59e44f1fa3f606b4e681af10468bb48ced1365d04e4f4cf1522d2978153",
+      "last_git_change": [],
+      "working_file_modified": true,
+      "role": "Historical formula inventory or bibliography; not itself a Lean proof."
+    },
+    {
+      "repository": "pascalMontmory/cryptovar",
+      "path": "docs/calibration/notes/prng_markov_formal.md",
+      "local_checkout_revision": "d63ca6b7eece1e17c7746361d1728d262e668942",
+      "sha256": "bd3c66674f48cd61d794c4b7a6139a16efb5fcdc9d7977e3fa82a133466f08b2",
+      "last_git_change": [
+        "25f11b4c1117b0ab99d9645ae6c62ecaec2ad650",
+        "2025-10-30T17:29:01+01:00",
+        "2025-10-30T17:29:01+01:00"
+      ],
+      "working_file_modified": true,
+      "role": "Historical formula inventory or bibliography; not itself a Lean proof."
+    },
+    {
+      "repository": "pascalMontmory/cryptovar",
+      "path": "docs/calibration/tacm-v2/REFERENCES.md",
+      "local_checkout_revision": "d63ca6b7eece1e17c7746361d1728d262e668942",
+      "sha256": "6c47b114af1f61f90eaed24811bc7804a723ecae9df95aefcaad62a3ede68255",
+      "last_git_change": [],
+      "working_file_modified": true,
+      "role": "Historical formula inventory or bibliography; not itself a Lean proof."
+    }
+  ],
+  "private_repository_inventory": {
+    "repositories": [
+      "pascalMontmory/cryptovar",
+      "pascalMontmory/montmory-prng",
+      "pascalMontmory/FondamentalWork",
+      "pascalMontmory/TimeChain2",
+      "pascalMontmory/api-eninca"
+    ],
+    "public_repository": "pascalMontmory/montmory-prng-research",
+    "finding": "No prior Lean formalization found for PRNG/TACM in the inspected local trees, main/backup snapshots and targeted PRNG branches. The TimeChain2 V.002A source tree was checked; main alone contains only a README. This was not an exhaustive audit of every unrelated branch.",
+    "additional_old_lean": "50 TwinTransfer theorems recovered from local FondamentalWork branch codex/eth-twin-transfer-20261102; imported with byte-identical mathematical sources."
+  },
+  "limitations": "No prior public date, independent timestamp, scientific priority, external endorsement or correspondence is established by these local file hashes or Git dates.",
+  "local_files_note": "Some TACM 2.0 notes are untracked local files and some historical files have local edits. local_checkout_revision identifies the containing checkout, NOT a commit containing those bytes. The exact inspected working-file content is identified only by sha256 when working_file_modified is true."
+}

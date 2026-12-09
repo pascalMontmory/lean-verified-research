@@ -6,6 +6,6 @@ authors:
   - family-names: Montmory
     given-names: Pascal
 repository-code: "https://github.com/pascalMontmory/lean-verified-research"
-version: "2026.12.09"
+version: "2026.12.09.1"
 date-released: "2026-12-09"
 abstract: "Collection de preuves Lean sous hypothèses explicites, catalogues de portée et attestations d’horodatage disponibles. Aucune résolution générale de RH ou d’Andrica n’est revendiquée."

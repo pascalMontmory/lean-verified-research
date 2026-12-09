@@ -1,5 +1,4 @@
 {
-  "source_snapshot_commit": "3e7318064edb18964979f68dc8cd3db1230e8684",
   "dates_note": "Dates copied from local Git metadata; they are not independent public timestamp attestations. No earlier public priority is claimed.",
   "history_fields": [
     "commit",
@@ -21,9 +20,9 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "3b50f8d094489315c8092cdfeac1cc5a8db7f3cffe973278b62bb47760bf06c4",
-      "published_sha256": "9a2901cfe3f29fa1014cb9cc4ac9746f541d3b275659257c0fc385dfd76384b4",
+      "published_sha256": "a72e09149df752df04e3e3f6fa6faf8ba25aa7199a548e0b5a1c0a5f6c1fab7f",
       "byte_identical": false,
-      "publication_change": "Packaging-only adaptation: combined audit, combined Lake library targets or package name. Mathematical theorem source files are byte-identical."
+      "publication_change": "Packaging-only adaptation: combined programme roots, complete theorem inventory and axiom audit including the PRNG/TACM and TwinTransfer update."
     },
     {
       "file": "lean/EnincaFinance.lean",
@@ -1553,9 +1552,9 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "baeec6da39e71a2361928a336aa8e849b4ebc1276b96676c43e8771b5d00017b",
-      "published_sha256": "dff491a388b051123afbd1a74e4a03df593d9634ad69931d9f3984d80ad0402a",
+      "published_sha256": "e24d06bc8f9325af014fe26889b2121acc3a14d1fdf5b43dc1e766d7b7632b7e",
       "byte_identical": false,
-      "publication_change": "Packaging-only adaptation: combined audit, combined Lake library targets or package name. Mathematical theorem source files are byte-identical."
+      "publication_change": "Packaging-only adaptation: combined programme roots, complete theorem inventory and axiom audit including the PRNG/TACM and TwinTransfer update."
     },
     {
       "file": "lean/lean-toolchain",
@@ -1588,9 +1587,9 @@
         "2026-11-26T11:18:25+00:00"
       ],
       "source_sha256": "61e4ad5a9f512c46d6caa39d3c54351299ebeee96713c266a1ef2ce2ffbdcc91",
-      "published_sha256": "d29391664e9b9f92428a76591316b68028d6128ef3119fe35aa9e6421ecd6aee",
+      "published_sha256": "74eb1e369174b7b5f655785e1cc50bd970b49d91b54392dbd9912eb9f092bdde",
       "byte_identical": false,
-      "publication_change": "Packaging-only adaptation: combined audit, combined Lake library targets or package name. Mathematical theorem source files are byte-identical."
+      "publication_change": "Packaging-only adaptation: combined programme roots, complete theorem inventory and axiom audit including the PRNG/TACM and TwinTransfer update."
     },
     {
       "file": "lean/Montmory.lean",
@@ -1971,6 +1970,312 @@
       "source_sha256": "3fa2e2433815affc3e940db11cd08dc1bc743e5191b18e1fed76a7928d77b4e4",
       "published_sha256": "3fa2e2433815affc3e940db11cd08dc1bc743e5191b18e1fed76a7928d77b4e4",
       "byte_identical": true
+    },
+    {
+      "file": "lean/Transfer.lean",
+      "source_repository": "pascalMontmory/FondamentalWork",
+      "source_revision": "449b53c43df01e45cac538fb7ce6cf585725659f",
+      "source_path": "Math/Collatz-Montmory/work/eth-transfer/lean/Transfer.lean",
+      "last_change": [
+        "ff0d9d5295b6d13b1e0195e4aa0f5e99ccf75d4a",
+        "2026-11-02T16:51:52+00:00",
+        "2026-11-02T16:51:52+00:00"
+      ],
+      "first_recorded_change": [
+        "b9eeab7de861671b8d77611420d58494d4ef4066",
+        "2026-11-02T16:29:22+00:00",
+        "2026-11-02T16:29:22+00:00"
+      ],
+      "source_sha256": "7cb8bb65a87386dd74ea613edd63cc88e0ed3879999b5b00acc4966994137ab1",
+      "published_sha256": "7cb8bb65a87386dd74ea613edd63cc88e0ed3879999b5b00acc4966994137ab1",
+      "byte_identical": true,
+      "source_kind": "Recovered local branch; mathematical source copied without alteration. Git dates are metadata, not independent publication dates."
+    },
+    {
+      "file": "lean/Transfer/Basic.lean",
+      "source_repository": "pascalMontmory/FondamentalWork",
+      "source_revision": "449b53c43df01e45cac538fb7ce6cf585725659f",
+      "source_path": "Math/Collatz-Montmory/work/eth-transfer/lean/Transfer/Basic.lean",
+      "last_change": [
+        "b9eeab7de861671b8d77611420d58494d4ef4066",
+        "2026-11-02T16:29:22+00:00",
+        "2026-11-02T16:29:22+00:00"
+      ],
+      "first_recorded_change": [
+        "b9eeab7de861671b8d77611420d58494d4ef4066",
+        "2026-11-02T16:29:22+00:00",
+        "2026-11-02T16:29:22+00:00"
+      ],
+      "source_sha256": "0b9fb41bcf227aa455eb7087f3a4fdaba480a7527e433fef9127490403aac0fe",
+      "published_sha256": "0b9fb41bcf227aa455eb7087f3a4fdaba480a7527e433fef9127490403aac0fe",
+      "byte_identical": true,
+      "source_kind": "Recovered local branch; mathematical source copied without alteration. Git dates are metadata, not independent publication dates."
+    },
+    {
+      "file": "lean/Transfer/CollatzCutoff.lean",
+      "source_repository": "pascalMontmory/FondamentalWork",
+      "source_revision": "449b53c43df01e45cac538fb7ce6cf585725659f",
+      "source_path": "Math/Collatz-Montmory/work/eth-transfer/lean/Transfer/CollatzCutoff.lean",
+      "last_change": [
+        "b9eeab7de861671b8d77611420d58494d4ef4066",
+        "2026-11-02T16:29:22+00:00",
+        "2026-11-02T16:29:22+00:00"
+      ],
+      "first_recorded_change": [
+        "b9eeab7de861671b8d77611420d58494d4ef4066",
+        "2026-11-02T16:29:22+00:00",
+        "2026-11-02T16:29:22+00:00"
+      ],
+      "source_sha256": "edfd7eff626c06ec1c6a8619992b82df1afb0eeaa056013682cda13d95024bd2",
+      "published_sha256": "edfd7eff626c06ec1c6a8619992b82df1afb0eeaa056013682cda13d95024bd2",
+      "byte_identical": true,
+      "source_kind": "Recovered local branch; mathematical source copied without alteration. Git dates are metadata, not independent publication dates."
+    },
+    {
+      "file": "lean/Transfer/Interpolation.lean",
+      "source_repository": "pascalMontmory/FondamentalWork",
+      "source_revision": "449b53c43df01e45cac538fb7ce6cf585725659f",
+      "source_path": "Math/Collatz-Montmory/work/eth-transfer/lean/Transfer/Interpolation.lean",
+      "last_change": [
+        "b9eeab7de861671b8d77611420d58494d4ef4066",
+        "2026-11-02T16:29:22+00:00",
+        "2026-11-02T16:29:22+00:00"
+      ],
+      "first_recorded_change": [
+        "b9eeab7de861671b8d77611420d58494d4ef4066",
+        "2026-11-02T16:29:22+00:00",
+        "2026-11-02T16:29:22+00:00"
+      ],
+      "source_sha256": "161eede3f8c2f8eae34f7fea0d219b5db3ffada02d87251a8d73a8ce4fbb2c59",
+      "published_sha256": "161eede3f8c2f8eae34f7fea0d219b5db3ffada02d87251a8d73a8ce4fbb2c59",
+      "byte_identical": true,
+      "source_kind": "Recovered local branch; mathematical source copied without alteration. Git dates are metadata, not independent publication dates."
+    },
+    {
+      "file": "lean/Transfer/Limits.lean",
+      "source_repository": "pascalMontmory/FondamentalWork",
+      "source_revision": "449b53c43df01e45cac538fb7ce6cf585725659f",
+      "source_path": "Math/Collatz-Montmory/work/eth-transfer/lean/Transfer/Limits.lean",
+      "last_change": [
+        "b9eeab7de861671b8d77611420d58494d4ef4066",
+        "2026-11-02T16:29:22+00:00",
+        "2026-11-02T16:29:22+00:00"
+      ],
+      "first_recorded_change": [
+        "b9eeab7de861671b8d77611420d58494d4ef4066",
+        "2026-11-02T16:29:22+00:00",
+        "2026-11-02T16:29:22+00:00"
+      ],
+      "source_sha256": "6e142bf06cc7d4a35319caa0d869c7e740329d566189c454198b47bcfc863fca",
+      "published_sha256": "6e142bf06cc7d4a35319caa0d869c7e740329d566189c454198b47bcfc863fca",
+      "byte_identical": true,
+      "source_kind": "Recovered local branch; mathematical source copied without alteration. Git dates are metadata, not independent publication dates."
+    },
+    {
+      "file": "lean/Transfer/SparseThreshold.lean",
+      "source_repository": "pascalMontmory/FondamentalWork",
+      "source_revision": "449b53c43df01e45cac538fb7ce6cf585725659f",
+      "source_path": "Math/Collatz-Montmory/work/eth-transfer/lean/Transfer/SparseThreshold.lean",
+      "last_change": [
+        "ff0d9d5295b6d13b1e0195e4aa0f5e99ccf75d4a",
+        "2026-11-02T16:51:52+00:00",
+        "2026-11-02T16:51:52+00:00"
+      ],
+      "first_recorded_change": [
+        "ff0d9d5295b6d13b1e0195e4aa0f5e99ccf75d4a",
+        "2026-11-02T16:51:52+00:00",
+        "2026-11-02T16:51:52+00:00"
+      ],
+      "source_sha256": "1e35440bbec34b825346414789d7b740bd7ccfea08c9940c4a518050cd8efc05",
+      "published_sha256": "1e35440bbec34b825346414789d7b740bd7ccfea08c9940c4a518050cd8efc05",
+      "byte_identical": true,
+      "source_kind": "Recovered local branch; mathematical source copied without alteration. Git dates are metadata, not independent publication dates."
+    },
+    {
+      "file": "lean/PRNG.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "7c87a9d328572f993f1cc579c4c392df0017eb86e057e4daafa849dc48219fc5",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/Allocation.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "bc7d7195ea44d295008242a21cf655ceeb2bd5fcdf230e20d5b040676cccbde2",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/CalibrationIntervals.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "323f4b4f32ee511c47b904e300f7132eef579a4b6559df8d687cdbdedac921b1",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/Counter.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "197f21c60e7c6da3a4762437c4e89851ca40de9f5cae15a394a5efca5025493e",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/DiagnosticObstructions.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "cfb1001d2ce5ac95240d5c61a1d5b6cf4b6b970d91da5dfbc6f57ca3f3653bf3",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/Entropy.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "8452cd1e71b66e4efce85888621c1d53df828927094a748291670ae2e9e6c957",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/ExpectedShortfall.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "e3455948ba5c892c3807b4f5a5144d00b017d92340922e46a331f6b61f8d7928",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/Feistel.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "2d3055b612e4dee16a48d1b5d20f1dfd62741d0c61f8aca72745d0f68bf336e3",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/FiniteDynamics.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "531e27015c3989895a98f682825c0044a13d8f963cc92a3a5af74022318512a5",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/FiniteKernel.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "6da49fb65ed4543520e731427c39fd81be7b4cd6bb5d27c610c0eb9057128829",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/FiniteLaw.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "84b89bdf9d121af932b6b756d176fbd88dd7fa4820c86cae654d6682c1116afb",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/FiniteProbability.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "6928007228b54813454b4642da1cf6c8483a9c63ef4c9f3684a40938df071d4e",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/FiniteSupport.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "69755fa0122778974ec6971aa5faa2f7a675478e8df159f9e8a99d2a73b4d89a",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/HistogramCounterexample.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "9e74895d4d900d90f3d12a14a06dc5c679155087d707209731a739b37ba7a7f3",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/LCGRecovery.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "f6ac0cc1438654cef6393107b620736c2dbcf9e3dc4cd7bf946f1c7e18c0acbb",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/MixerCollision.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "026f55b23a3ba3e938c808092a3b36797036bfeecd41d29a5350fa9d915369f9",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/MomentReduction.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "80726f89e579819512bf1502f08d6bfcff52919a937bbb76fb02224577c85734",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/NonNormalChain.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "5b086b9dc0ecae89ba1a3d037a790abad9128bdfb87633a9964dcaf2c57493cb",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/OverlapCovariance.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "bf29d522220301238bffed547ccb1062c47593e1df4937a6d1af981f5d93ecda",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/ReplicatedEstimates.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "a898bcc24fb2aadbc96e4f9a601a8a9d8cb59ff78dc38306f8e10e0c7e155658",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/TimeBudget.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "259e383107644f8cb9af66232ab9fb7d29954985da7c9882a5d7a544b836d260",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/TransitionFlow.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "0312b03085b184704118dbc4ac1c5c28f8bb2789b598ed2131a76574127ff4b6",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/VarianceBounds.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "3460b77eeeacbf3f735a077036f33ca3d6da6797e1bcb74cc3dad25360e11d07",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
     }
-  ]
+  ],
+  "initial_source_snapshot_commit": "3e7318064edb18964979f68dc8cd3db1230e8684",
+  "update_note": "The initial source snapshot applies to the original archive. New/imported files below have their own source_kind and source_revision where applicable. No historical timestamp is attributed to the new PRNG/TACM or TwinTransfer files."
 }

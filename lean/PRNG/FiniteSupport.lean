@@ -1,0 +1,70 @@
+import PRNG.FiniteProbability
+import Mathlib.Data.Fintype.Card
+
+/-! Finite seed support and the logical limits of output/hash comparisons. -/
+open scoped BigOperators
+namespace PRNG.FiniteSupport
+open FiniteLaw FiniteProbability
+
+noncomputable def uniform (n : ℕ) (hn : 0 < n) : Law (Fin n) where
+  mass _ := 1/n
+  nonneg _ := by positivity
+  total := by
+    have hnR : (n:ℝ) ≠ 0 := by exact_mod_cast (Nat.ne_of_gt hn)
+    simp
+    field_simp
+
+theorem image_card_le {α β : Type*} [Fintype α] [DecidableEq β] (f : α → β) :
+    (Finset.univ.image f).card ≤ Fintype.card α := by
+  simpa using Finset.card_image_le (s := Finset.univ) (f := f)
+
+theorem uniform_event (n : ℕ) (hn : 0 < n) (S : Finset (Fin n)) :
+    probability (uniform n hn) (fun x => x ∈ S) = (S.card:ℝ)/n := by
+  unfold probability expectation uniform
+  simp [mul_ite, Finset.sum_ite_mem, div_eq_mul_inv]
+
+theorem support_event {n : ℕ} (μ : Law (Fin n)) (S : Finset (Fin n))
+    (hS : ∀ x, x ∉ S → μ.mass x = 0) :
+    probability μ (fun x => x ∈ S) = 1 := by
+  unfold probability expectation
+  calc
+    _ = ∑ x, μ.mass x := by
+      apply Finset.sum_congr rfl
+      intro x _
+      by_cases h : x ∈ S
+      · simp [h]
+      · simp [h, hS x h]
+    _ = 1 := μ.total
+
+theorem support_tv_lower_bound {n : ℕ} (hn : 0 < n) (μ : Law (Fin n))
+    (S : Finset (Fin n)) (hS : ∀ x, x ∉ S → μ.mass x = 0) :
+    1-(S.card:ℝ)/n ≤ tv μ (uniform n hn) := by
+  classical
+  have h := expectation_tv_bound μ (uniform n hn)
+    (fun x => @ite ℝ (x ∈ S) (Classical.propDecidable _) 1 0) 0 1
+    (fun x => by dsimp; split_ifs <;> norm_num)
+    (fun x => by dsimp; split_ifs <;> norm_num)
+  have he : |probability μ (fun x => x ∈ S) - probability (uniform n hn) (fun x => x ∈ S)|
+      ≤ tv μ (uniform n hn) := by simpa [probability] using h
+  rw [support_event μ S hS, uniform_event] at he
+  have h' := le_abs_self (1-(S.card:ℝ)/n)
+  nlinarith
+
+/-- A shorter finite hash space cannot injectively represent all inputs. -/
+theorem hash_collision {α β : Type*} [Fintype α] [Fintype β]
+    (hash : α → β) (hcard : Fintype.card β < Fintype.card α) :
+    ∃ x y, x ≠ y ∧ hash x = hash y := by
+  classical
+  by_contra h
+  have hi : Function.Injective hash := by
+    intro x y heq
+    by_contra hxy
+    exact h ⟨x, y, hxy, heq⟩
+  exact (not_le_of_gt hcard) (Fintype.card_le_of_injective hash hi)
+
+theorem finite_stream_equality {n : ℕ} {α : Type*} (x y : Fin n → α)
+    (h : ∀ i, x i = y i) : x = y := funext h
+
+theorem truncated_output_collision : (0:ℕ)/2 = 1/2 ∧ (0:ℕ) ≠ 1 := by decide
+
+end PRNG.FiniteSupport

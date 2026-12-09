@@ -37,3 +37,8 @@ lean_lib Complexity where
 @[default_target]
 lean_lib Exact where
 
+@[default_target]
+lean_lib Transfer where
+
+@[default_target]
+lean_lib PRNG where
