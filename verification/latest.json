@@ -1,0 +1,3622 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-09T18:07:32.590551+00:00",
+  "status": "passed",
+  "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
+  "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
+  "dependencies": [
+    {
+      "name": "batteries",
+      "revision": "551ff2d7dffd7af914cdbd01abbd449fe3e3d428"
+    },
+    {
+      "name": "Qq",
+      "revision": "53156671405fbbd5402ed17a79bd129b961bd8d6"
+    },
+    {
+      "name": "aesop",
+      "revision": "53ba96ad7666d4a2515292974631629b5ea5dfee"
+    },
+    {
+      "name": "proofwidgets",
+      "revision": "e6b6247c61280c77ade6bbf0bc3c66a44fe2e0c5"
+    },
+    {
+      "name": "Cli",
+      "revision": "a11566029bd9ec4f68a65394e8c3ff1af74c1a29"
+    },
+    {
+      "name": "importGraph",
+      "revision": "77e081815b30b0d30707e1c5b0c6a6761f7a2404"
+    },
+    {
+      "name": "mathlib",
+      "revision": "b5eba595428809e96f3ed113bc7ba776c5f801ac"
+    }
+  ],
+  "source_hashes": {
+    "lean/Audit.lean": "9a2901cfe3f29fa1014cb9cc4ac9746f541d3b275659257c0fc385dfd76384b4",
+    "lean/Complexity.lean": "445d6027ff119c20483d5d9b9441c83292d5427082408fee6a32f42f2a381f92",
+    "lean/EnincaFinance.lean": "2d5d31d3029ec5fa7d75753a6e5818a60aa4391fe419ec09642727e8c0776899",
+    "lean/EnincaMath.lean": "bbe6864d2e843e0b3f03b06f2b60ad81a144be0d59b24b8fc73a4e2d1cf855f1",
+    "lean/EnincaVortex.lean": "a307b88041e2a63f6f556868c16bcb0a1e342f5f08719e9883620b8ad04aeae1",
+    "lean/Exact.lean": "3fa2e2433815affc3e940db11cd08dc1bc743e5191b18e1fed76a7928d77b4e4",
+    "lean/JanusAudit.lean": "7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e",
+    "lean/Montmory.lean": "804065027d3999d8d5035402840bad22032b10a7e1a6e15ea9a54645837ed8a5",
+    "lean/OpenContributions.lean": "4b0ba8bda4767cd747163e50e730f8c7389bc7f4fb2cfa8204061d8dc1e7b6d1",
+    "lean/SchwarzschildHilbert.lean": "2c838b086d78eb854cb4439e2cea1f8947e3a5975d26f4f397eeb7d2a1d982cc",
+    "lean/SpectralTransfer.lean": "78abe0ae27d4a97b8f9a2ddb1c1d46b217f43f400afdf6ff4ab02d5328547f7d",
+    "lean/lakefile.lean": "dff491a388b051123afbd1a74e4a03df593d9634ad69931d9f3984d80ad0402a",
+    "lean/JanusAudit/Acceleration.lean": "c6ee6ff7581418c473789296170c94494c45b8f577bc5358abfed420ce66ef72",
+    "lean/JanusAudit/ChargeConjugation.lean": "ec2becb533016c1f9a4b2b2a76c45ea326e333b161bcaf0ed904243e9af0ab6e",
+    "lean/JanusAudit/DustConstraints.lean": "db6b4d28370dced3b640e58586b72127e4fca764ab8bd28af7c51e6a2ce0ddc3",
+    "lean/JanusAudit/FLRW.lean": "a701a0899664b6fd35b22a8adaf285198503893caae65dbb00ca198fa391986b",
+    "lean/JanusAudit/FLRWCurvature.lean": "11a76a7557745e31c65ba012fdd2ab8b1ea8e7eb34e8a0cdcc3fb9041fdcdd62",
+    "lean/JanusAudit/FLRWDivergence.lean": "521d39dd97292176b09135db235629a66b85587f5c17a87a2d9aae1e22df7992",
+    "lean/JanusAudit/FLRWEinstein.lean": "7321a76127c648408af8c783cc8ab6a04507085092d39ca83472f0cf478e3cf6",
+    "lean/JanusAudit/FLRWEinsteinDivergence.lean": "004cc6c6a57c31fe34395a5b6b2d4236e895737f234a300c8c26e87ceaa14b7b",
+    "lean/JanusAudit/FLRWIndexContraction.lean": "923f205af9d89c64902edf2a77c6c53d8b96b448744f77e4d00996341e57d1a4",
+    "lean/JanusAudit/FLRWLocal.lean": "0b998d8c9c4a3deb78e0edb239031fec1ed8c2b0e557d1e7ce14d8f4f91b06f4",
+    "lean/JanusAudit/FLRWNegativeVolume.lean": "3070ded56e457731d2587c9fe0294673052d96ae7ada415311e3622237c285e4",
+    "lean/JanusAudit/FLRWRegularity.lean": "cd1e284df872bc08dbccef8c5a36d8194b9427b8e4713476fc48dd8b19a61ab1",
+    "lean/JanusAudit/FLRWRicci22.lean": "5fe253c7ef6adbcbbf1693d22633c6cd12a895bf5a67bd56ef9303e5021d1441",
+    "lean/JanusAudit/FLRWRicci22Witness.lean": "07a97ed4c6f79a8d3c77059f3312d147830584cde3bf5ac9b747e1e6e341d4ed",
+    "lean/JanusAudit/FLRWRicciCompletion.lean": "ee99a20e9f353f94074c1974942d4e1ffacb5691e9c42b2ff26c1397bea73eb1",
+    "lean/JanusAudit/FLRWVolume.lean": "a31b3717d760010b99d0258c2e7852cdac50022271ae248a4cc9dce8e552f801",
+    "lean/JanusAudit/FirstIntegral.lean": "bcbe30ba91886ff1de3db474fa3ec7f9e08b0cabdb1096f87e5b01564d4248e7",
+    "lean/JanusAudit/GeometricMass.lean": "90a54c97d8bf7b3bc33fbeed3bb6666a5bf60a271fc6f12cfca2111c984ae667",
+    "lean/JanusAudit/HilbertBiVolume.lean": "9b9ea86dc098a5feae6d8a6f30548563e1ce8328c8cea8ac214be989c9163e0f",
+    "lean/JanusAudit/HilbertCompact.lean": "facdf3e595ba3666ac38fec94fe56ba592a3de9ecda4cc58a26fc8af526a1957",
+    "lean/JanusAudit/HilbertComponents.lean": "aecc4a2b6440239a79ee74db63d89182940465476046f36603aaa063bf9cea9d",
+    "lean/JanusAudit/HilbertCoordinates.lean": "3bf8fd9d7b034eb05680a78927607cbf706f6e568d2517412e3daa027f4652ca",
+    "lean/JanusAudit/HilbertIntegral.lean": "da8de4ee2ac70188783eb4a640df018fceb11f51d1bf739cf8b233f1bffcc093",
+    "lean/JanusAudit/HilbertRelative.lean": "5eb145614bdbb10e304013e5d970b1e597ec383df5bd1e1938b3e5b3db50ceaf",
+    "lean/JanusAudit/HilbertVolume.lean": "79c59051b6c816f63d06d0ba2cf6e64313bd4b5df56c893c6c0b818fbdeb68f0",
+    "lean/JanusAudit/Hydrostatic.lean": "4d9defe8469dd1f8a89a68f80949867d036e529d7f723d903ac85b7cfff152a6",
+    "lean/JanusAudit/KineticGaussian.lean": "bd861f42ce174d01b8d62b02fe7fc9f4f55101951fbb9225d87e7c768b6e5a48",
+    "lean/JanusAudit/KineticLocal.lean": "c1a2683ac7a84f3c13549ad7caf67be3c102cf363a31fb59316b4a4a2a4544ca",
+    "lean/JanusAudit/KineticMeasure.lean": "708aa92d72fede50b393d5a9fef4b09e2aa387789f1e6f0616c0383fcbfc72d2",
+    "lean/JanusAudit/KineticNormalization.lean": "fc6494651aad74f2b3678ff166bd2ef2b01d2179e98bcea4b163421a702f32af",
+    "lean/JanusAudit/LinkedVariationLocalization.lean": "1ad5b9e26ed1bacb73a11cdc546ba8038bbc7d6e36e7251861acffbc9722e946",
+    "lean/JanusAudit/LinkedVariationTests.lean": "1663478e9c15dfc3052b44a34e553cb3ac0a35106408355860d2e9fe216c9032",
+    "lean/JanusAudit/Lorentz.lean": "a8964529fdb9ad1ff28f73e4e99518d1633d893ddbf336686ddec88ce277a730",
+    "lean/JanusAudit/MomentumAction.lean": "27760b60459d7cabfe0f7888ee1ff01fc6839ce2288b5da3c3dbf0cee0125b19",
+    "lean/JanusAudit/PressureEquivariance.lean": "c6e984b6e7143bb54d5adc51125e0fea64cd9b9b6147ddd77d830056b4b4ae4e",
+    "lean/JanusAudit/StaticConnection.lean": "8e7f8c5d55477f58b1223d2eb9adf2ba718a5734ca5b06c05476e047bcb10464",
+    "lean/JanusAudit/StaticDivergence.lean": "88206e28bb5ed8a7d139ed6953665d041eaf5cb0bdbc0520b1230a6067d9a3ae",
+    "lean/JanusAudit/StaticEinstein.lean": "9f25ad986a41040dd5596401c61efbcfb8f36dfdb1d82c51641b97476e477da1",
+    "lean/JanusAudit/StaticEinsteinWitness.lean": "21dce35e30e4060e415edeeb37502f49b5db68cc74a11e5d1ff0face203c9fcd",
+    "lean/JanusAudit/StaticMassCentral.lean": "975b156c39195b7a059da0ef4c2507a3269488298a9f452b3d21bb0f4e8f622e",
+    "lean/JanusAudit/StaticMetrics.lean": "14717107aa9a684d8829972b3791add756d4da4d8b491083221bf6bd8ac2e508",
+    "lean/JanusAudit/StaticRadialEinstein.lean": "7a2b09288010e425795801dccf80e137711bd330131c3029319c05e113a0e4d3",
+    "lean/JanusAudit/TOVComparison.lean": "604f2c904d43422d3dad35dcd58aa886c435165095e6c775a928b07a9a093e89",
+    "lean/JanusAudit/TimeChange.lean": "e13c7705201b4c14dfb585ea4fd24d839c8fcab8f3fcfe2e6976dff96f9a02e3",
+    "lean/JanusAudit/WeightedConservation.lean": "c41b61b13412b3c0996c0d953c25ff94b54798dc56787220aeacae83d0d9623c",
+    "lean/SchwarzschildHilbert/DrosteRadialAcceleration.lean": "7a018081f5f134ec1ee2f65d4feadd4027973abb163b40f91c2519eeb4b03335",
+    "lean/SchwarzschildHilbert/ExteriorInverseDifferential.lean": "3fbebf2eb68fa63704d5eb658c6945f7bb4f276f45e4be325f5d23251adc9078",
+    "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean": "b9b8690305b9f66cc49dd229aed6ae0059ace9d28df562d7bf2b8f75b1dadb73",
+    "lean/SchwarzschildHilbert/ExteriorPullback.lean": "4903cf8999bda78ccf87c8d3a1f49f8c20954af15f1b37d35d805cc6c9071946",
+    "lean/SchwarzschildHilbert/FirstIntegralNonconstant.lean": "96baebfacf31ccdd8c10c8fead0631560ff2ff6a8dd18d6cdedf0a94192336a4",
+    "lean/SchwarzschildHilbert/KruskalBranches.lean": "1906f65a9cc8fbdef3d745adaf5ab3e879e0769c6db372f6c4e035e742467785",
+    "lean/SchwarzschildHilbert/RadialRegularity.lean": "55a6fe01c2f2b56c8a2601141ed6f7e4748d82493ff77a789c5c697bf4640e79",
+    "lean/SchwarzschildHilbert/TimePreserved.lean": "ab3380283132c43d81c445b9c2508a1956b90428aea0b6f11d3bc3fabe46f479",
+    "lean/EnincaMath/EffectiveProfile.lean": "3c266aa169128a308b36e0629fa945b5bd8e229066d692290180824cef81150b",
+    "lean/EnincaMath/EffectiveProfileSignedBounds.lean": "555571945a7aa3165e50367b65ea2fa809bfd751a78e9e19739124fcd2999906",
+    "lean/EnincaMath/GlobalAmplitudeThreshold.lean": "904c305c8bd9e3c902dee865ad0210545a64fb96edde13d1e21f14bcdd22a548",
+    "lean/EnincaMath/GlobalC1Profile.lean": "570ae7e018cf33192a0d8b7b7092047e73ff41cb92bef22073dacdf9cf7c2b1e",
+    "lean/EnincaMath/GlobalProfileBounds.lean": "1fee4e874b84b09156aadd90bbb5f956612d90cbfbcc936c2230f230ce5532f7",
+    "lean/EnincaMath/PositiveWeightControl.lean": "4030b8734aace470679fb443cf97b1b31020c745d9a4e3b8f82da8046b6afd6e",
+    "lean/EnincaMath/PositiveWeightDeviation.lean": "8123091be56702ff7ca94e5b0361309ccefe888c5f49da8c938c4d80e208578b",
+    "lean/EnincaMath/PrescribedKAttainment.lean": "5753be08fea7b79a7349b2eb05fbece71ab9bbb1d387ec37119da5b710cbdb27",
+    "lean/EnincaMath/StrictEnergyBound.lean": "20f9207d034486c1a91d22fe6e7e84492af1253cc3bcd2b635a084fb48018c46",
+    "lean/EnincaMath/SuperthresholdAttainment.lean": "3470961282ce19b3a8a7c5c4684205df8cc4db797a12949c2f46d28c6476636b",
+    "lean/EnincaMath/SuperthresholdBound.lean": "575bc712fe39a1c3cae492734d1f4b1665c97741d6314195d349f54db04c3502",
+    "lean/EnincaMath/TerminalEnergyGap.lean": "32e69dc6a4a526c52935d8969b3d9a3587addee4b124c5731b5848d2a12836a1",
+    "lean/EnincaMath/TerminalSupremum.lean": "e160f2191372c65ffa9ec6ca269c0a21326524a05f13cb23dfdb90f2379a62f1",
+    "lean/EnincaFinance/FullRelease.lean": "dbaf99ac5fcda1538493a00e76044fe11bf5a195dd6b01cdf6e3dcd3cd83f1a8",
+    "lean/EnincaFinance/FullReleaseChecks.lean": "3569cef2f5b0a1000e90f6f0a824f25b630c1a23981e2a798d70af0b6f9bfc36",
+    "lean/EnincaFinance/IdentifiedReservation.lean": "4f0693c4f3feea58b7126c26d59f8c533dd0fe7a764c10f92cb77e260ec351e4",
+    "lean/EnincaFinance/NetFee.lean": "02d56a574ebb61a4865ff41b388bd618a1fcb00e0d542cbf82a0c5c5102a43db",
+    "lean/EnincaFinance/Reservation.lean": "ebe560f14641a9c8a739fe71fdae8cdc311eecd5b1618a93a9c272c28ed27056",
+    "lean/EnincaFinance/ReservationCapacity.lean": "a4eaa51307bae636b0adb1d0553543bb75838f51ba6ff9e0cc05668a7b1933c8",
+    "lean/EnincaFinance/ReservationOwnership.lean": "60565e1bae9083fd09d8122f1658b4939feae50e1aab794e9e81a057e35af982",
+    "lean/EnincaFinance/SpotLedger.lean": "a2dced90740cc0360bebd083e32ffe3a6caa049c1a49ece121e9ad2f879864d4",
+    "lean/EnincaVortex/BaroclinicGeometry.lean": "1fa7297a10498fcf875063b41d3fab29be4141fb21b55e73972abc65575e93d2",
+    "lean/EnincaVortex/CaloricPhase.lean": "75b3d74215aefcb9acaf5cb3831aa8d0d5cbc8e456b2c3951bdd4d07add6c087",
+    "lean/EnincaVortex/EnergyEnthalpy.lean": "1670f92f2f1f2640c993d5b9828a87e4785510cf73a3c7000b6cbcf31f572df0",
+    "lean/EnincaVortex/EnthalpyTransport.lean": "7d91e9f609811389c0b90f5e115187cfeb03e95a112fbe4a12197dc0cd4cc66e",
+    "lean/EnincaVortex/RadialComparison.lean": "0435cb6f408ee0797ce13e479ec26ea21ff2f11a5c13ae11ddd7f8dadd4f8b57",
+    "lean/EnincaVortex/SpeciesBalance.lean": "1b0c80c648b045d92dcf847a7ab143e3795eb9eb30f992b6d6dd19f772ce6689",
+    "lean/EnincaVortex/TemperatureEquivalence.lean": "ac6166f7a3c6aabb009fd9453c36a36a09228d6f25d10c70a962035b6619059a",
+    "lean/OpenContributions/Erdos1160FilteredSum.lean": "2ec15dd455664d15c99e0c6ae877c77615e473b60e39199782054f5286167969",
+    "lean/Montmory/Basic.lean": "069f9fd8eb691da4014c283c5a6e23f1efd0acbed14252d4056163d2c3f82e4c",
+    "lean/Montmory/CollatzFarey.lean": "ae11ac74d1458c066de845371a0d2ac3a21159fc503de2bd1dfbe1da0f365339",
+    "lean/Montmory/ProjectionArithmetic.lean": "24bc5a82c62a977d6bc5daa0f0c2dfade665f5f3bcf6ab5a97b85f5dab28733d",
+    "lean/Montmory/Series.lean": "0a8032d78d0c3006fb1a96900908f7126a95020354203392b3528eb51f1e76e8",
+    "lean/Complexity/AdaptiveBranchCounterexample.lean": "bc9814e1b68e9dc800bdd342b14c40cb6506bf6ae495d464ea27ae0558455d37",
+    "lean/Complexity/AffineBallQuotaObstruction.lean": "a6b5df157d9daf03233372543a51816a4d8bc1af54639d15e677f3b47ebb8d28",
+    "lean/Complexity/CenteredVersatileLift.lean": "d3aa668ae5009235ed220796767709852c37621ce89dd5e6f5fa071c89801440",
+    "lean/Complexity/DirectionObstruction.lean": "44e3c540cb4c24faca5338b5c4f6960e74527e7b5830ccb456abb8726d781a4f",
+    "lean/Complexity/LocalTreeLogOverhead.lean": "fcc47a5512e4fefedc7a0852bc8a8a0327a03cda3bc708c15e24f88005db2612",
+    "lean/Complexity/MedianAffineWalshQuota.lean": "8c1754c6fc34d669f26af0b4ee2f1e91ea3d65aad6f6ca46496c1632e95204eb",
+    "lean/Complexity/PairBlockThreshold.lean": "0d9e39b31ed5713efb93aac984a6f0670805c74cccd40c246dd7240e4fc7122e",
+    "lean/Complexity/QuadraticTreeGranularity.lean": "25c941537cfacd183df9f019530dbcf47c16445d534483c80eb88f582e1b343e",
+    "lean/Complexity/QuotaBallBinomialIdentity.lean": "2945680c1d53f46e2a71aa2b8bffc07b54c0405ba2465c74f9e2996b86776af6",
+    "lean/Complexity/SparseZeroCutoff.lean": "62eac73c00491fbde21af984d09c30303d11c7e2993b6517b21114e5f70a5900",
+    "lean/Complexity/ThresholdAbelSummation.lean": "f6f8be3d55dcc07fc4be276b43f4f5f98be615db2dc923b687e562e5b0f03df4",
+    "lean/Complexity/ThresholdQuadraticRankBound.lean": "1b33783de76ac495bd4a045b0a877c42f05bced32c63f88b27d780eba146e871",
+    "lean/Complexity/TransferEncodingObstructions.lean": "0a1db451b5663e674141bb5fc3014af1c1af13d8cffae7bf3ccabef18825d23e",
+    "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
+    "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12",
+    "lean/programs.json": "d29391664e9b9f92428a76591316b68028d6128ef3119fe35aa9e6421ecd6aee",
+    "lean/declarations.json": "bfdeb52dc0e134d58cee2cb45d0e5e628174105286dd0cfb892e62e55afcbb51",
+    "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
+    "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
+  },
+  "theorem_count": 666,
+  "module_count": 109,
+  "compiled_modules": [
+    "JanusAudit/Lorentz",
+    "JanusAudit/MomentumAction",
+    "JanusAudit/ChargeConjugation",
+    "JanusAudit/FLRW",
+    "JanusAudit/FLRWVolume",
+    "JanusAudit/FLRWNegativeVolume",
+    "JanusAudit/Acceleration",
+    "JanusAudit/TOVComparison",
+    "JanusAudit/GeometricMass",
+    "JanusAudit/Hydrostatic",
+    "JanusAudit/StaticMetrics",
+    "JanusAudit/WeightedConservation",
+    "JanusAudit/FirstIntegral",
+    "JanusAudit/TimeChange",
+    "JanusAudit/DustConstraints",
+    "JanusAudit/FLRWCurvature",
+    "JanusAudit/FLRWLocal",
+    "JanusAudit/FLRWRegularity",
+    "JanusAudit/FLRWRicci22",
+    "JanusAudit/FLRWRicci22Witness",
+    "JanusAudit/FLRWDivergence",
+    "JanusAudit/StaticConnection",
+    "JanusAudit/StaticEinstein",
+    "JanusAudit/StaticRadialEinstein",
+    "JanusAudit/StaticEinsteinWitness",
+    "JanusAudit/FLRWRicciCompletion",
+    "JanusAudit/FLRWEinstein",
+    "JanusAudit/FLRWEinsteinDivergence",
+    "JanusAudit/FLRWIndexContraction",
+    "JanusAudit/StaticMassCentral",
+    "JanusAudit/HilbertVolume",
+    "JanusAudit/LinkedVariationTests",
+    "JanusAudit/LinkedVariationLocalization",
+    "JanusAudit/HilbertComponents",
+    "JanusAudit/HilbertIntegral",
+    "JanusAudit/HilbertCompact",
+    "JanusAudit/HilbertCoordinates",
+    "JanusAudit/HilbertRelative",
+    "JanusAudit/KineticLocal",
+    "JanusAudit/PressureEquivariance",
+    "JanusAudit/HilbertBiVolume",
+    "JanusAudit/KineticNormalization",
+    "JanusAudit/KineticGaussian",
+    "JanusAudit/KineticMeasure",
+    "JanusAudit/StaticDivergence",
+    "JanusAudit",
+    "SchwarzschildHilbert/RadialRegularity",
+    "SchwarzschildHilbert/FirstIntegralNonconstant",
+    "SchwarzschildHilbert/DrosteRadialAcceleration",
+    "SchwarzschildHilbert/TimePreserved",
+    "SchwarzschildHilbert/ExteriorPullback",
+    "SchwarzschildHilbert/ExteriorInverseRegularity",
+    "SchwarzschildHilbert/ExteriorInverseDifferential",
+    "SchwarzschildHilbert/KruskalBranches",
+    "SchwarzschildHilbert",
+    "EnincaMath/PrescribedKAttainment",
+    "EnincaMath/GlobalAmplitudeThreshold",
+    "EnincaMath/StrictEnergyBound",
+    "EnincaMath/GlobalC1Profile",
+    "EnincaMath/GlobalProfileBounds",
+    "EnincaMath/EffectiveProfile",
+    "EnincaMath/EffectiveProfileSignedBounds",
+    "EnincaMath/TerminalEnergyGap",
+    "EnincaMath/TerminalSupremum",
+    "EnincaMath/PositiveWeightControl",
+    "EnincaMath/PositiveWeightDeviation",
+    "EnincaMath/SuperthresholdAttainment",
+    "EnincaMath/SuperthresholdBound",
+    "EnincaMath",
+    "EnincaFinance/SpotLedger",
+    "EnincaFinance/NetFee",
+    "EnincaFinance/Reservation",
+    "EnincaFinance/ReservationCapacity",
+    "EnincaFinance/IdentifiedReservation",
+    "EnincaFinance/ReservationOwnership",
+    "EnincaFinance/FullRelease",
+    "EnincaFinance/FullReleaseChecks",
+    "EnincaFinance",
+    "EnincaVortex/RadialComparison",
+    "EnincaVortex/BaroclinicGeometry",
+    "EnincaVortex/SpeciesBalance",
+    "EnincaVortex/EnthalpyTransport",
+    "EnincaVortex/EnergyEnthalpy",
+    "EnincaVortex/TemperatureEquivalence",
+    "EnincaVortex/CaloricPhase",
+    "EnincaVortex",
+    "OpenContributions/Erdos1160FilteredSum",
+    "OpenContributions",
+    "Montmory/Basic",
+    "Montmory/Series",
+    "Montmory/CollatzFarey",
+    "Montmory/ProjectionArithmetic",
+    "Montmory",
+    "SpectralTransfer",
+    "Complexity/AdaptiveBranchCounterexample",
+    "Complexity/AffineBallQuotaObstruction",
+    "Complexity/CenteredVersatileLift",
+    "Complexity/DirectionObstruction",
+    "Complexity/LocalTreeLogOverhead",
+    "Complexity/MedianAffineWalshQuota",
+    "Complexity/PairBlockThreshold",
+    "Complexity/QuadraticTreeGranularity",
+    "Complexity/QuotaBallBinomialIdentity",
+    "Complexity/SparseZeroCutoff",
+    "Complexity/ThresholdAbelSummation",
+    "Complexity/ThresholdQuadraticRankBound",
+    "Complexity/TransferEncodingObstructions",
+    "Complexity",
+    "Exact"
+  ],
+  "command": "python3 scripts/verify.py",
+  "dependency_mode": "explicit pinned offline cache",
+  "exit_code": 0,
+  "axioms": {
+    "OpenContributions.erdos1160_filtered_sum": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaMath.g5_profile_deriv_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_profile_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_profile_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_constraints_energy_deriv_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_constraints_energy_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_constraints_acceleration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_constraints_first_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_constraints_constant_selection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_constraints_C3_on_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.timeReversal_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.spacetimeReversal_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.timeReversal_preserves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.spacetimeReversal_preserves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.timeReversal_not_printedLorT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.spacetimeReversal_not_printedLorST": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.timeReversal_in_printedLorST": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.spacetimeReversal_in_printedLorT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.momentum_transform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.momentum_transform_of_congruence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.timeReversal_momentum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.momentum_transform_timeReversal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.timeReversal_momentum_involutive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.timeReversal_momentum_fixed_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_determinant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_regular_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_determinant_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.acceleration_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.acceleration_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.tov_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.tov_compatibility_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.tov_strict_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.tov_first_order_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.tov_regular_exact_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.sphere_shell_intervalIntegrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.sphere_shell_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.geometricMass_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hydrostatic_mass_substitution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hydrostatic_gradient_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.newtonianPressure_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.newtonianPressure_surface": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hydrostatic_gradient_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pressure_eq_of_hydrostatic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_determinant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_determinant_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_determinant_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_abs_determinant_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_volume_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_volume_ratio_reciprocal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_volume_ratio_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_witness_time_independent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_witness_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_witness_values": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_witness_not_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.radial_volume_factor_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.radial_volume_factor_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.radial_volume_factor_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.radial_volume_logDeriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.radial_connection_from_metric_jet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.weighted_radial_divergence_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.weighted_radial_conservation_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.weighted_isotropic_conservation_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_volume_ratio_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.barred_interaction_conservation_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.barred_pressure_scaled_of_conservation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_energy_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_energy_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_first_integral_on_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_first_integral_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_first_integral_converse_at": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_first_integral_converse_on_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_first_integral_constant_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.time_change_first_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.time_change_second_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.time_change_hubble": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.dust_time_change_acceleration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.time_change_deceleration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.time_change_q_invariant_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.time_change_nonlinear_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.time_change_second_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_inverse_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_christoffel_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_metric_time_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_metric_radial_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_metric_angular_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_metric_partial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_connection_from_metric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_ricci00": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_ricci11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_partial_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_ricci_from_metric_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_metric_ricci00": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_metric_ricci11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_regular_nhds_of_differentiableOn_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_metric_ricci00_of_contDiffOn_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_metric_ricci11_of_contDiffOn_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_ricci22_expansion_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_ricci22_expansion_degenerate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_gamma022_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_gamma122_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_gamma323_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_ricci22_derivative_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_ricci22_trace_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_ricci22_product_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_ricci22_cross_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_ricci22_eq_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_ricci22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_metric_ricci22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_metric_ricci22_of_contDiffOn_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.support_ricci22_effective_degenerate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_volume_factor_eq_abs_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_volume_factor_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_volume_factor_eq_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_volume_opposite_sign_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_volume_zero_witnesses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_volume_distinct_curvature_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_field_negative_volume_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_isotropic_partial_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_isotropic_gamma_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_isotropic_divergence_time_from_metric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_isotropic_energy_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_dust_divergence_iff_energy_deriv_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_dust_divergence_iff_energy_constant_on_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_radiation_pressure_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_static_pressure_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_inverse_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_christoffel_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_metric_radial_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_metric_angular_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_metric_partial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_connection_from_metric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_geometric_mass_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_einstein_gamma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_ricci_from_metric_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_einstein_from_metric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_einstein_eq_mass_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_radial_einstein_gamma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_radial_einstein_from_metric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_radial_einstein_gradient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_radial_einstein_affine_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_einstein_constant_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.contDiff_exp_dslope_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.contDiff_radialCoefficientExtension": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.contDiff_radialQuotientExtension": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.radialCoefficientExtension_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.radialCoefficientExtension_eventually_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.radialCoefficientExtension_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.radialQuotientExtension_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.radialQuotientExtension_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_ricci_offDiagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_ricci33": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_metric_ricci_matrix_of_contDiffOn_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_scalar_from_metric_of_contDiffOn_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_einstein_mixed_from_metric_of_contDiffOn_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_einstein_mixed_eventuallyEq_of_contDiffOn_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.attainmentF_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.attainment_interior_saturation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.attainment_criterion_of_interior_saturation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.prescribed_k_necessary_of_F_saturation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_einstein_divergence_time_from_metric_of_contDiffOn_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_einstein_divergence_space_from_metric_of_contDiffOn_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_einstein_divergence_from_metric_of_contDiffOn_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_metric_coordinate_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_covariant_contraction_lower_eq_mixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_einstein_lower_eq_ricci": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_einstein_contracted_differentiable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_einstein_covariant_contraction_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_covariant_contraction_eq_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_einstein_covariant_eventuallyEq_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_einstein_covariant_contracted_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_einstein_covariant_contraction_eq_mixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.flrw_einstein_from_ricci_contraction_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_mass_deriv_of_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_mass_eq_constant_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_mass_tendsto_zero_of_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_mass_constant_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_mass_eq_cubic_of_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_mass_eq_geometricMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_mass_vacuum_of_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_central_witness_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_central_witness_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_central_witness_unbounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_central_witness_contDiffOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_central_witness_temporal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g2_support_left_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g2_support_positive_impossible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g2_support_strict_terminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.zero_of_continuousOn_locally_constant_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eqOn_of_deriv_eq_zero_on_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.second_order_of_first_integral_nonconstant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g3_strict_energy_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_det_hasDerivAt": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_det_eventually_ne_zero": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_inv_sqrt_abs_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_volume_eq": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_volume_hasDerivAt_coefficient": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_material_deriv_coefficient": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_witness_determinant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_witness_symmetric_offdiagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_witness_volume_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_det_coefficient_trace": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_volume_hasDerivAt": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_material_deriv": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_witness_material": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_glue_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_profile_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_slope_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_profile_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_profile_contDiff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_profile_junctions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_profile_junction_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.drosteF_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.droste_energy_of_integrals": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.drosteRadialEnergy_contDiffOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.drosteRadialEnergy_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.drosteRadialEnergy_deriv_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.droste_radial_acceleration_of_integrals": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_punctured_match": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_det_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_det_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_det_punctured": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_time_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_angular_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_coefficients_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_kernel_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_det_all": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_coefficients_smooth_four_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_kernel_zero_axis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.eq16_radial_probe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.symmetricVariationTest_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.symmetricVariationTest_tsupport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.symmetricVariationTest_admissible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.variationPair_symmetricVariationTest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.scalar_tests_of_symmetric_stationarity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.scalar_test_setIntegral_eq_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.scalar_test_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.scalar_tests_on_univ_of_symmetric_stationarity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.variationPair_integrable_of_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.tensor_zero_of_symmetric_stationarity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.symmetric_stationarity_of_tensor_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.symmetric_stationarity_iff_tensor_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_component_probe_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_trace_component_probe": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_material_component": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_independent_probe_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_symmetric_decomposition": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_linear_representation": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_coefficients_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_trace_eq_pair": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_symmetric_representative_unique": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_material_tensor_unique": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_material_direction_of_fderiv": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_witness_common_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_witness_tensor_components": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_affine_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_affine_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_affine_second_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_affine_contDiff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_affine_FR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_effective_defect_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_energy_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_energy_contDiff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_effective_defect_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_effective_defect_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_effective_strict_energy_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_effective_defect_signed_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_energy_terminal_delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_terminal_numerator_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_energy_terminal_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_density_hasDerivAt": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_material_integral_hasDerivAt": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_density_hasDerivAt_param": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_material_integral_of_deriv_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "SchwarzschildHilbert.exteriorRadius_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorRadius_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.cosh_log_sqrt_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorInversePlus_domain_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorInversePlus_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorInverseMinus_domain_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorInverseMinus_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorPhi_hasFDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorPhiDerivative_matrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorChartDomain_isOpen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorPhi_maps_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorPhi_right_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorPhi_left_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorPsi_maps_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exterior_lapse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exterior_pullback_eq16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorInverse_domain_conditions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.contDiffOn_exteriorInversePlus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.contDiffOn_exteriorInverseMinus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorInversePlus_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorInverseMinus_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorInversePlus_tanh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorInverseMinus_tanh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorInversePlus_derivative_eq_reciprocal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorInverseMinus_derivative_eq_reciprocal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorInverse_derivative_signs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_sup_witness_admissible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_sup_witness_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_sup_radius_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_sup_precision_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_sup_set_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_sup_member_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_sup_isLUB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.g5_sup_bound_not_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_compact_nonzero_tube": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_material_integral_of_compact": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_material_integral_of_compact_data": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_compact_det_margin": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_coordinate_measure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_material_density_integrable_near_zero": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_material_integral_on_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_coordinate_cube_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.hilbert_material_locality": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_material_relative_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.positive_weight_log_control": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.positive_weight_multiplicative_control": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.positive_weight_deviation_control": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaFinance.Spot.fee_once": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaFinance.Spot.balance_reduction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaFinance.Spot.value_reduction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaFinance.Spot.closed_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaFinance.Spot.net_fee_equivalent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorPsi_hasFDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorPsiDerivative_matrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorInverseSlope_reciprocal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorJacobian_inverse_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.exteriorJacobian_inverse_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.radial_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.radial_velocity_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.radial_square_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.radial_amplification_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.radial_attenuation_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.radial_equality_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.lower_density_can_attenuate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.radial_dry_admissibility": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.radial_humid_gradient_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.radial_humid_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.radial_zero_humid_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.signed_velocity_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.axis_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.dry_zero_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.zero_humid_density_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.negative_humid_density_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.omitted_dry_balance_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.omitted_humid_balance_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.different_radii_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaFinance.Reservation.reserve_some_iff": [
+      "propext"
+    ],
+    "EnincaFinance.Reservation.reserve_none_iff": [
+      "Classical.choice",
+      "propext",
+      "Quot.sound"
+    ],
+    "EnincaFinance.Reservation.reserve_preserves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaFinance.Reservation.reserve_success_iff_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.kruskal_log_argument_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.kruskalKMinus_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.kruskalKPlus_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.kruskal_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.kruskal_exp_xi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.kruskalFMinus_exterior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.kruskalFMinus_interior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.kruskalFMinus_interior_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.kruskalFPlus_interior_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.kruskalFMinus_at_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.petit92_interior_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.petit85_exterior_normalization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.petit85_exterior_amplitude": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.petit85_exterior_coordinate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SchwarzschildHilbert.kruskalKMinus_lt_plus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Baroclinic.parallel_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Baroclinic.parallel_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Baroclinic.meridional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Baroclinic.radial_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Baroclinic.meridional_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Baroclinic.torque_free_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Baroclinic.angular_momentum_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Baroclinic.expansion_decreases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Baroclinic.exact_local_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Baroclinic.no_universal_growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Baroclinic.radius_floor_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Baroclinic.particle_swirl_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Baroclinic.steady_local_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_omega_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_log_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_partials": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_transport_polynomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_four_velocity_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_density_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_density_nonstationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaFinance.IdentifiedReservation.lookup_none_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "EnincaFinance.IdentifiedReservation.replay": [
+      "propext"
+    ],
+    "EnincaFinance.IdentifiedReservation.conflict": [
+      "propext"
+    ],
+    "EnincaFinance.IdentifiedReservation.fresh_success": [
+      "propext"
+    ],
+    "EnincaFinance.IdentifiedReservation.fresh_failure": [
+      "Classical.choice",
+      "propext",
+      "Quot.sound"
+    ],
+    "EnincaFinance.IdentifiedReservation.fresh_success_exact": [
+      "propext"
+    ],
+    "EnincaFinance.IdentifiedReservation.fresh_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaFinance.IdentifiedReservation.state_idempotent": [
+      "Quot.sound",
+      "propext"
+    ],
+    "EnincaFinance.IdentifiedReservation.fresh_preserves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaFinance.IdentifiedReservation.step_preserves": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaFinance.IdentifiedReservation.lookup_persists": [
+      "Quot.sound",
+      "propext"
+    ],
+    "EnincaFinance.IdentifiedReservation.run_preserves": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaFinance.IdentifiedReservation.lookup_run": [
+      "Quot.sound",
+      "propext"
+    ],
+    "EnincaFinance.IdentifiedReservation.replay_after_run": [
+      "propext",
+      "Quot.sound"
+    ],
+    "EnincaFinance.IdentifiedReservation.created_replay_after_run": [
+      "propext",
+      "Quot.sound"
+    ],
+    "JanusAudit.pressure_left_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pressure_congruence_equivariant_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pressure_mixed_equivariant_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pressure_transported_equivariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pressure_boost_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pressure_boost_preserves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pressure_boost_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pressure_boost_not_equivariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pressure_symmetric_equivariant_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pressure_left_symmetric_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pressure_boost_dust_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaFinance.ReservationOwnership.owned_empty": [
+      "propext"
+    ],
+    "EnincaFinance.ReservationOwnership.next_preserves_owned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "EnincaFinance.ReservationOwnership.run_preserves_owned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "EnincaFinance.ReservationOwnership.run_preserves": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaFinance.ReservationOwnership.run_from_empty": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_bivolume_hasDerivAt": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_bivolume_representatives": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_bivolume_linear_density": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_bivolume_linear_hasDerivAt": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "JanusAudit.hilbert_bivolume_linear_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaFinance.FullRelease.mass_split": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaFinance.FullRelease.unknown": [
+      "propext"
+    ],
+    "EnincaFinance.FullRelease.replay": [
+      "propext"
+    ],
+    "EnincaFinance.FullRelease.underfunded": [
+      "propext"
+    ],
+    "EnincaFinance.FullRelease.state_idempotent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "EnincaFinance.FullRelease.funded_owned": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaFinance.FullRelease.release_sound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaFinance.FullRelease.next_preserves": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaFinance.FullRelease.next_frame": [
+      "propext",
+      "Quot.sound"
+    ],
+    "EnincaFinance.FullRelease.run_frame": [
+      "propext",
+      "Quot.sound"
+    ],
+    "EnincaFinance.FullRelease.run_preserves": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaFinance.FullRelease.replay_after_run": [
+      "propext",
+      "Quot.sound"
+    ],
+    "EnincaFinance.FullRelease.released_replay_after_run": [
+      "propext",
+      "Quot.sound"
+    ],
+    "EnincaFinance.FullRelease.initialized": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaFinance.FullRelease.active_absent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaFinance.FullRelease.Checks.inherited_and_other_asset": [
+      "propext"
+    ],
+    "EnincaFinance.FullRelease.Checks.replay_current_state": [
+      "propext"
+    ],
+    "EnincaFinance.FullRelease.Checks.zero_closes": [
+      "propext"
+    ],
+    "EnincaFinance.FullRelease.Checks.unknown_unchanged": [
+      "propext"
+    ],
+    "EnincaFinance.FullRelease.Checks.exact_boundary": [
+      "propext"
+    ],
+    "EnincaFinance.FullRelease.Checks.refusal_unchanged": [
+      "propext"
+    ],
+    "EnincaFinance.FullRelease.Checks.guard_does_not_protect_inheritance": [
+      "propext"
+    ],
+    "EnincaFinance.FullRelease.Checks.uniqueness_is_needed": [
+      "propext"
+    ],
+    "EnincaFinance.FullRelease.Checks.validity_needed_for_availability": [
+      "propext"
+    ],
+    "EnincaFinance.FullRelease.Checks.release_order_is_not_full_state_commutation": [
+      "propext"
+    ],
+    "JanusAudit.kinetic88_factorization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic88_integral_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic89_radicals": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic89_gaussian_cancel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic89_parameter_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic88_nonneg_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic88_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic88_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic88_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic88_normalization_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.superthreshold_parameters": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.superthreshold_profile_endpoints": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.superthreshold_effective_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.superthreshold_witness_admissible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.superthreshold_terminal_increment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.superthreshold_terminal_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.superthreshold_attainment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.partial_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.partial_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.material_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.conservative_eq_material": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.conservative_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.conservative_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.total_mass_of_species": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.fraction_of_conservative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.water_and_liquid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.species_balances_imply_fraction_rates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.vacuum_source_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.rate_signs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.zero_velocity_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.affine_species_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.boundary_exit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.SpeciesBalance.vacuum_arbitrary_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_frame_radii": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_frame_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_triple_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_triple_measurePreserving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_coords_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_coords_axis_not_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_coords_measurePreserving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_cartesian_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.kinetic_cartesian_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaMath.superthreshold_energy_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.EnthalpyTransport.material_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.EnthalpyTransport.material_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.EnthalpyTransport.mixture_material_chain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.EnthalpyTransport.species_enthalpy_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.EnthalpyTransport.species_enthalpy_divided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.EnergyEnthalpy.kinetic_differentiable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.EnergyEnthalpy.kinetic_material": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.EnergyEnthalpy.stress_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.EnergyEnthalpy.kinetic_of_momentum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.EnergyEnthalpy.material_quotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.EnergyEnthalpy.enthalpy_material": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.EnergyEnthalpy.total_flux_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.EnergyEnthalpy.total_iff_enthalpy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.charge_group_mul_generator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.charge_generator_mul_group": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.charge_generator_conjugation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.charge_coadjoint_component": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.charge_coadjoint_component_twice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.charge_coadjoint_negative_fixed_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.TemperatureEquivalence.mixture_differentiable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.TemperatureEquivalence.internal_differentiable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.TemperatureEquivalence.enthalpy_internal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.TemperatureEquivalence.total_iff_temperature": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.TemperatureEquivalence.temperature_iff_specific_source": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.TemperatureEquivalence.temperature_iff_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.TemperatureEquivalence.temperature_zero_capacity_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.TemperatureEquivalence.temperature_no_latent_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CaloricPhase.literal_reduction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CaloricPhase.enthalpy_from_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CaloricPhase.phase_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CaloricPhase.phase_residual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CaloricPhase.phase_compatibility_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CaloricPhase.mixture_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CaloricPhase.reference_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CaloricPhase.gap_increment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CaloricPhase.two_state_reference_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CaloricPhase.constant_capacities_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CaloricPhase.constant_positive_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CaloricPhase.zero_temperature_residual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CaloricPhase.constant_interior_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_weighted_radial_from_metric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_weighted_radial_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_weighted_radial_conservation_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_positive_radial_divergence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_positive_radial_conservation_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.static_positive_zero_parameter_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.M_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.finite_tail_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.kernel_hasSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.partial_le_M": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.reciprocal_product_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.remainder_eq_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.remainder_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.remainder_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.summable_term": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "Montmory.term_le_pseries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.term_le_telescoping": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.term_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CollatzFarey.denominator_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "CollatzFarey.denominator_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CollatzFarey.numerator_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "CollatzFarey.numerator_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CollatzFarey.selected_interval_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "ProjectionArithmetic.bezout_projection_zero": [
+      "propext"
+    ],
+    "ProjectionArithmetic.doubling_invariant": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "ProjectionArithmetic.final_interval_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.Fnat_one_eq_M": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.M_eq_Tnat_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.expansionTerm_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.expansionTerm_hasSum": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "Montmory.expansion_column_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Montmory.summable_Tnat_expansion_abs": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "Montmory.summable_Tnat_terms": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "Montmory.summable_expansion": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "Montmory.summable_expansion_abs": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "Montmory.twinPrime_three_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.contamination_no_exponential_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.contamination_uniformly_small": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.effective_rate_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.finite_effective_rate_derivative": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "SpectralTransfer.finite_rate_derivative_eq_neg_variance": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "SpectralTransfer.four_samples_do_not_determine_exponential_decay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.four_samples_equal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.gapless_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.gapless_no_exponential_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.gapless_not_summable": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "SpectralTransfer.gapless_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.moment_derivative": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "SpectralTransfer.node_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.normalized_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.support_endpoint_lower_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "SpectralTransfer.support_polynomial_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.support_polynomial_sum": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "SpectralTransfer.tilted_moment": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "SpectralTransfer.tilted_weight_normalized": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "SpectralTransfer.twoMode_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.twoMode_exponential_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.twoMode_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralTransfer.variance_eq_second_moment": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "SpectralTransfer.variance_nonneg": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "SpectralTransfer.zero_variance_forces_supported_mode": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "AffineBallQuotaObstruction.quota_pair_forces_midpoint_and_flip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredVersatileLift.balanced_zero_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredVersatileLift.centered_sign_covariance_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredVersatileLift.centered_sign_high": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredVersatileLift.centered_sign_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredVersatileLift.high_fiber_phase_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredVersatileLift.low_fiber_phase_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DirectionObstruction.annihilating_coefficients": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "DirectionObstruction.compressed_test_not_complete": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "DirectionObstruction.gradient_on_axis": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "DirectionObstruction.hessian_times_ones_zero": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "DirectionObstruction.mixed_second_derivative_detects": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "DirectionObstruction.witness_at_one": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "DirectionObstruction.witness_degree_le_three": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "DirectionObstruction.witness_nonzero": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "DirectionObstruction.witness_on_axis": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "LocalTreeLogOverhead.log_div_rpow_tendsto_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LocalTreeLogOverhead.rpow_tendsto_atTop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MedianAffineWalshQuota.loss_le_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MedianAffineWalshQuota.loss_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MedianAffineWalshQuota.loss_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MedianAffineWalshQuota.oddDenom_ge_seven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MedianAffineWalshQuota.oddDenom_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MedianAffineWalshQuota.oddDenom_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MedianAffineWalshQuota.partialLoss_lt_one_seventh": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "MedianAffineWalshQuota.product_ge_one_sub_sum": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "MedianAffineWalshQuota.product_le_one": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "MedianAffineWalshQuota.product_nonneg": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "MedianAffineWalshQuota.ratioLowerBound_gt_three_fifths": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "MedianAffineWalshQuota.ratioLowerBound_lt_one": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "MedianAffineWalshQuota.telescoping_sum": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PairBlockThreshold.abs_pair_local_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PairBlockThreshold.pair_local_cases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PairBlockThreshold.prod_sub_pow_eq_centered_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QuadraticTreeGranularity.coefficient_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QuadraticTreeGranularity.gran_div_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QuadraticTreeGranularity.gran_int_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QuadraticTreeGranularity.gran_normalized_weighted_sum": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "QuadraticTreeGranularity.gran_sum": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "QuadraticTreeGranularity.gran_tree_sum": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "QuadraticTreeGranularity.gran_weaken": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QuotaBallBinomialIdentity.V_next_row": [
+      "propext",
+      "Quot.sound"
+    ],
+    "QuotaBallBinomialIdentity.V_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "QuotaBallBinomialIdentity.V_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "QuotaBallBinomialIdentity.weightedSquare": [
+      "propext",
+      "Quot.sound"
+    ],
+    "QuotaBallBinomialIdentity.weightedVolume": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SparseZeroCutoff.left_sketch_zero": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "SparseZeroCutoff.rank_one_product": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "ThresholdAbelSummation.abel_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThresholdAbelSummation.abs_weighted_sum_le_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThresholdAbelSummation.prefixSum_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThresholdAbelSummation.sum_weight_differences": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThresholdQuadraticRankBound.bit_covariance_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "ThresholdQuadraticRankBound.flat_spectrum_sum_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "TransferEncodingObstructions.edge_tagging_breaks_cancellation": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "TransferEncodingObstructions.mixed_length_expression_not_identically_zero": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "TransferEncodingObstructions.mixed_lengths_cancel_at_one": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "TransferEncodingObstructions.mixed_lengths_nonzero_at_two": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "TransferEncodingObstructions.scalar_path_cancellation": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "Exact.encode_xor": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "Exact.padding_row_unchanged": [
+      "Quot.sound"
+    ],
+    "Exact.reduce_correct": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "Exact.sparse_row_correct": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "AdaptiveBranchCounterexample.adaptive_transcripts_differ_on_pair": [],
+    "AdaptiveBranchCounterexample.frozen_branch_agreement_does_not_imply_adaptive_agreement": [],
+    "AdaptiveBranchCounterexample.frozen_branch_map_agrees_on_pair": [],
+    "Exact.bitplane_exact": [],
+    "Exact.duplicate_cancels": [],
+    "Exact.packed_partition_exact": [],
+    "Exact.padding_false": [],
+    "Exact.reduce_append": []
+  },
+  "object_sha256": {
+    "JanusAudit/Lorentz": "68e06f165a12c12ffe2f60c596bb056c4f7c46a3bc9789e9a29d72aa4bea18ae",
+    "JanusAudit/MomentumAction": "132d3b2357c61d9fe7643bd2b9f1dda8a6650d428a1b46fab51412bad5b324d6",
+    "JanusAudit/ChargeConjugation": "b53bf17951a03cc3b9de23dcf0ed2fa4b2a4328a15d159b2202a605e80f97b8b",
+    "JanusAudit/FLRW": "a4b8d901be4e3970ef2c0a90e779485cfe4282b32db8e19dd3e02c6c3f3fb88b",
+    "JanusAudit/FLRWVolume": "081d2d76dc87d5b88b3dd819de5f7366a51d734964e5abbc4407ce959115407e",
+    "JanusAudit/FLRWNegativeVolume": "7cb824bbfed3bfe8c71025f1f0b90505ba290ca2eb90d3ae73333d6634d4c44c",
+    "JanusAudit/Acceleration": "5259fc34524cf4b71228ffdf73994c2079376595b48064a4a5cd716fe0ca9498",
+    "JanusAudit/TOVComparison": "784fa9e1e50c2d53dddf9a970ddfaa5124c730ed57badadb450e430957522746",
+    "JanusAudit/GeometricMass": "82853362ca345f5ce86944eec5c96e6354e12edc797782afb64c4aad8883d4f3",
+    "JanusAudit/Hydrostatic": "b4adf9c8ca917cc76e93c486b85bf30f8ea11d1271f28d05168c79689de81b1b",
+    "JanusAudit/StaticMetrics": "6d9de642106f4090361d017110cfa728f7c73845aafdb54a4e4146ece77bef85",
+    "JanusAudit/WeightedConservation": "7013c9c1f48ae6e434cf0299fc83ef76170fb5ea9ffb0734b7f309c7b5f551d3",
+    "JanusAudit/FirstIntegral": "f38ee2a2522633c835a03d1e811a39769089be2512f5a1c0f91f46af86cca5ab",
+    "JanusAudit/TimeChange": "d218b8af1cfff6a6ecf91bf30b143613056180014b2812e089511a32b502222e",
+    "JanusAudit/DustConstraints": "f8321e90806b38064448ecdcc6eba181386b6774f8f361ff55fa524f0ead237a",
+    "JanusAudit/FLRWCurvature": "d640966f8d445e84abcb2db078597ee291829ee26ec668daf01a7e7fc385ce9e",
+    "JanusAudit/FLRWLocal": "c42914c623d6c7ee294a8131d8614fe0d618e5e21079b494d5724bdbb597c0b4",
+    "JanusAudit/FLRWRegularity": "ecd8e622ddb38b42ef55a03cbdcef82f3cf7f7a7064537830ef635e8d3cd18f3",
+    "JanusAudit/FLRWRicci22": "e0ba35b14b2a3bf2a11e03499cb1481200ea08b511e2a243d1b45f6ec7538f94",
+    "JanusAudit/FLRWRicci22Witness": "049230fff967333ba5746d70497854ce473353795d7b5cdc9ae8bbb82aba54b3",
+    "JanusAudit/FLRWDivergence": "88abd4aff7a66635f72dd78d2a3254d65816e8897638db5d6c0c9eb512e60baf",
+    "JanusAudit/StaticConnection": "9a41a884224c5c85bbc379c9a53cfe3a6919d00bd1277e0cf10298e6cf71f334",
+    "JanusAudit/StaticEinstein": "c003175b44215d188d72c094df25dff507d3ddd61abf06cdba9dda9f70d76c4e",
+    "JanusAudit/StaticRadialEinstein": "b2bcf84c494100050749fd93dcf049c46014687f8bd639273589927541a80d04",
+    "JanusAudit/StaticEinsteinWitness": "bab95aa8d0d334bc30f1bb3479d3a4c3e3a652ff7b9519317c226455e7cb23ea",
+    "JanusAudit/FLRWRicciCompletion": "966aae80532ed61aa8d5ed40bcd7584256f8e36baf91bd01c3847eb5748c56ca",
+    "JanusAudit/FLRWEinstein": "d577c6c757ebe243e436cd53ce2132ac4c7846067fe1500a773812b03146d7bc",
+    "JanusAudit/FLRWEinsteinDivergence": "ebac4b3f792378b20e7ff3b4d8bfea87bc5bc3614d6e10a2a3234917ba00ed92",
+    "JanusAudit/FLRWIndexContraction": "9d71d47b71fd99c717cc147bae46202f88270aa6a9c01e210af2377e1701b5dc",
+    "JanusAudit/StaticMassCentral": "9a0157619fe1a644a90560c8f60485de977adbb0bb6bec229b11651ef1ed7b49",
+    "JanusAudit/HilbertVolume": "cddbd2a7c4c9ebdc969dc8fb968723352b5f71015be1e3b2b36793c443c42dad",
+    "JanusAudit/LinkedVariationTests": "a24472cd0756bad21799804cd66284fb71e6eafab608c6218d107797e46499b5",
+    "JanusAudit/LinkedVariationLocalization": "9d8d035448c1dda550c3f2b02a9c568f4d0902a99c937f13aaea0b8d054c2163",
+    "JanusAudit/HilbertComponents": "0b2b706b6d1acbe6e3125597d373ca1e0d5d9122145cd2209a4484f395e4e188",
+    "JanusAudit/HilbertIntegral": "956bd85101dba1cf7576192654a8804acefd06d121139cf532fd8c1259cf236a",
+    "JanusAudit/HilbertCompact": "2b106f793abe2092e772ef5d48e958a73c22e5da5126ff05042b4f09446c97c1",
+    "JanusAudit/HilbertCoordinates": "44f3f1de5ff9bfda306b45381cc2cab51b09e1d073bc62d0d18de050a8beb525",
+    "JanusAudit/HilbertRelative": "2999632f0203fa945234b6833c488c69fd4318276553217e784e7dd8298c33a6",
+    "JanusAudit/KineticLocal": "c5d3f036e04c40b15b86d404d05da4c43f41d9158744341e1d537193fae4cea8",
+    "JanusAudit/PressureEquivariance": "ceaeb19318bf65c5d18b0e8e1989833ecfdb60dabb87cb8ea451302fdb70d3dd",
+    "JanusAudit/HilbertBiVolume": "8af8a93cec2665a02c50c0bfc7500757950086358513297f0c2149327ce307b3",
+    "JanusAudit/KineticNormalization": "2d287ac37a616ea06c52d1d0bf5d8e83659ff46164fade3bf7021579b7de9f06",
+    "JanusAudit/KineticGaussian": "db4de6f36c4a3cfa362f02f6908526c5da9e1ee89f456413f2ff1b1c3c238838",
+    "JanusAudit/KineticMeasure": "ecdf216c121f0f2d55cfd484f6a08bdfa435fa37650c0aa8a0d788c636db186c",
+    "JanusAudit/StaticDivergence": "6ecbe8ffaceb6239128d23b7065beb85441fa1597830dbb6ac706c544d3d3152",
+    "JanusAudit": "039f5ba3fc159689b9c80cbaa75ad47da3d8833cb8bc646702d1b7591b1a236a",
+    "SchwarzschildHilbert/RadialRegularity": "37c7d0cab486a8c06dbab58b2df8b8c8c685409edb8176f39fe63f9e3b5bc61c",
+    "SchwarzschildHilbert/FirstIntegralNonconstant": "69e04d78fc8333b2f3c6c649156446ec98b6b4c762d3cd995c27fcf965c1efbc",
+    "SchwarzschildHilbert/DrosteRadialAcceleration": "f4d3a640fdd4c8be864f35c2d6241dddadd7428d3cc6a4cd26df2393f6314965",
+    "SchwarzschildHilbert/TimePreserved": "b148ba0242248a4e09971c98f322ab6a188649013d13317a708de5981e905015",
+    "SchwarzschildHilbert/ExteriorPullback": "b5a924271badfa22711b9450fbe8809a8000817cac20c15739f8ec3593b3a46d",
+    "SchwarzschildHilbert/ExteriorInverseRegularity": "eae460853d6f43bfcdf010b150c803725f8ca94912d3fc92c57e7b838c2187c1",
+    "SchwarzschildHilbert/ExteriorInverseDifferential": "6ee86777c431079265b8ba8992eeb62a3a3d3f314d898f29025bad09316521c8",
+    "SchwarzschildHilbert/KruskalBranches": "a43872cc2d915bc8003389f8c10923964129944388cdb06bf6213820ddd5e44c",
+    "SchwarzschildHilbert": "b454e1a91ed9c9cc705968ad90d676fb248342f8da8e8b0fc1154d11ca04e22e",
+    "EnincaMath/PrescribedKAttainment": "4d30e03673d905660cb933e8668608525498045a22cdf9696991955617cc6d93",
+    "EnincaMath/GlobalAmplitudeThreshold": "2e5695bc195e7cbb6f7065606bb253becf4302a0519100f4ccb5c8bbf318c5ef",
+    "EnincaMath/StrictEnergyBound": "e6ee8927c94366ef207d23a4908e11cc8ecd68df8205b94747683960ae2c7593",
+    "EnincaMath/GlobalC1Profile": "9088a29c5a1ac62f6f3db3712d5f9014f1e859ace680a10d5138cdd4d2e61f7d",
+    "EnincaMath/GlobalProfileBounds": "176a8ad81397835a188ce2f2a95e44db5dbf8eee0d3aebb76f684043c0029619",
+    "EnincaMath/EffectiveProfile": "5bf92aa6a2699bfc934f8377c318f8eae60105ff02610543f61b2f567b392e5b",
+    "EnincaMath/EffectiveProfileSignedBounds": "a1a16a8f51b75a3f4f064a258ca5352f0264fa253edffd9927d4ed628ab65b68",
+    "EnincaMath/TerminalEnergyGap": "88190650a5c27f194ab265dfa6301e77aed8de11f69b1b0d1d31bd261b20d741",
+    "EnincaMath/TerminalSupremum": "dd5c3947f07d3b1ffd9c686d7ace2f247713d321470dead0a56f3abcee1c0c48",
+    "EnincaMath/PositiveWeightControl": "64a08e60a21e8f180a3c5899167ac3c394e837103a5df17c85e6b036be042440",
+    "EnincaMath/PositiveWeightDeviation": "935465995f297223dcb2eeb6fc9c9f58e8643435dfa3d3898187922ba0de30d6",
+    "EnincaMath/SuperthresholdAttainment": "f446160dde2c460b9ab7b2762bc32e78ceb533d3581afd1676fc1b71a64b6255",
+    "EnincaMath/SuperthresholdBound": "b8ac5b2716c424a9deb5d4422cfc3b531b6f8cc1bdc3c3c424cc9a2910a92592",
+    "EnincaMath": "6c3c423cab905512757d59a81d1561144048078e56b62c188e9ca8c583580d70",
+    "EnincaFinance/SpotLedger": "b41a56877ba2fcdcab43d70bce385a13997633c588c17d025749ebcb2b2a35a2",
+    "EnincaFinance/NetFee": "1c01a3a15072a025de2260461363ba3ff1490bf63e18958dfc2f7137a9db8841",
+    "EnincaFinance/Reservation": "fb228813a361e13834d9c330eff47896a3ff50df7fc18cf903f3a0723a86c582",
+    "EnincaFinance/ReservationCapacity": "6d0d0dd895528fdec3496c8591d9e779a8abb2f9ae65ef02854236825192fa16",
+    "EnincaFinance/IdentifiedReservation": "584a4f2ab1d37666dfba5dc422ad5544591f5dad2144f5e3647576a41806deae",
+    "EnincaFinance/ReservationOwnership": "5ce45d8f94b83f9dbdc13046e021409f7460fec75d47a150689811f11d3b6973",
+    "EnincaFinance/FullRelease": "89b60a1e34c61e774d8fbe918a90b104ec3cd0e8f3f57324eca1765a8f5f9d0f",
+    "EnincaFinance/FullReleaseChecks": "9e8a34067b77b43fe1c4bd26eb24d2be3dbfac876e0dfbc17c39355961729f8d",
+    "EnincaFinance": "a4103ca78788c59cdfb6e10116d450b95fb32d01f16ca252d23a2fde64059890",
+    "EnincaVortex/RadialComparison": "ac1d433bbac248f29ad267f71864f0cd763bbc9bce3bc228f984f6e33563337e",
+    "EnincaVortex/BaroclinicGeometry": "6cde0536e1f1ab0d5d25f8aa462ee00cb55459b839ae7113d6be7399df53de68",
+    "EnincaVortex/SpeciesBalance": "456384bb68d913263a3f8df9eecb358369c0cf3206b63cf36a0336e019b32657",
+    "EnincaVortex/EnthalpyTransport": "56d7f68a6b938545073427d4079865b86f9b0d22d7040be496daf472abbec8ae",
+    "EnincaVortex/EnergyEnthalpy": "4ea432b090a41c5d9640c31acbd15ccefd50ccf1f2bdc45f6d794dd664fb812d",
+    "EnincaVortex/TemperatureEquivalence": "c2e30fbea02af28661d35b2f38f1ea01240d42748d149f6d2a7a39ebfb28242d",
+    "EnincaVortex/CaloricPhase": "a25799eff590ad642b849d4a23fff55860e2a83844e0c733a09ac16006ddcf00",
+    "EnincaVortex": "d0ba0d1792b59d5078d73de9c38bcf4e50837fc6716473a2c9a3c7ccf7c4e534",
+    "OpenContributions/Erdos1160FilteredSum": "01f14cd6f9df0107b72298db36c6dd2b4e1e235cc0d5580834195ae8fb6f0e89",
+    "OpenContributions": "cf1d326c770df49e2cc7424b082f57cd7a9860d32834c9f3fd23df612d89a81b",
+    "Montmory/Basic": "0359d90de6125e0b9b599698decba72eb949a96b6abfff62c476ee6d36f317ea",
+    "Montmory/Series": "b819aed6c8c8c658d3dc0ddb50bdd79f6727ec618e1289a4bad76ad91ce7400d",
+    "Montmory/CollatzFarey": "a19fac838b194d41ca0450b46663f7b238308a8775ebc37a6b12db07e90c2287",
+    "Montmory/ProjectionArithmetic": "4624bb8d152c8d359492fb7a21f1571fc28fdceec12edba2530782a603807b7a",
+    "Montmory": "d9e69d0400378ab7ef467c091fcf448d8177fdc4073b6fa8cab9d11b07808b2c",
+    "SpectralTransfer": "b2c3613ebf7c8e00ed05ffc54dd2bf9cd24ced7a8448f16eec9d2bc576e977c1",
+    "Complexity/AdaptiveBranchCounterexample": "ed36f2fb62da677fb4ddb4e8d2faf6a7b7fdd1913503ffc46885ac2ce93479ec",
+    "Complexity/AffineBallQuotaObstruction": "8384512b6ab6c15edef2b8e036b48a89cdf2fa01acd9e5d212aae0632d0dccc6",
+    "Complexity/CenteredVersatileLift": "1e0b2533441a99e4484960b717f5072146ff09bc7e1a8aba0ade170962a5c3ee",
+    "Complexity/DirectionObstruction": "655353fd5a5128e80fcd4119a2397660c25bb39bd48486febbfe0258e27b0e8b",
+    "Complexity/LocalTreeLogOverhead": "3689aae71c140622c49466bbc7bf2a62d948cff9dabad542fb8c5a8d4115dcb5",
+    "Complexity/MedianAffineWalshQuota": "ad93744d53f8a30a66251cd9e2ece46a84b13df5ea71950a64003d24391e34ef",
+    "Complexity/PairBlockThreshold": "f8e280e2d00895d41bf182e13277c66202b91c36618d3aa788d27e05346ded51",
+    "Complexity/QuadraticTreeGranularity": "b5e7641cb7c17f8651bdd2d35b68c4cdcc0de9998779f837dd6f218954a91cdb",
+    "Complexity/QuotaBallBinomialIdentity": "5d345dea8ce434d280481edd3441bfd1e28be54fae09aabc1ffb3f9e3a2a3318",
+    "Complexity/SparseZeroCutoff": "83d969dfe1d0057f23a21e7cbd72efd23521d2853692722a45421b99a5c3e138",
+    "Complexity/ThresholdAbelSummation": "40e724b10622f5fae9233d211ed988cf05beb5f79e6f0babb358368ba4bffc6f",
+    "Complexity/ThresholdQuadraticRankBound": "d390db3d3983c2d440de39e7cff5c0cf45aa65a5c1514d5123ddcfe707313aee",
+    "Complexity/TransferEncodingObstructions": "c1615dcbe44770349f6e670d5552badf7ac5f9f80e90160545219cf9376b887b",
+    "Complexity": "e291dc5bf6ac55f0f749bb22d1eb91b4fceb574bced0382a4bc221a31a1328c2",
+    "Exact": "80f2350e9148e158dee01dfbd2c16b8c6351e4e56be774e476ada623576a5356"
+  },
+  "finished_at": "2026-12-09T18:26:28.365431+00:00"
+}

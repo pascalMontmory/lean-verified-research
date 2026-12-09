@@ -1,0 +1,30 @@
+{
+  "description": "Additional pinned Mathlib dependency compiled for the offline cache. Existing Mathlib objects are linked read-only into a complete local overlay; project sources remain unchanged. A normal full Mathlib cache includes this module.",
+  "mathlib_revision": "b5eba595428809e96f3ed113bc7ba776c5f801ac",
+  "compiled": [
+    {
+      "module": "Mathlib.Algebra.MvPolynomial.Supported",
+      "source_sha256": "8100f095a52ee048141db3ab7b4b89e38d92f9078538157480321b148019e3df",
+      "object_sha256": "41f236bfcef01553dd32938f478600a6f9ec7aad4c1c20224235c876ca38d66b",
+      "exit_code": 0
+    },
+    {
+      "module": "Mathlib.RingTheory.Derivation.Basic",
+      "source_sha256": "fe78c5c1e7d34c2719257128402a8b9569aa16d8125623b748cf7e8e6f7811be",
+      "object_sha256": "3d8111432c6102faab04a1f1908e5e5d27528e61338ac20e796d6e6f9370befc",
+      "exit_code": 0
+    },
+    {
+      "module": "Mathlib.Algebra.MvPolynomial.Derivation",
+      "source_sha256": "d92c777f04d3d2200329c472fe062ea994c8a263d76d31f9c0d55d48543efdf2",
+      "object_sha256": "09fefe6cebe63236b290f98c93e069a322f7c14d8aff9070423677f547d6257c",
+      "exit_code": 0
+    },
+    {
+      "module": "Mathlib.Algebra.MvPolynomial.PDeriv",
+      "source_sha256": "b794b720ee02e029558329eba89a678b36b4aa1866da3eb146f085780fed6598",
+      "object_sha256": "77ac179009e298c200d0c1f944333180721716bdf52c3d4fb469236a49b7a338",
+      "exit_code": 0
+    }
+  ]
+}

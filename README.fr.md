@@ -1,0 +1,102 @@
+# Formules et preuves vérifiées en Lean
+
+[English](README.md) · [Reçu de vérification](verification/latest.json) · [Horodatages](timestamps/README.md) · [Citation](CITATION.cff)
+
+Publication : **Pascal Montmory** · instantané du **9 décembre 2026**.
+
+Cette collection réunit les énoncés formels, leurs preuves, leurs hypothèses,
+les références de portée et les contrôles reproductibles de nos recherches.
+Elle contient **666 théorèmes dans 109 modules**, avec Lean **4.8.0** et Mathlib
+fixé au commit `b5eba595428809e96f3ed113bc7ba776c5f801ac`.
+
+Le contrôle formel atteste chaque énoncé **sous ses hypothèses explicites**.
+Il ne certifie pas à lui seul une théorie physique, une transcription de publication,
+une découverte originale, un résultat expérimental ou une rentabilité financière.
+
+## Collection
+
+| Dossier | Théorèmes | Catalogue et portée |
+| --- | ---: | --- |
+| Janus | 274 | [Lire](docs/janus.md) |
+| Schwarzschild–Hilbert | 77 | [Lire](docs/schwarzschild-hilbert.md) |
+| EnincaMath | 52 | [Lire](docs/enincamath.md) |
+| EnincaFinance | 54 | [Lire](docs/eninca-finance.md) |
+| EnincaVortex | 82 | [Lire](docs/enincavortex.md) |
+| Contributions ouvertes | 1 | [Lire](docs/open-contributions.md) |
+| Séries arithmétiques — dossier Montmory/Riemann | 30 | [Lire](docs/montmory-riemann.md) |
+| Certificats spectraux | 25 | [Lire](docs/spectral-transfer.md) |
+| Obstructions de complexité | 62 | [Lire](docs/complexity.md) |
+| Algèbre binaire exacte | 9 | [Lire](docs/binary-linear-algebra.md) |
+
+Les résultats élémentaires, contre-exemples et obstructions conservent leur portée.
+Le nombre de théorèmes ne mesure ni le nombre de découvertes ni leur importance.
+Les définitions et lemmes auxiliaires nécessaires sont inclus dans les sources.
+
+## Vérification
+
+**Contrôle réussi le 9 décembre 2026 : 109 modules recompilés et 666 théorèmes audités.**
+
+Le [reçu complet](verification/latest.json) indique les heures, les modules
+recompilés, les empreintes des sources, les versions et les axiomes de chaque
+théorème. Voir aussi le [journal](verification/build.log) et
+[l’audit des axiomes](verification/axioms.txt).
+
+Après installation de Lean via Elan et de Python 3.10 ou plus récent :
+
+```sh
+cd lean
+lake exe cache get
+cd ..
+python3 scripts/verify.py
+```
+
+La version de Lean est imposée par `lean/lean-toolchain` et les dépendances par
+`lean/lake-manifest.json`. Ne pas remplacer ces révisions par les dernières versions.
+Le vérificateur recompile tous les modules du projet dans un répertoire neuf,
+contrôle la couverture du catalogue et de l’audit, puis rejette toute dépendance
+axiomatique extérieure à `propext`, `Classical.choice` et `Quot.sound`.
+Il refuse notamment `sorry`, `admit`, `native_decide`, les axiomes ajoutés
+et les sources modifiées en cours de vérification.
+
+Les dépendances Mathlib utilisent leur cache compilé épinglé ; cette commande
+ne prétend pas reconstruire Lean et toute Mathlib à partir de zéro.
+Une [procédure hors ligne](docs/reproduction.md) est également fournie.
+
+## Securaw, OpenTimestamps et Bitcoin
+
+Les [preuves d’horodatage disponibles](timestamps/README.md) sont jointes avec
+leurs manifestes originaux, reçus `.ots`, certificats et correspondances
+SHA-256 aux fichiers publics. Elles concernent seulement les versions et
+fichiers expressément reliés dans l’index. Un horodatage prouve l’existence
+d’un engagement sur un contenu ; il ne remplace pas une preuve mathématique.
+
+## Portée de Riemann et d’Andrica
+
+Le dossier Montmory/Riemann formalise des résultats sur les séries de premiers
+jumeaux et des estimations élémentaires. Le dossier spectral formalise des
+obstructions à des inférences à partir de données finies. **Cette collection
+ne revendique aucune preuve de RH ni de sa version étendue.** La borne 0,65532
+sur des zéros isolés, présentée dans un document de recherche séparé, n’est pas
+présentée ici comme vérifiée en Lean.
+
+Les travaux Andrica du 25 novembre 2026 comportent des preuves écrites,
+des certificats entiers et un contrôle exhaustif jusqu’à 10⁸, mais leur audit
+ne revendique aucun contrôle Lean/Coq. Ils sont donc exclus de cette publication
+réservée aux preuves Lean. Il n’est pas affirmé que la conjecture complète
+ait été démontrée.
+
+## Provenance et attribution
+
+Les [empreintes et métadonnées des sources](provenance/source-files.json)
+identifient les versions importées. Les dates historiques copiées de Git sont
+des métadonnées locales, pas des attestations publiques indépendantes.
+La présente publication est datée du 9 décembre 2026 ; elle ne rétrodate aucun résultat.
+
+Les crédits et limites sont précisés dans [ATTRIBUTION.md](ATTRIBUTION.md).
+Les dépôts de recherche privés et leurs historiques opérationnels ne sont pas
+nécessaires pour reproduire les preuves publiées.
+
+La version initiale est identifiée par le tag `v2026.12.09`.
+Pour citer un résultat, utiliser [CITATION.cff](CITATION.cff) en précisant la version
+ou le commit consulté. Les [consignes de contribution](CONTRIBUTING.md) décrivent
+les exigences de preuve, de documentation et de conservation des pièces historiques.

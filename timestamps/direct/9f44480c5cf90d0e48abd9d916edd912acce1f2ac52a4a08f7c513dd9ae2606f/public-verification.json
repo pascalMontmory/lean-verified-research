@@ -1,0 +1,21 @@
+{
+  "state": "bitcoin_confirmed",
+  "committed_digest": "9f44480c5cf90d0e48abd9d916edd912acce1f2ac52a4a08f7c513dd9ae2606f",
+  "receipt_sha256": "3576ab1ed5fe797b2ce7a74c2f1357f5aaa8f0f311ce0036827feb7ec904204f",
+  "commitment_kind": "sha256 of manifest bytes",
+  "checked_at": "2026-12-09T18:12:44.166684+00:00",
+  "eninca_endpoints_used": false,
+  "verification_backend": "Two independent public Bitcoin explorers; not a self-operated full node.",
+  "bitcoin_attestations": [
+    {
+      "height": 977611,
+      "block_hash": "00000000000000000000b064fed6ba5a402a024085587fc1bf561cc63c379306",
+      "header_hex": "00402721978066889eee99ff3cdf9e4f8031e0bb252943e3eabd00000000000000000000033deb45af2d3b6bc4ed8852055068d352c516684750cd0f3544383edd27a26d9c9b076b73160217192712f2",
+      "timestamp_utc": "2026-11-26T02:38:20+00:00",
+      "sources": [
+        "https://blockstream.info/api",
+        "https://mempool.space/api"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "namespaces": {
+    "janus": "JanusAudit",
+    "schwarzschild-hilbert": "SchwarzschildHilbert",
+    "enincamath": "EnincaMath",
+    "eninca-finance": "EnincaFinance",
+    "enincavortex": "EnincaVortex",
+    "open-contributions": "OpenContributions",
+    "montmory-riemann": "Montmory",
+    "spectral-transfer": "SpectralTransfer",
+    "complexity": "Complexity",
+    "binary-linear-algebra": "Exact"
+  },
+  "implicit_cross_programme_hypotheses": false
+}

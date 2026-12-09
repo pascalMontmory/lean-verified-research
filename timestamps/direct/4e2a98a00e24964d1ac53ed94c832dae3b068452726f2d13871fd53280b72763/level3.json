@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "event_id": "fileproof-20261125232400-7222",
+  "verification_level": "level_3",
+  "level_3_valid": true,
+  "event_hash_valid": true,
+  "anchored": true,
+  "block_signature_verification": {
+    "available": true,
+    "valid": true,
+    "reason": "signature_valid"
+  },
+  "parent_link_verification": {
+    "available": true,
+    "valid": true,
+    "reason": "parent_hash_matches_previous_block",
+    "expected_parent_hash": "e056182114db5482d291517f2a6b9116c6a0ec748b4f5a00835ab7958e2112b6",
+    "stored_parent_hash": "e056182114db5482d291517f2a6b9116c6a0ec748b4f5a00835ab7958e2112b6"
+  },
+  "block_hash_recomputation": {
+    "available": true,
+    "valid": true,
+    "reason": "block_hash_matches_canonical_recomputation",
+    "stored_block_hash": "299a5f6d6a093cedca35eb58392c715103cd035b2716e2b6e769bbc588bdf1a5",
+    "recomputed_block_hash": "299a5f6d6a093cedca35eb58392c715103cd035b2716e2b6e769bbc588bdf1a5",
+    "canonical_timestamp_text": "2026-11-25T23:24:01.809317982+00:00",
+    "event_count": 1
+  },
+  "event_inclusion_verification": {
+    "available": true,
+    "valid": true,
+    "reason": "event_id_matches_canonical_block_position",
+    "index_in_block": 1,
+    "expected_event_id": "fileproof-20261125232400-7222",
+    "event_count": 1
+  },
+  "layer_authorization_verification": {
+    "available": false,
+    "valid": false,
+    "reason": "event_layer_missing"
+  },
+  "proof_summary": {
+    "hash": "4e2a98a00e24964d1ac53ed94c832dae3b068452726f2d13871fd53280b72763",
+    "block_id": 28416879,
+    "timestamp": "2026-11-25 23:24:00+00",
+    "index_in_block": 1
+  },
+  "block": {
+    "block_id": 28416879,
+    "block_hash": "299a5f6d6a093cedca35eb58392c715103cd035b2716e2b6e769bbc588bdf1a5",
+    "parent_hash": "e056182114db5482d291517f2a6b9116c6a0ec748b4f5a00835ab7958e2112b6",
+    "timestamp_utc": "2026-11-25 23:24:01.809317+00",
+    "canonical_timestamp_text": "2026-11-25T23:24:01.809317982+00:00",
+    "vdf_tau_total": 1123,
+    "vdf_tick_count": 100,
+    "event_ids_json": [
+      "fileproof-20261125232400-7222"
+    ],
+    "signature": "CJhhW8hJUfjT9qfCbzLkLpyGubx4dzC/HptqkhYxkLT7BsN+ArovYBbFbGiVgwB+WIoZYFVuuxF53EBHdx3FBw=="
+  },
+  "verified_at": "2026-11-26T00:29:53+00:00"
+}

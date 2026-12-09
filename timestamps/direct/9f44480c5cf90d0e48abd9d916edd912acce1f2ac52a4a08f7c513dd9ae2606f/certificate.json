@@ -1,0 +1,71 @@
+{
+  "schema": "eninca.janus.scientific-certificate.v1",
+  "result": "JanusAudit.hydrostatic_gradient_integral",
+  "language": "fr",
+  "issued_at": "2026-11-26T02:00:48.814052+00:00",
+  "previous_id": null,
+  "presentation_version": 3,
+  "change_reason": "initial",
+  "scientific_manifest_sha256": "9f44480c5cf90d0e48abd9d916edd912acce1f2ac52a4a08f7c513dd9ae2606f",
+  "material_fingerprint": "37296f43832dea223bbfaf17b8253b5e239b5292d4a7f6d1577d45bb2cfa0c3a",
+  "attestations": {
+    "mathematical": {
+      "state": "kernel_checked",
+      "scope": "EPJC 84:1226 (2024), publisher PDF p.20, (117),(119). rho is constant. Physical domain R>0, 0<=r<=R, G>0,rho>=0,c>0; theorems use weaker explicit conditions. p(R)=0 is an added boundary hypothesis, not quoted from this page. Conditional calculation only: no derivation from field equations, control of the Newtonian limit, proper volume, metric identification, unit formalization or empirical validation. For all real G,rho,r,R, computes the oriented integral from r to R of -(4*pi*G*rho^2/3)*s as -newtonianPressure(G,rho,R,r).",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "guarantee": "Formal derivation under the exact hypotheses of the Lean declaration."
+    },
+    "documentary": {
+      "state": "source_identified",
+      "guarantee": "Source, equation locators and targeted transcription review only; no claim of full publication verification."
+    },
+    "scientific": {
+      "state": "review_not_documented",
+      "guarantee": "Recorded mathematical and physical reviews of this source version only; no empirical validation."
+    },
+    "reproducibility": {
+      "state": "reproduced",
+      "guarantee": "Project source closure recompiled independently with identified, pinned public dependencies.",
+      "elapsed_seconds": 10.066,
+      "cold_dependencies_reproduced": false,
+      "cold_elapsed_seconds": null,
+      "environment": {
+        "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
+        "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
+        "system": "Linux",
+        "architecture": "x86_64",
+        "dependency_artifacts": "Pinned existing dependency artifacts reused; all packaged project modules rebuilt."
+      }
+    },
+    "cryptographic": {
+      "state": "bitcoin_pending",
+      "guarantee": "Integrity and existence timestamp of the committed content only; not mathematical or physical validity.",
+      "manifest_sha256": "9f44480c5cf90d0e48abd9d916edd912acce1f2ac52a4a08f7c513dd9ae2606f",
+      "event_id": "fileproof-20261126020047-6978",
+      "proof_url": "https://www.timechain2.com/securaw/proof.php?event=fileproof-20261126020047-6978",
+      "timechain_confirmed": false,
+      "bitcoin_confirmed": false,
+      "scope": "SHA-256 manifest and the exact scientific files it lists. PDF and ZIP are derivative envelopes; their hashes are recorded separately.",
+      "bitcoin_attestation": null,
+      "timechain_bitcoin_block_confirmed": false,
+      "timechain_content_binding": "The TimeChain block commits event IDs; its file-hash association is provider evidence. The separate direct OTS proof commits the scientific manifest itself.",
+      "ots_included": true,
+      "independent_verification": {
+        "state": "bitcoin_pending",
+        "manifest_sha256": "9f44480c5cf90d0e48abd9d916edd912acce1f2ac52a4a08f7c513dd9ae2606f",
+        "receipt_sha256": "3c63040488795129d8ec6e5fe2a806649b6d4f7abbfc94f093021c4a4dbb4192",
+        "checked_at": "2026-11-26T02:00:48.801804+00:00",
+        "eninca_endpoints_used": false,
+        "verification_backend": "Two independent public Bitcoin explorers; not a self-operated full node.",
+        "bitcoin_attestations": [],
+        "upgrade_exit_code": 0
+      }
+    }
+  },
+  "theorem_source": "theorem hydrostatic_gradient_integral (G rho r R : ℝ) :\n    (∫ s in r..R, -(4 * Real.pi * G * rho ^ 2 / 3) * s) =\n      -newtonianPressure G rho R r := by\n  rw [intervalIntegral.integral_const_mul, integral_id]\n  unfold newtonianPressure\n  ring",
+  "id": "janus-cert-347e4284543fe20578b28f8f01f9c7786123c7ad828a68311d8c7774b1c84e62"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "eninca.janus.scientific-certificate.v1",
+  "result": "JanusAudit.radial_volume_logDeriv",
+  "language": "fr",
+  "issued_at": "2026-11-25T23:24:00.863071+00:00",
+  "previous_id": null,
+  "change_reason": "initial",
+  "scientific_manifest_sha256": "4e2a98a00e24964d1ac53ed94c832dae3b068452726f2d13871fd53280b72763",
+  "material_fingerprint": "b92e99a364228f9316ac0179267b91f1abb29432a09ee471b2684d5d2525b24f",
+  "attestations": {
+    "mathematical": {
+      "state": "kernel_checked",
+      "scope": "Derived obligation from EPJC 84:1226 (2024), p.17 (101)-(104), p.19 (110)-(114), p.20 (123)-(124). Four DifferentiableAt assumptions at r imply Q derivative divided by Q equals Delta derivative/2.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "guarantee": "Formal derivation under the exact hypotheses of the Lean declaration."
+    },
+    "documentary": {
+      "state": "reviewed_scope",
+      "guarantee": "Source, equation locators and targeted transcription review only; no claim of full publication verification."
+    },
+    "scientific": {
+      "state": "admitted_in_scope",
+      "guarantee": "Recorded mathematical and physical reviews of this source version only; no empirical validation."
+    },
+    "reproducibility": {
+      "state": "reproduced",
+      "guarantee": "Project source closure recompiled independently with identified, pinned public dependencies.",
+      "environment": {
+        "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
+        "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
+        "system": "Linux",
+        "architecture": "x86_64",
+        "dependency_artifacts": "Pinned existing dependency artifacts reused; all packaged project modules rebuilt."
+      }
+    },
+    "cryptographic": {
+      "state": "timechain_pending",
+      "guarantee": "Integrity and existence timestamp of the committed content only; not mathematical or physical validity.",
+      "manifest_sha256": "4e2a98a00e24964d1ac53ed94c832dae3b068452726f2d13871fd53280b72763",
+      "event_id": "fileproof-20261125232400-7222",
+      "proof_url": "https://www.timechain2.com/securaw/proof.php?event=fileproof-20261125232400-7222",
+      "timechain_confirmed": false,
+      "bitcoin_confirmed": false,
+      "scope": "SHA-256 manifest and the exact scientific files it lists. PDF and ZIP are derivative envelopes; their hashes are recorded separately.",
+      "bitcoin_attestation": null,
+      "ots_included": false
+    }
+  },
+  "theorem_source": "theorem radial_volume_logDeriv (nu lam nub lamb : ℝ → ℝ) (r : ℝ)\n    (hn : DifferentiableAt ℝ nu r) (hl : DifferentiableAt ℝ lam r)\n    (hnb : DifferentiableAt ℝ nub r) (hlb : DifferentiableAt ℝ lamb r) :\n    deriv (radialVolumeFactor nu lam nub lamb) r / radialVolumeFactor nu lam nub lamb r =\n      ((deriv nu r + deriv lam r) - (deriv nub r + deriv lamb r)) / 2 := by\n  rw [(radial_volume_factor_hasDerivAt nu lam nub lamb r _ _ _ _\n    hn.hasDerivAt hl.hasDerivAt hnb.hasDerivAt hlb.hasDerivAt).deriv]\n  field_simp [ne_of_gt (radial_volume_factor_pos nu lam nub lamb r)]\n  ring\n\n/-- The same derivative for the determinant-defined function, using equality\non a neighbourhood avoiding the coordinate centre. The angular value is fixed. -/",
+  "id": "janus-cert-26bb07e349cf6dcaada4e4ce86ae9dae1120ee213e4e3ffc6206b92f37f7f3c2"
+}

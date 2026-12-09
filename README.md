@@ -1,0 +1,124 @@
+# Verified Lean Research
+
+**666 theorems · 109 modules · 10 research areas**
+
+[Français](README.fr.md) · [Verification report](verification/latest.json) · [Timestamp evidence](timestamps/README.md) · [Citation](CITATION.cff)
+
+A versioned collection of mathematical statements and proofs developed in
+Pascal Montmory’s research projects. Each published theorem was recompiled with
+Lean 4.8.0 and audited for its axiom dependencies on **9 December 2026**.
+
+The statements, domains and hypotheses in the Lean sources define the exact
+scope of each result. Formal verification alone does not establish physical
+validity, experimental confirmation, financial profitability or originality.
+
+## Verification status
+
+| Check | Result and evidence |
+| --- | --- |
+| Project compilation | **109 / 109 modules passed**, in a fresh build directory — [log](verification/build.log) |
+| Theorem audit | **666 / 666 passed** — [axiom reports](verification/axioms.txt) |
+| Allowed axioms | Only `propext`, `Classical.choice` and `Quot.sound` |
+| Lean | `4.8.0`, compiler commit `df668f00e6c0` |
+| Mathlib | Pinned to `b5eba595428809e96f3ed113bc7ba776c5f801ac` |
+| Reproducibility | [Verification procedure](docs/reproduction.md) · [GitHub Actions](https://github.com/pascalMontmory/lean-verified-research/actions/workflows/verify.yml) |
+
+The verifier rejects `sorry`, `admit`, `native_decide`, added axioms, missing
+theorem reports and source changes during verification. The full receipt records
+source hashes, dependency revisions, compiler identity and per-theorem axioms.
+
+## Research catalogue
+
+| Area | Theorems | Catalogue and exact scope |
+| --- | ---: | --- |
+| Janus | 274 | [Statements and sources](docs/janus.md) |
+| Schwarzschild–Hilbert | 77 | [Statements and sources](docs/schwarzschild-hilbert.md) |
+| EnincaMath | 52 | [Statements and sources](docs/enincamath.md) |
+| EnincaFinance | 54 | [Statements and sources](docs/eninca-finance.md) |
+| EnincaVortex | 82 | [Statements and sources](docs/enincavortex.md) |
+| Open contributions | 1 | [Statements and sources](docs/open-contributions.md) |
+| Arithmetic series — Montmory/Riemann research | 30 | [Statements and sources](docs/montmory-riemann.md) |
+| Spectral certificates | 25 | [Statements and sources](docs/spectral-transfer.md) |
+| Complexity obstructions | 62 | [Statements and sources](docs/complexity.md) |
+| Exact binary algebra | 9 | [Statements and sources](docs/binary-linear-algebra.md) |
+
+The catalogues link every theorem to its source declaration. They retain the
+original scope notes in English within a French navigation framework. Definitions
+and supporting lemmas are included. The theorem count is an inventory count,
+not a count of discoveries or a measure of mathematical significance.
+
+## Reproduce the verification
+
+Install Lean through Elan and Python 3.10 or later, then run:
+
+```sh
+git clone https://github.com/pascalMontmory/lean-verified-research.git
+cd lean-verified-research/lean
+lake exe cache get
+cd ..
+python3 scripts/verify.py
+python3 timestamps/check_integrity.py
+```
+
+The toolchain and dependency revisions are fixed in `lean/lean-toolchain` and
+`lean/lake-manifest.json`. The verifier rebuilds all project modules from source
+in a new directory. It uses pinned compiled dependencies; it does not rebuild
+Lean or all of Mathlib from scratch. See the [offline procedure and trust scope](docs/reproduction.md).
+
+## Securaw, OpenTimestamps and Bitcoin
+
+Existing manifests, certificates and `.ots` receipts are preserved with their
+original bytes. Their correspondence with the public files is independently
+checkable using SHA-256. Bitcoin receipts were checked against both Blockstream
+and Mempool on 9 December 2026.
+
+| Evidence | Coverage |
+| --- | --- |
+| Four direct manifest OTS receipts | Historical versions concerning two Janus theorems |
+| One Securaw batch with a TimeChain block OTS receipt | A manifest listing 540 theorems; 90 public files match its recorded hashes |
+
+For the batch, OTS commits to the **TimeChain block hash**. The association between
+that block and the scientific manifest is attested by Securaw. It is not a direct
+OTS commitment to the manifest. The additional 126 theorems are not covered by
+that historical batch.
+
+The [evidence index and verification instructions](timestamps/README.md) state
+exactly what each receipt covers. Timestamps establish commitments to content;
+they do not verify mathematical correctness or establish scientific priority.
+
+## Scope of the Riemann and Andrica work
+
+The Montmory/Riemann files contain elementary results on twin-prime series,
+arithmetic identities and related obstructions. Spectral certificates address
+limitations of inference from finite data. **This collection makes no claim to
+prove the Riemann Hypothesis or its extended version.** The separate paper claim
+of a 0.65532 bound on isolated zeros is outside this Lean archive.
+
+The Andrica work located during this audit contains written arguments, integer
+certificates and exhaustive checks up to 10⁸, but no Lean/Coq verification was
+identified. It is excluded from this collection. No proof of the full Andrica
+conjecture is asserted. Likewise, the complexity results do not resolve P versus NP.
+
+## Provenance, citation and contributions
+
+This publication is coordinated by **Pascal Montmory**. AI-assisted development,
+prior mathematical and physical sources, and existing credits are documented in
+[ATTRIBUTION.md](ATTRIBUTION.md). No blanket reuse licence is added to this initial
+publication; existing rights and credits remain applicable.
+
+[Source provenance](provenance/source-files.json) records imported revisions and
+file hashes. Historical Git dates are metadata, not independent public timestamp
+attestations. This archive is published on 9 December 2026 without backdating.
+
+Use [CITATION.cff](CITATION.cff) and include the version or commit consulted when
+citing a result. The initial snapshot is tagged `v2026.12.09`.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for proof and documentation requirements.
+
+| Directory | Contents |
+| --- | --- |
+| `lean/` | Statements, proofs, complete axiom audit and pinned dependencies |
+| `docs/` | Theorem catalogues, scope notes and reproduction guide |
+| `verification/` | Compilation logs, axiom reports and verification receipts |
+| `provenance/` | Source revisions and publication manifest |
+| `timestamps/` | Existing Securaw/OTS evidence and verification tools |
+| `scripts/` | Reproducible project verification |

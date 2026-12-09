@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "status": "ok",
+  "event_id": "fileproof-20261126002732-2512",
+  "sha256": "3b9708a7ac1e95367834c9836be644182419382fead7f249060cfe0100a7f3c4",
+  "proof_url": "https://www.timechain2.com/proof.php?event=fileproof-20261126002732-2512",
+  "author_pubkey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4WoPw5OtnHjxO/AqqQgbWt7Bq6aUG/SbMCNruUnV4JXZygGYMoC80KYioANttIptYx9WBTbWmLnVQmVDqpcbXUzA2ObJDxqqENp43eXw0bnbk2D5wMdAbAMcA4eeFL73cKETuqNKSLQeBl8XcIhclRK7gn41+7UFJNFqCDiCtQwCgz3SFapat+G7cHPXh/5fE3YOZzLNKiYbBZEkZbXkL4wQ7zwiZKitByxWwLRFHGTxncGbNvXOifFWv2pQQqwwgZS7eCfssM/unwO3JX4LBLh3A5guaHn4UQvG1AECapaiBczLLaC3IA2q4EmoZIkwW/Zm8rTy2s4nW31Jm0sF7QIDAQAB",
+  "message": "Proof created. TimeChain2 has recorded the file fingerprint and will anchor it in the next mining cycle."
+}

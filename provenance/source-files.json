@@ -1,0 +1,1976 @@
+{
+  "source_snapshot_commit": "3e7318064edb18964979f68dc8cd3db1230e8684",
+  "dates_note": "Dates copied from local Git metadata; they are not independent public timestamp attestations. No earlier public priority is claimed.",
+  "history_fields": [
+    "commit",
+    "author_date",
+    "committer_date"
+  ],
+  "files": [
+    {
+      "file": "lean/Audit.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "c8a3c99b62582caa2c681ed01b413b8265902377",
+        "2026-12-09T02:51:59+00:00",
+        "2026-12-09T02:51:59+00:00"
+      ],
+      "first_recorded_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "source_sha256": "3b50f8d094489315c8092cdfeac1cc5a8db7f3cffe973278b62bb47760bf06c4",
+      "published_sha256": "9a2901cfe3f29fa1014cb9cc4ac9746f541d3b275659257c0fc385dfd76384b4",
+      "byte_identical": false,
+      "publication_change": "Packaging-only adaptation: combined audit, combined Lake library targets or package name. Mathematical theorem source files are byte-identical."
+    },
+    {
+      "file": "lean/EnincaFinance.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "d1b1187ed20ec424f165372e466a005a96323c31",
+        "2026-12-03T13:54:35+00:00",
+        "2026-12-03T13:54:35+00:00"
+      ],
+      "first_recorded_change": [
+        "5cb0781c4b1841a4d7b48c739e41cfd932d8f091",
+        "2026-11-30T21:38:30+00:00",
+        "2026-11-30T21:38:30+00:00"
+      ],
+      "source_sha256": "2d5d31d3029ec5fa7d75753a6e5818a60aa4391fe419ec09642727e8c0776899",
+      "published_sha256": "2d5d31d3029ec5fa7d75753a6e5818a60aa4391fe419ec09642727e8c0776899",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "d1b1187ed20ec424f165372e466a005a96323c31",
+        "2026-12-03T13:54:35+00:00",
+        "2026-12-03T13:54:35+00:00"
+      ],
+      "first_recorded_change": [
+        "d1b1187ed20ec424f165372e466a005a96323c31",
+        "2026-12-03T13:54:35+00:00",
+        "2026-12-03T13:54:35+00:00"
+      ],
+      "source_sha256": "dbaf99ac5fcda1538493a00e76044fe11bf5a195dd6b01cdf6e3dcd3cd83f1a8",
+      "published_sha256": "dbaf99ac5fcda1538493a00e76044fe11bf5a195dd6b01cdf6e3dcd3cd83f1a8",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaFinance/FullReleaseChecks.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "d1b1187ed20ec424f165372e466a005a96323c31",
+        "2026-12-03T13:54:35+00:00",
+        "2026-12-03T13:54:35+00:00"
+      ],
+      "first_recorded_change": [
+        "d1b1187ed20ec424f165372e466a005a96323c31",
+        "2026-12-03T13:54:35+00:00",
+        "2026-12-03T13:54:35+00:00"
+      ],
+      "source_sha256": "3569cef2f5b0a1000e90f6f0a824f25b630c1a23981e2a798d70af0b6f9bfc36",
+      "published_sha256": "3569cef2f5b0a1000e90f6f0a824f25b630c1a23981e2a798d70af0b6f9bfc36",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "74d3c021a5d5e35d4c4bd82532b379acc28282e0",
+        "2026-12-02T14:49:53+00:00",
+        "2026-12-02T14:49:53+00:00"
+      ],
+      "first_recorded_change": [
+        "74d3c021a5d5e35d4c4bd82532b379acc28282e0",
+        "2026-12-02T14:49:53+00:00",
+        "2026-12-02T14:49:53+00:00"
+      ],
+      "source_sha256": "4f0693c4f3feea58b7126c26d59f8c533dd0fe7a764c10f92cb77e260ec351e4",
+      "published_sha256": "4f0693c4f3feea58b7126c26d59f8c533dd0fe7a764c10f92cb77e260ec351e4",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaFinance/NetFee.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "5cb0781c4b1841a4d7b48c739e41cfd932d8f091",
+        "2026-11-30T21:38:30+00:00",
+        "2026-11-30T21:38:30+00:00"
+      ],
+      "first_recorded_change": [
+        "5cb0781c4b1841a4d7b48c739e41cfd932d8f091",
+        "2026-11-30T21:38:30+00:00",
+        "2026-11-30T21:38:30+00:00"
+      ],
+      "source_sha256": "02d56a574ebb61a4865ff41b388bd618a1fcb00e0d542cbf82a0c5c5102a43db",
+      "published_sha256": "02d56a574ebb61a4865ff41b388bd618a1fcb00e0d542cbf82a0c5c5102a43db",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaFinance/Reservation.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "9dda9967656c59ba0ed835490d44faba476d6db3",
+        "2026-12-02T01:20:55+00:00",
+        "2026-12-02T01:20:55+00:00"
+      ],
+      "first_recorded_change": [
+        "9dda9967656c59ba0ed835490d44faba476d6db3",
+        "2026-12-02T01:20:55+00:00",
+        "2026-12-02T01:20:55+00:00"
+      ],
+      "source_sha256": "ebe560f14641a9c8a739fe71fdae8cdc311eecd5b1618a93a9c272c28ed27056",
+      "published_sha256": "ebe560f14641a9c8a739fe71fdae8cdc311eecd5b1618a93a9c272c28ed27056",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaFinance/ReservationCapacity.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "9dda9967656c59ba0ed835490d44faba476d6db3",
+        "2026-12-02T01:20:55+00:00",
+        "2026-12-02T01:20:55+00:00"
+      ],
+      "first_recorded_change": [
+        "9dda9967656c59ba0ed835490d44faba476d6db3",
+        "2026-12-02T01:20:55+00:00",
+        "2026-12-02T01:20:55+00:00"
+      ],
+      "source_sha256": "a4eaa51307bae636b0adb1d0553543bb75838f51ba6ff9e0cc05668a7b1933c8",
+      "published_sha256": "a4eaa51307bae636b0adb1d0553543bb75838f51ba6ff9e0cc05668a7b1933c8",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaFinance/ReservationOwnership.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "f30bc8ae27b68986a5aace8b8da4fab4c8368fa8",
+        "2026-12-02T20:01:45+00:00",
+        "2026-12-02T20:01:45+00:00"
+      ],
+      "first_recorded_change": [
+        "f30bc8ae27b68986a5aace8b8da4fab4c8368fa8",
+        "2026-12-02T20:01:45+00:00",
+        "2026-12-02T20:01:45+00:00"
+      ],
+      "source_sha256": "60565e1bae9083fd09d8122f1658b4939feae50e1aab794e9e81a057e35af982",
+      "published_sha256": "60565e1bae9083fd09d8122f1658b4939feae50e1aab794e9e81a057e35af982",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaFinance/SpotLedger.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "5cb0781c4b1841a4d7b48c739e41cfd932d8f091",
+        "2026-11-30T21:38:30+00:00",
+        "2026-11-30T21:38:30+00:00"
+      ],
+      "first_recorded_change": [
+        "5cb0781c4b1841a4d7b48c739e41cfd932d8f091",
+        "2026-11-30T21:38:30+00:00",
+        "2026-11-30T21:38:30+00:00"
+      ],
+      "source_sha256": "a2dced90740cc0360bebd083e32ffe3a6caa049c1a49ece121e9ad2f879864d4",
+      "published_sha256": "a2dced90740cc0360bebd083e32ffe3a6caa049c1a49ece121e9ad2f879864d4",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "b5849709ba38e3f527bec123f4c355e9023bdc01",
+        "2026-12-08T16:17:43+00:00",
+        "2026-12-08T16:17:43+00:00"
+      ],
+      "first_recorded_change": [
+        "309db4352a98b1eb1d72a2c7899c97ded681c03f",
+        "2026-11-27T13:42:42+00:00",
+        "2026-11-27T13:42:42+00:00"
+      ],
+      "source_sha256": "bbe6864d2e843e0b3f03b06f2b60ad81a144be0d59b24b8fc73a4e2d1cf855f1",
+      "published_sha256": "bbe6864d2e843e0b3f03b06f2b60ad81a144be0d59b24b8fc73a4e2d1cf855f1",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath/EffectiveProfile.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "9e4781589c4dc04e435ddb1c3fc7443e7fb5f515",
+        "2026-11-28T13:18:46+00:00",
+        "2026-11-28T13:18:46+00:00"
+      ],
+      "first_recorded_change": [
+        "9e4781589c4dc04e435ddb1c3fc7443e7fb5f515",
+        "2026-11-28T13:18:46+00:00",
+        "2026-11-28T13:18:46+00:00"
+      ],
+      "source_sha256": "3c266aa169128a308b36e0629fa945b5bd8e229066d692290180824cef81150b",
+      "published_sha256": "3c266aa169128a308b36e0629fa945b5bd8e229066d692290180824cef81150b",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath/EffectiveProfileSignedBounds.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "9e4781589c4dc04e435ddb1c3fc7443e7fb5f515",
+        "2026-11-28T13:18:46+00:00",
+        "2026-11-28T13:18:46+00:00"
+      ],
+      "first_recorded_change": [
+        "9e4781589c4dc04e435ddb1c3fc7443e7fb5f515",
+        "2026-11-28T13:18:46+00:00",
+        "2026-11-28T13:18:46+00:00"
+      ],
+      "source_sha256": "555571945a7aa3165e50367b65ea2fa809bfd751a78e9e19739124fcd2999906",
+      "published_sha256": "555571945a7aa3165e50367b65ea2fa809bfd751a78e9e19739124fcd2999906",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath/GlobalAmplitudeThreshold.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "63f543da741ee6601436bb625b47a3f2abc86adf",
+        "2026-11-27T21:54:42+00:00",
+        "2026-11-27T21:54:42+00:00"
+      ],
+      "first_recorded_change": [
+        "63f543da741ee6601436bb625b47a3f2abc86adf",
+        "2026-11-27T21:54:42+00:00",
+        "2026-11-27T21:54:42+00:00"
+      ],
+      "source_sha256": "904c305c8bd9e3c902dee865ad0210545a64fb96edde13d1e21f14bcdd22a548",
+      "published_sha256": "904c305c8bd9e3c902dee865ad0210545a64fb96edde13d1e21f14bcdd22a548",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath/GlobalC1Profile.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "1c332ea764eac3385111a1a1dbf6ccc03455bd4b",
+        "2026-11-28T02:44:32+00:00",
+        "2026-11-28T02:44:32+00:00"
+      ],
+      "first_recorded_change": [
+        "1c332ea764eac3385111a1a1dbf6ccc03455bd4b",
+        "2026-11-28T02:44:32+00:00",
+        "2026-11-28T02:44:32+00:00"
+      ],
+      "source_sha256": "570ae7e018cf33192a0d8b7b7092047e73ff41cb92bef22073dacdf9cf7c2b1e",
+      "published_sha256": "570ae7e018cf33192a0d8b7b7092047e73ff41cb92bef22073dacdf9cf7c2b1e",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath/GlobalProfileBounds.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "cf793708b1b84edca97682fdb2b69ebb3f39be9b",
+        "2026-11-28T05:55:47+00:00",
+        "2026-11-28T05:55:47+00:00"
+      ],
+      "first_recorded_change": [
+        "cf793708b1b84edca97682fdb2b69ebb3f39be9b",
+        "2026-11-28T05:55:47+00:00",
+        "2026-11-28T05:55:47+00:00"
+      ],
+      "source_sha256": "1fee4e874b84b09156aadd90bbb5f956612d90cbfbcc936c2230f230ce5532f7",
+      "published_sha256": "1fee4e874b84b09156aadd90bbb5f956612d90cbfbcc936c2230f230ce5532f7",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath/PositiveWeightControl.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "1cadd8f4d39560cc2afd1a94bf2686ada8c32e48",
+        "2026-11-30T03:14:52+00:00",
+        "2026-11-30T03:14:52+00:00"
+      ],
+      "first_recorded_change": [
+        "1cadd8f4d39560cc2afd1a94bf2686ada8c32e48",
+        "2026-11-30T03:14:52+00:00",
+        "2026-11-30T03:14:52+00:00"
+      ],
+      "source_sha256": "4030b8734aace470679fb443cf97b1b31020c745d9a4e3b8f82da8046b6afd6e",
+      "published_sha256": "4030b8734aace470679fb443cf97b1b31020c745d9a4e3b8f82da8046b6afd6e",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath/PositiveWeightDeviation.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "d8cc4dceac49f836f95dcdb6e89773408ab912b0",
+        "2026-12-01T02:43:44+00:00",
+        "2026-12-01T02:43:44+00:00"
+      ],
+      "first_recorded_change": [
+        "d8cc4dceac49f836f95dcdb6e89773408ab912b0",
+        "2026-12-01T02:43:44+00:00",
+        "2026-12-01T02:43:44+00:00"
+      ],
+      "source_sha256": "8123091be56702ff7ca94e5b0361309ccefe888c5f49da8c938c4d80e208578b",
+      "published_sha256": "8123091be56702ff7ca94e5b0361309ccefe888c5f49da8c938c4d80e208578b",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath/PrescribedKAttainment.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "309db4352a98b1eb1d72a2c7899c97ded681c03f",
+        "2026-11-27T13:42:42+00:00",
+        "2026-11-27T13:42:42+00:00"
+      ],
+      "first_recorded_change": [
+        "309db4352a98b1eb1d72a2c7899c97ded681c03f",
+        "2026-11-27T13:42:42+00:00",
+        "2026-11-27T13:42:42+00:00"
+      ],
+      "source_sha256": "5753be08fea7b79a7349b2eb05fbece71ab9bbb1d387ec37119da5b710cbdb27",
+      "published_sha256": "5753be08fea7b79a7349b2eb05fbece71ab9bbb1d387ec37119da5b710cbdb27",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath/StrictEnergyBound.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "7f1abb00255cdee6ce5e5f404e085469ab648b17",
+        "2026-11-28T01:18:35+00:00",
+        "2026-11-28T01:18:35+00:00"
+      ],
+      "first_recorded_change": [
+        "7f1abb00255cdee6ce5e5f404e085469ab648b17",
+        "2026-11-28T01:18:35+00:00",
+        "2026-11-28T01:18:35+00:00"
+      ],
+      "source_sha256": "20f9207d034486c1a91d22fe6e7e84492af1253cc3bcd2b635a084fb48018c46",
+      "published_sha256": "20f9207d034486c1a91d22fe6e7e84492af1253cc3bcd2b635a084fb48018c46",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath/SuperthresholdAttainment.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "a1f7b5c56409f6985feb0d37d9a4932de5fcf2d1",
+        "2026-12-03T16:28:46+00:00",
+        "2026-12-03T16:28:46+00:00"
+      ],
+      "first_recorded_change": [
+        "a1f7b5c56409f6985feb0d37d9a4932de5fcf2d1",
+        "2026-12-03T16:28:46+00:00",
+        "2026-12-03T16:28:46+00:00"
+      ],
+      "source_sha256": "3470961282ce19b3a8a7c5c4684205df8cc4db797a12949c2f46d28c6476636b",
+      "published_sha256": "3470961282ce19b3a8a7c5c4684205df8cc4db797a12949c2f46d28c6476636b",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath/SuperthresholdBound.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "b5849709ba38e3f527bec123f4c355e9023bdc01",
+        "2026-12-08T16:17:43+00:00",
+        "2026-12-08T16:17:43+00:00"
+      ],
+      "first_recorded_change": [
+        "b5849709ba38e3f527bec123f4c355e9023bdc01",
+        "2026-12-08T16:17:43+00:00",
+        "2026-12-08T16:17:43+00:00"
+      ],
+      "source_sha256": "575bc712fe39a1c3cae492734d1f4b1665c97741d6314195d349f54db04c3502",
+      "published_sha256": "575bc712fe39a1c3cae492734d1f4b1665c97741d6314195d349f54db04c3502",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath/TerminalEnergyGap.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "f29defc4701b835dfab8c1c1af72d2cd93acc962",
+        "2026-11-28T15:43:44+00:00",
+        "2026-11-28T15:43:44+00:00"
+      ],
+      "first_recorded_change": [
+        "f29defc4701b835dfab8c1c1af72d2cd93acc962",
+        "2026-11-28T15:43:44+00:00",
+        "2026-11-28T15:43:44+00:00"
+      ],
+      "source_sha256": "32e69dc6a4a526c52935d8969b3d9a3587addee4b124c5731b5848d2a12836a1",
+      "published_sha256": "32e69dc6a4a526c52935d8969b3d9a3587addee4b124c5731b5848d2a12836a1",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaMath/TerminalSupremum.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "91dd3feee5f79d73ac36bf9efa4d681cec041751",
+        "2026-11-30T02:08:43+00:00",
+        "2026-11-30T02:08:43+00:00"
+      ],
+      "first_recorded_change": [
+        "91dd3feee5f79d73ac36bf9efa4d681cec041751",
+        "2026-11-30T02:08:43+00:00",
+        "2026-11-30T02:08:43+00:00"
+      ],
+      "source_sha256": "e160f2191372c65ffa9ec6ca269c0a21326524a05f13cb23dfdb90f2379a62f1",
+      "published_sha256": "e160f2191372c65ffa9ec6ca269c0a21326524a05f13cb23dfdb90f2379a62f1",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaVortex.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "97db4afb6756c46fd38708d79c5544c25f4b9dea",
+        "2026-12-09T02:00:09+00:00",
+        "2026-12-09T02:00:09+00:00"
+      ],
+      "first_recorded_change": [
+        "313ee4bcf990a1bcc201672e005525eea587ff6f",
+        "2026-12-01T16:20:24+00:00",
+        "2026-12-01T16:20:24+00:00"
+      ],
+      "source_sha256": "a307b88041e2a63f6f556868c16bcb0a1e342f5f08719e9883620b8ad04aeae1",
+      "published_sha256": "a307b88041e2a63f6f556868c16bcb0a1e342f5f08719e9883620b8ad04aeae1",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "6e9802a7d8ad8793151afda94d528dd53be2b405",
+        "2026-12-02T11:13:49+00:00",
+        "2026-12-02T11:13:49+00:00"
+      ],
+      "first_recorded_change": [
+        "6e9802a7d8ad8793151afda94d528dd53be2b405",
+        "2026-12-02T11:13:49+00:00",
+        "2026-12-02T11:13:49+00:00"
+      ],
+      "source_sha256": "1fa7297a10498fcf875063b41d3fab29be4141fb21b55e73972abc65575e93d2",
+      "published_sha256": "1fa7297a10498fcf875063b41d3fab29be4141fb21b55e73972abc65575e93d2",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "97db4afb6756c46fd38708d79c5544c25f4b9dea",
+        "2026-12-09T02:00:09+00:00",
+        "2026-12-09T02:00:09+00:00"
+      ],
+      "first_recorded_change": [
+        "97db4afb6756c46fd38708d79c5544c25f4b9dea",
+        "2026-12-09T02:00:09+00:00",
+        "2026-12-09T02:00:09+00:00"
+      ],
+      "source_sha256": "75b3d74215aefcb9acaf5cb3831aa8d0d5cbc8e456b2c3951bdd4d07add6c087",
+      "published_sha256": "75b3d74215aefcb9acaf5cb3831aa8d0d5cbc8e456b2c3951bdd4d07add6c087",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaVortex/EnergyEnthalpy.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "e9d20b8325601204b06aee45279f8d429e18e5a3",
+        "2026-12-08T22:10:31+00:00",
+        "2026-12-08T22:10:31+00:00"
+      ],
+      "first_recorded_change": [
+        "e9d20b8325601204b06aee45279f8d429e18e5a3",
+        "2026-12-08T22:10:31+00:00",
+        "2026-12-08T22:10:31+00:00"
+      ],
+      "source_sha256": "1670f92f2f1f2640c993d5b9828a87e4785510cf73a3c7000b6cbcf31f572df0",
+      "published_sha256": "1670f92f2f1f2640c993d5b9828a87e4785510cf73a3c7000b6cbcf31f572df0",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaVortex/EnthalpyTransport.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "e48139379772b7e98804c45739bdefe9d7805baf",
+        "2026-12-08T18:07:13+00:00",
+        "2026-12-08T18:07:13+00:00"
+      ],
+      "first_recorded_change": [
+        "e48139379772b7e98804c45739bdefe9d7805baf",
+        "2026-12-08T18:07:13+00:00",
+        "2026-12-08T18:07:13+00:00"
+      ],
+      "source_sha256": "7d91e9f609811389c0b90f5e115187cfeb03e95a112fbe4a12197dc0cd4cc66e",
+      "published_sha256": "7d91e9f609811389c0b90f5e115187cfeb03e95a112fbe4a12197dc0cd4cc66e",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "313ee4bcf990a1bcc201672e005525eea587ff6f",
+        "2026-12-01T16:20:24+00:00",
+        "2026-12-01T16:20:24+00:00"
+      ],
+      "first_recorded_change": [
+        "313ee4bcf990a1bcc201672e005525eea587ff6f",
+        "2026-12-01T16:20:24+00:00",
+        "2026-12-01T16:20:24+00:00"
+      ],
+      "source_sha256": "0435cb6f408ee0797ce13e479ec26ea21ff2f11a5c13ae11ddd7f8dadd4f8b57",
+      "published_sha256": "0435cb6f408ee0797ce13e479ec26ea21ff2f11a5c13ae11ddd7f8dadd4f8b57",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "e0c709eb0c11a0bdf18da287af79672652aece6e",
+        "2026-12-04T14:46:46+00:00",
+        "2026-12-04T14:46:46+00:00"
+      ],
+      "first_recorded_change": [
+        "e0c709eb0c11a0bdf18da287af79672652aece6e",
+        "2026-12-04T14:46:46+00:00",
+        "2026-12-04T14:46:46+00:00"
+      ],
+      "source_sha256": "1b0c80c648b045d92dcf847a7ab143e3795eb9eb30f992b6d6dd19f772ce6689",
+      "published_sha256": "1b0c80c648b045d92dcf847a7ab143e3795eb9eb30f992b6d6dd19f772ce6689",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/EnincaVortex/TemperatureEquivalence.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "c0ad49d21822f6d8834c98397f585f2b8869326a",
+        "2026-12-09T00:01:53+00:00",
+        "2026-12-09T00:01:53+00:00"
+      ],
+      "first_recorded_change": [
+        "c0ad49d21822f6d8834c98397f585f2b8869326a",
+        "2026-12-09T00:01:53+00:00",
+        "2026-12-09T00:01:53+00:00"
+      ],
+      "source_sha256": "ac6166f7a3c6aabb009fd9453c36a36a09228d6f25d10c70a962035b6619059a",
+      "published_sha256": "ac6166f7a3c6aabb009fd9453c36a36a09228d6f25d10c70a962035b6619059a",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "c8a3c99b62582caa2c681ed01b413b8265902377",
+        "2026-12-09T02:51:59+00:00",
+        "2026-12-09T02:51:59+00:00"
+      ],
+      "first_recorded_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "source_sha256": "7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e",
+      "published_sha256": "7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/Acceleration.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "first_recorded_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "source_sha256": "c6ee6ff7581418c473789296170c94494c45b8f577bc5358abfed420ce66ef72",
+      "published_sha256": "c6ee6ff7581418c473789296170c94494c45b8f577bc5358abfed420ce66ef72",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/ChargeConjugation.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "9cbebb747422e2f2bacb212d5810a0a59f85dbbf",
+        "2026-12-08T23:03:51+00:00",
+        "2026-12-08T23:03:51+00:00"
+      ],
+      "first_recorded_change": [
+        "9cbebb747422e2f2bacb212d5810a0a59f85dbbf",
+        "2026-12-08T23:03:51+00:00",
+        "2026-12-08T23:03:51+00:00"
+      ],
+      "source_sha256": "ec2becb533016c1f9a4b2b2a76c45ea326e333b161bcaf0ed904243e9af0ab6e",
+      "published_sha256": "ec2becb533016c1f9a4b2b2a76c45ea326e333b161bcaf0ed904243e9af0ab6e",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/DustConstraints.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "feafa7aa82826db2bb604c775a6c3a91efa453d8",
+        "2026-11-26T01:24:05+00:00",
+        "2026-11-26T01:24:05+00:00"
+      ],
+      "first_recorded_change": [
+        "feafa7aa82826db2bb604c775a6c3a91efa453d8",
+        "2026-11-26T01:24:05+00:00",
+        "2026-11-26T01:24:05+00:00"
+      ],
+      "source_sha256": "db6b4d28370dced3b640e58586b72127e4fca764ab8bd28af7c51e6a2ce0ddc3",
+      "published_sha256": "db6b4d28370dced3b640e58586b72127e4fca764ab8bd28af7c51e6a2ce0ddc3",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FLRW.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "first_recorded_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "source_sha256": "a701a0899664b6fd35b22a8adaf285198503893caae65dbb00ca198fa391986b",
+      "published_sha256": "a701a0899664b6fd35b22a8adaf285198503893caae65dbb00ca198fa391986b",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FLRWCurvature.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "6703bf18300cd2d4f840e70df877e602895814d1",
+        "2026-11-26T02:25:09+00:00",
+        "2026-11-26T02:25:09+00:00"
+      ],
+      "first_recorded_change": [
+        "6703bf18300cd2d4f840e70df877e602895814d1",
+        "2026-11-26T02:25:09+00:00",
+        "2026-11-26T02:25:09+00:00"
+      ],
+      "source_sha256": "11a76a7557745e31c65ba012fdd2ab8b1ea8e7eb34e8a0cdcc3fb9041fdcdd62",
+      "published_sha256": "11a76a7557745e31c65ba012fdd2ab8b1ea8e7eb34e8a0cdcc3fb9041fdcdd62",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FLRWDivergence.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "26d51dfa9602963a46ecba188451ef555ab25734",
+        "2026-11-26T23:13:14+00:00",
+        "2026-11-26T23:13:14+00:00"
+      ],
+      "first_recorded_change": [
+        "26d51dfa9602963a46ecba188451ef555ab25734",
+        "2026-11-26T23:13:14+00:00",
+        "2026-11-26T23:13:14+00:00"
+      ],
+      "source_sha256": "521d39dd97292176b09135db235629a66b85587f5c17a87a2d9aae1e22df7992",
+      "published_sha256": "521d39dd97292176b09135db235629a66b85587f5c17a87a2d9aae1e22df7992",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FLRWEinstein.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "dd485fd0894eaa0b6a5a9681d4c6e2c1241300cf",
+        "2026-11-27T13:17:46+00:00",
+        "2026-11-27T13:17:46+00:00"
+      ],
+      "first_recorded_change": [
+        "dd485fd0894eaa0b6a5a9681d4c6e2c1241300cf",
+        "2026-11-27T13:17:46+00:00",
+        "2026-11-27T13:17:46+00:00"
+      ],
+      "source_sha256": "7321a76127c648408af8c783cc8ab6a04507085092d39ca83472f0cf478e3cf6",
+      "published_sha256": "7321a76127c648408af8c783cc8ab6a04507085092d39ca83472f0cf478e3cf6",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FLRWEinsteinDivergence.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "6f8fc1c08bf6c0608dba6c3d0689ce8b667c0d28",
+        "2026-11-27T17:13:30+00:00",
+        "2026-11-27T17:13:30+00:00"
+      ],
+      "first_recorded_change": [
+        "31f9fd33e0fe32fb4d3808130b3761e7de61513e",
+        "2026-11-27T15:47:07+00:00",
+        "2026-11-27T15:47:07+00:00"
+      ],
+      "source_sha256": "004cc6c6a57c31fe34395a5b6b2d4236e895737f234a300c8c26e87ceaa14b7b",
+      "published_sha256": "004cc6c6a57c31fe34395a5b6b2d4236e895737f234a300c8c26e87ceaa14b7b",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FLRWIndexContraction.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "012cceb0abf56bbba3517e1cee56bcda1354b121",
+        "2026-11-27T18:16:42+00:00",
+        "2026-11-27T18:16:42+00:00"
+      ],
+      "first_recorded_change": [
+        "012cceb0abf56bbba3517e1cee56bcda1354b121",
+        "2026-11-27T18:16:42+00:00",
+        "2026-11-27T18:16:42+00:00"
+      ],
+      "source_sha256": "923f205af9d89c64902edf2a77c6c53d8b96b448744f77e4d00996341e57d1a4",
+      "published_sha256": "923f205af9d89c64902edf2a77c6c53d8b96b448744f77e4d00996341e57d1a4",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FLRWLocal.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "6703bf18300cd2d4f840e70df877e602895814d1",
+        "2026-11-26T02:25:09+00:00",
+        "2026-11-26T02:25:09+00:00"
+      ],
+      "first_recorded_change": [
+        "6703bf18300cd2d4f840e70df877e602895814d1",
+        "2026-11-26T02:25:09+00:00",
+        "2026-11-26T02:25:09+00:00"
+      ],
+      "source_sha256": "0b998d8c9c4a3deb78e0edb239031fec1ed8c2b0e557d1e7ce14d8f4f91b06f4",
+      "published_sha256": "0b998d8c9c4a3deb78e0edb239031fec1ed8c2b0e557d1e7ce14d8f4f91b06f4",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FLRWNegativeVolume.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "2eca4b5fe0b74345144f0b15d73498fbad90b943",
+        "2026-11-26T11:44:54+00:00",
+        "2026-11-26T11:44:54+00:00"
+      ],
+      "first_recorded_change": [
+        "2eca4b5fe0b74345144f0b15d73498fbad90b943",
+        "2026-11-26T11:44:54+00:00",
+        "2026-11-26T11:44:54+00:00"
+      ],
+      "source_sha256": "3070ded56e457731d2587c9fe0294673052d96ae7ada415311e3622237c285e4",
+      "published_sha256": "3070ded56e457731d2587c9fe0294673052d96ae7ada415311e3622237c285e4",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FLRWRegularity.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "bc83e1f11e1f9b57f2df666ed966e3b6dce6a80b",
+        "2026-11-26T03:27:33+00:00",
+        "2026-11-26T03:27:33+00:00"
+      ],
+      "first_recorded_change": [
+        "bc83e1f11e1f9b57f2df666ed966e3b6dce6a80b",
+        "2026-11-26T03:27:33+00:00",
+        "2026-11-26T03:27:33+00:00"
+      ],
+      "source_sha256": "cd1e284df872bc08dbccef8c5a36d8194b9427b8e4713476fc48dd8b19a61ab1",
+      "published_sha256": "cd1e284df872bc08dbccef8c5a36d8194b9427b8e4713476fc48dd8b19a61ab1",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "c8af281a6fd601d7d806535e9f98f3510311f24f",
+        "2026-11-26T05:06:03+00:00",
+        "2026-11-26T05:06:03+00:00"
+      ],
+      "first_recorded_change": [
+        "c8af281a6fd601d7d806535e9f98f3510311f24f",
+        "2026-11-26T05:06:03+00:00",
+        "2026-11-26T05:06:03+00:00"
+      ],
+      "source_sha256": "5fe253c7ef6adbcbbf1693d22633c6cd12a895bf5a67bd56ef9303e5021d1441",
+      "published_sha256": "5fe253c7ef6adbcbbf1693d22633c6cd12a895bf5a67bd56ef9303e5021d1441",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FLRWRicci22Witness.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "5d2adc8054dc72d580f001e9ceb1ef1732af51cc",
+        "2026-11-26T06:01:04+00:00",
+        "2026-11-26T06:01:04+00:00"
+      ],
+      "first_recorded_change": [
+        "5d2adc8054dc72d580f001e9ceb1ef1732af51cc",
+        "2026-11-26T06:01:04+00:00",
+        "2026-11-26T06:01:04+00:00"
+      ],
+      "source_sha256": "07a97ed4c6f79a8d3c77059f3312d147830584cde3bf5ac9b747e1e6e341d4ed",
+      "published_sha256": "07a97ed4c6f79a8d3c77059f3312d147830584cde3bf5ac9b747e1e6e341d4ed",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FLRWRicciCompletion.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "dd485fd0894eaa0b6a5a9681d4c6e2c1241300cf",
+        "2026-11-27T13:17:46+00:00",
+        "2026-11-27T13:17:46+00:00"
+      ],
+      "first_recorded_change": [
+        "dd485fd0894eaa0b6a5a9681d4c6e2c1241300cf",
+        "2026-11-27T13:17:46+00:00",
+        "2026-11-27T13:17:46+00:00"
+      ],
+      "source_sha256": "ee99a20e9f353f94074c1974942d4e1ffacb5691e9c42b2ff26c1397bea73eb1",
+      "published_sha256": "ee99a20e9f353f94074c1974942d4e1ffacb5691e9c42b2ff26c1397bea73eb1",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FLRWVolume.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "1ae7899b0b263634082f7a63bd2dfbe067bf30d6",
+        "2026-11-26T09:31:08+00:00",
+        "2026-11-26T09:31:08+00:00"
+      ],
+      "first_recorded_change": [
+        "1ae7899b0b263634082f7a63bd2dfbe067bf30d6",
+        "2026-11-26T09:31:08+00:00",
+        "2026-11-26T09:31:08+00:00"
+      ],
+      "source_sha256": "a31b3717d760010b99d0258c2e7852cdac50022271ae248a4cc9dce8e552f801",
+      "published_sha256": "a31b3717d760010b99d0258c2e7852cdac50022271ae248a4cc9dce8e552f801",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/FirstIntegral.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "32723f3e96be8876a16ae244373819fe3774c4f3",
+        "2026-11-25T23:38:52+00:00",
+        "2026-11-25T23:38:52+00:00"
+      ],
+      "first_recorded_change": [
+        "788307cde5d4625e4bb9cbf686e0fdb4a5f61d0c",
+        "2026-11-25T23:11:35+00:00",
+        "2026-11-25T23:11:35+00:00"
+      ],
+      "source_sha256": "bcbe30ba91886ff1de3db474fa3ec7f9e08b0cabdb1096f87e5b01564d4248e7",
+      "published_sha256": "bcbe30ba91886ff1de3db474fa3ec7f9e08b0cabdb1096f87e5b01564d4248e7",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/GeometricMass.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "b8008ef9a21f6be35123c7d77506b23ec2c5b8b0",
+        "2026-11-25T19:56:12+00:00",
+        "2026-11-25T19:56:12+00:00"
+      ],
+      "first_recorded_change": [
+        "b8008ef9a21f6be35123c7d77506b23ec2c5b8b0",
+        "2026-11-25T19:56:12+00:00",
+        "2026-11-25T19:56:12+00:00"
+      ],
+      "source_sha256": "90a54c97d8bf7b3bc33fbeed3bb6666a5bf60a271fc6f12cfca2111c984ae667",
+      "published_sha256": "90a54c97d8bf7b3bc33fbeed3bb6666a5bf60a271fc6f12cfca2111c984ae667",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/HilbertBiVolume.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "711377d915bb271830829da8bdce290d7a3db977",
+        "2026-12-02T22:06:12+00:00",
+        "2026-12-02T22:06:12+00:00"
+      ],
+      "first_recorded_change": [
+        "711377d915bb271830829da8bdce290d7a3db977",
+        "2026-12-02T22:06:12+00:00",
+        "2026-12-02T22:06:12+00:00"
+      ],
+      "source_sha256": "9b9ea86dc098a5feae6d8a6f30548563e1ce8328c8cea8ac214be989c9163e0f",
+      "published_sha256": "9b9ea86dc098a5feae6d8a6f30548563e1ce8328c8cea8ac214be989c9163e0f",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/HilbertCompact.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "3b9686c07b969801eaaad43351ba48c6c00a33cd",
+        "2026-11-30T02:35:50+00:00",
+        "2026-11-30T02:35:50+00:00"
+      ],
+      "first_recorded_change": [
+        "3b9686c07b969801eaaad43351ba48c6c00a33cd",
+        "2026-11-30T02:35:50+00:00",
+        "2026-11-30T02:35:50+00:00"
+      ],
+      "source_sha256": "facdf3e595ba3666ac38fec94fe56ba592a3de9ecda4cc58a26fc8af526a1957",
+      "published_sha256": "facdf3e595ba3666ac38fec94fe56ba592a3de9ecda4cc58a26fc8af526a1957",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "63e38ded44a7695c02c74739c9a1913164d6da27",
+        "2026-11-28T12:03:22+00:00",
+        "2026-11-28T12:03:22+00:00"
+      ],
+      "first_recorded_change": [
+        "63e38ded44a7695c02c74739c9a1913164d6da27",
+        "2026-11-28T12:03:22+00:00",
+        "2026-11-28T12:03:22+00:00"
+      ],
+      "source_sha256": "aecc4a2b6440239a79ee74db63d89182940465476046f36603aaa063bf9cea9d",
+      "published_sha256": "aecc4a2b6440239a79ee74db63d89182940465476046f36603aaa063bf9cea9d",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/HilbertCoordinates.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "17a0e5caa41ee64c0fae3e19119466de89bea8d5",
+        "2026-12-01T00:41:20+00:00",
+        "2026-12-01T00:41:20+00:00"
+      ],
+      "first_recorded_change": [
+        "17a0e5caa41ee64c0fae3e19119466de89bea8d5",
+        "2026-12-01T00:41:20+00:00",
+        "2026-12-01T00:41:20+00:00"
+      ],
+      "source_sha256": "3bf8fd9d7b034eb05680a78927607cbf706f6e568d2517412e3daa027f4652ca",
+      "published_sha256": "3bf8fd9d7b034eb05680a78927607cbf706f6e568d2517412e3daa027f4652ca",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/HilbertIntegral.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "94aa6d78508a79d1115201681bcfdd68f1cb2217",
+        "2026-11-29T21:53:26+00:00",
+        "2026-11-29T21:53:26+00:00"
+      ],
+      "first_recorded_change": [
+        "94aa6d78508a79d1115201681bcfdd68f1cb2217",
+        "2026-11-29T21:53:26+00:00",
+        "2026-11-29T21:53:26+00:00"
+      ],
+      "source_sha256": "da8de4ee2ac70188783eb4a640df018fceb11f51d1bf739cf8b233f1bffcc093",
+      "published_sha256": "da8de4ee2ac70188783eb4a640df018fceb11f51d1bf739cf8b233f1bffcc093",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/HilbertRelative.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "9cdc84ec4c1715487f731a10ce10d3f47a1fc6b9",
+        "2026-12-01T03:13:18+00:00",
+        "2026-12-01T03:13:18+00:00"
+      ],
+      "first_recorded_change": [
+        "9cdc84ec4c1715487f731a10ce10d3f47a1fc6b9",
+        "2026-12-01T03:13:18+00:00",
+        "2026-12-01T03:13:18+00:00"
+      ],
+      "source_sha256": "5eb145614bdbb10e304013e5d970b1e597ec383df5bd1e1938b3e5b3db50ceaf",
+      "published_sha256": "5eb145614bdbb10e304013e5d970b1e597ec383df5bd1e1938b3e5b3db50ceaf",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "c0f0c7dc86d2d07b36620ba0d1bc0e28eb835f6d",
+        "2026-11-28T01:47:41+00:00",
+        "2026-11-28T01:47:41+00:00"
+      ],
+      "first_recorded_change": [
+        "c0f0c7dc86d2d07b36620ba0d1bc0e28eb835f6d",
+        "2026-11-28T01:47:41+00:00",
+        "2026-11-28T01:47:41+00:00"
+      ],
+      "source_sha256": "79c59051b6c816f63d06d0ba2cf6e64313bd4b5df56c893c6c0b818fbdeb68f0",
+      "published_sha256": "79c59051b6c816f63d06d0ba2cf6e64313bd4b5df56c893c6c0b818fbdeb68f0",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/Hydrostatic.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "5b9fae00c92158066a09ee9c7a238a1589c56661",
+        "2026-11-25T20:48:56+00:00",
+        "2026-11-25T20:48:56+00:00"
+      ],
+      "first_recorded_change": [
+        "5b9fae00c92158066a09ee9c7a238a1589c56661",
+        "2026-11-25T20:48:56+00:00",
+        "2026-11-25T20:48:56+00:00"
+      ],
+      "source_sha256": "4d9defe8469dd1f8a89a68f80949867d036e529d7f723d903ac85b7cfff152a6",
+      "published_sha256": "4d9defe8469dd1f8a89a68f80949867d036e529d7f723d903ac85b7cfff152a6",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/KineticGaussian.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "3ecabf8dd8594bedf449d01227bc36c4758ce2a4",
+        "2026-12-03T15:53:09+00:00",
+        "2026-12-03T15:53:09+00:00"
+      ],
+      "first_recorded_change": [
+        "3ecabf8dd8594bedf449d01227bc36c4758ce2a4",
+        "2026-12-03T15:53:09+00:00",
+        "2026-12-03T15:53:09+00:00"
+      ],
+      "source_sha256": "bd861f42ce174d01b8d62b02fe7fc9f4f55101951fbb9225d87e7c768b6e5a48",
+      "published_sha256": "bd861f42ce174d01b8d62b02fe7fc9f4f55101951fbb9225d87e7c768b6e5a48",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/KineticLocal.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "d1deca8d204ddc0bad9a0b4b2c5a1582076a53a3",
+        "2026-12-02T13:17:02+00:00",
+        "2026-12-02T13:17:02+00:00"
+      ],
+      "first_recorded_change": [
+        "d1deca8d204ddc0bad9a0b4b2c5a1582076a53a3",
+        "2026-12-02T13:17:02+00:00",
+        "2026-12-02T13:17:02+00:00"
+      ],
+      "source_sha256": "c1a2683ac7a84f3c13549ad7caf67be3c102cf363a31fb59316b4a4a2a4544ca",
+      "published_sha256": "c1a2683ac7a84f3c13549ad7caf67be3c102cf363a31fb59316b4a4a2a4544ca",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/KineticMeasure.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "59d18fd08cb34653f81e631619abbeeabcffe922",
+        "2026-12-08T15:22:48+00:00",
+        "2026-12-08T15:22:48+00:00"
+      ],
+      "first_recorded_change": [
+        "59d18fd08cb34653f81e631619abbeeabcffe922",
+        "2026-12-08T15:22:48+00:00",
+        "2026-12-08T15:22:48+00:00"
+      ],
+      "source_sha256": "708aa92d72fede50b393d5a9fef4b09e2aa387789f1e6f0616c0383fcbfc72d2",
+      "published_sha256": "708aa92d72fede50b393d5a9fef4b09e2aa387789f1e6f0616c0383fcbfc72d2",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/KineticNormalization.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "3ecabf8dd8594bedf449d01227bc36c4758ce2a4",
+        "2026-12-03T15:53:09+00:00",
+        "2026-12-03T15:53:09+00:00"
+      ],
+      "first_recorded_change": [
+        "3ecabf8dd8594bedf449d01227bc36c4758ce2a4",
+        "2026-12-03T15:53:09+00:00",
+        "2026-12-03T15:53:09+00:00"
+      ],
+      "source_sha256": "fc6494651aad74f2b3678ff166bd2ef2b01d2179e98bcea4b163421a702f32af",
+      "published_sha256": "fc6494651aad74f2b3678ff166bd2ef2b01d2179e98bcea4b163421a702f32af",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/LinkedVariationLocalization.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "acc7ad8d2831b29ff70f94fcf75091978738eb97",
+        "2026-11-28T07:05:19+00:00",
+        "2026-11-28T07:05:19+00:00"
+      ],
+      "first_recorded_change": [
+        "acc7ad8d2831b29ff70f94fcf75091978738eb97",
+        "2026-11-28T07:05:19+00:00",
+        "2026-11-28T07:05:19+00:00"
+      ],
+      "source_sha256": "1ad5b9e26ed1bacb73a11cdc546ba8038bbc7d6e36e7251861acffbc9722e946",
+      "published_sha256": "1ad5b9e26ed1bacb73a11cdc546ba8038bbc7d6e36e7251861acffbc9722e946",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/LinkedVariationTests.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "b2f947069199ccb9ebd5073706b9a001c4488aa3",
+        "2026-11-28T05:23:45+00:00",
+        "2026-11-28T05:23:45+00:00"
+      ],
+      "first_recorded_change": [
+        "b2f947069199ccb9ebd5073706b9a001c4488aa3",
+        "2026-11-28T05:23:45+00:00",
+        "2026-11-28T05:23:45+00:00"
+      ],
+      "source_sha256": "1663478e9c15dfc3052b44a34e553cb3ac0a35106408355860d2e9fe216c9032",
+      "published_sha256": "1663478e9c15dfc3052b44a34e553cb3ac0a35106408355860d2e9fe216c9032",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/Lorentz.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "first_recorded_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "source_sha256": "a8964529fdb9ad1ff28f73e4e99518d1633d893ddbf336686ddec88ce277a730",
+      "published_sha256": "a8964529fdb9ad1ff28f73e4e99518d1633d893ddbf336686ddec88ce277a730",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/MomentumAction.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "10be3cefeab3a17a5d35979ec37041b726a26121",
+        "2026-12-08T21:14:02+00:00",
+        "2026-12-08T21:14:02+00:00"
+      ],
+      "first_recorded_change": [
+        "10be3cefeab3a17a5d35979ec37041b726a26121",
+        "2026-12-08T21:14:02+00:00",
+        "2026-12-08T21:14:02+00:00"
+      ],
+      "source_sha256": "27760b60459d7cabfe0f7888ee1ff01fc6839ce2288b5da3c3dbf0cee0125b19",
+      "published_sha256": "27760b60459d7cabfe0f7888ee1ff01fc6839ce2288b5da3c3dbf0cee0125b19",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/PressureEquivariance.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "cb0a5c396d2ebf71e4c18e3882639feea65bb320",
+        "2026-12-02T16:54:35+00:00",
+        "2026-12-02T16:54:35+00:00"
+      ],
+      "first_recorded_change": [
+        "cb0a5c396d2ebf71e4c18e3882639feea65bb320",
+        "2026-12-02T16:54:35+00:00",
+        "2026-12-02T16:54:35+00:00"
+      ],
+      "source_sha256": "c6e984b6e7143bb54d5adc51125e0fea64cd9b9b6147ddd77d830056b4b4ae4e",
+      "published_sha256": "c6e984b6e7143bb54d5adc51125e0fea64cd9b9b6147ddd77d830056b4b4ae4e",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/StaticConnection.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "a9d12558d1c443a45babfb2f9a08ef5898dabe8e",
+        "2026-11-27T00:57:56+00:00",
+        "2026-11-27T00:57:56+00:00"
+      ],
+      "first_recorded_change": [
+        "a9d12558d1c443a45babfb2f9a08ef5898dabe8e",
+        "2026-11-27T00:57:56+00:00",
+        "2026-11-27T00:57:56+00:00"
+      ],
+      "source_sha256": "8e7f8c5d55477f58b1223d2eb9adf2ba718a5734ca5b06c05476e047bcb10464",
+      "published_sha256": "8e7f8c5d55477f58b1223d2eb9adf2ba718a5734ca5b06c05476e047bcb10464",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/StaticDivergence.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "c8a3c99b62582caa2c681ed01b413b8265902377",
+        "2026-12-09T02:51:59+00:00",
+        "2026-12-09T02:51:59+00:00"
+      ],
+      "first_recorded_change": [
+        "c8a3c99b62582caa2c681ed01b413b8265902377",
+        "2026-12-09T02:51:59+00:00",
+        "2026-12-09T02:51:59+00:00"
+      ],
+      "source_sha256": "88206e28bb5ed8a7d139ed6953665d041eaf5cb0bdbc0520b1230a6067d9a3ae",
+      "published_sha256": "88206e28bb5ed8a7d139ed6953665d041eaf5cb0bdbc0520b1230a6067d9a3ae",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/StaticEinstein.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "a9d12558d1c443a45babfb2f9a08ef5898dabe8e",
+        "2026-11-27T00:57:56+00:00",
+        "2026-11-27T00:57:56+00:00"
+      ],
+      "first_recorded_change": [
+        "a9d12558d1c443a45babfb2f9a08ef5898dabe8e",
+        "2026-11-27T00:57:56+00:00",
+        "2026-11-27T00:57:56+00:00"
+      ],
+      "source_sha256": "9f25ad986a41040dd5596401c61efbcfb8f36dfdb1d82c51641b97476e477da1",
+      "published_sha256": "9f25ad986a41040dd5596401c61efbcfb8f36dfdb1d82c51641b97476e477da1",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/StaticEinsteinWitness.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "a9d12558d1c443a45babfb2f9a08ef5898dabe8e",
+        "2026-11-27T00:57:56+00:00",
+        "2026-11-27T00:57:56+00:00"
+      ],
+      "first_recorded_change": [
+        "a9d12558d1c443a45babfb2f9a08ef5898dabe8e",
+        "2026-11-27T00:57:56+00:00",
+        "2026-11-27T00:57:56+00:00"
+      ],
+      "source_sha256": "21dce35e30e4060e415edeeb37502f49b5db68cc74a11e5d1ff0face203c9fcd",
+      "published_sha256": "21dce35e30e4060e415edeeb37502f49b5db68cc74a11e5d1ff0face203c9fcd",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/StaticMassCentral.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "3c55ff346b597fa1ff63709dea27f263c5f6d0c2",
+        "2026-11-27T20:50:41+00:00",
+        "2026-11-27T20:50:41+00:00"
+      ],
+      "first_recorded_change": [
+        "3c55ff346b597fa1ff63709dea27f263c5f6d0c2",
+        "2026-11-27T20:50:41+00:00",
+        "2026-11-27T20:50:41+00:00"
+      ],
+      "source_sha256": "975b156c39195b7a059da0ef4c2507a3269488298a9f452b3d21bb0f4e8f622e",
+      "published_sha256": "975b156c39195b7a059da0ef4c2507a3269488298a9f452b3d21bb0f4e8f622e",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/StaticMetrics.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "662344b5a26aafef9f96216899516974fefcc0a6",
+        "2026-11-25T21:35:35+00:00",
+        "2026-11-25T21:35:35+00:00"
+      ],
+      "first_recorded_change": [
+        "662344b5a26aafef9f96216899516974fefcc0a6",
+        "2026-11-25T21:35:35+00:00",
+        "2026-11-25T21:35:35+00:00"
+      ],
+      "source_sha256": "14717107aa9a684d8829972b3791add756d4da4d8b491083221bf6bd8ac2e508",
+      "published_sha256": "14717107aa9a684d8829972b3791add756d4da4d8b491083221bf6bd8ac2e508",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/StaticRadialEinstein.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "9bfa22b970b71470d38d077ce7df0a1730fd3524",
+        "2026-12-09T01:00:28+00:00",
+        "2026-12-09T01:00:28+00:00"
+      ],
+      "first_recorded_change": [
+        "9bfa22b970b71470d38d077ce7df0a1730fd3524",
+        "2026-12-09T01:00:28+00:00",
+        "2026-12-09T01:00:28+00:00"
+      ],
+      "source_sha256": "7a2b09288010e425795801dccf80e137711bd330131c3029319c05e113a0e4d3",
+      "published_sha256": "7a2b09288010e425795801dccf80e137711bd330131c3029319c05e113a0e4d3",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/TOVComparison.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "3e8b60c6e837350ce5ad60c46a6ffe661e1d847f",
+        "2026-11-25T19:30:41+00:00",
+        "2026-11-25T19:30:41+00:00"
+      ],
+      "first_recorded_change": [
+        "3e8b60c6e837350ce5ad60c46a6ffe661e1d847f",
+        "2026-11-25T19:30:41+00:00",
+        "2026-11-25T19:30:41+00:00"
+      ],
+      "source_sha256": "604f2c904d43422d3dad35dcd58aa886c435165095e6c775a928b07a9a093e89",
+      "published_sha256": "604f2c904d43422d3dad35dcd58aa886c435165095e6c775a928b07a9a093e89",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/TimeChange.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "10ab80a5a3673c28561acdf74097d2925ba63a89",
+        "2026-11-26T00:25:46+00:00",
+        "2026-11-26T00:25:46+00:00"
+      ],
+      "first_recorded_change": [
+        "10ab80a5a3673c28561acdf74097d2925ba63a89",
+        "2026-11-26T00:25:46+00:00",
+        "2026-11-26T00:25:46+00:00"
+      ],
+      "source_sha256": "e13c7705201b4c14dfb585ea4fd24d839c8fcab8f3fcfe2e6976dff96f9a02e3",
+      "published_sha256": "e13c7705201b4c14dfb585ea4fd24d839c8fcab8f3fcfe2e6976dff96f9a02e3",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/JanusAudit/WeightedConservation.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "d6dbff19483d6d1ebdd1a44545a2acf07471b1f9",
+        "2026-11-25T22:38:46+00:00",
+        "2026-11-25T22:38:46+00:00"
+      ],
+      "first_recorded_change": [
+        "d6dbff19483d6d1ebdd1a44545a2acf07471b1f9",
+        "2026-11-25T22:38:46+00:00",
+        "2026-11-25T22:38:46+00:00"
+      ],
+      "source_sha256": "c41b61b13412b3c0996c0d953c25ff94b54798dc56787220aeacae83d0d9623c",
+      "published_sha256": "c41b61b13412b3c0996c0d953c25ff94b54798dc56787220aeacae83d0d9623c",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/OpenContributions.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "c81818818ac832bccfb50a35db546fa21a3ae08f",
+        "2026-12-03T02:08:40+00:00",
+        "2026-12-03T02:08:40+00:00"
+      ],
+      "first_recorded_change": [
+        "c81818818ac832bccfb50a35db546fa21a3ae08f",
+        "2026-12-03T02:08:40+00:00",
+        "2026-12-03T02:08:40+00:00"
+      ],
+      "source_sha256": "4b0ba8bda4767cd747163e50e730f8c7389bc7f4fb2cfa8204061d8dc1e7b6d1",
+      "published_sha256": "4b0ba8bda4767cd747163e50e730f8c7389bc7f4fb2cfa8204061d8dc1e7b6d1",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/OpenContributions/Erdos1160FilteredSum.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "c81818818ac832bccfb50a35db546fa21a3ae08f",
+        "2026-12-03T02:08:40+00:00",
+        "2026-12-03T02:08:40+00:00"
+      ],
+      "first_recorded_change": [
+        "c81818818ac832bccfb50a35db546fa21a3ae08f",
+        "2026-12-03T02:08:40+00:00",
+        "2026-12-03T02:08:40+00:00"
+      ],
+      "source_sha256": "2ec15dd455664d15c99e0c6ae877c77615e473b60e39199782054f5286167969",
+      "published_sha256": "2ec15dd455664d15c99e0c6ae877c77615e473b60e39199782054f5286167969",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/SchwarzschildHilbert.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "8cb5419c86da2212810ab186f664bc132b4c6759",
+        "2026-12-02T04:47:53+00:00",
+        "2026-12-02T04:47:53+00:00"
+      ],
+      "first_recorded_change": [
+        "e683db89dd717bbb79443eb1aa5663d383ada459",
+        "2026-11-27T12:19:57+00:00",
+        "2026-11-27T12:19:57+00:00"
+      ],
+      "source_sha256": "2c838b086d78eb854cb4439e2cea1f8947e3a5975d26f4f397eeb7d2a1d982cc",
+      "published_sha256": "2c838b086d78eb854cb4439e2cea1f8947e3a5975d26f4f397eeb7d2a1d982cc",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/SchwarzschildHilbert/DrosteRadialAcceleration.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "bcbe99e1a3835195646afd9caabe83cd3dfe2d77",
+        "2026-11-28T03:06:06+00:00",
+        "2026-11-28T03:06:06+00:00"
+      ],
+      "first_recorded_change": [
+        "bcbe99e1a3835195646afd9caabe83cd3dfe2d77",
+        "2026-11-28T03:06:06+00:00",
+        "2026-11-28T03:06:06+00:00"
+      ],
+      "source_sha256": "7a018081f5f134ec1ee2f65d4feadd4027973abb163b40f91c2519eeb4b03335",
+      "published_sha256": "7a018081f5f134ec1ee2f65d4feadd4027973abb163b40f91c2519eeb4b03335",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseDifferential.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "98afb175470143aa3d6e22a30367ec3ece8ff35a",
+        "2026-12-01T10:36:52+00:00",
+        "2026-12-01T10:36:52+00:00"
+      ],
+      "first_recorded_change": [
+        "98afb175470143aa3d6e22a30367ec3ece8ff35a",
+        "2026-12-01T10:36:52+00:00",
+        "2026-12-01T10:36:52+00:00"
+      ],
+      "source_sha256": "3fbebf2eb68fa63704d5eb658c6945f7bb4f276f45e4be325f5d23251adc9078",
+      "published_sha256": "3fbebf2eb68fa63704d5eb658c6945f7bb4f276f45e4be325f5d23251adc9078",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "cb9dfc989dd95abdd7e0a3d89816b696ea02bea7",
+        "2026-11-30T01:29:48+00:00",
+        "2026-11-30T01:29:48+00:00"
+      ],
+      "first_recorded_change": [
+        "cb9dfc989dd95abdd7e0a3d89816b696ea02bea7",
+        "2026-11-30T01:29:48+00:00",
+        "2026-11-30T01:29:48+00:00"
+      ],
+      "source_sha256": "b9b8690305b9f66cc49dd229aed6ae0059ace9d28df562d7bf2b8f75b1dadb73",
+      "published_sha256": "b9b8690305b9f66cc49dd229aed6ae0059ace9d28df562d7bf2b8f75b1dadb73",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "b5e773e71e47a4ca287b4a77b7d43e87dbd32bfc",
+        "2026-11-29T23:35:41+00:00",
+        "2026-11-29T23:35:41+00:00"
+      ],
+      "first_recorded_change": [
+        "b5e773e71e47a4ca287b4a77b7d43e87dbd32bfc",
+        "2026-11-29T23:35:41+00:00",
+        "2026-11-29T23:35:41+00:00"
+      ],
+      "source_sha256": "4903cf8999bda78ccf87c8d3a1f49f8c20954af15f1b37d35d805cc6c9071946",
+      "published_sha256": "4903cf8999bda78ccf87c8d3a1f49f8c20954af15f1b37d35d805cc6c9071946",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/SchwarzschildHilbert/FirstIntegralNonconstant.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "b0c460823e5b187f1806322e80b126a1c5a5dd65",
+        "2026-11-27T22:56:00+00:00",
+        "2026-11-27T22:56:00+00:00"
+      ],
+      "first_recorded_change": [
+        "b0c460823e5b187f1806322e80b126a1c5a5dd65",
+        "2026-11-27T22:56:00+00:00",
+        "2026-11-27T22:56:00+00:00"
+      ],
+      "source_sha256": "96baebfacf31ccdd8c10c8fead0631560ff2ff6a8dd18d6cdedf0a94192336a4",
+      "published_sha256": "96baebfacf31ccdd8c10c8fead0631560ff2ff6a8dd18d6cdedf0a94192336a4",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "8cb5419c86da2212810ab186f664bc132b4c6759",
+        "2026-12-02T04:47:53+00:00",
+        "2026-12-02T04:47:53+00:00"
+      ],
+      "first_recorded_change": [
+        "8cb5419c86da2212810ab186f664bc132b4c6759",
+        "2026-12-02T04:47:53+00:00",
+        "2026-12-02T04:47:53+00:00"
+      ],
+      "source_sha256": "1906f65a9cc8fbdef3d745adaf5ab3e879e0769c6db372f6c4e035e742467785",
+      "published_sha256": "1906f65a9cc8fbdef3d745adaf5ab3e879e0769c6db372f6c4e035e742467785",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/SchwarzschildHilbert/RadialRegularity.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "e683db89dd717bbb79443eb1aa5663d383ada459",
+        "2026-11-27T12:19:57+00:00",
+        "2026-11-27T12:19:57+00:00"
+      ],
+      "first_recorded_change": [
+        "e683db89dd717bbb79443eb1aa5663d383ada459",
+        "2026-11-27T12:19:57+00:00",
+        "2026-11-27T12:19:57+00:00"
+      ],
+      "source_sha256": "55a6fe01c2f2b56c8a2601141ed6f7e4748d82493ff77a789c5c697bf4640e79",
+      "published_sha256": "55a6fe01c2f2b56c8a2601141ed6f7e4748d82493ff77a789c5c697bf4640e79",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "cb1f9adadd34e3c016d6b9c59dc12913ca158f18",
+        "2026-11-28T04:50:34+00:00",
+        "2026-11-28T04:50:34+00:00"
+      ],
+      "first_recorded_change": [
+        "cb1f9adadd34e3c016d6b9c59dc12913ca158f18",
+        "2026-11-28T04:50:34+00:00",
+        "2026-11-28T04:50:34+00:00"
+      ],
+      "source_sha256": "ab3380283132c43d81c445b9c2508a1956b90428aea0b6f11d3bc3fabe46f479",
+      "published_sha256": "ab3380283132c43d81c445b9c2508a1956b90428aea0b6f11d3bc3fabe46f479",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/lake-manifest.json",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "first_recorded_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "source_sha256": "0190c4562448a3e129e880fd8631457fad57f73cfb2172313828f566f51aff78",
+      "published_sha256": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12",
+      "byte_identical": false,
+      "publication_change": "Packaging-only adaptation: combined audit, combined Lake library targets or package name. Mathematical theorem source files are byte-identical."
+    },
+    {
+      "file": "lean/lakefile.lean",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "first_recorded_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "source_sha256": "baeec6da39e71a2361928a336aa8e849b4ebc1276b96676c43e8771b5d00017b",
+      "published_sha256": "dff491a388b051123afbd1a74e4a03df593d9634ad69931d9f3984d80ad0402a",
+      "byte_identical": false,
+      "publication_change": "Packaging-only adaptation: combined audit, combined Lake library targets or package name. Mathematical theorem source files are byte-identical."
+    },
+    {
+      "file": "lean/lean-toolchain",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "first_recorded_change": [
+        "14e2985c689a2c77a239faa490648af05c57ecab",
+        "2026-11-25T16:03:31+00:00",
+        "2026-11-25T16:03:31+00:00"
+      ],
+      "source_sha256": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
+      "published_sha256": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/programs.json",
+      "source_revision": "3e7318064edb18964979f68dc8cd3db1230e8684",
+      "last_change": [
+        "72cb7af8242a85a7437e436d24c2e22fc2638268",
+        "2026-12-01T16:16:33+00:00",
+        "2026-12-01T16:46:27+00:00"
+      ],
+      "first_recorded_change": [
+        "283880d77382cdf0e44d314acb7212c8fd4d742e",
+        "2026-11-26T11:18:25+00:00",
+        "2026-11-26T11:18:25+00:00"
+      ],
+      "source_sha256": "61e4ad5a9f512c46d6caa39d3c54351299ebeee96713c266a1ef2ce2ffbdcc91",
+      "published_sha256": "d29391664e9b9f92428a76591316b68028d6128ef3119fe35aa9e6421ecd6aee",
+      "byte_identical": false,
+      "publication_change": "Packaging-only adaptation: combined audit, combined Lake library targets or package name. Mathematical theorem source files are byte-identical."
+    },
+    {
+      "file": "lean/Montmory.lean",
+      "source_project": "montmory-riemann",
+      "original_file": "lean/Montmory.lean",
+      "source_revision": "f4cb35ceaa098515d7a1f12e798937f355961f51",
+      "last_change": [
+        "f4cb35ceaa098515d7a1f12e798937f355961f51",
+        "2026-10-28T19:39:01+00:00",
+        "2026-10-28T19:39:01+00:00"
+      ],
+      "first_recorded_change": [
+        "fb0dcfd798f80b3df5607d01164fb3041edfd902",
+        "2026-10-28T17:42:23+00:00",
+        "2026-10-28T17:42:23+00:00"
+      ],
+      "source_sha256": "804065027d3999d8d5035402840bad22032b10a7e1a6e15ea9a54645837ed8a5",
+      "published_sha256": "804065027d3999d8d5035402840bad22032b10a7e1a6e15ea9a54645837ed8a5",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Montmory/Basic.lean",
+      "source_project": "montmory-riemann",
+      "original_file": "lean/Montmory/Basic.lean",
+      "source_revision": "f4cb35ceaa098515d7a1f12e798937f355961f51",
+      "last_change": [
+        "fb0dcfd798f80b3df5607d01164fb3041edfd902",
+        "2026-10-28T17:42:23+00:00",
+        "2026-10-28T17:42:23+00:00"
+      ],
+      "first_recorded_change": [
+        "fb0dcfd798f80b3df5607d01164fb3041edfd902",
+        "2026-10-28T17:42:23+00:00",
+        "2026-10-28T17:42:23+00:00"
+      ],
+      "source_sha256": "069f9fd8eb691da4014c283c5a6e23f1efd0acbed14252d4056163d2c3f82e4c",
+      "published_sha256": "069f9fd8eb691da4014c283c5a6e23f1efd0acbed14252d4056163d2c3f82e4c",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Montmory/CollatzFarey.lean",
+      "source_project": "montmory-riemann",
+      "original_file": "lean/Montmory/CollatzFarey.lean",
+      "source_revision": "f4cb35ceaa098515d7a1f12e798937f355961f51",
+      "last_change": [
+        "1cef3998139fa292c3e46b429c6dd34999858e5f",
+        "2026-10-28T18:39:46+00:00",
+        "2026-10-28T18:39:46+00:00"
+      ],
+      "first_recorded_change": [
+        "1cef3998139fa292c3e46b429c6dd34999858e5f",
+        "2026-10-28T18:39:46+00:00",
+        "2026-10-28T18:39:46+00:00"
+      ],
+      "source_sha256": "ae11ac74d1458c066de845371a0d2ac3a21159fc503de2bd1dfbe1da0f365339",
+      "published_sha256": "ae11ac74d1458c066de845371a0d2ac3a21159fc503de2bd1dfbe1da0f365339",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Montmory/ProjectionArithmetic.lean",
+      "source_project": "montmory-riemann",
+      "original_file": "lean/Montmory/ProjectionArithmetic.lean",
+      "source_revision": "f4cb35ceaa098515d7a1f12e798937f355961f51",
+      "last_change": [
+        "f4cb35ceaa098515d7a1f12e798937f355961f51",
+        "2026-10-28T19:39:01+00:00",
+        "2026-10-28T19:39:01+00:00"
+      ],
+      "first_recorded_change": [
+        "f4cb35ceaa098515d7a1f12e798937f355961f51",
+        "2026-10-28T19:39:01+00:00",
+        "2026-10-28T19:39:01+00:00"
+      ],
+      "source_sha256": "24bc5a82c62a977d6bc5daa0f0c2dfade665f5f3bcf6ab5a97b85f5dab28733d",
+      "published_sha256": "24bc5a82c62a977d6bc5daa0f0c2dfade665f5f3bcf6ab5a97b85f5dab28733d",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Montmory/Series.lean",
+      "source_project": "montmory-riemann",
+      "original_file": "lean/Montmory/Series.lean",
+      "source_revision": "f4cb35ceaa098515d7a1f12e798937f355961f51",
+      "last_change": [
+        "fb0dcfd798f80b3df5607d01164fb3041edfd902",
+        "2026-10-28T17:42:23+00:00",
+        "2026-10-28T17:42:23+00:00"
+      ],
+      "first_recorded_change": [
+        "fb0dcfd798f80b3df5607d01164fb3041edfd902",
+        "2026-10-28T17:42:23+00:00",
+        "2026-10-28T17:42:23+00:00"
+      ],
+      "source_sha256": "0a8032d78d0c3006fb1a96900908f7126a95020354203392b3528eb51f1e76e8",
+      "published_sha256": "0a8032d78d0c3006fb1a96900908f7126a95020354203392b3528eb51f1e76e8",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/SpectralTransfer.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Transfer/lean/SpectralTransfer.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "b33d0ae6b4ccbe8860c69fc8226e04ce0f81d7e1",
+        "2026-11-23T18:00:30+00:00",
+        "2026-11-23T18:00:30+00:00"
+      ],
+      "first_recorded_change": [
+        "b33d0ae6b4ccbe8860c69fc8226e04ce0f81d7e1",
+        "2026-11-23T18:00:30+00:00",
+        "2026-11-23T18:00:30+00:00"
+      ],
+      "source_sha256": "78abe0ae27d4a97b8f9a2ddb1c1d46b217f43f400afdf6ff4ab02d5328547f7d",
+      "published_sha256": "78abe0ae27d4a97b8f9a2ddb1c1d46b217f43f400afdf6ff4ab02d5328547f7d",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Complexity/AdaptiveBranchCounterexample.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Frontier/P-vs-NP/lean/AdaptiveBranchCounterexample.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "8d99831813c5cc9826479082e738bfe812f52425",
+        "2026-11-24T00:06:34+00:00",
+        "2026-11-24T00:06:34+00:00"
+      ],
+      "first_recorded_change": [
+        "8d99831813c5cc9826479082e738bfe812f52425",
+        "2026-11-24T00:06:34+00:00",
+        "2026-11-24T00:06:34+00:00"
+      ],
+      "source_sha256": "bc9814e1b68e9dc800bdd342b14c40cb6506bf6ae495d464ea27ae0558455d37",
+      "published_sha256": "bc9814e1b68e9dc800bdd342b14c40cb6506bf6ae495d464ea27ae0558455d37",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Complexity/AffineBallQuotaObstruction.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Frontier/P-vs-NP/lean/AffineBallQuotaObstruction.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "5efd60035d1fd0b9ae96452e734351a8d306a8a3",
+        "2026-11-24T04:58:29+00:00",
+        "2026-11-24T04:58:29+00:00"
+      ],
+      "first_recorded_change": [
+        "5efd60035d1fd0b9ae96452e734351a8d306a8a3",
+        "2026-11-24T04:58:29+00:00",
+        "2026-11-24T04:58:29+00:00"
+      ],
+      "source_sha256": "a6b5df157d9daf03233372543a51816a4d8bc1af54639d15e677f3b47ebb8d28",
+      "published_sha256": "a6b5df157d9daf03233372543a51816a4d8bc1af54639d15e677f3b47ebb8d28",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Complexity/CenteredVersatileLift.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Frontier/P-vs-NP/lean/CenteredVersatileLift.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "b5efb95646cb77fa24d9637a225c476c3e1aad14",
+        "2026-11-24T04:01:19+00:00",
+        "2026-11-24T04:01:19+00:00"
+      ],
+      "first_recorded_change": [
+        "b5efb95646cb77fa24d9637a225c476c3e1aad14",
+        "2026-11-24T04:01:19+00:00",
+        "2026-11-24T04:01:19+00:00"
+      ],
+      "source_sha256": "d3aa668ae5009235ed220796767709852c37621ce89dd5e6f5fa071c89801440",
+      "published_sha256": "d3aa668ae5009235ed220796767709852c37621ce89dd5e6f5fa071c89801440",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Complexity/DirectionObstruction.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Frontier/P-vs-NP/lean/DirectionObstruction.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "ab49be585b05e25fe880d4ec58514a6ce0b7a5ce",
+        "2026-11-23T18:35:25+00:00",
+        "2026-11-23T18:35:25+00:00"
+      ],
+      "first_recorded_change": [
+        "ab49be585b05e25fe880d4ec58514a6ce0b7a5ce",
+        "2026-11-23T18:35:25+00:00",
+        "2026-11-23T18:35:25+00:00"
+      ],
+      "source_sha256": "44e3c540cb4c24faca5338b5c4f6960e74527e7b5830ccb456abb8726d781a4f",
+      "published_sha256": "44e3c540cb4c24faca5338b5c4f6960e74527e7b5830ccb456abb8726d781a4f",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Complexity/LocalTreeLogOverhead.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Frontier/P-vs-NP/lean/LocalTreeLogOverhead.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "8021d5b3ca378234d923be33a00bf7077d690f3b",
+        "2026-11-24T00:32:11+00:00",
+        "2026-11-24T00:32:11+00:00"
+      ],
+      "first_recorded_change": [
+        "8021d5b3ca378234d923be33a00bf7077d690f3b",
+        "2026-11-24T00:32:11+00:00",
+        "2026-11-24T00:32:11+00:00"
+      ],
+      "source_sha256": "fcc47a5512e4fefedc7a0852bc8a8a0327a03cda3bc708c15e24f88005db2612",
+      "published_sha256": "fcc47a5512e4fefedc7a0852bc8a8a0327a03cda3bc708c15e24f88005db2612",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Complexity/MedianAffineWalshQuota.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Frontier/P-vs-NP/lean/MedianAffineWalshQuota.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "a90415d4e7e5b1ea89e8443acf2ca61693415808",
+        "2026-11-24T05:33:17+00:00",
+        "2026-11-24T05:33:17+00:00"
+      ],
+      "first_recorded_change": [
+        "a90415d4e7e5b1ea89e8443acf2ca61693415808",
+        "2026-11-24T05:33:17+00:00",
+        "2026-11-24T05:33:17+00:00"
+      ],
+      "source_sha256": "8c1754c6fc34d669f26af0b4ee2f1e91ea3d65aad6f6ca46496c1632e95204eb",
+      "published_sha256": "8c1754c6fc34d669f26af0b4ee2f1e91ea3d65aad6f6ca46496c1632e95204eb",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Complexity/PairBlockThreshold.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Frontier/P-vs-NP/lean/PairBlockThreshold.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "75b1b99c71a0e1df3b700d4d523069017b9d16c9",
+        "2026-11-24T03:31:36+00:00",
+        "2026-11-24T03:31:36+00:00"
+      ],
+      "first_recorded_change": [
+        "75b1b99c71a0e1df3b700d4d523069017b9d16c9",
+        "2026-11-24T03:31:36+00:00",
+        "2026-11-24T03:31:36+00:00"
+      ],
+      "source_sha256": "0d9e39b31ed5713efb93aac984a6f0670805c74cccd40c246dd7240e4fc7122e",
+      "published_sha256": "0d9e39b31ed5713efb93aac984a6f0670805c74cccd40c246dd7240e4fc7122e",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Complexity/QuadraticTreeGranularity.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Frontier/P-vs-NP/lean/QuadraticTreeGranularity.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "af9a2578daf6d9c0898678afe7d7ac04bc2241d5",
+        "2026-11-24T01:11:49+00:00",
+        "2026-11-24T01:11:49+00:00"
+      ],
+      "first_recorded_change": [
+        "af9a2578daf6d9c0898678afe7d7ac04bc2241d5",
+        "2026-11-24T01:11:49+00:00",
+        "2026-11-24T01:11:49+00:00"
+      ],
+      "source_sha256": "25c941537cfacd183df9f019530dbcf47c16445d534483c80eb88f582e1b343e",
+      "published_sha256": "25c941537cfacd183df9f019530dbcf47c16445d534483c80eb88f582e1b343e",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Complexity/QuotaBallBinomialIdentity.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Frontier/P-vs-NP/lean/QuotaBallBinomialIdentity.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "739e36a126b25f958a7930d68e571fb45a7e7710",
+        "2026-11-24T08:17:50+00:00",
+        "2026-11-24T08:17:50+00:00"
+      ],
+      "first_recorded_change": [
+        "739e36a126b25f958a7930d68e571fb45a7e7710",
+        "2026-11-24T08:17:50+00:00",
+        "2026-11-24T08:17:50+00:00"
+      ],
+      "source_sha256": "2945680c1d53f46e2a71aa2b8bffc07b54c0405ba2465c74f9e2996b86776af6",
+      "published_sha256": "2945680c1d53f46e2a71aa2b8bffc07b54c0405ba2465c74f9e2996b86776af6",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Complexity/SparseZeroCutoff.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Frontier/P-vs-NP/lean/SparseZeroCutoff.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "012af80f829d7f724b0b079046328e35a4fe5bf3",
+        "2026-11-23T22:30:26+00:00",
+        "2026-11-23T22:30:26+00:00"
+      ],
+      "first_recorded_change": [
+        "012af80f829d7f724b0b079046328e35a4fe5bf3",
+        "2026-11-23T22:30:26+00:00",
+        "2026-11-23T22:30:26+00:00"
+      ],
+      "source_sha256": "62eac73c00491fbde21af984d09c30303d11c7e2993b6517b21114e5f70a5900",
+      "published_sha256": "62eac73c00491fbde21af984d09c30303d11c7e2993b6517b21114e5f70a5900",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Complexity/ThresholdAbelSummation.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Frontier/P-vs-NP/lean/ThresholdAbelSummation.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "8dd6064b6934802bfb51ab4aebb69f0521d423c0",
+        "2026-11-24T03:02:39+00:00",
+        "2026-11-24T03:02:39+00:00"
+      ],
+      "first_recorded_change": [
+        "8dd6064b6934802bfb51ab4aebb69f0521d423c0",
+        "2026-11-24T03:02:39+00:00",
+        "2026-11-24T03:02:39+00:00"
+      ],
+      "source_sha256": "f6f8be3d55dcc07fc4be276b43f4f5f98be615db2dc923b687e562e5b0f03df4",
+      "published_sha256": "f6f8be3d55dcc07fc4be276b43f4f5f98be615db2dc923b687e562e5b0f03df4",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Complexity/ThresholdQuadraticRankBound.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Frontier/P-vs-NP/lean/ThresholdQuadraticRankBound.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "93ee5684895890466bd9e90ec9ebd59f58de331a",
+        "2026-11-24T02:43:15+00:00",
+        "2026-11-24T02:43:15+00:00"
+      ],
+      "first_recorded_change": [
+        "93ee5684895890466bd9e90ec9ebd59f58de331a",
+        "2026-11-24T02:43:15+00:00",
+        "2026-11-24T02:43:15+00:00"
+      ],
+      "source_sha256": "1b33783de76ac495bd4a045b0a877c42f05bced32c63f88b27d780eba146e871",
+      "published_sha256": "1b33783de76ac495bd4a045b0a877c42f05bced32c63f88b27d780eba146e871",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Complexity/TransferEncodingObstructions.lean",
+      "source_project": "FondamentalWork-millennium-20261123",
+      "original_file": "Math/Millennium-Frontier/P-vs-NP/lean/TransferEncodingObstructions.lean",
+      "source_revision": "4de20c968024200a4cfbc97c43f1d57ca6fb4320",
+      "last_change": [
+        "abcdab639b0395b72dc0cd82be1c0e585ceda2a2",
+        "2026-11-23T23:36:24+00:00",
+        "2026-11-23T23:36:24+00:00"
+      ],
+      "first_recorded_change": [
+        "abcdab639b0395b72dc0cd82be1c0e585ceda2a2",
+        "2026-11-23T23:36:24+00:00",
+        "2026-11-23T23:36:24+00:00"
+      ],
+      "source_sha256": "0a1db451b5663e674141bb5fc3014af1c1af13d8cffae7bf3ccabef18825d23e",
+      "published_sha256": "0a1db451b5663e674141bb5fc3014af1c1af13d8cffae7bf3ccabef18825d23e",
+      "byte_identical": true
+    },
+    {
+      "file": "lean/Exact.lean",
+      "source_project": "rsa-pallas-research",
+      "original_file": "lean/Exact.lean",
+      "source_revision": "7cfbd9febf3c4f1be353c3ed471a240a737f22ee",
+      "last_change": [
+        "6ceb36d8cc039d146e8cbc4a322104d250c7fed5",
+        "2026-11-02T18:34:30+00:00",
+        "2026-11-02T18:34:30+00:00"
+      ],
+      "first_recorded_change": [
+        "6ceb36d8cc039d146e8cbc4a322104d250c7fed5",
+        "2026-11-02T18:34:30+00:00",
+        "2026-11-02T18:34:30+00:00"
+      ],
+      "source_sha256": "3fa2e2433815affc3e940db11cd08dc1bc743e5191b18e1fed76a7928d77b4e4",
+      "published_sha256": "3fa2e2433815affc3e940db11cd08dc1bc743e5191b18e1fed76a7928d77b4e4",
+      "byte_identical": true
+    }
+  ]
+}

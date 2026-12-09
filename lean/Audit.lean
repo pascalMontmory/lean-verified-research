@@ -1,0 +1,756 @@
+import Montmory
+import SpectralTransfer
+import Complexity
+import Exact
+import OpenContributions
+import EnincaVortex
+import EnincaFinance
+import EnincaMath
+import JanusAudit
+import JanusAudit.TOVComparison
+import SchwarzschildHilbert
+
+set_option linter.hashCommand false
+
+#print axioms OpenContributions.erdos1160_filtered_sum
+
+#print axioms EnincaMath.g5_profile_deriv_bounds
+#print axioms EnincaMath.g5_profile_bounds
+#print axioms EnincaMath.g5_profile_abs_le
+
+#print axioms JanusAudit.dust_constraints_energy_deriv_zero
+#print axioms JanusAudit.dust_constraints_energy_constant
+#print axioms JanusAudit.dust_constraints_acceleration
+#print axioms JanusAudit.dust_constraints_first_integral
+#print axioms JanusAudit.dust_constraints_constant_selection
+#print axioms JanusAudit.dust_constraints_C3_on_Ioo
+
+#print axioms JanusAudit.timeReversal_det
+#print axioms JanusAudit.spacetimeReversal_det
+#print axioms JanusAudit.timeReversal_preserves
+#print axioms JanusAudit.spacetimeReversal_preserves
+#print axioms JanusAudit.timeReversal_not_printedLorT
+#print axioms JanusAudit.spacetimeReversal_not_printedLorST
+#print axioms JanusAudit.timeReversal_in_printedLorST
+#print axioms JanusAudit.spacetimeReversal_in_printedLorT
+#print axioms JanusAudit.momentum_transform
+#print axioms JanusAudit.momentum_transform_of_congruence
+#print axioms JanusAudit.timeReversal_momentum
+#print axioms JanusAudit.momentum_transform_timeReversal
+#print axioms JanusAudit.timeReversal_momentum_involutive
+#print axioms JanusAudit.timeReversal_momentum_fixed_iff
+#print axioms JanusAudit.flrw_determinant
+#print axioms JanusAudit.flrw_regular_counterexample
+#print axioms JanusAudit.flrw_determinant_ratio
+#print axioms JanusAudit.acceleration_sign
+#print axioms JanusAudit.acceleration_zero
+
+#print axioms JanusAudit.tov_difference
+#print axioms JanusAudit.tov_compatibility_iff
+#print axioms JanusAudit.tov_strict_difference
+#print axioms JanusAudit.tov_first_order_remainder
+#print axioms JanusAudit.tov_regular_exact_point
+
+#print axioms JanusAudit.sphere_shell_intervalIntegrable
+#print axioms JanusAudit.sphere_shell_integral
+#print axioms JanusAudit.geometricMass_eq
+
+#print axioms JanusAudit.hydrostatic_mass_substitution
+#print axioms JanusAudit.hydrostatic_gradient_eq
+#print axioms JanusAudit.newtonianPressure_hasDerivAt
+#print axioms JanusAudit.newtonianPressure_surface
+#print axioms JanusAudit.hydrostatic_gradient_integral
+#print axioms JanusAudit.pressure_eq_of_hydrostatic
+
+#print axioms JanusAudit.static_determinant
+#print axioms JanusAudit.static_determinant_neg
+#print axioms JanusAudit.static_determinant_ratio
+#print axioms JanusAudit.static_abs_determinant_ratio
+#print axioms JanusAudit.static_volume_ratio
+#print axioms JanusAudit.static_volume_ratio_reciprocal
+#print axioms JanusAudit.static_volume_ratio_eq_iff
+#print axioms JanusAudit.static_witness_time_independent
+#print axioms JanusAudit.static_witness_ratio
+#print axioms JanusAudit.static_witness_values
+#print axioms JanusAudit.static_witness_not_constant
+
+#print axioms JanusAudit.radial_volume_factor_eq
+#print axioms JanusAudit.radial_volume_factor_pos
+#print axioms JanusAudit.radial_volume_factor_hasDerivAt
+#print axioms JanusAudit.radial_volume_logDeriv
+#print axioms JanusAudit.radial_connection_from_metric_jet
+#print axioms JanusAudit.weighted_radial_divergence_eq
+#print axioms JanusAudit.weighted_radial_conservation_iff
+#print axioms JanusAudit.weighted_isotropic_conservation_iff
+#print axioms JanusAudit.static_volume_ratio_hasDerivAt
+
+#print axioms JanusAudit.barred_interaction_conservation_iff
+
+#print axioms JanusAudit.barred_pressure_scaled_of_conservation
+
+#print axioms JanusAudit.dust_energy_hasDerivAt
+#print axioms JanusAudit.dust_energy_constant
+#print axioms JanusAudit.dust_first_integral_on_Ioo
+
+#print axioms JanusAudit.dust_first_integral_product
+#print axioms JanusAudit.dust_first_integral_converse_at
+#print axioms JanusAudit.dust_first_integral_converse_on_Ioo
+#print axioms JanusAudit.dust_first_integral_constant_counterexample
+
+-- Eight conditional clock-change declarations; conservation (94) is not proved.
+-- Latest-support consolidation: reports/research/20261125-time-change-32723f3/final-consolidation/
+#print axioms JanusAudit.time_change_first_hasDerivAt
+#print axioms JanusAudit.time_change_second_hasDerivAt
+#print axioms JanusAudit.time_change_hubble
+#print axioms JanusAudit.dust_time_change_acceleration
+#print axioms JanusAudit.time_change_deceleration
+#print axioms JanusAudit.time_change_q_invariant_iff
+#print axioms JanusAudit.time_change_nonlinear_counterexample
+#print axioms JanusAudit.time_change_second_deriv
+
+-- Coordinate connection and two Ricci components of (92a); pending reviews.
+#print axioms JanusAudit.flrw_inverse_mul
+#print axioms JanusAudit.flrw_christoffel_eq
+#print axioms JanusAudit.flrw_metric_time_hasDerivAt
+#print axioms JanusAudit.flrw_metric_radial_hasDerivAt
+#print axioms JanusAudit.flrw_metric_angular_hasDerivAt
+#print axioms JanusAudit.flrw_metric_partial
+#print axioms JanusAudit.flrw_connection_from_metric
+#print axioms JanusAudit.flrw_ricci00
+#print axioms JanusAudit.flrw_ricci11
+
+#print axioms JanusAudit.flrw_partial_congr
+#print axioms JanusAudit.flrw_ricci_from_metric_eq
+#print axioms JanusAudit.flrw_metric_ricci00
+#print axioms JanusAudit.flrw_metric_ricci11
+
+#print axioms JanusAudit.flrw_regular_nhds_of_differentiableOn_Ioo
+#print axioms JanusAudit.flrw_metric_ricci00_of_contDiffOn_Ioo
+#print axioms JanusAudit.flrw_metric_ricci11_of_contDiffOn_Ioo
+
+#print axioms JanusAudit.flrw_ricci22_expansion_eq
+#print axioms JanusAudit.flrw_ricci22_expansion_degenerate
+#print axioms JanusAudit.flrw_gamma022_hasDerivAt
+#print axioms JanusAudit.flrw_gamma122_hasDerivAt
+#print axioms JanusAudit.flrw_gamma323_hasDerivAt
+#print axioms JanusAudit.flrw_ricci22_derivative_sum
+#print axioms JanusAudit.flrw_ricci22_trace_derivative
+#print axioms JanusAudit.flrw_ricci22_product_sum
+#print axioms JanusAudit.flrw_ricci22_cross_sum
+#print axioms JanusAudit.flrw_ricci22_eq_expansion
+#print axioms JanusAudit.flrw_ricci22
+#print axioms JanusAudit.flrw_metric_ricci22
+#print axioms JanusAudit.flrw_metric_ricci22_of_contDiffOn_Ioo
+#print axioms JanusAudit.support_ricci22_effective_degenerate
+#print axioms JanusAudit.flrw_volume_factor_eq_abs_cube
+#print axioms JanusAudit.flrw_volume_factor_pos
+#print axioms JanusAudit.flrw_volume_factor_eq_cube
+#print axioms JanusAudit.flrw_volume_opposite_sign_witness
+#print axioms JanusAudit.flrw_volume_zero_witnesses
+#print axioms JanusAudit.flrw_volume_distinct_curvature_witness
+#print axioms JanusAudit.flrw_field_negative_volume_factor
+
+#print axioms JanusAudit.flrw_isotropic_partial_time
+#print axioms JanusAudit.flrw_isotropic_gamma_time
+#print axioms JanusAudit.flrw_isotropic_divergence_time_from_metric
+#print axioms JanusAudit.flrw_isotropic_energy_balance
+#print axioms JanusAudit.flrw_dust_divergence_iff_energy_deriv_zero
+#print axioms JanusAudit.flrw_dust_divergence_iff_energy_constant_on_Ioo
+#print axioms JanusAudit.flrw_radiation_pressure_witness
+#print axioms JanusAudit.flrw_static_pressure_witness
+
+#print axioms JanusAudit.static_inverse_mul
+#print axioms JanusAudit.static_christoffel_eq
+#print axioms JanusAudit.static_metric_radial_hasDerivAt
+#print axioms JanusAudit.static_metric_angular_hasDerivAt
+#print axioms JanusAudit.static_metric_partial
+#print axioms JanusAudit.static_connection_from_metric
+#print axioms JanusAudit.static_geometric_mass_hasDerivAt
+#print axioms JanusAudit.static_einstein_gamma
+#print axioms JanusAudit.static_ricci_from_metric_eq
+#print axioms JanusAudit.static_einstein_from_metric
+#print axioms JanusAudit.static_einstein_eq_mass_deriv
+
+#print axioms JanusAudit.static_radial_einstein_gamma
+#print axioms JanusAudit.static_radial_einstein_from_metric
+#print axioms JanusAudit.static_radial_einstein_gradient
+#print axioms JanusAudit.static_radial_einstein_affine_witness
+#print axioms JanusAudit.static_einstein_constant_witness
+
+#print axioms SchwarzschildHilbert.contDiff_exp_dslope_zero
+#print axioms SchwarzschildHilbert.contDiff_radialCoefficientExtension
+#print axioms SchwarzschildHilbert.contDiff_radialQuotientExtension
+#print axioms SchwarzschildHilbert.radialCoefficientExtension_eq
+#print axioms SchwarzschildHilbert.radialCoefficientExtension_eventually_pos
+#print axioms SchwarzschildHilbert.radialCoefficientExtension_zero
+#print axioms SchwarzschildHilbert.radialQuotientExtension_eq
+#print axioms SchwarzschildHilbert.radialQuotientExtension_zero
+#print axioms JanusAudit.flrw_ricci_offDiagonal
+#print axioms JanusAudit.flrw_ricci33
+#print axioms JanusAudit.flrw_metric_ricci_matrix_of_contDiffOn_Ioo
+#print axioms JanusAudit.flrw_scalar_from_metric_of_contDiffOn_Ioo
+#print axioms JanusAudit.flrw_einstein_mixed_from_metric_of_contDiffOn_Ioo
+#print axioms JanusAudit.flrw_einstein_mixed_eventuallyEq_of_contDiffOn_Ioo
+#print axioms EnincaMath.attainmentF_hasDerivAt
+#print axioms EnincaMath.attainment_interior_saturation
+#print axioms EnincaMath.attainment_criterion_of_interior_saturation
+#print axioms EnincaMath.prescribed_k_necessary_of_F_saturation
+#print axioms JanusAudit.flrw_einstein_divergence_time_from_metric_of_contDiffOn_Ioo
+#print axioms JanusAudit.flrw_einstein_divergence_space_from_metric_of_contDiffOn_Ioo
+#print axioms JanusAudit.flrw_einstein_divergence_from_metric_of_contDiffOn_Ioo
+#print axioms JanusAudit.flrw_metric_coordinate_hasDerivAt
+#print axioms JanusAudit.flrw_covariant_contraction_lower_eq_mixed
+#print axioms JanusAudit.flrw_einstein_lower_eq_ricci
+#print axioms JanusAudit.flrw_einstein_contracted_differentiable
+#print axioms JanusAudit.flrw_einstein_covariant_contraction_eq_zero
+#print axioms JanusAudit.flrw_covariant_contraction_eq_diagonal
+#print axioms JanusAudit.flrw_einstein_covariant_eventuallyEq_lower
+#print axioms JanusAudit.flrw_einstein_covariant_contracted_hasDerivAt
+#print axioms JanusAudit.flrw_einstein_covariant_contraction_eq_mixed
+#print axioms JanusAudit.flrw_einstein_from_ricci_contraction_eq_zero
+#print axioms JanusAudit.static_mass_deriv_of_equation
+#print axioms JanusAudit.static_mass_eq_constant_add
+#print axioms JanusAudit.static_mass_tendsto_zero_of_bound
+#print axioms JanusAudit.static_mass_constant_zero
+#print axioms JanusAudit.static_mass_eq_cubic_of_bound
+#print axioms JanusAudit.static_mass_eq_geometricMass
+#print axioms JanusAudit.static_mass_vacuum_of_bound
+#print axioms JanusAudit.static_central_witness_mass
+#print axioms JanusAudit.static_central_witness_limit
+#print axioms JanusAudit.static_central_witness_unbounded
+#print axioms JanusAudit.static_central_witness_contDiffOn
+#print axioms JanusAudit.static_central_witness_temporal
+
+#print axioms EnincaMath.g2_support_left_derivative
+#print axioms EnincaMath.g2_support_positive_impossible
+#print axioms EnincaMath.g2_support_strict_terminal
+
+#print axioms SchwarzschildHilbert.zero_of_continuousOn_locally_constant_ne_zero
+#print axioms SchwarzschildHilbert.eqOn_of_deriv_eq_zero_on_convex
+#print axioms SchwarzschildHilbert.second_order_of_first_integral_nonconstant
+
+#print axioms EnincaMath.g3_strict_energy_bound
+#print axioms JanusAudit.hilbert_det_hasDerivAt
+#print axioms JanusAudit.hilbert_det_eventually_ne_zero
+#print axioms JanusAudit.hilbert_inv_sqrt_abs_hasDerivAt
+#print axioms JanusAudit.hilbert_volume_eq
+#print axioms JanusAudit.hilbert_volume_hasDerivAt_coefficient
+#print axioms JanusAudit.hilbert_material_deriv_coefficient
+#print axioms JanusAudit.hilbert_witness_determinant
+#print axioms JanusAudit.hilbert_witness_symmetric_offdiagonal
+#print axioms JanusAudit.hilbert_witness_volume_hasDerivAt
+#print axioms JanusAudit.hilbert_det_coefficient_trace
+#print axioms JanusAudit.hilbert_volume_hasDerivAt
+#print axioms JanusAudit.hilbert_material_deriv
+#print axioms JanusAudit.hilbert_witness_material
+
+#print axioms EnincaMath.g5_glue_hasDerivAt
+#print axioms EnincaMath.g5_profile_hasDerivAt
+#print axioms EnincaMath.g5_slope_continuous
+#print axioms EnincaMath.g5_profile_deriv
+#print axioms EnincaMath.g5_profile_contDiff
+#print axioms EnincaMath.g5_profile_junctions
+#print axioms EnincaMath.g5_profile_junction_hasDerivAt
+#print axioms SchwarzschildHilbert.drosteF_pos
+#print axioms SchwarzschildHilbert.droste_energy_of_integrals
+#print axioms SchwarzschildHilbert.drosteRadialEnergy_contDiffOn
+#print axioms SchwarzschildHilbert.drosteRadialEnergy_hasDerivAt
+#print axioms SchwarzschildHilbert.drosteRadialEnergy_deriv_half
+#print axioms SchwarzschildHilbert.droste_radial_acceleration_of_integrals
+
+#print axioms SchwarzschildHilbert.eq16_punctured_match
+#print axioms SchwarzschildHilbert.eq16_zero
+#print axioms SchwarzschildHilbert.eq16_det_product
+#print axioms SchwarzschildHilbert.eq16_det_zero
+#print axioms SchwarzschildHilbert.eq16_det_punctured
+#print axioms SchwarzschildHilbert.eq16_time_smooth
+#print axioms SchwarzschildHilbert.eq16_angular_smooth
+#print axioms SchwarzschildHilbert.eq16_coefficients_smooth
+#print axioms SchwarzschildHilbert.eq16_kernel_zero
+#print axioms SchwarzschildHilbert.eq16_symmetric
+#print axioms SchwarzschildHilbert.eq16_det_all
+#print axioms SchwarzschildHilbert.eq16_coefficients_smooth_four_coordinates
+#print axioms SchwarzschildHilbert.eq16_kernel_zero_axis
+#print axioms SchwarzschildHilbert.eq16_radial_probe
+#print axioms JanusAudit.symmetricVariationTest_symmetric
+#print axioms JanusAudit.symmetricVariationTest_tsupport
+#print axioms JanusAudit.symmetricVariationTest_admissible
+#print axioms JanusAudit.variationPair_symmetricVariationTest
+#print axioms JanusAudit.scalar_tests_of_symmetric_stationarity
+#print axioms JanusAudit.scalar_test_setIntegral_eq_integral
+#print axioms JanusAudit.scalar_test_integrable
+#print axioms JanusAudit.scalar_tests_on_univ_of_symmetric_stationarity
+#print axioms JanusAudit.variationPair_integrable_of_continuousOn
+#print axioms JanusAudit.tensor_zero_of_symmetric_stationarity
+#print axioms JanusAudit.symmetric_stationarity_of_tensor_zero
+#print axioms JanusAudit.symmetric_stationarity_iff_tensor_zero
+
+#print axioms JanusAudit.hilbert_component_probe_symmetric
+#print axioms JanusAudit.hilbert_trace_component_probe
+#print axioms JanusAudit.hilbert_material_component
+#print axioms JanusAudit.hilbert_independent_probe_eq
+
+#print axioms JanusAudit.hilbert_symmetric_decomposition
+#print axioms JanusAudit.hilbert_linear_representation
+#print axioms JanusAudit.hilbert_coefficients_symmetric
+#print axioms JanusAudit.hilbert_trace_eq_pair
+#print axioms JanusAudit.hilbert_symmetric_representative_unique
+#print axioms JanusAudit.hilbert_material_tensor_unique
+#print axioms JanusAudit.hilbert_material_direction_of_fderiv
+#print axioms JanusAudit.hilbert_witness_common_derivative
+#print axioms JanusAudit.hilbert_witness_tensor_components
+
+#print axioms EnincaMath.g5_affine_hasDerivAt
+#print axioms EnincaMath.g5_affine_deriv
+#print axioms EnincaMath.g5_affine_second_deriv
+#print axioms EnincaMath.g5_affine_contDiff
+#print axioms EnincaMath.g5_affine_FR
+#print axioms EnincaMath.g5_effective_defect_eq
+#print axioms EnincaMath.g5_energy_hasDerivAt
+#print axioms EnincaMath.g5_energy_contDiff
+#print axioms EnincaMath.g5_effective_defect_hasDerivAt
+#print axioms EnincaMath.g5_effective_defect_bounds
+#print axioms EnincaMath.g5_effective_strict_energy_bound
+#print axioms EnincaMath.g5_effective_defect_signed_bounds
+
+-- EM-003/G5a: terminal identities and derived numerator positivity.
+#print axioms EnincaMath.g5_energy_terminal_delta
+#print axioms EnincaMath.g5_terminal_numerator_pos
+#print axioms EnincaMath.g5_energy_terminal_abs
+#print axioms JanusAudit.hilbert_density_hasDerivAt
+#print axioms JanusAudit.hilbert_material_integral_hasDerivAt
+#print axioms JanusAudit.hilbert_density_hasDerivAt_param
+#print axioms JanusAudit.hilbert_material_integral_of_deriv_bound
+#print axioms SchwarzschildHilbert.exteriorRadius_hasDerivAt
+#print axioms SchwarzschildHilbert.exteriorRadius_domain
+#print axioms SchwarzschildHilbert.cosh_log_sqrt_inverse
+#print axioms SchwarzschildHilbert.exteriorInversePlus_domain_right
+#print axioms SchwarzschildHilbert.exteriorInversePlus_left
+#print axioms SchwarzschildHilbert.exteriorInverseMinus_domain_right
+#print axioms SchwarzschildHilbert.exteriorInverseMinus_left
+#print axioms SchwarzschildHilbert.exteriorPhi_hasFDerivAt
+#print axioms SchwarzschildHilbert.exteriorPhiDerivative_matrix
+#print axioms SchwarzschildHilbert.exteriorChartDomain_isOpen
+#print axioms SchwarzschildHilbert.exteriorPhi_maps_domain
+#print axioms SchwarzschildHilbert.exteriorPhi_right_inverse
+#print axioms SchwarzschildHilbert.exteriorPhi_left_inverse
+#print axioms SchwarzschildHilbert.exteriorPsi_maps_domain
+#print axioms SchwarzschildHilbert.exterior_lapse
+#print axioms SchwarzschildHilbert.exterior_pullback_eq16
+
+-- Schwarzschild--Hilbert C1d: scalar exterior inverse regularity.
+#print axioms SchwarzschildHilbert.exteriorInverse_domain_conditions
+#print axioms SchwarzschildHilbert.contDiffOn_exteriorInversePlus
+#print axioms SchwarzschildHilbert.contDiffOn_exteriorInverseMinus
+#print axioms SchwarzschildHilbert.exteriorInversePlus_hasDerivAt
+#print axioms SchwarzschildHilbert.exteriorInverseMinus_hasDerivAt
+#print axioms SchwarzschildHilbert.exteriorInversePlus_tanh
+#print axioms SchwarzschildHilbert.exteriorInverseMinus_tanh
+#print axioms SchwarzschildHilbert.exteriorInversePlus_derivative_eq_reciprocal
+#print axioms SchwarzschildHilbert.exteriorInverseMinus_derivative_eq_reciprocal
+#print axioms SchwarzschildHilbert.exteriorInverse_derivative_signs
+-- EM-003/G5-SUP-1: admissibility, precision certificate and complete-set supremum.
+#print axioms EnincaMath.g5_sup_witness_admissible
+#print axioms EnincaMath.g5_sup_witness_mem
+#print axioms EnincaMath.g5_sup_radius_bounds
+#print axioms EnincaMath.g5_sup_precision_certificate
+#print axioms EnincaMath.g5_sup_set_nonempty
+#print axioms EnincaMath.g5_sup_member_lt
+#print axioms EnincaMath.g5_sup_isLUB
+#print axioms EnincaMath.g5_sup_bound_not_mem
+#print axioms JanusAudit.hilbert_compact_nonzero_tube
+#print axioms JanusAudit.hilbert_material_integral_of_compact
+#print axioms JanusAudit.hilbert_material_integral_of_compact_data
+#print axioms JanusAudit.hilbert_compact_det_margin
+#print axioms JanusAudit.hilbert_coordinate_measure
+#print axioms JanusAudit.hilbert_material_density_integrable_near_zero
+#print axioms JanusAudit.hilbert_material_integral_on_coordinates
+#print axioms JanusAudit.hilbert_coordinate_cube_witness
+#print axioms JanusAudit.hilbert_material_locality
+#print axioms JanusAudit.hilbert_material_relative_integral
+-- EM-005-M2/W1: interior derivatives, closed-segment continuity.
+#print axioms EnincaMath.positive_weight_log_control
+#print axioms EnincaMath.positive_weight_multiplicative_control
+
+-- EM-005-M2/W1a: relative and absolute deviation from the anchored value.
+#print axioms EnincaMath.positive_weight_deviation_control
+
+-- EF-005: elementary spot journal, no platform correspondence.
+#print axioms EnincaFinance.Spot.fee_once
+#print axioms EnincaFinance.Spot.balance_reduction
+#print axioms EnincaFinance.Spot.value_reduction
+#print axioms EnincaFinance.Spot.closed_threshold
+#print axioms EnincaFinance.Spot.net_fee_equivalent
+
+-- Schwarzschild-Hilbert C2d: inverse exterior differential, contracts A--D.
+#print axioms SchwarzschildHilbert.exteriorPsi_hasFDerivAt
+#print axioms SchwarzschildHilbert.exteriorPsiDerivative_matrix
+#print axioms SchwarzschildHilbert.exteriorInverseSlope_reciprocal
+#print axioms SchwarzschildHilbert.exteriorJacobian_inverse_right
+#print axioms SchwarzschildHilbert.exteriorJacobian_inverse_left
+
+-- EV-003: conditional radial algebra and exact boundary witnesses.
+#print axioms EnincaVortex.radial_square
+#print axioms EnincaVortex.radial_velocity_ratio
+#print axioms EnincaVortex.radial_square_difference
+#print axioms EnincaVortex.radial_amplification_iff
+#print axioms EnincaVortex.radial_attenuation_iff
+#print axioms EnincaVortex.radial_equality_iff
+#print axioms EnincaVortex.lower_density_can_attenuate
+#print axioms EnincaVortex.radial_dry_admissibility
+#print axioms EnincaVortex.radial_humid_gradient_nonneg
+#print axioms EnincaVortex.radial_humid_zero_iff
+#print axioms EnincaVortex.radial_zero_humid_ratio
+#print axioms EnincaVortex.signed_velocity_counterexample
+#print axioms EnincaVortex.axis_counterexample
+#print axioms EnincaVortex.dry_zero_counterexample
+#print axioms EnincaVortex.zero_humid_density_counterexample
+#print axioms EnincaVortex.negative_humid_density_counterexample
+#print axioms EnincaVortex.omitted_dry_balance_counterexample
+#print axioms EnincaVortex.omitted_humid_balance_counterexample
+#print axioms EnincaVortex.different_radii_counterexample
+
+-- EF-006: pure per-asset reservation; no platform correspondence.
+#print axioms EnincaFinance.Reservation.reserve_some_iff
+#print axioms EnincaFinance.Reservation.reserve_none_iff
+#print axioms EnincaFinance.Reservation.reserve_preserves
+#print axioms EnincaFinance.Reservation.reserve_success_iff_capacity
+
+-- Hil21: real Kruskal branch factors; two independent reviews pending.
+#print axioms SchwarzschildHilbert.kruskal_log_argument_ne_zero
+#print axioms SchwarzschildHilbert.kruskalKMinus_pos
+#print axioms SchwarzschildHilbert.kruskalKPlus_pos
+#print axioms SchwarzschildHilbert.kruskal_nonzero
+#print axioms SchwarzschildHilbert.kruskal_exp_xi
+#print axioms SchwarzschildHilbert.kruskalFMinus_exterior
+#print axioms SchwarzschildHilbert.kruskalFMinus_interior
+#print axioms SchwarzschildHilbert.kruskalFMinus_interior_neg
+#print axioms SchwarzschildHilbert.kruskalFPlus_interior_neg
+#print axioms SchwarzschildHilbert.kruskalFMinus_at_mass
+#print axioms SchwarzschildHilbert.petit92_interior_counterexample
+#print axioms SchwarzschildHilbert.petit85_exterior_normalization
+#print axioms SchwarzschildHilbert.petit85_exterior_amplitude
+#print axioms SchwarzschildHilbert.petit85_exterior_coordinate
+#print axioms SchwarzschildHilbert.kruskalKMinus_lt_plus
+-- EV-005: baroclinic geometry and conditional material transport.
+#print axioms EnincaVortex.Baroclinic.parallel_right
+#print axioms EnincaVortex.Baroclinic.parallel_left
+#print axioms EnincaVortex.Baroclinic.meridional
+#print axioms EnincaVortex.Baroclinic.radial_zero
+#print axioms EnincaVortex.Baroclinic.meridional_zero_iff
+#print axioms EnincaVortex.Baroclinic.torque_free_product
+#print axioms EnincaVortex.Baroclinic.angular_momentum_derivative
+#print axioms EnincaVortex.Baroclinic.expansion_decreases
+#print axioms EnincaVortex.Baroclinic.exact_local_witness
+#print axioms EnincaVortex.Baroclinic.no_universal_growth
+#print axioms EnincaVortex.Baroclinic.radius_floor_bound
+#print axioms EnincaVortex.Baroclinic.particle_swirl_derivative
+#print axioms EnincaVortex.Baroclinic.steady_local_witness
+-- Janus 2025: actual Cartesian transport, local four-velocity certificate.
+#print axioms JanusAudit.kinetic_omega_path
+#print axioms JanusAudit.kinetic_log_path
+#print axioms JanusAudit.kinetic_partials
+#print axioms JanusAudit.kinetic_transport_polynomial
+#print axioms JanusAudit.kinetic_four_velocity_certificate
+#print axioms JanusAudit.kinetic_density_transport
+#print axioms JanusAudit.kinetic_density_nonstationary
+
+#print axioms EnincaFinance.IdentifiedReservation.lookup_none_iff
+#print axioms EnincaFinance.IdentifiedReservation.replay
+#print axioms EnincaFinance.IdentifiedReservation.conflict
+#print axioms EnincaFinance.IdentifiedReservation.fresh_success
+#print axioms EnincaFinance.IdentifiedReservation.fresh_failure
+#print axioms EnincaFinance.IdentifiedReservation.fresh_success_exact
+#print axioms EnincaFinance.IdentifiedReservation.fresh_capacity
+#print axioms EnincaFinance.IdentifiedReservation.state_idempotent
+#print axioms EnincaFinance.IdentifiedReservation.fresh_preserves
+#print axioms EnincaFinance.IdentifiedReservation.step_preserves
+#print axioms EnincaFinance.IdentifiedReservation.lookup_persists
+#print axioms EnincaFinance.IdentifiedReservation.run_preserves
+#print axioms EnincaFinance.IdentifiedReservation.lookup_run
+#print axioms EnincaFinance.IdentifiedReservation.replay_after_run
+#print axioms EnincaFinance.IdentifiedReservation.created_replay_after_run
+
+#print axioms JanusAudit.pressure_left_diagonal
+#print axioms JanusAudit.pressure_congruence_equivariant_iff
+#print axioms JanusAudit.pressure_mixed_equivariant_iff
+#print axioms JanusAudit.pressure_transported_equivariant
+#print axioms JanusAudit.pressure_boost_inverse
+#print axioms JanusAudit.pressure_boost_preserves
+#print axioms JanusAudit.pressure_boost_defect
+#print axioms JanusAudit.pressure_boost_not_equivariant
+#print axioms JanusAudit.pressure_symmetric_equivariant_iff
+#print axioms JanusAudit.pressure_left_symmetric_iff
+#print axioms JanusAudit.pressure_boost_dust_witness
+
+#print axioms EnincaFinance.ReservationOwnership.owned_empty
+#print axioms EnincaFinance.ReservationOwnership.next_preserves_owned
+#print axioms EnincaFinance.ReservationOwnership.run_preserves_owned
+#print axioms EnincaFinance.ReservationOwnership.run_preserves
+#print axioms EnincaFinance.ReservationOwnership.run_from_empty
+#print axioms JanusAudit.hilbert_bivolume_hasDerivAt
+#print axioms JanusAudit.hilbert_bivolume_representatives
+#print axioms JanusAudit.hilbert_bivolume_linear_density
+#print axioms JanusAudit.hilbert_bivolume_linear_hasDerivAt
+#print axioms JanusAudit.hilbert_bivolume_linear_witness
+
+#print axioms EnincaFinance.FullRelease.mass_split
+#print axioms EnincaFinance.FullRelease.unknown
+#print axioms EnincaFinance.FullRelease.replay
+#print axioms EnincaFinance.FullRelease.underfunded
+#print axioms EnincaFinance.FullRelease.state_idempotent
+#print axioms EnincaFinance.FullRelease.funded_owned
+#print axioms EnincaFinance.FullRelease.release_sound
+#print axioms EnincaFinance.FullRelease.next_preserves
+#print axioms EnincaFinance.FullRelease.next_frame
+#print axioms EnincaFinance.FullRelease.run_frame
+#print axioms EnincaFinance.FullRelease.run_preserves
+#print axioms EnincaFinance.FullRelease.replay_after_run
+#print axioms EnincaFinance.FullRelease.released_replay_after_run
+#print axioms EnincaFinance.FullRelease.initialized
+
+#print axioms EnincaFinance.FullRelease.active_absent
+
+#print axioms EnincaFinance.FullRelease.Checks.inherited_and_other_asset
+#print axioms EnincaFinance.FullRelease.Checks.replay_current_state
+#print axioms EnincaFinance.FullRelease.Checks.zero_closes
+#print axioms EnincaFinance.FullRelease.Checks.unknown_unchanged
+#print axioms EnincaFinance.FullRelease.Checks.exact_boundary
+#print axioms EnincaFinance.FullRelease.Checks.refusal_unchanged
+#print axioms EnincaFinance.FullRelease.Checks.guard_does_not_protect_inheritance
+#print axioms EnincaFinance.FullRelease.Checks.uniqueness_is_needed
+#print axioms EnincaFinance.FullRelease.Checks.validity_needed_for_availability
+#print axioms EnincaFinance.FullRelease.Checks.release_order_is_not_full_state_commutation
+#print axioms JanusAudit.kinetic88_factorization
+#print axioms JanusAudit.kinetic88_integral_product
+#print axioms JanusAudit.kinetic89_radicals
+#print axioms JanusAudit.kinetic89_gaussian_cancel
+#print axioms JanusAudit.kinetic89_parameter_ratio
+#print axioms JanusAudit.kinetic88_nonneg_iff
+#print axioms JanusAudit.kinetic88_integrable
+#print axioms JanusAudit.kinetic88_integral
+#print axioms JanusAudit.kinetic88_normalized
+#print axioms JanusAudit.kinetic88_normalization_iff
+-- EM-003: S2-S3, supra-threshold admissibility and terminal equality.
+#print axioms EnincaMath.superthreshold_parameters
+#print axioms EnincaMath.superthreshold_profile_endpoints
+#print axioms EnincaMath.superthreshold_effective_defect
+#print axioms EnincaMath.superthreshold_witness_admissible
+#print axioms EnincaMath.superthreshold_terminal_increment
+#print axioms EnincaMath.superthreshold_terminal_abs
+#print axioms EnincaMath.superthreshold_attainment
+
+-- EV-E008: species balance candidate, local Cartesian derivatives.
+#print axioms EnincaVortex.SpeciesBalance.partial_mul
+#print axioms EnincaVortex.SpeciesBalance.partial_add
+#print axioms EnincaVortex.SpeciesBalance.material_add
+#print axioms EnincaVortex.SpeciesBalance.conservative_eq_material
+#print axioms EnincaVortex.SpeciesBalance.conservative_product
+#print axioms EnincaVortex.SpeciesBalance.conservative_add
+#print axioms EnincaVortex.SpeciesBalance.total_mass_of_species
+#print axioms EnincaVortex.SpeciesBalance.fraction_of_conservative
+#print axioms EnincaVortex.SpeciesBalance.water_and_liquid
+#print axioms EnincaVortex.SpeciesBalance.species_balances_imply_fraction_rates
+#print axioms EnincaVortex.SpeciesBalance.vacuum_source_zero
+#print axioms EnincaVortex.SpeciesBalance.rate_signs
+#print axioms EnincaVortex.SpeciesBalance.zero_velocity_affine
+#print axioms EnincaVortex.SpeciesBalance.affine_species_witness
+#print axioms EnincaVortex.SpeciesBalance.boundary_exit
+#print axioms EnincaVortex.SpeciesBalance.vacuum_arbitrary_rate
+
+-- Janus eq-2025-poisson: explicit signed velocity change, candidate.
+#print axioms JanusAudit.kinetic_frame_radii
+#print axioms JanusAudit.kinetic_frame_det
+#print axioms JanusAudit.kinetic_triple_apply
+#print axioms JanusAudit.kinetic_triple_measurePreserving
+#print axioms JanusAudit.kinetic_coords_apply
+#print axioms JanusAudit.kinetic_coords_axis_not_injective
+#print axioms JanusAudit.kinetic_coords_measurePreserving
+#print axioms JanusAudit.kinetic_cartesian_integrable
+#print axioms JanusAudit.kinetic_cartesian_normalized
+-- EM-003: S1a, universal bound on the unchanged supra-threshold class.
+#print axioms EnincaMath.superthreshold_energy_bound
+
+-- EV-E010: enthalpy transport from D1, candidate sub-obligation only.
+#print axioms EnincaVortex.EnthalpyTransport.material_mul
+#print axioms EnincaVortex.EnthalpyTransport.material_comp
+#print axioms EnincaVortex.EnthalpyTransport.mixture_material_chain
+#print axioms EnincaVortex.EnthalpyTransport.species_enthalpy_balance
+#print axioms EnincaVortex.EnthalpyTransport.species_enthalpy_divided
+
+-- EV-E010 / EV-E009: total-energy / enthalpy equivalence under D1 and D2.
+#print axioms EnincaVortex.EnergyEnthalpy.kinetic_differentiable
+#print axioms EnincaVortex.EnergyEnthalpy.kinetic_material
+#print axioms EnincaVortex.EnergyEnthalpy.stress_power
+#print axioms EnincaVortex.EnergyEnthalpy.kinetic_of_momentum
+#print axioms EnincaVortex.EnergyEnthalpy.material_quotient
+#print axioms EnincaVortex.EnergyEnthalpy.enthalpy_material
+#print axioms EnincaVortex.EnergyEnthalpy.total_flux_split
+#print axioms EnincaVortex.EnergyEnthalpy.total_iff_enthalpy
+
+#print axioms JanusAudit.charge_group_mul_generator
+#print axioms JanusAudit.charge_generator_mul_group
+#print axioms JanusAudit.charge_generator_conjugation
+#print axioms JanusAudit.charge_coadjoint_component
+#print axioms JanusAudit.charge_coadjoint_component_twice
+#print axioms JanusAudit.charge_coadjoint_negative_fixed_iff
+
+-- EV-E010/D5: conditional total/temperature equivalence and domains.
+#print axioms EnincaVortex.TemperatureEquivalence.mixture_differentiable
+#print axioms EnincaVortex.TemperatureEquivalence.internal_differentiable
+#print axioms EnincaVortex.TemperatureEquivalence.enthalpy_internal
+#print axioms EnincaVortex.TemperatureEquivalence.total_iff_temperature
+#print axioms EnincaVortex.TemperatureEquivalence.temperature_iff_specific_source
+#print axioms EnincaVortex.TemperatureEquivalence.temperature_iff_rate
+#print axioms EnincaVortex.TemperatureEquivalence.temperature_zero_capacity_iff
+#print axioms EnincaVortex.TemperatureEquivalence.temperature_no_latent_iff
+
+-- EV-E011: phase derivative and positive constant-L witness.
+#print axioms EnincaVortex.CaloricPhase.literal_reduction
+#print axioms EnincaVortex.CaloricPhase.enthalpy_from_state
+#print axioms EnincaVortex.CaloricPhase.phase_hasDerivAt
+#print axioms EnincaVortex.CaloricPhase.phase_residual
+#print axioms EnincaVortex.CaloricPhase.phase_compatibility_iff
+#print axioms EnincaVortex.CaloricPhase.mixture_hasDerivAt
+#print axioms EnincaVortex.CaloricPhase.reference_gap
+#print axioms EnincaVortex.CaloricPhase.gap_increment
+#print axioms EnincaVortex.CaloricPhase.two_state_reference_obstruction
+#print axioms EnincaVortex.CaloricPhase.constant_capacities_positive
+#print axioms EnincaVortex.CaloricPhase.constant_positive_witness
+#print axioms EnincaVortex.CaloricPhase.zero_temperature_residual
+#print axioms EnincaVortex.CaloricPhase.constant_interior_witness
+
+-- Janus: full static radial divergence and source (115).
+#print axioms JanusAudit.static_weighted_radial_from_metric
+#print axioms JanusAudit.static_weighted_radial_balance
+#print axioms JanusAudit.static_weighted_radial_conservation_iff
+#print axioms JanusAudit.static_positive_radial_divergence
+#print axioms JanusAudit.static_positive_radial_conservation_iff
+#print axioms JanusAudit.static_positive_zero_parameter_iff
+
+#print axioms Montmory.M_nonneg
+#print axioms Montmory.finite_tail_bound
+#print axioms Montmory.kernel_hasSum
+#print axioms Montmory.partial_le_M
+#print axioms Montmory.reciprocal_product_identity
+#print axioms Montmory.remainder_eq_tail
+#print axioms Montmory.remainder_le
+#print axioms Montmory.remainder_nonneg
+#print axioms Montmory.summable_term
+#print axioms Montmory.term_le_pseries
+#print axioms Montmory.term_le_telescoping
+#print axioms Montmory.term_nonneg
+#print axioms CollatzFarey.denominator_bound
+#print axioms CollatzFarey.denominator_identity
+#print axioms CollatzFarey.numerator_bound
+#print axioms CollatzFarey.numerator_identity
+#print axioms CollatzFarey.selected_interval_bound
+#print axioms ProjectionArithmetic.bezout_projection_zero
+#print axioms ProjectionArithmetic.doubling_invariant
+#print axioms ProjectionArithmetic.final_interval_unique
+#print axioms Montmory.Fnat_one_eq_M
+#print axioms Montmory.M_eq_Tnat_expansion
+#print axioms Montmory.expansionTerm_abs_le
+#print axioms Montmory.expansionTerm_hasSum
+#print axioms Montmory.expansion_column_sum
+#print axioms Montmory.summable_Tnat_expansion_abs
+#print axioms Montmory.summable_Tnat_terms
+#print axioms Montmory.summable_expansion
+#print axioms Montmory.summable_expansion_abs
+#print axioms Montmory.twinPrime_three_le
+#print axioms SpectralTransfer.contamination_no_exponential_bound
+#print axioms SpectralTransfer.contamination_uniformly_small
+#print axioms SpectralTransfer.effective_rate_derivative
+#print axioms SpectralTransfer.finite_effective_rate_derivative
+#print axioms SpectralTransfer.finite_rate_derivative_eq_neg_variance
+#print axioms SpectralTransfer.four_samples_do_not_determine_exponential_decay
+#print axioms SpectralTransfer.four_samples_equal
+#print axioms SpectralTransfer.gapless_le_one
+#print axioms SpectralTransfer.gapless_no_exponential_bound
+#print axioms SpectralTransfer.gapless_not_summable
+#print axioms SpectralTransfer.gapless_positive
+#print axioms SpectralTransfer.moment_derivative
+#print axioms SpectralTransfer.node_bounds
+#print axioms SpectralTransfer.normalized_balance
+#print axioms SpectralTransfer.support_endpoint_lower_bound
+#print axioms SpectralTransfer.support_polynomial_nonneg
+#print axioms SpectralTransfer.support_polynomial_sum
+#print axioms SpectralTransfer.tilted_moment
+#print axioms SpectralTransfer.tilted_weight_normalized
+#print axioms SpectralTransfer.twoMode_contraction
+#print axioms SpectralTransfer.twoMode_exponential_bound
+#print axioms SpectralTransfer.twoMode_nonneg
+#print axioms SpectralTransfer.variance_eq_second_moment
+#print axioms SpectralTransfer.variance_nonneg
+#print axioms SpectralTransfer.zero_variance_forces_supported_mode
+#print axioms AdaptiveBranchCounterexample.adaptive_transcripts_differ_on_pair
+#print axioms AdaptiveBranchCounterexample.frozen_branch_agreement_does_not_imply_adaptive_agreement
+#print axioms AdaptiveBranchCounterexample.frozen_branch_map_agrees_on_pair
+#print axioms AffineBallQuotaObstruction.quota_pair_forces_midpoint_and_flip
+#print axioms CenteredVersatileLift.balanced_zero_count
+#print axioms CenteredVersatileLift.centered_sign_covariance_factor
+#print axioms CenteredVersatileLift.centered_sign_high
+#print axioms CenteredVersatileLift.centered_sign_low
+#print axioms CenteredVersatileLift.high_fiber_phase_mean
+#print axioms CenteredVersatileLift.low_fiber_phase_mean
+#print axioms DirectionObstruction.annihilating_coefficients
+#print axioms DirectionObstruction.compressed_test_not_complete
+#print axioms DirectionObstruction.gradient_on_axis
+#print axioms DirectionObstruction.hessian_times_ones_zero
+#print axioms DirectionObstruction.mixed_second_derivative_detects
+#print axioms DirectionObstruction.witness_at_one
+#print axioms DirectionObstruction.witness_degree_le_three
+#print axioms DirectionObstruction.witness_nonzero
+#print axioms DirectionObstruction.witness_on_axis
+#print axioms LocalTreeLogOverhead.log_div_rpow_tendsto_zero
+#print axioms LocalTreeLogOverhead.rpow_tendsto_atTop
+#print axioms MedianAffineWalshQuota.loss_le_gap
+#print axioms MedianAffineWalshQuota.loss_le_one
+#print axioms MedianAffineWalshQuota.loss_nonneg
+#print axioms MedianAffineWalshQuota.oddDenom_ge_seven
+#print axioms MedianAffineWalshQuota.oddDenom_pos
+#print axioms MedianAffineWalshQuota.oddDenom_succ
+#print axioms MedianAffineWalshQuota.partialLoss_lt_one_seventh
+#print axioms MedianAffineWalshQuota.product_ge_one_sub_sum
+#print axioms MedianAffineWalshQuota.product_le_one
+#print axioms MedianAffineWalshQuota.product_nonneg
+#print axioms MedianAffineWalshQuota.ratioLowerBound_gt_three_fifths
+#print axioms MedianAffineWalshQuota.ratioLowerBound_lt_one
+#print axioms MedianAffineWalshQuota.telescoping_sum
+#print axioms PairBlockThreshold.abs_pair_local_le
+#print axioms PairBlockThreshold.pair_local_cases
+#print axioms PairBlockThreshold.prod_sub_pow_eq_centered_expansion
+#print axioms QuadraticTreeGranularity.coefficient_lower_bound
+#print axioms QuadraticTreeGranularity.gran_div_pow
+#print axioms QuadraticTreeGranularity.gran_int_mul
+#print axioms QuadraticTreeGranularity.gran_normalized_weighted_sum
+#print axioms QuadraticTreeGranularity.gran_sum
+#print axioms QuadraticTreeGranularity.gran_tree_sum
+#print axioms QuadraticTreeGranularity.gran_weaken
+#print axioms QuotaBallBinomialIdentity.V_next_row
+#print axioms QuotaBallBinomialIdentity.V_succ
+#print axioms QuotaBallBinomialIdentity.V_zero
+#print axioms QuotaBallBinomialIdentity.weightedSquare
+#print axioms QuotaBallBinomialIdentity.weightedVolume
+#print axioms SparseZeroCutoff.left_sketch_zero
+#print axioms SparseZeroCutoff.rank_one_product
+#print axioms ThresholdAbelSummation.abel_identity
+#print axioms ThresholdAbelSummation.abs_weighted_sum_le_boundary
+#print axioms ThresholdAbelSummation.prefixSum_succ
+#print axioms ThresholdAbelSummation.sum_weight_differences
+#print axioms ThresholdQuadraticRankBound.bit_covariance_bound
+#print axioms ThresholdQuadraticRankBound.flat_spectrum_sum_bound
+#print axioms TransferEncodingObstructions.edge_tagging_breaks_cancellation
+#print axioms TransferEncodingObstructions.mixed_length_expression_not_identically_zero
+#print axioms TransferEncodingObstructions.mixed_lengths_cancel_at_one
+#print axioms TransferEncodingObstructions.mixed_lengths_nonzero_at_two
+#print axioms TransferEncodingObstructions.scalar_path_cancellation
+#print axioms Exact.bitplane_exact
+#print axioms Exact.duplicate_cancels
+#print axioms Exact.encode_xor
+#print axioms Exact.packed_partition_exact
+#print axioms Exact.padding_false
+#print axioms Exact.padding_row_unchanged
+#print axioms Exact.reduce_append
+#print axioms Exact.reduce_correct
+#print axioms Exact.sparse_row_correct

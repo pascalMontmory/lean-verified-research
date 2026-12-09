@@ -1,0 +1,6002 @@
+{
+  "schema_version": 1,
+  "description": "Public extract of an existing complete successful local verification. Internal paths and operational metadata are omitted. Source bytes were matched against the complete original receipt before export. The combined public Audit.lean, Lake configuration and manifest package name were subsequently adapted; use verification/latest.json for the full public collection.",
+  "started_at": "2026-12-09T10:18:27Z",
+  "finished_at": "2026-12-09T10:37:16Z",
+  "exit_code": 0,
+  "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
+  "source_git_head": "20d6f86567c0bc72b7a22f585ed01ab59fa37a37",
+  "original_receipt_sha256": "ba9a00c83ff58074c083e6e9698e80dd4258e393fced212e81c087dceee2db3d",
+  "source_hashes": {
+    "lean/Audit.lean": "3b50f8d094489315c8092cdfeac1cc5a8db7f3cffe973278b62bb47760bf06c4",
+    "lean/EnincaFinance.lean": "2d5d31d3029ec5fa7d75753a6e5818a60aa4391fe419ec09642727e8c0776899",
+    "lean/EnincaFinance/FullRelease.lean": "dbaf99ac5fcda1538493a00e76044fe11bf5a195dd6b01cdf6e3dcd3cd83f1a8",
+    "lean/EnincaFinance/FullReleaseChecks.lean": "3569cef2f5b0a1000e90f6f0a824f25b630c1a23981e2a798d70af0b6f9bfc36",
+    "lean/EnincaFinance/IdentifiedReservation.lean": "4f0693c4f3feea58b7126c26d59f8c533dd0fe7a764c10f92cb77e260ec351e4",
+    "lean/EnincaFinance/NetFee.lean": "02d56a574ebb61a4865ff41b388bd618a1fcb00e0d542cbf82a0c5c5102a43db",
+    "lean/EnincaFinance/Reservation.lean": "ebe560f14641a9c8a739fe71fdae8cdc311eecd5b1618a93a9c272c28ed27056",
+    "lean/EnincaFinance/ReservationCapacity.lean": "a4eaa51307bae636b0adb1d0553543bb75838f51ba6ff9e0cc05668a7b1933c8",
+    "lean/EnincaFinance/ReservationOwnership.lean": "60565e1bae9083fd09d8122f1658b4939feae50e1aab794e9e81a057e35af982",
+    "lean/EnincaFinance/SpotLedger.lean": "a2dced90740cc0360bebd083e32ffe3a6caa049c1a49ece121e9ad2f879864d4",
+    "lean/EnincaMath.lean": "bbe6864d2e843e0b3f03b06f2b60ad81a144be0d59b24b8fc73a4e2d1cf855f1",
+    "lean/EnincaMath/EffectiveProfile.lean": "3c266aa169128a308b36e0629fa945b5bd8e229066d692290180824cef81150b",
+    "lean/EnincaMath/EffectiveProfileSignedBounds.lean": "555571945a7aa3165e50367b65ea2fa809bfd751a78e9e19739124fcd2999906",
+    "lean/EnincaMath/GlobalAmplitudeThreshold.lean": "904c305c8bd9e3c902dee865ad0210545a64fb96edde13d1e21f14bcdd22a548",
+    "lean/EnincaMath/GlobalC1Profile.lean": "570ae7e018cf33192a0d8b7b7092047e73ff41cb92bef22073dacdf9cf7c2b1e",
+    "lean/EnincaMath/GlobalProfileBounds.lean": "1fee4e874b84b09156aadd90bbb5f956612d90cbfbcc936c2230f230ce5532f7",
+    "lean/EnincaMath/PositiveWeightControl.lean": "4030b8734aace470679fb443cf97b1b31020c745d9a4e3b8f82da8046b6afd6e",
+    "lean/EnincaMath/PositiveWeightDeviation.lean": "8123091be56702ff7ca94e5b0361309ccefe888c5f49da8c938c4d80e208578b",
+    "lean/EnincaMath/PrescribedKAttainment.lean": "5753be08fea7b79a7349b2eb05fbece71ab9bbb1d387ec37119da5b710cbdb27",
+    "lean/EnincaMath/StrictEnergyBound.lean": "20f9207d034486c1a91d22fe6e7e84492af1253cc3bcd2b635a084fb48018c46",
+    "lean/EnincaMath/SuperthresholdAttainment.lean": "3470961282ce19b3a8a7c5c4684205df8cc4db797a12949c2f46d28c6476636b",
+    "lean/EnincaMath/SuperthresholdBound.lean": "575bc712fe39a1c3cae492734d1f4b1665c97741d6314195d349f54db04c3502",
+    "lean/EnincaMath/TerminalEnergyGap.lean": "32e69dc6a4a526c52935d8969b3d9a3587addee4b124c5731b5848d2a12836a1",
+    "lean/EnincaMath/TerminalSupremum.lean": "e160f2191372c65ffa9ec6ca269c0a21326524a05f13cb23dfdb90f2379a62f1",
+    "lean/EnincaVortex.lean": "a307b88041e2a63f6f556868c16bcb0a1e342f5f08719e9883620b8ad04aeae1",
+    "lean/EnincaVortex/BaroclinicGeometry.lean": "1fa7297a10498fcf875063b41d3fab29be4141fb21b55e73972abc65575e93d2",
+    "lean/EnincaVortex/CaloricPhase.lean": "75b3d74215aefcb9acaf5cb3831aa8d0d5cbc8e456b2c3951bdd4d07add6c087",
+    "lean/EnincaVortex/EnergyEnthalpy.lean": "1670f92f2f1f2640c993d5b9828a87e4785510cf73a3c7000b6cbcf31f572df0",
+    "lean/EnincaVortex/EnthalpyTransport.lean": "7d91e9f609811389c0b90f5e115187cfeb03e95a112fbe4a12197dc0cd4cc66e",
+    "lean/EnincaVortex/RadialComparison.lean": "0435cb6f408ee0797ce13e479ec26ea21ff2f11a5c13ae11ddd7f8dadd4f8b57",
+    "lean/EnincaVortex/SpeciesBalance.lean": "1b0c80c648b045d92dcf847a7ab143e3795eb9eb30f992b6d6dd19f772ce6689",
+    "lean/EnincaVortex/TemperatureEquivalence.lean": "ac6166f7a3c6aabb009fd9453c36a36a09228d6f25d10c70a962035b6619059a",
+    "lean/JanusAudit.lean": "7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e",
+    "lean/JanusAudit/Acceleration.lean": "c6ee6ff7581418c473789296170c94494c45b8f577bc5358abfed420ce66ef72",
+    "lean/JanusAudit/ChargeConjugation.lean": "ec2becb533016c1f9a4b2b2a76c45ea326e333b161bcaf0ed904243e9af0ab6e",
+    "lean/JanusAudit/DustConstraints.lean": "db6b4d28370dced3b640e58586b72127e4fca764ab8bd28af7c51e6a2ce0ddc3",
+    "lean/JanusAudit/FLRW.lean": "a701a0899664b6fd35b22a8adaf285198503893caae65dbb00ca198fa391986b",
+    "lean/JanusAudit/FLRWCurvature.lean": "11a76a7557745e31c65ba012fdd2ab8b1ea8e7eb34e8a0cdcc3fb9041fdcdd62",
+    "lean/JanusAudit/FLRWDivergence.lean": "521d39dd97292176b09135db235629a66b85587f5c17a87a2d9aae1e22df7992",
+    "lean/JanusAudit/FLRWEinstein.lean": "7321a76127c648408af8c783cc8ab6a04507085092d39ca83472f0cf478e3cf6",
+    "lean/JanusAudit/FLRWEinsteinDivergence.lean": "004cc6c6a57c31fe34395a5b6b2d4236e895737f234a300c8c26e87ceaa14b7b",
+    "lean/JanusAudit/FLRWIndexContraction.lean": "923f205af9d89c64902edf2a77c6c53d8b96b448744f77e4d00996341e57d1a4",
+    "lean/JanusAudit/FLRWLocal.lean": "0b998d8c9c4a3deb78e0edb239031fec1ed8c2b0e557d1e7ce14d8f4f91b06f4",
+    "lean/JanusAudit/FLRWNegativeVolume.lean": "3070ded56e457731d2587c9fe0294673052d96ae7ada415311e3622237c285e4",
+    "lean/JanusAudit/FLRWRegularity.lean": "cd1e284df872bc08dbccef8c5a36d8194b9427b8e4713476fc48dd8b19a61ab1",
+    "lean/JanusAudit/FLRWRicci22.lean": "5fe253c7ef6adbcbbf1693d22633c6cd12a895bf5a67bd56ef9303e5021d1441",
+    "lean/JanusAudit/FLRWRicci22Witness.lean": "07a97ed4c6f79a8d3c77059f3312d147830584cde3bf5ac9b747e1e6e341d4ed",
+    "lean/JanusAudit/FLRWRicciCompletion.lean": "ee99a20e9f353f94074c1974942d4e1ffacb5691e9c42b2ff26c1397bea73eb1",
+    "lean/JanusAudit/FLRWVolume.lean": "a31b3717d760010b99d0258c2e7852cdac50022271ae248a4cc9dce8e552f801",
+    "lean/JanusAudit/FirstIntegral.lean": "bcbe30ba91886ff1de3db474fa3ec7f9e08b0cabdb1096f87e5b01564d4248e7",
+    "lean/JanusAudit/GeometricMass.lean": "90a54c97d8bf7b3bc33fbeed3bb6666a5bf60a271fc6f12cfca2111c984ae667",
+    "lean/JanusAudit/HilbertBiVolume.lean": "9b9ea86dc098a5feae6d8a6f30548563e1ce8328c8cea8ac214be989c9163e0f",
+    "lean/JanusAudit/HilbertCompact.lean": "facdf3e595ba3666ac38fec94fe56ba592a3de9ecda4cc58a26fc8af526a1957",
+    "lean/JanusAudit/HilbertComponents.lean": "aecc4a2b6440239a79ee74db63d89182940465476046f36603aaa063bf9cea9d",
+    "lean/JanusAudit/HilbertCoordinates.lean": "3bf8fd9d7b034eb05680a78927607cbf706f6e568d2517412e3daa027f4652ca",
+    "lean/JanusAudit/HilbertIntegral.lean": "da8de4ee2ac70188783eb4a640df018fceb11f51d1bf739cf8b233f1bffcc093",
+    "lean/JanusAudit/HilbertRelative.lean": "5eb145614bdbb10e304013e5d970b1e597ec383df5bd1e1938b3e5b3db50ceaf",
+    "lean/JanusAudit/HilbertVolume.lean": "79c59051b6c816f63d06d0ba2cf6e64313bd4b5df56c893c6c0b818fbdeb68f0",
+    "lean/JanusAudit/Hydrostatic.lean": "4d9defe8469dd1f8a89a68f80949867d036e529d7f723d903ac85b7cfff152a6",
+    "lean/JanusAudit/KineticGaussian.lean": "bd861f42ce174d01b8d62b02fe7fc9f4f55101951fbb9225d87e7c768b6e5a48",
+    "lean/JanusAudit/KineticLocal.lean": "c1a2683ac7a84f3c13549ad7caf67be3c102cf363a31fb59316b4a4a2a4544ca",
+    "lean/JanusAudit/KineticMeasure.lean": "708aa92d72fede50b393d5a9fef4b09e2aa387789f1e6f0616c0383fcbfc72d2",
+    "lean/JanusAudit/KineticNormalization.lean": "fc6494651aad74f2b3678ff166bd2ef2b01d2179e98bcea4b163421a702f32af",
+    "lean/JanusAudit/LinkedVariationLocalization.lean": "1ad5b9e26ed1bacb73a11cdc546ba8038bbc7d6e36e7251861acffbc9722e946",
+    "lean/JanusAudit/LinkedVariationTests.lean": "1663478e9c15dfc3052b44a34e553cb3ac0a35106408355860d2e9fe216c9032",
+    "lean/JanusAudit/Lorentz.lean": "a8964529fdb9ad1ff28f73e4e99518d1633d893ddbf336686ddec88ce277a730",
+    "lean/JanusAudit/MomentumAction.lean": "27760b60459d7cabfe0f7888ee1ff01fc6839ce2288b5da3c3dbf0cee0125b19",
+    "lean/JanusAudit/PressureEquivariance.lean": "c6e984b6e7143bb54d5adc51125e0fea64cd9b9b6147ddd77d830056b4b4ae4e",
+    "lean/JanusAudit/StaticConnection.lean": "8e7f8c5d55477f58b1223d2eb9adf2ba718a5734ca5b06c05476e047bcb10464",
+    "lean/JanusAudit/StaticDivergence.lean": "88206e28bb5ed8a7d139ed6953665d041eaf5cb0bdbc0520b1230a6067d9a3ae",
+    "lean/JanusAudit/StaticEinstein.lean": "9f25ad986a41040dd5596401c61efbcfb8f36dfdb1d82c51641b97476e477da1",
+    "lean/JanusAudit/StaticEinsteinWitness.lean": "21dce35e30e4060e415edeeb37502f49b5db68cc74a11e5d1ff0face203c9fcd",
+    "lean/JanusAudit/StaticMassCentral.lean": "975b156c39195b7a059da0ef4c2507a3269488298a9f452b3d21bb0f4e8f622e",
+    "lean/JanusAudit/StaticMetrics.lean": "14717107aa9a684d8829972b3791add756d4da4d8b491083221bf6bd8ac2e508",
+    "lean/JanusAudit/StaticRadialEinstein.lean": "7a2b09288010e425795801dccf80e137711bd330131c3029319c05e113a0e4d3",
+    "lean/JanusAudit/TOVComparison.lean": "604f2c904d43422d3dad35dcd58aa886c435165095e6c775a928b07a9a093e89",
+    "lean/JanusAudit/TimeChange.lean": "e13c7705201b4c14dfb585ea4fd24d839c8fcab8f3fcfe2e6976dff96f9a02e3",
+    "lean/JanusAudit/WeightedConservation.lean": "c41b61b13412b3c0996c0d953c25ff94b54798dc56787220aeacae83d0d9623c",
+    "lean/OpenContributions.lean": "4b0ba8bda4767cd747163e50e730f8c7389bc7f4fb2cfa8204061d8dc1e7b6d1",
+    "lean/OpenContributions/Erdos1160FilteredSum.lean": "2ec15dd455664d15c99e0c6ae877c77615e473b60e39199782054f5286167969",
+    "lean/SchwarzschildHilbert.lean": "2c838b086d78eb854cb4439e2cea1f8947e3a5975d26f4f397eeb7d2a1d982cc",
+    "lean/SchwarzschildHilbert/DrosteRadialAcceleration.lean": "7a018081f5f134ec1ee2f65d4feadd4027973abb163b40f91c2519eeb4b03335",
+    "lean/SchwarzschildHilbert/ExteriorInverseDifferential.lean": "3fbebf2eb68fa63704d5eb658c6945f7bb4f276f45e4be325f5d23251adc9078",
+    "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean": "b9b8690305b9f66cc49dd229aed6ae0059ace9d28df562d7bf2b8f75b1dadb73",
+    "lean/SchwarzschildHilbert/ExteriorPullback.lean": "4903cf8999bda78ccf87c8d3a1f49f8c20954af15f1b37d35d805cc6c9071946",
+    "lean/SchwarzschildHilbert/FirstIntegralNonconstant.lean": "96baebfacf31ccdd8c10c8fead0631560ff2ff6a8dd18d6cdedf0a94192336a4",
+    "lean/SchwarzschildHilbert/KruskalBranches.lean": "1906f65a9cc8fbdef3d745adaf5ab3e879e0769c6db372f6c4e035e742467785",
+    "lean/SchwarzschildHilbert/RadialRegularity.lean": "55a6fe01c2f2b56c8a2601141ed6f7e4748d82493ff77a789c5c697bf4640e79",
+    "lean/SchwarzschildHilbert/TimePreserved.lean": "ab3380283132c43d81c445b9c2508a1956b90428aea0b6f11d3bc3fabe46f479",
+    "lean/lake-manifest.json": "0190c4562448a3e129e880fd8631457fad57f73cfb2172313828f566f51aff78",
+    "lean/lakefile.lean": "baeec6da39e71a2361928a336aa8e849b4ebc1276b96676c43e8771b5d00017b",
+    "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
+    "lean/programs.json": "61e4ad5a9f512c46d6caa39d3c54351299ebeee96713c266a1ef2ce2ffbdcc91"
+  },
+  "declarations": [
+    {
+      "name": "JanusAudit.timeReversal_det",
+      "file": "lean/JanusAudit/Lorentz.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.spacetimeReversal_det",
+      "file": "lean/JanusAudit/Lorentz.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.timeReversal_preserves",
+      "file": "lean/JanusAudit/Lorentz.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.spacetimeReversal_preserves",
+      "file": "lean/JanusAudit/Lorentz.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.timeReversal_not_printedLorT",
+      "file": "lean/JanusAudit/Lorentz.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.spacetimeReversal_not_printedLorST",
+      "file": "lean/JanusAudit/Lorentz.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.timeReversal_in_printedLorST",
+      "file": "lean/JanusAudit/Lorentz.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.spacetimeReversal_in_printedLorT",
+      "file": "lean/JanusAudit/Lorentz.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_determinant",
+      "file": "lean/JanusAudit/FLRW.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_regular_counterexample",
+      "file": "lean/JanusAudit/FLRW.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_determinant_ratio",
+      "file": "lean/JanusAudit/FLRW.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.acceleration_sign",
+      "file": "lean/JanusAudit/Acceleration.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.acceleration_zero",
+      "file": "lean/JanusAudit/Acceleration.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.tov_difference",
+      "file": "lean/JanusAudit/TOVComparison.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.tov_compatibility_iff",
+      "file": "lean/JanusAudit/TOVComparison.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.tov_strict_difference",
+      "file": "lean/JanusAudit/TOVComparison.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.tov_first_order_remainder",
+      "file": "lean/JanusAudit/TOVComparison.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.tov_regular_exact_point",
+      "file": "lean/JanusAudit/TOVComparison.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.sphere_shell_intervalIntegrable",
+      "file": "lean/JanusAudit/GeometricMass.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.sphere_shell_integral",
+      "file": "lean/JanusAudit/GeometricMass.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.geometricMass_eq",
+      "file": "lean/JanusAudit/GeometricMass.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hydrostatic_mass_substitution",
+      "file": "lean/JanusAudit/Hydrostatic.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hydrostatic_gradient_eq",
+      "file": "lean/JanusAudit/Hydrostatic.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.newtonianPressure_hasDerivAt",
+      "file": "lean/JanusAudit/Hydrostatic.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.newtonianPressure_surface",
+      "file": "lean/JanusAudit/Hydrostatic.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hydrostatic_gradient_integral",
+      "file": "lean/JanusAudit/Hydrostatic.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.pressure_eq_of_hydrostatic",
+      "file": "lean/JanusAudit/Hydrostatic.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_determinant",
+      "file": "lean/JanusAudit/StaticMetrics.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_determinant_neg",
+      "file": "lean/JanusAudit/StaticMetrics.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_determinant_ratio",
+      "file": "lean/JanusAudit/StaticMetrics.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_abs_determinant_ratio",
+      "file": "lean/JanusAudit/StaticMetrics.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_volume_ratio",
+      "file": "lean/JanusAudit/StaticMetrics.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_volume_ratio_reciprocal",
+      "file": "lean/JanusAudit/StaticMetrics.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_volume_ratio_eq_iff",
+      "file": "lean/JanusAudit/StaticMetrics.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_witness_time_independent",
+      "file": "lean/JanusAudit/StaticMetrics.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_witness_ratio",
+      "file": "lean/JanusAudit/StaticMetrics.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_witness_values",
+      "file": "lean/JanusAudit/StaticMetrics.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_witness_not_constant",
+      "file": "lean/JanusAudit/StaticMetrics.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.radial_volume_factor_eq",
+      "file": "lean/JanusAudit/WeightedConservation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.radial_volume_factor_pos",
+      "file": "lean/JanusAudit/WeightedConservation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.radial_volume_factor_hasDerivAt",
+      "file": "lean/JanusAudit/WeightedConservation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.radial_volume_logDeriv",
+      "file": "lean/JanusAudit/WeightedConservation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.radial_connection_from_metric_jet",
+      "file": "lean/JanusAudit/WeightedConservation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.weighted_radial_divergence_eq",
+      "file": "lean/JanusAudit/WeightedConservation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.weighted_radial_conservation_iff",
+      "file": "lean/JanusAudit/WeightedConservation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.weighted_isotropic_conservation_iff",
+      "file": "lean/JanusAudit/WeightedConservation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_volume_ratio_hasDerivAt",
+      "file": "lean/JanusAudit/WeightedConservation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.barred_interaction_conservation_iff",
+      "file": "lean/JanusAudit/WeightedConservation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.barred_pressure_scaled_of_conservation",
+      "file": "lean/JanusAudit/WeightedConservation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_energy_hasDerivAt",
+      "file": "lean/JanusAudit/FirstIntegral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_energy_constant",
+      "file": "lean/JanusAudit/FirstIntegral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_first_integral_on_Ioo",
+      "file": "lean/JanusAudit/FirstIntegral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_first_integral_product",
+      "file": "lean/JanusAudit/FirstIntegral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_first_integral_converse_at",
+      "file": "lean/JanusAudit/FirstIntegral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_first_integral_converse_on_Ioo",
+      "file": "lean/JanusAudit/FirstIntegral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_first_integral_constant_counterexample",
+      "file": "lean/JanusAudit/FirstIntegral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.time_change_first_hasDerivAt",
+      "file": "lean/JanusAudit/TimeChange.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.time_change_second_hasDerivAt",
+      "file": "lean/JanusAudit/TimeChange.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.time_change_hubble",
+      "file": "lean/JanusAudit/TimeChange.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_time_change_acceleration",
+      "file": "lean/JanusAudit/TimeChange.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.time_change_deceleration",
+      "file": "lean/JanusAudit/TimeChange.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.time_change_q_invariant_iff",
+      "file": "lean/JanusAudit/TimeChange.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.time_change_nonlinear_counterexample",
+      "file": "lean/JanusAudit/TimeChange.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.time_change_second_deriv",
+      "file": "lean/JanusAudit/TimeChange.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_constraints_energy_deriv_zero",
+      "file": "lean/JanusAudit/DustConstraints.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_constraints_energy_constant",
+      "file": "lean/JanusAudit/DustConstraints.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_constraints_acceleration",
+      "file": "lean/JanusAudit/DustConstraints.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_constraints_first_integral",
+      "file": "lean/JanusAudit/DustConstraints.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_constraints_constant_selection",
+      "file": "lean/JanusAudit/DustConstraints.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.dust_constraints_C3_on_Ioo",
+      "file": "lean/JanusAudit/DustConstraints.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_inverse_mul",
+      "file": "lean/JanusAudit/FLRWCurvature.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_christoffel_eq",
+      "file": "lean/JanusAudit/FLRWCurvature.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_metric_time_hasDerivAt",
+      "file": "lean/JanusAudit/FLRWCurvature.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_metric_radial_hasDerivAt",
+      "file": "lean/JanusAudit/FLRWCurvature.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_metric_angular_hasDerivAt",
+      "file": "lean/JanusAudit/FLRWCurvature.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_metric_partial",
+      "file": "lean/JanusAudit/FLRWCurvature.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_connection_from_metric",
+      "file": "lean/JanusAudit/FLRWCurvature.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_ricci00",
+      "file": "lean/JanusAudit/FLRWCurvature.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_ricci11",
+      "file": "lean/JanusAudit/FLRWCurvature.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_partial_congr",
+      "file": "lean/JanusAudit/FLRWLocal.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_ricci_from_metric_eq",
+      "file": "lean/JanusAudit/FLRWLocal.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_metric_ricci00",
+      "file": "lean/JanusAudit/FLRWLocal.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_metric_ricci11",
+      "file": "lean/JanusAudit/FLRWLocal.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_regular_nhds_of_differentiableOn_Ioo",
+      "file": "lean/JanusAudit/FLRWRegularity.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_metric_ricci00_of_contDiffOn_Ioo",
+      "file": "lean/JanusAudit/FLRWRegularity.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_metric_ricci11_of_contDiffOn_Ioo",
+      "file": "lean/JanusAudit/FLRWRegularity.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_ricci22_expansion_eq",
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_ricci22_expansion_degenerate",
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_gamma022_hasDerivAt",
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_gamma122_hasDerivAt",
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_gamma323_hasDerivAt",
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_ricci22_derivative_sum",
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_ricci22_trace_derivative",
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_ricci22_product_sum",
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_ricci22_cross_sum",
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_ricci22_eq_expansion",
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_ricci22",
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_metric_ricci22",
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_metric_ricci22_of_contDiffOn_Ioo",
+      "file": "lean/JanusAudit/FLRWRicci22.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.support_ricci22_effective_degenerate",
+      "file": "lean/JanusAudit/FLRWRicci22Witness.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_volume_factor_eq_abs_cube",
+      "file": "lean/JanusAudit/FLRWVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_volume_factor_pos",
+      "file": "lean/JanusAudit/FLRWVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_volume_factor_eq_cube",
+      "file": "lean/JanusAudit/FLRWVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_volume_opposite_sign_witness",
+      "file": "lean/JanusAudit/FLRWVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_volume_zero_witnesses",
+      "file": "lean/JanusAudit/FLRWVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_volume_distinct_curvature_witness",
+      "file": "lean/JanusAudit/FLRWVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_field_negative_volume_factor",
+      "file": "lean/JanusAudit/FLRWNegativeVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_isotropic_partial_time",
+      "file": "lean/JanusAudit/FLRWDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_isotropic_gamma_time",
+      "file": "lean/JanusAudit/FLRWDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_isotropic_divergence_time_from_metric",
+      "file": "lean/JanusAudit/FLRWDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_isotropic_energy_balance",
+      "file": "lean/JanusAudit/FLRWDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_dust_divergence_iff_energy_deriv_zero",
+      "file": "lean/JanusAudit/FLRWDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_dust_divergence_iff_energy_constant_on_Ioo",
+      "file": "lean/JanusAudit/FLRWDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_radiation_pressure_witness",
+      "file": "lean/JanusAudit/FLRWDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_static_pressure_witness",
+      "file": "lean/JanusAudit/FLRWDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_inverse_mul",
+      "file": "lean/JanusAudit/StaticConnection.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_christoffel_eq",
+      "file": "lean/JanusAudit/StaticConnection.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_metric_radial_hasDerivAt",
+      "file": "lean/JanusAudit/StaticConnection.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_metric_angular_hasDerivAt",
+      "file": "lean/JanusAudit/StaticConnection.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_metric_partial",
+      "file": "lean/JanusAudit/StaticConnection.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_connection_from_metric",
+      "file": "lean/JanusAudit/StaticConnection.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_geometric_mass_hasDerivAt",
+      "file": "lean/JanusAudit/StaticEinstein.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_einstein_gamma",
+      "file": "lean/JanusAudit/StaticEinstein.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_ricci_from_metric_eq",
+      "file": "lean/JanusAudit/StaticEinstein.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_einstein_from_metric",
+      "file": "lean/JanusAudit/StaticEinstein.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_einstein_eq_mass_deriv",
+      "file": "lean/JanusAudit/StaticEinstein.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_einstein_constant_witness",
+      "file": "lean/JanusAudit/StaticEinsteinWitness.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.contDiff_exp_dslope_zero",
+      "file": "lean/SchwarzschildHilbert/RadialRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.contDiff_radialCoefficientExtension",
+      "file": "lean/SchwarzschildHilbert/RadialRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.contDiff_radialQuotientExtension",
+      "file": "lean/SchwarzschildHilbert/RadialRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.radialCoefficientExtension_eq",
+      "file": "lean/SchwarzschildHilbert/RadialRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.radialCoefficientExtension_eventually_pos",
+      "file": "lean/SchwarzschildHilbert/RadialRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.radialCoefficientExtension_zero",
+      "file": "lean/SchwarzschildHilbert/RadialRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.radialQuotientExtension_eq",
+      "file": "lean/SchwarzschildHilbert/RadialRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.radialQuotientExtension_zero",
+      "file": "lean/SchwarzschildHilbert/RadialRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_ricci_offDiagonal",
+      "file": "lean/JanusAudit/FLRWRicciCompletion.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_ricci33",
+      "file": "lean/JanusAudit/FLRWRicciCompletion.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_metric_ricci_matrix_of_contDiffOn_Ioo",
+      "file": "lean/JanusAudit/FLRWRicciCompletion.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_scalar_from_metric_of_contDiffOn_Ioo",
+      "file": "lean/JanusAudit/FLRWEinstein.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_einstein_mixed_from_metric_of_contDiffOn_Ioo",
+      "file": "lean/JanusAudit/FLRWEinstein.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_einstein_mixed_eventuallyEq_of_contDiffOn_Ioo",
+      "file": "lean/JanusAudit/FLRWEinstein.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.attainmentF_hasDerivAt",
+      "file": "lean/EnincaMath/PrescribedKAttainment.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.attainment_interior_saturation",
+      "file": "lean/EnincaMath/PrescribedKAttainment.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.attainment_criterion_of_interior_saturation",
+      "file": "lean/EnincaMath/PrescribedKAttainment.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.prescribed_k_necessary_of_F_saturation",
+      "file": "lean/EnincaMath/PrescribedKAttainment.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_einstein_divergence_time_from_metric_of_contDiffOn_Ioo",
+      "file": "lean/JanusAudit/FLRWEinsteinDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_einstein_divergence_space_from_metric_of_contDiffOn_Ioo",
+      "file": "lean/JanusAudit/FLRWEinsteinDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_einstein_divergence_from_metric_of_contDiffOn_Ioo",
+      "file": "lean/JanusAudit/FLRWEinsteinDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_metric_coordinate_hasDerivAt",
+      "file": "lean/JanusAudit/FLRWIndexContraction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_covariant_contraction_lower_eq_mixed",
+      "file": "lean/JanusAudit/FLRWIndexContraction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_einstein_lower_eq_ricci",
+      "file": "lean/JanusAudit/FLRWIndexContraction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_einstein_contracted_differentiable",
+      "file": "lean/JanusAudit/FLRWIndexContraction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_einstein_covariant_contraction_eq_zero",
+      "file": "lean/JanusAudit/FLRWIndexContraction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_covariant_contraction_eq_diagonal",
+      "file": "lean/JanusAudit/FLRWIndexContraction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_einstein_covariant_eventuallyEq_lower",
+      "file": "lean/JanusAudit/FLRWIndexContraction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_einstein_covariant_contracted_hasDerivAt",
+      "file": "lean/JanusAudit/FLRWIndexContraction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_einstein_covariant_contraction_eq_mixed",
+      "file": "lean/JanusAudit/FLRWIndexContraction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.flrw_einstein_from_ricci_contraction_eq_zero",
+      "file": "lean/JanusAudit/FLRWIndexContraction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_mass_deriv_of_equation",
+      "file": "lean/JanusAudit/StaticMassCentral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_mass_eq_constant_add",
+      "file": "lean/JanusAudit/StaticMassCentral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_mass_tendsto_zero_of_bound",
+      "file": "lean/JanusAudit/StaticMassCentral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_mass_constant_zero",
+      "file": "lean/JanusAudit/StaticMassCentral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_mass_eq_cubic_of_bound",
+      "file": "lean/JanusAudit/StaticMassCentral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_mass_eq_geometricMass",
+      "file": "lean/JanusAudit/StaticMassCentral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_mass_vacuum_of_bound",
+      "file": "lean/JanusAudit/StaticMassCentral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_central_witness_mass",
+      "file": "lean/JanusAudit/StaticMassCentral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_central_witness_limit",
+      "file": "lean/JanusAudit/StaticMassCentral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_central_witness_unbounded",
+      "file": "lean/JanusAudit/StaticMassCentral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_central_witness_contDiffOn",
+      "file": "lean/JanusAudit/StaticMassCentral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_central_witness_temporal",
+      "file": "lean/JanusAudit/StaticMassCentral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g2_support_left_derivative",
+      "file": "lean/EnincaMath/GlobalAmplitudeThreshold.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g2_support_positive_impossible",
+      "file": "lean/EnincaMath/GlobalAmplitudeThreshold.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g2_support_strict_terminal",
+      "file": "lean/EnincaMath/GlobalAmplitudeThreshold.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.zero_of_continuousOn_locally_constant_ne_zero",
+      "file": "lean/SchwarzschildHilbert/FirstIntegralNonconstant.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eqOn_of_deriv_eq_zero_on_convex",
+      "file": "lean/SchwarzschildHilbert/FirstIntegralNonconstant.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.second_order_of_first_integral_nonconstant",
+      "file": "lean/SchwarzschildHilbert/FirstIntegralNonconstant.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g3_strict_energy_bound",
+      "file": "lean/EnincaMath/StrictEnergyBound.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_det_hasDerivAt",
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_det_eventually_ne_zero",
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_inv_sqrt_abs_hasDerivAt",
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_volume_eq",
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_volume_hasDerivAt_coefficient",
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_material_deriv_coefficient",
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_witness_determinant",
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_witness_symmetric_offdiagonal",
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_witness_volume_hasDerivAt",
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_det_coefficient_trace",
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_volume_hasDerivAt",
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_material_deriv",
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_witness_material",
+      "file": "lean/JanusAudit/HilbertVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_glue_hasDerivAt",
+      "file": "lean/EnincaMath/GlobalC1Profile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_profile_hasDerivAt",
+      "file": "lean/EnincaMath/GlobalC1Profile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_slope_continuous",
+      "file": "lean/EnincaMath/GlobalC1Profile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_profile_deriv",
+      "file": "lean/EnincaMath/GlobalC1Profile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_profile_contDiff",
+      "file": "lean/EnincaMath/GlobalC1Profile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_profile_junctions",
+      "file": "lean/EnincaMath/GlobalC1Profile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_profile_junction_hasDerivAt",
+      "file": "lean/EnincaMath/GlobalC1Profile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.drosteF_pos",
+      "file": "lean/SchwarzschildHilbert/DrosteRadialAcceleration.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.droste_energy_of_integrals",
+      "file": "lean/SchwarzschildHilbert/DrosteRadialAcceleration.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.drosteRadialEnergy_contDiffOn",
+      "file": "lean/SchwarzschildHilbert/DrosteRadialAcceleration.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.drosteRadialEnergy_hasDerivAt",
+      "file": "lean/SchwarzschildHilbert/DrosteRadialAcceleration.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.drosteRadialEnergy_deriv_half",
+      "file": "lean/SchwarzschildHilbert/DrosteRadialAcceleration.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.droste_radial_acceleration_of_integrals",
+      "file": "lean/SchwarzschildHilbert/DrosteRadialAcceleration.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_punctured_match",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_zero",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_det_product",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_det_zero",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_det_punctured",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_time_smooth",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_angular_smooth",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_coefficients_smooth",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_kernel_zero",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_symmetric",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_det_all",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_coefficients_smooth_four_coordinates",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_kernel_zero_axis",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.eq16_radial_probe",
+      "file": "lean/SchwarzschildHilbert/TimePreserved.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.symmetricVariationTest_symmetric",
+      "file": "lean/JanusAudit/LinkedVariationTests.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.symmetricVariationTest_tsupport",
+      "file": "lean/JanusAudit/LinkedVariationTests.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.symmetricVariationTest_admissible",
+      "file": "lean/JanusAudit/LinkedVariationTests.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.variationPair_symmetricVariationTest",
+      "file": "lean/JanusAudit/LinkedVariationTests.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.scalar_tests_of_symmetric_stationarity",
+      "file": "lean/JanusAudit/LinkedVariationTests.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.scalar_test_setIntegral_eq_integral",
+      "file": "lean/JanusAudit/LinkedVariationTests.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.scalar_test_integrable",
+      "file": "lean/JanusAudit/LinkedVariationTests.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.scalar_tests_on_univ_of_symmetric_stationarity",
+      "file": "lean/JanusAudit/LinkedVariationTests.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_profile_deriv_bounds",
+      "file": "lean/EnincaMath/GlobalProfileBounds.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_profile_bounds",
+      "file": "lean/EnincaMath/GlobalProfileBounds.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_profile_abs_le",
+      "file": "lean/EnincaMath/GlobalProfileBounds.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.variationPair_integrable_of_continuousOn",
+      "file": "lean/JanusAudit/LinkedVariationLocalization.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.tensor_zero_of_symmetric_stationarity",
+      "file": "lean/JanusAudit/LinkedVariationLocalization.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.symmetric_stationarity_of_tensor_zero",
+      "file": "lean/JanusAudit/LinkedVariationLocalization.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.symmetric_stationarity_iff_tensor_zero",
+      "file": "lean/JanusAudit/LinkedVariationLocalization.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_component_probe_symmetric",
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_trace_component_probe",
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_material_component",
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_independent_probe_eq",
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_symmetric_decomposition",
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_linear_representation",
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_coefficients_symmetric",
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_trace_eq_pair",
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_symmetric_representative_unique",
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_material_tensor_unique",
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_material_direction_of_fderiv",
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_witness_common_derivative",
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_witness_tensor_components",
+      "file": "lean/JanusAudit/HilbertComponents.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_affine_hasDerivAt",
+      "file": "lean/EnincaMath/EffectiveProfile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_affine_deriv",
+      "file": "lean/EnincaMath/EffectiveProfile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_affine_second_deriv",
+      "file": "lean/EnincaMath/EffectiveProfile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_affine_contDiff",
+      "file": "lean/EnincaMath/EffectiveProfile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_affine_FR",
+      "file": "lean/EnincaMath/EffectiveProfile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_effective_defect_eq",
+      "file": "lean/EnincaMath/EffectiveProfile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_energy_hasDerivAt",
+      "file": "lean/EnincaMath/EffectiveProfile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_energy_contDiff",
+      "file": "lean/EnincaMath/EffectiveProfile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_effective_defect_hasDerivAt",
+      "file": "lean/EnincaMath/EffectiveProfile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_effective_defect_bounds",
+      "file": "lean/EnincaMath/EffectiveProfile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_effective_strict_energy_bound",
+      "file": "lean/EnincaMath/EffectiveProfile.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_effective_defect_signed_bounds",
+      "file": "lean/EnincaMath/EffectiveProfileSignedBounds.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_energy_terminal_delta",
+      "file": "lean/EnincaMath/TerminalEnergyGap.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_terminal_numerator_pos",
+      "file": "lean/EnincaMath/TerminalEnergyGap.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_energy_terminal_abs",
+      "file": "lean/EnincaMath/TerminalEnergyGap.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_density_hasDerivAt",
+      "file": "lean/JanusAudit/HilbertIntegral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_material_integral_hasDerivAt",
+      "file": "lean/JanusAudit/HilbertIntegral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_density_hasDerivAt_param",
+      "file": "lean/JanusAudit/HilbertIntegral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_material_integral_of_deriv_bound",
+      "file": "lean/JanusAudit/HilbertIntegral.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorRadius_hasDerivAt",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorRadius_domain",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.cosh_log_sqrt_inverse",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorInversePlus_domain_right",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorInversePlus_left",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorInverseMinus_domain_right",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorInverseMinus_left",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorPhi_hasFDerivAt",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorPhiDerivative_matrix",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorChartDomain_isOpen",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorPhi_maps_domain",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorPhi_right_inverse",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorPhi_left_inverse",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorPsi_maps_domain",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exterior_lapse",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exterior_pullback_eq16",
+      "file": "lean/SchwarzschildHilbert/ExteriorPullback.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorInverse_domain_conditions",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.contDiffOn_exteriorInversePlus",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.contDiffOn_exteriorInverseMinus",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorInversePlus_hasDerivAt",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorInverseMinus_hasDerivAt",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorInversePlus_tanh",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorInverseMinus_tanh",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorInversePlus_derivative_eq_reciprocal",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorInverseMinus_derivative_eq_reciprocal",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorInverse_derivative_signs",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseRegularity.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_sup_witness_admissible",
+      "file": "lean/EnincaMath/TerminalSupremum.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_sup_witness_mem",
+      "file": "lean/EnincaMath/TerminalSupremum.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_sup_radius_bounds",
+      "file": "lean/EnincaMath/TerminalSupremum.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_sup_precision_certificate",
+      "file": "lean/EnincaMath/TerminalSupremum.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_sup_set_nonempty",
+      "file": "lean/EnincaMath/TerminalSupremum.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_sup_member_lt",
+      "file": "lean/EnincaMath/TerminalSupremum.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_sup_isLUB",
+      "file": "lean/EnincaMath/TerminalSupremum.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.g5_sup_bound_not_mem",
+      "file": "lean/EnincaMath/TerminalSupremum.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_compact_nonzero_tube",
+      "file": "lean/JanusAudit/HilbertCompact.lean",
+      "program_id": "janus",
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_material_integral_of_compact",
+      "file": "lean/JanusAudit/HilbertCompact.lean",
+      "program_id": "janus",
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_material_integral_of_compact_data",
+      "file": "lean/JanusAudit/HilbertCompact.lean",
+      "program_id": "janus",
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_compact_det_margin",
+      "file": "lean/JanusAudit/HilbertCompact.lean",
+      "program_id": "janus",
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.positive_weight_log_control",
+      "file": "lean/EnincaMath/PositiveWeightControl.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.positive_weight_multiplicative_control",
+      "file": "lean/EnincaMath/PositiveWeightControl.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.Spot.fee_once",
+      "file": "lean/EnincaFinance/SpotLedger.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.Spot.balance_reduction",
+      "file": "lean/EnincaFinance/SpotLedger.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.Spot.value_reduction",
+      "file": "lean/EnincaFinance/SpotLedger.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.Spot.closed_threshold",
+      "file": "lean/EnincaFinance/SpotLedger.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.Spot.net_fee_equivalent",
+      "file": "lean/EnincaFinance/NetFee.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_coordinate_measure",
+      "file": "lean/JanusAudit/HilbertCoordinates.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_material_density_integrable_near_zero",
+      "file": "lean/JanusAudit/HilbertCoordinates.lean",
+      "program_id": "janus",
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_material_integral_on_coordinates",
+      "file": "lean/JanusAudit/HilbertCoordinates.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_coordinate_cube_witness",
+      "file": "lean/JanusAudit/HilbertCoordinates.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.positive_weight_deviation_control",
+      "file": "lean/EnincaMath/PositiveWeightDeviation.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_material_locality",
+      "file": "lean/JanusAudit/HilbertRelative.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_material_relative_integral",
+      "file": "lean/JanusAudit/HilbertRelative.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorPsi_hasFDerivAt",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseDifferential.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorPsiDerivative_matrix",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseDifferential.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorInverseSlope_reciprocal",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseDifferential.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorJacobian_inverse_right",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseDifferential.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.exteriorJacobian_inverse_left",
+      "file": "lean/SchwarzschildHilbert/ExteriorInverseDifferential.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.radial_square",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.radial_velocity_ratio",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.radial_square_difference",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.radial_amplification_iff",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.radial_attenuation_iff",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.radial_equality_iff",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.lower_density_can_attenuate",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.radial_dry_admissibility",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.radial_humid_gradient_nonneg",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.radial_humid_zero_iff",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.radial_zero_humid_ratio",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.signed_velocity_counterexample",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.axis_counterexample",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.dry_zero_counterexample",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.zero_humid_density_counterexample",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.negative_humid_density_counterexample",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.omitted_dry_balance_counterexample",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.omitted_humid_balance_counterexample",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.different_radii_counterexample",
+      "file": "lean/EnincaVortex/RadialComparison.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.Reservation.reserve_some_iff",
+      "file": "lean/EnincaFinance/Reservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.Reservation.reserve_none_iff",
+      "file": "lean/EnincaFinance/Reservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "Classical.choice",
+        "propext",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.Reservation.reserve_preserves",
+      "file": "lean/EnincaFinance/Reservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.Reservation.reserve_success_iff_capacity",
+      "file": "lean/EnincaFinance/ReservationCapacity.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.kruskal_log_argument_ne_zero",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.kruskalKMinus_pos",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.kruskalKPlus_pos",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.kruskal_nonzero",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.kruskal_exp_xi",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.kruskalFMinus_exterior",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.kruskalFMinus_interior",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.kruskalFMinus_interior_neg",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.kruskalFPlus_interior_neg",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.kruskalFMinus_at_mass",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.petit92_interior_counterexample",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.petit85_exterior_normalization",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.petit85_exterior_amplitude",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.petit85_exterior_coordinate",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "SchwarzschildHilbert.kruskalKMinus_lt_plus",
+      "file": "lean/SchwarzschildHilbert/KruskalBranches.lean",
+      "program_id": "schwarzschild-hilbert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.Baroclinic.parallel_right",
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.Baroclinic.parallel_left",
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.Baroclinic.meridional",
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.Baroclinic.radial_zero",
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.Baroclinic.meridional_zero_iff",
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.Baroclinic.torque_free_product",
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.Baroclinic.angular_momentum_derivative",
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.Baroclinic.expansion_decreases",
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.Baroclinic.exact_local_witness",
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.Baroclinic.no_universal_growth",
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.Baroclinic.radius_floor_bound",
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.Baroclinic.particle_swirl_derivative",
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.Baroclinic.steady_local_witness",
+      "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_omega_path",
+      "file": "lean/JanusAudit/KineticLocal.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_log_path",
+      "file": "lean/JanusAudit/KineticLocal.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_partials",
+      "file": "lean/JanusAudit/KineticLocal.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_transport_polynomial",
+      "file": "lean/JanusAudit/KineticLocal.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_four_velocity_certificate",
+      "file": "lean/JanusAudit/KineticLocal.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_density_transport",
+      "file": "lean/JanusAudit/KineticLocal.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_density_nonstationary",
+      "file": "lean/JanusAudit/KineticLocal.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.lookup_none_iff",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.replay",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.conflict",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.fresh_success",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.fresh_failure",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "Classical.choice",
+        "propext",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.fresh_success_exact",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.fresh_capacity",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.state_idempotent",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.fresh_preserves",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.step_preserves",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.lookup_persists",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.run_preserves",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.lookup_run",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.replay_after_run",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.IdentifiedReservation.created_replay_after_run",
+      "file": "lean/EnincaFinance/IdentifiedReservation.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.pressure_left_diagonal",
+      "file": "lean/JanusAudit/PressureEquivariance.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.pressure_congruence_equivariant_iff",
+      "file": "lean/JanusAudit/PressureEquivariance.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.pressure_mixed_equivariant_iff",
+      "file": "lean/JanusAudit/PressureEquivariance.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.pressure_transported_equivariant",
+      "file": "lean/JanusAudit/PressureEquivariance.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.pressure_boost_inverse",
+      "file": "lean/JanusAudit/PressureEquivariance.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.pressure_boost_preserves",
+      "file": "lean/JanusAudit/PressureEquivariance.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.pressure_boost_defect",
+      "file": "lean/JanusAudit/PressureEquivariance.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.pressure_boost_not_equivariant",
+      "file": "lean/JanusAudit/PressureEquivariance.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.pressure_symmetric_equivariant_iff",
+      "file": "lean/JanusAudit/PressureEquivariance.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.pressure_left_symmetric_iff",
+      "file": "lean/JanusAudit/PressureEquivariance.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.pressure_boost_dust_witness",
+      "file": "lean/JanusAudit/PressureEquivariance.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.ReservationOwnership.owned_empty",
+      "file": "lean/EnincaFinance/ReservationOwnership.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.ReservationOwnership.next_preserves_owned",
+      "file": "lean/EnincaFinance/ReservationOwnership.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.ReservationOwnership.run_preserves_owned",
+      "file": "lean/EnincaFinance/ReservationOwnership.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.ReservationOwnership.run_preserves",
+      "file": "lean/EnincaFinance/ReservationOwnership.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.ReservationOwnership.run_from_empty",
+      "file": "lean/EnincaFinance/ReservationOwnership.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_bivolume_hasDerivAt",
+      "file": "lean/JanusAudit/HilbertBiVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_bivolume_representatives",
+      "file": "lean/JanusAudit/HilbertBiVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_bivolume_linear_density",
+      "file": "lean/JanusAudit/HilbertBiVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_bivolume_linear_hasDerivAt",
+      "file": "lean/JanusAudit/HilbertBiVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.hilbert_bivolume_linear_witness",
+      "file": "lean/JanusAudit/HilbertBiVolume.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "OpenContributions.erdos1160_filtered_sum",
+      "file": "lean/OpenContributions/Erdos1160FilteredSum.lean",
+      "program_id": "open-contributions",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.active_absent",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.mass_split",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.unknown",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.replay",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.underfunded",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.state_idempotent",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.funded_owned",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.release_sound",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.next_preserves",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.next_frame",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.run_frame",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.run_preserves",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.replay_after_run",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.released_replay_after_run",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.initialized",
+      "file": "lean/EnincaFinance/FullRelease.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.Checks.inherited_and_other_asset",
+      "file": "lean/EnincaFinance/FullReleaseChecks.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.Checks.replay_current_state",
+      "file": "lean/EnincaFinance/FullReleaseChecks.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.Checks.zero_closes",
+      "file": "lean/EnincaFinance/FullReleaseChecks.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.Checks.unknown_unchanged",
+      "file": "lean/EnincaFinance/FullReleaseChecks.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.Checks.exact_boundary",
+      "file": "lean/EnincaFinance/FullReleaseChecks.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.Checks.refusal_unchanged",
+      "file": "lean/EnincaFinance/FullReleaseChecks.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.Checks.guard_does_not_protect_inheritance",
+      "file": "lean/EnincaFinance/FullReleaseChecks.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.Checks.uniqueness_is_needed",
+      "file": "lean/EnincaFinance/FullReleaseChecks.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.Checks.validity_needed_for_availability",
+      "file": "lean/EnincaFinance/FullReleaseChecks.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaFinance.FullRelease.Checks.release_order_is_not_full_state_commutation",
+      "file": "lean/EnincaFinance/FullReleaseChecks.lean",
+      "program_id": "eninca-finance",
+      "axioms": [
+        "propext"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic88_factorization",
+      "file": "lean/JanusAudit/KineticNormalization.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic88_integral_product",
+      "file": "lean/JanusAudit/KineticNormalization.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic89_radicals",
+      "file": "lean/JanusAudit/KineticNormalization.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic89_gaussian_cancel",
+      "file": "lean/JanusAudit/KineticNormalization.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic89_parameter_ratio",
+      "file": "lean/JanusAudit/KineticNormalization.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic88_integrable",
+      "file": "lean/JanusAudit/KineticGaussian.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic88_integral",
+      "file": "lean/JanusAudit/KineticGaussian.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic88_normalized",
+      "file": "lean/JanusAudit/KineticGaussian.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic88_normalization_iff",
+      "file": "lean/JanusAudit/KineticGaussian.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic88_nonneg_iff",
+      "file": "lean/JanusAudit/KineticNormalization.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.superthreshold_parameters",
+      "file": "lean/EnincaMath/SuperthresholdAttainment.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.superthreshold_profile_endpoints",
+      "file": "lean/EnincaMath/SuperthresholdAttainment.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.superthreshold_effective_defect",
+      "file": "lean/EnincaMath/SuperthresholdAttainment.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.superthreshold_witness_admissible",
+      "file": "lean/EnincaMath/SuperthresholdAttainment.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.superthreshold_terminal_increment",
+      "file": "lean/EnincaMath/SuperthresholdAttainment.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.superthreshold_terminal_abs",
+      "file": "lean/EnincaMath/SuperthresholdAttainment.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.superthreshold_attainment",
+      "file": "lean/EnincaMath/SuperthresholdAttainment.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.partial_mul",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.partial_add",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.material_add",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.conservative_eq_material",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.conservative_product",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.conservative_add",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.total_mass_of_species",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.fraction_of_conservative",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.water_and_liquid",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.species_balances_imply_fraction_rates",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.vacuum_source_zero",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.rate_signs",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.zero_velocity_affine",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.affine_species_witness",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.boundary_exit",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.SpeciesBalance.vacuum_arbitrary_rate",
+      "file": "lean/EnincaVortex/SpeciesBalance.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_frame_radii",
+      "file": "lean/JanusAudit/KineticMeasure.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_frame_det",
+      "file": "lean/JanusAudit/KineticMeasure.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_triple_apply",
+      "file": "lean/JanusAudit/KineticMeasure.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_triple_measurePreserving",
+      "file": "lean/JanusAudit/KineticMeasure.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_coords_apply",
+      "file": "lean/JanusAudit/KineticMeasure.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_coords_axis_not_injective",
+      "file": "lean/JanusAudit/KineticMeasure.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_coords_measurePreserving",
+      "file": "lean/JanusAudit/KineticMeasure.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_cartesian_integrable",
+      "file": "lean/JanusAudit/KineticMeasure.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.kinetic_cartesian_normalized",
+      "file": "lean/JanusAudit/KineticMeasure.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaMath.superthreshold_energy_bound",
+      "file": "lean/EnincaMath/SuperthresholdBound.lean",
+      "program_id": "enincamath",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.EnthalpyTransport.material_mul",
+      "file": "lean/EnincaVortex/EnthalpyTransport.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.EnthalpyTransport.material_comp",
+      "file": "lean/EnincaVortex/EnthalpyTransport.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.EnthalpyTransport.mixture_material_chain",
+      "file": "lean/EnincaVortex/EnthalpyTransport.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.EnthalpyTransport.species_enthalpy_balance",
+      "file": "lean/EnincaVortex/EnthalpyTransport.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.EnthalpyTransport.species_enthalpy_divided",
+      "file": "lean/EnincaVortex/EnthalpyTransport.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.momentum_transform",
+      "file": "lean/JanusAudit/MomentumAction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.momentum_transform_of_congruence",
+      "file": "lean/JanusAudit/MomentumAction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.timeReversal_momentum",
+      "file": "lean/JanusAudit/MomentumAction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.momentum_transform_timeReversal",
+      "file": "lean/JanusAudit/MomentumAction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.timeReversal_momentum_involutive",
+      "file": "lean/JanusAudit/MomentumAction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.timeReversal_momentum_fixed_iff",
+      "file": "lean/JanusAudit/MomentumAction.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.EnergyEnthalpy.kinetic_differentiable",
+      "file": "lean/EnincaVortex/EnergyEnthalpy.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.EnergyEnthalpy.kinetic_material",
+      "file": "lean/EnincaVortex/EnergyEnthalpy.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.EnergyEnthalpy.stress_power",
+      "file": "lean/EnincaVortex/EnergyEnthalpy.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.EnergyEnthalpy.kinetic_of_momentum",
+      "file": "lean/EnincaVortex/EnergyEnthalpy.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.EnergyEnthalpy.material_quotient",
+      "file": "lean/EnincaVortex/EnergyEnthalpy.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.EnergyEnthalpy.enthalpy_material",
+      "file": "lean/EnincaVortex/EnergyEnthalpy.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.EnergyEnthalpy.total_flux_split",
+      "file": "lean/EnincaVortex/EnergyEnthalpy.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.EnergyEnthalpy.total_iff_enthalpy",
+      "file": "lean/EnincaVortex/EnergyEnthalpy.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.charge_group_mul_generator",
+      "file": "lean/JanusAudit/ChargeConjugation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.charge_generator_mul_group",
+      "file": "lean/JanusAudit/ChargeConjugation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.charge_generator_conjugation",
+      "file": "lean/JanusAudit/ChargeConjugation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.charge_coadjoint_component",
+      "file": "lean/JanusAudit/ChargeConjugation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.charge_coadjoint_component_twice",
+      "file": "lean/JanusAudit/ChargeConjugation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.charge_coadjoint_negative_fixed_iff",
+      "file": "lean/JanusAudit/ChargeConjugation.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.TemperatureEquivalence.mixture_differentiable",
+      "file": "lean/EnincaVortex/TemperatureEquivalence.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.TemperatureEquivalence.internal_differentiable",
+      "file": "lean/EnincaVortex/TemperatureEquivalence.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.TemperatureEquivalence.enthalpy_internal",
+      "file": "lean/EnincaVortex/TemperatureEquivalence.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.TemperatureEquivalence.total_iff_temperature",
+      "file": "lean/EnincaVortex/TemperatureEquivalence.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.TemperatureEquivalence.temperature_iff_specific_source",
+      "file": "lean/EnincaVortex/TemperatureEquivalence.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.TemperatureEquivalence.temperature_iff_rate",
+      "file": "lean/EnincaVortex/TemperatureEquivalence.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.TemperatureEquivalence.temperature_zero_capacity_iff",
+      "file": "lean/EnincaVortex/TemperatureEquivalence.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.TemperatureEquivalence.temperature_no_latent_iff",
+      "file": "lean/EnincaVortex/TemperatureEquivalence.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_radial_einstein_gamma",
+      "file": "lean/JanusAudit/StaticRadialEinstein.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_radial_einstein_from_metric",
+      "file": "lean/JanusAudit/StaticRadialEinstein.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_radial_einstein_gradient",
+      "file": "lean/JanusAudit/StaticRadialEinstein.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_radial_einstein_affine_witness",
+      "file": "lean/JanusAudit/StaticRadialEinstein.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.CaloricPhase.literal_reduction",
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.CaloricPhase.enthalpy_from_state",
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.CaloricPhase.phase_hasDerivAt",
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.CaloricPhase.phase_residual",
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.CaloricPhase.phase_compatibility_iff",
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.CaloricPhase.mixture_hasDerivAt",
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.CaloricPhase.reference_gap",
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.CaloricPhase.gap_increment",
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.CaloricPhase.two_state_reference_obstruction",
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.CaloricPhase.constant_capacities_positive",
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.CaloricPhase.constant_positive_witness",
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.CaloricPhase.zero_temperature_residual",
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "EnincaVortex.CaloricPhase.constant_interior_witness",
+      "file": "lean/EnincaVortex/CaloricPhase.lean",
+      "program_id": "enincavortex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_weighted_radial_from_metric",
+      "file": "lean/JanusAudit/StaticDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_weighted_radial_balance",
+      "file": "lean/JanusAudit/StaticDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_weighted_radial_conservation_iff",
+      "file": "lean/JanusAudit/StaticDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_positive_radial_divergence",
+      "file": "lean/JanusAudit/StaticDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_positive_radial_conservation_iff",
+      "file": "lean/JanusAudit/StaticDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    },
+    {
+      "name": "JanusAudit.static_positive_zero_parameter_iff",
+      "file": "lean/JanusAudit/StaticDivergence.lean",
+      "program_id": "janus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "kernel_checked"
+    }
+  ],
+  "publication_packaging_changes": [
+    "lean/Audit.lean",
+    "lean/lake-manifest.json",
+    "lean/lakefile.lean",
+    "lean/programs.json"
+  ]
+}

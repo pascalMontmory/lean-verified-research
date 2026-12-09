@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "event_id": "fileproof-20261126002732-2512",
+  "verification_level": "level_2",
+  "level_2_valid": true,
+  "event_hash_valid": true,
+  "anchored": true,
+  "block_signature_verification": {
+    "available": true,
+    "valid": true,
+    "reason": "signature_valid"
+  },
+  "parent_link_verification": {
+    "available": true,
+    "valid": true,
+    "reason": "parent_hash_matches_previous_block",
+    "expected_parent_hash": "e4484391624ab752f9b7585c7b908a3de240e878e68466a7dbea3380a1880d2d",
+    "stored_parent_hash": "e4484391624ab752f9b7585c7b908a3de240e878e68466a7dbea3380a1880d2d"
+  },
+  "proof_summary": {
+    "hash": "3b9708a7ac1e95367834c9836be644182419382fead7f249060cfe0100a7f3c4",
+    "block_id": 28419401,
+    "timestamp": "2026-11-26 00:27:32+00"
+  },
+  "block": {
+    "block_id": 28419401,
+    "block_hash": "8403d18c12697b335fe4dca8c9d3c59b0b17947fa4540b7efbcca70771f6143d",
+    "parent_hash": "e4484391624ab752f9b7585c7b908a3de240e878e68466a7dbea3380a1880d2d",
+    "timestamp_utc": "2026-11-26 00:27:33.451437+00",
+    "canonical_timestamp_text": "2026-11-26T00:27:33.451437627+00:00",
+    "vdf_tau_total": 2040,
+    "vdf_tick_count": 100,
+    "event_ids_json": [
+      "fileproof-20261126002732-2512"
+    ],
+    "signature": "BQeh/qBuB2AlBx3vPBEFKyWHxvd5mxu8XmMqXOcbdUHfQHx9BvCqnEhMsBYkJXM6JBTw4qtcr+pNw1RPrGxLBQ=="
+  },
+  "verified_at": "2026-11-26T02:41:44+00:00"
+}
