@@ -124,8 +124,10 @@ conjecture is asserted. Likewise, the complexity results do not resolve P versus
 
 This publication is coordinated by **Pascal Montmory**. AI-assisted development,
 prior mathematical and physical sources, and existing credits are documented in
-[ATTRIBUTION.md](ATTRIBUTION.md). No blanket reuse licence is added to this initial
-publication; existing rights and credits remain applicable.
+[ATTRIBUTION.md](ATTRIBUTION.md). Original code is licensed under
+[Apache-2.0](LICENSE); original documentation under
+[CC BY 4.0](LICENSES/CC-BY-4.0.txt). See [licensing scope](LICENSING.md)
+for Markdown source copies, third-party material and historical records.
 
 [Source provenance](provenance/source-files.json) records imported revisions and
 file hashes. Historical Git dates are metadata, not independent public timestamp

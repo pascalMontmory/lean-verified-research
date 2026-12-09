@@ -32,8 +32,10 @@ leurs octets ne sont pas modifiés pour changer une attribution ou une date.
 La publication présente n’affirme aucune antériorité scientifique nouvelle
 sur la seule base d’un nom de projet, d’un commit ou d’un horodatage.
 
-Aucune licence générale de réutilisation n’est ajoutée à cette première
-publication. Les droits et crédits préexistants demeurent applicables.
+Le code original est publié sous [Apache-2.0](LICENSE), et la documentation
+originale sous [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Le [périmètre des licences](LICENSING.md)
+précise les copies Markdown et les exclusions : dépendances, contenus tiers
+et pièces historiques conservent leurs droits et crédits préexistants.
 
 The Threefry2x32 constants and 20-round design are credited to Salmon, Moraes, Dror and Shaw, *Parallel Random Numbers: As Easy as 1, 2, 3* (2011), [Random123 paper](https://www.thesalmons.org/john/random123/papers/random123sc11.pdf). The archived Pallas port and Montmory arithmetic optimization are separate from that original algorithm. The new Lean proofs certify the stated word/arithmetic model.
 

@@ -113,6 +113,9 @@ des métadonnées locales, pas des attestations publiques indépendantes.
 La présente publication est datée du 9 décembre 2026 ; elle ne rétrodate aucun résultat.
 
 Les crédits et limites sont précisés dans [ATTRIBUTION.md](ATTRIBUTION.md).
+Le code original est sous [Apache-2.0](LICENSE), et la documentation originale
+sous [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Le [périmètre des licences](LICENSING.md)
+précise le traitement des copies Markdown, contenus tiers et pièces historiques.
 Les dépôts de recherche privés et leurs historiques opérationnels ne sont pas
 nécessaires pour reproduire les preuves publiées.
 

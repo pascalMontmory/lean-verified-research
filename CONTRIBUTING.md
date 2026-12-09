@@ -47,5 +47,11 @@ generated copies independently of their sources.
 
 The existing timestamp receipts and source metadata are historical records.
 Corrections should be documented without rewriting those records or implying an
-earlier publication date. This repository’s initial publication does not grant
-a blanket reuse licence; consult [ATTRIBUTION.md](ATTRIBUTION.md).
+earlier publication date.
+
+Original code contributions are accepted under Apache-2.0; original explanatory
+documentation and illustrations under CC BY 4.0, according to [LICENSING.md](LICENSING.md).
+Submit only material you are entitled to contribute under those terms. Identify
+third-party material and retain its applicable notices and terms; discuss any
+licence exception before inclusion. Attribution and scientific provenance remain
+required as described in [ATTRIBUTION.md](ATTRIBUTION.md).
