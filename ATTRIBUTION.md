@@ -34,3 +34,7 @@ sur la seule base d’un nom de projet, d’un commit ou d’un horodatage.
 
 Aucune licence générale de réutilisation n’est ajoutée à cette première
 publication. Les droits et crédits préexistants demeurent applicables.
+
+The Threefry2x32 constants and 20-round design are credited to Salmon, Moraes, Dror and Shaw, *Parallel Random Numbers: As Easy as 1, 2, 3* (2011), [Random123 paper](https://www.thesalmons.org/john/random123/papers/random123sc11.pdf). The archived Pallas port and Montmory arithmetic optimization are separate from that original algorithm. The new Lean proofs certify the stated word/arithmetic model.
+
+Pearson's statistic and Cauchy–Schwarz are classical results. The radar module follows the archive's explicit absolute-amplitude ISLR convention. The Sobol-related lemma is only invertibility of a digital XOR shift; no credit for inventing Sobol sequences or Threefry is claimed.

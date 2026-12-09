@@ -2,9 +2,9 @@
 
 [Accueil](../README.fr.md) · [English overview](../README.md) · [Vérification](../verification/latest.json)
 
-145 théorèmes. Les types Lean définissent les domaines et hypothèses exacts.
+200 théorèmes. Les types Lean définissent les domaines et hypothèses exacts.
 
-Ce catalogue porte uniquement sur les énoncés Lean ci-dessous. La [matrice de couverture TACM](tacm-coverage.md) distingue les formules vérifiées, les contre-exemples et les parties encore non formalisées. Il ne certifie aucun PRNG comme aléatoire, indépendant ou sûr.
+La [matrice TACM](tacm-coverage.md) distingue les formules vérifiées et les parties restantes. Voir aussi les [résultats Pallas, Threefry, χ² et radar](prng-pallas-and-tests.md). Aucun générateur n’est certifié indépendant ou sûr par ce catalogue.
 
 ## Allocation
 
@@ -63,6 +63,17 @@ Exact bridge-gap cancellation, failure of product-score domination, failure of h
 - [`PRNG.DiagnosticObstructions.historicalMax_monotone`](../lean/PRNG/DiagnosticObstructions.lean#L42)
 - [`PRNG.DiagnosticObstructions.historicalMax_step`](../lean/PRNG/DiagnosticObstructions.lean#L33)
 - [`PRNG.DiagnosticObstructions.product_score_does_not_imply_componentwise_improvement`](../lean/PRNG/DiagnosticObstructions.lean#L22)
+
+## DropoutIndex
+
+Injectivity of two-layer reserved word addresses, explicit no-wrap condition and reversibility of the digital XOR shift used in Sobol applications. No mask independence, key-splitting semantics, Gray-code recurrence or Sobol discrepancy theorem.
+
+[Source intégrale](../lean/PRNG/DropoutIndex.lean)
+
+- [`PRNG.DropoutIndex.digital_shift_injective`](../lean/PRNG/DropoutIndex.lean#L37)
+- [`PRNG.DropoutIndex.digital_shift_inverse`](../lean/PRNG/DropoutIndex.lean#L32)
+- [`PRNG.DropoutIndex.no_uint64_wrap`](../lean/PRNG/DropoutIndex.lean#L25)
+- [`PRNG.DropoutIndex.reserved_address_injective`](../lean/PRNG/DropoutIndex.lean#L11)
 
 ## Entropy
 
@@ -181,6 +192,20 @@ Finite image cardinality, uniform event mass, support-dependent TV lower bound, 
 - [`PRNG.FiniteSupport.truncated_output_collision`](../lean/PRNG/FiniteSupport.lean#L68)
 - [`PRNG.FiniteSupport.uniform_event`](../lean/PRNG/FiniteSupport.lean#L21)
 
+## FlowMSE
+
+Full finite seed-law mean-bias and MSE guarantees using every marginal and every ordered off-diagonal time-pair total-variation distance to the reference product law. No Markov or stationarity assumption; diagnostics do not automatically bound these distances.
+
+[Source intégrale](../lean/PRNG/FlowMSE.lean)
+
+- [`PRNG.FlowMSE.cross_bound`](../lean/PRNG/FlowMSE.lean#L94)
+- [`PRNG.FlowMSE.diagonal_bound`](../lean/PRNG/FlowMSE.lean#L76)
+- [`PRNG.FlowMSE.marginal_bias`](../lean/PRNG/FlowMSE.lean#L43)
+- [`PRNG.FlowMSE.mean_bias_bound`](../lean/PRNG/FlowMSE.lean#L50)
+- [`PRNG.FlowMSE.mse_all_pairs_bound`](../lean/PRNG/FlowMSE.lean#L150)
+- [`PRNG.FlowMSE.mse_expansion`](../lean/PRNG/FlowMSE.lean#L123)
+- [`PRNG.FlowMSE.rectangle_product_bounds`](../lean/PRNG/FlowMSE.lean#L11)
+
 ## HistogramCounterexample
 
 Explicit three-seed law with estimator variance 1/24 and a positive-probability balanced histogram; exact transition counts/rows and polynomial giving gap 5/6. Refutes the historical universal chi-square/gap variance bound.
@@ -209,6 +234,29 @@ Kernel-evaluated exhaustive certificate for all 2047 low-bit differences and uni
 - [`PRNG.LCGRecovery.minimum_witness`](../lean/PRNG/LCGRecovery.lean#L41)
 - [`PRNG.LCGRecovery.ordered_collision_impossible`](../lean/PRNG/LCGRecovery.lean#L45)
 - [`PRNG.LCGRecovery.two_outputs_injective`](../lean/PRNG/LCGRecovery.lean#L69)
+
+## LawOperations
+
+Finite pushforward and product laws, with exact expectation identities. No assumption of generator independence is inserted.
+
+[Source intégrale](../lean/PRNG/LawOperations.lean)
+
+- [`PRNG.FiniteLaw.expectation_bind`](../lean/PRNG/LawOperations.lean#L31)
+- [`PRNG.FiniteLaw.expectation_map`](../lean/PRNG/LawOperations.lean#L43)
+- [`PRNG.FiniteLaw.expectation_point`](../lean/PRNG/LawOperations.lean#L26)
+- [`PRNG.FiniteLaw.expectation_product`](../lean/PRNG/LawOperations.lean#L49)
+- [`PRNG.FiniteLaw.expectation_sum`](../lean/PRNG/LawOperations.lean#L61)
+
+## MarkovOptimization
+
+Injective encoding of transition pairs and equality of finite histogram counts; uniform propagation identity; exact proof that appending negatives then truncating to the original length adds no antithetic samples. No floating-point/runtime guarantee.
+
+[Source intégrale](../lean/PRNG/MarkovOptimization.lean)
+
+- [`PRNG.MarkovOptimization.encoded_count_eq`](../lean/PRNG/MarkovOptimization.lean#L20)
+- [`PRNG.MarkovOptimization.full_length_antithetic_noop`](../lean/PRNG/MarkovOptimization.lean#L39)
+- [`PRNG.MarkovOptimization.pair_code_injective`](../lean/PRNG/MarkovOptimization.lean#L11)
+- [`PRNG.MarkovOptimization.uniform_propagation_row_sum`](../lean/PRNG/MarkovOptimization.lean#L33)
 
 ## MixerCollision
 
@@ -254,6 +302,48 @@ Four invariant-subspace identities for the written overlapping-pair covariance o
 - [`PRNG.OverlapCovariance.doubly_centered_eigen_one`](../lean/PRNG/OverlapCovariance.lean#L44)
 - [`PRNG.OverlapCovariance.symmetric_eigen_two`](../lean/PRNG/OverlapCovariance.lean#L34)
 
+## PallasArithmetic
+
+Exact specialized carry for x*(1+2*(x mod 2)), x<2^32, and injectivity of tiled addresses. Natural-number model; no JAX/XLA or native TPU execution proof.
+
+[Source intégrale](../lean/PRNG/PallasArithmetic.lean)
+
+- [`PRNG.PallasArithmetic.specialized_high_bound`](../lean/PRNG/PallasArithmetic.lean#L22)
+- [`PRNG.PallasArithmetic.specialized_product_exact`](../lean/PRNG/PallasArithmetic.lean#L13)
+- [`PRNG.PallasArithmetic.tiled_index_injective`](../lean/PRNG/PallasArithmetic.lean#L29)
+
+## Pearson
+
+Pearson statistic nonnegativity, zero characterization with strictly positive expectations, expansions, frequency scaling and empirical L1 discrepancy bound. Expected statistic q-1 is conditional on explicit count moments. No chi-square convergence, p-value calibration or unknown stream-law bound.
+
+[Source intégrale](../lean/PRNG/Pearson.lean)
+
+- [`PRNG.Pearson.expansion`](../lean/PRNG/Pearson.lean#L29)
+- [`PRNG.Pearson.expectation_from_count_moments`](../lean/PRNG/Pearson.lean#L62)
+- [`PRNG.Pearson.frequency_identity`](../lean/PRNG/Pearson.lean#L49)
+- [`PRNG.Pearson.l1_squared_le_uniform_pearson`](../lean/PRNG/Pearson.lean#L84)
+- [`PRNG.Pearson.nonneg`](../lean/PRNG/Pearson.lean#L12)
+- [`PRNG.Pearson.uniform_expansion`](../lean/PRNG/Pearson.lean#L38)
+- [`PRNG.Pearson.zero_iff`](../lean/PRNG/Pearson.lean#L15)
+
+## RadarDiagnostics
+
+Finite real correlation energy, Cauchy-Schwarz, scaling and PSLR/absolute-amplitude ISLR bounds. The ratio upper bounds require explicit sidelobe bounds. Includes the algebraic fs-squared difference between periodogram scales; no FFT, spectral-density normalization or radar/sonar performance certification.
+
+[Source intégrale](../lean/PRNG/RadarDiagnostics.lean)
+
+- [`PRNG.RadarDiagnostics.correlation_cauchy_schwarz`](../lean/PRNG/RadarDiagnostics.lean#L25)
+- [`PRNG.RadarDiagnostics.correlation_scale`](../lean/PRNG/RadarDiagnostics.lean#L29)
+- [`PRNG.RadarDiagnostics.energy_nonneg`](../lean/PRNG/RadarDiagnostics.lean#L22)
+- [`PRNG.RadarDiagnostics.islr_nonneg`](../lean/PRNG/RadarDiagnostics.lean#L44)
+- [`PRNG.RadarDiagnostics.peak_nonneg`](../lean/PRNG/RadarDiagnostics.lean#L37)
+- [`PRNG.RadarDiagnostics.periodogram_scale_relation`](../lean/PRNG/RadarDiagnostics.lean#L69)
+- [`PRNG.RadarDiagnostics.pslr_le_islr`](../lean/PRNG/RadarDiagnostics.lean#L47)
+- [`PRNG.RadarDiagnostics.pslr_nonneg`](../lean/PRNG/RadarDiagnostics.lean#L41)
+- [`PRNG.RadarDiagnostics.ratio_bounds`](../lean/PRNG/RadarDiagnostics.lean#L54)
+- [`PRNG.RadarDiagnostics.zero_energy_convention`](../lean/PRNG/RadarDiagnostics.lean#L65)
+- [`PRNG.RadarDiagnostics.zero_lag_energy`](../lean/PRNG/RadarDiagnostics.lean#L19)
+
 ## ReplicatedEstimates
 
 Exact descriptive mean, sample-variance and MSE formulas, affine transformation and bias invisible to variance. Replicates need not be Gaussian or independent for these identities.
@@ -270,6 +360,23 @@ Exact descriptive mean, sample-variance and MSE formulas, affine transformation 
 - [`PRNG.ReplicatedEstimates.sampleVariance_shift`](../lean/PRNG/ReplicatedEstimates.lean#L63)
 - [`PRNG.ReplicatedEstimates.squared_error_decomposition`](../lean/PRNG/ReplicatedEstimates.lean#L68)
 - [`PRNG.ReplicatedEstimates.zero_variance_positive_mse`](../lean/PRNG/ReplicatedEstimates.lean#L107)
+
+## Threefry
+
+BitVec32 inverse of the ARX mix for the archived rotations, injectivity of key additions and of the 20-round 64-bit block with explicit subkeys. The 32-bit XOR fold has a collision; block injectivity does not certify the folded PRNG or cryptographic quality. Threefry is credited to Random123.
+
+[Source intégrale](../lean/PRNG/Threefry.lean)
+
+- [`PRNG.Threefry.add_key_injective`](../lean/PRNG/Threefry.lean#L64)
+- [`PRNG.Threefry.block20_injective`](../lean/PRNG/Threefry.lean#L99)
+- [`PRNG.Threefry.group_mix_injective`](../lean/PRNG/Threefry.lean#L78)
+- [`PRNG.Threefry.mix_injective`](../lean/PRNG/Threefry.lean#L56)
+- [`PRNG.Threefry.rotate_inverse_general`](../lean/PRNG/Threefry.lean#L21)
+- [`PRNG.Threefry.rotation_inverse`](../lean/PRNG/Threefry.lean#L40)
+- [`PRNG.Threefry.stages_injective`](../lean/PRNG/Threefry.lean#L89)
+- [`PRNG.Threefry.unmix_mix`](../lean/PRNG/Threefry.lean#L53)
+- [`PRNG.Threefry.xor_cancel`](../lean/PRNG/Threefry.lean#L14)
+- [`PRNG.Threefry.xor_fold_collision`](../lean/PRNG/Threefry.lean#L105)
 
 ## TimeBudget
 
@@ -304,3 +411,14 @@ Finite weighted geometric sums and the variance bound derived from an explicit c
 - [`PRNG.VarianceBounds.geometric_bound`](../lean/PRNG/VarianceBounds.lean#L20)
 - [`PRNG.VarianceBounds.geometric_identity`](../lean/PRNG/VarianceBounds.lean#L12)
 - [`PRNG.VarianceBounds.weighted_geometric_bound`](../lean/PRNG/VarianceBounds.lean#L27)
+
+## WideMultiply
+
+Exact natural-number decomposition of portable 16-bit partial products, high-word quotient and bounds on t/u for 16-bit limbs. No whole-program compiler equivalence.
+
+[Source intégrale](../lean/PRNG/WideMultiply.lean)
+
+- [`PRNG.WideMultiply.high_eq_quotient`](../lean/PRNG/WideMultiply.lean#L26)
+- [`PRNG.WideMultiply.intermediate_bounds`](../lean/PRNG/WideMultiply.lean#L32)
+- [`PRNG.WideMultiply.low_part_bound`](../lean/PRNG/WideMultiply.lean#L23)
+- [`PRNG.WideMultiply.partial_product_decomposition`](../lean/PRNG/WideMultiply.lean#L12)

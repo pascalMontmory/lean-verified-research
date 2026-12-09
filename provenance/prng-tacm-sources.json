@@ -108,6 +108,67 @@
       "last_git_change": [],
       "working_file_modified": true,
       "role": "Historical formula inventory or bibliography; not itself a Lean proof."
+    },
+    {
+      "repository": "pascalMontmory/montmory-prng-research",
+      "path": "studies/tpu-opt-2026-10-21/montmory-tpu-opt/kernels.py",
+      "sha256": "9540a50c8bcecf15ee76418d32eac94f0f831ff6cc12894e1c3bc14d851a5fc4",
+      "public_revision_checked": "fa3ab8758d651792570ddc20f3f9a927679e343f",
+      "public_git_blob_sha": "ef6fe7fcf15f7bad7cfbc1e758ecca91ef3a0ca6",
+      "public_blob_matches_local": true,
+      "public_source_url": "https://github.com/pascalMontmory/montmory-prng-research/blob/fa3ab8758d651792570ddc20f3f9a927679e343f/studies/tpu-opt-2026-10-21/montmory-tpu-opt/kernels.py",
+      "role": "Archived implementation inspiring the new mathematical formalization; not itself Lean-verified."
+    },
+    {
+      "repository": "pascalMontmory/montmory-prng-research",
+      "path": "studies/tpu-opt-2026-10-21/montmory-tpu-opt/montmory_jax.py",
+      "sha256": "b6165bc908808708ee8466abe33a66efea75ca2a41ba765012f042e051ace8ab",
+      "public_revision_checked": "fa3ab8758d651792570ddc20f3f9a927679e343f",
+      "public_git_blob_sha": "79a9e193abcac5298d357caa584062edf43b4e4f",
+      "public_blob_matches_local": true,
+      "public_source_url": "https://github.com/pascalMontmory/montmory-prng-research/blob/fa3ab8758d651792570ddc20f3f9a927679e343f/studies/tpu-opt-2026-10-21/montmory-tpu-opt/montmory_jax.py",
+      "role": "Archived implementation inspiring the new mathematical formalization; not itself Lean-verified."
+    },
+    {
+      "repository": "pascalMontmory/montmory-prng-research",
+      "path": "applications/dropout/dropout.py",
+      "sha256": "e4e160e5c7e4474163ac3aa6cfc51c4d71ee78a880c9223eb2cd4964aa535d48",
+      "public_revision_checked": "fa3ab8758d651792570ddc20f3f9a927679e343f",
+      "public_git_blob_sha": "58dc612f31c75cdd0d8af4a3ad5a0ae1cf7d55c6",
+      "public_blob_matches_local": true,
+      "public_source_url": "https://github.com/pascalMontmory/montmory-prng-research/blob/fa3ab8758d651792570ddc20f3f9a927679e343f/applications/dropout/dropout.py",
+      "role": "Archived implementation inspiring the new mathematical formalization; not itself Lean-verified."
+    },
+    {
+      "repository": "pascalMontmory/montmory-prng-research",
+      "path": "applications/sobol/reference.py",
+      "sha256": "cbd946916d30ce4af98b595a360f854c76172d09ce54420c803b60695682b664",
+      "public_revision_checked": "fa3ab8758d651792570ddc20f3f9a927679e343f",
+      "public_git_blob_sha": "c28a087d34932ac4cf02bdcf6cb1569578044e45",
+      "public_blob_matches_local": true,
+      "public_source_url": "https://github.com/pascalMontmory/montmory-prng-research/blob/fa3ab8758d651792570ddc20f3f9a927679e343f/applications/sobol/reference.py",
+      "role": "Archived implementation inspiring the new mathematical formalization; not itself Lean-verified."
+    },
+    {
+      "repository": "pascalMontmory/cryptovar",
+      "path": "modules/prng/src/prng_core.py",
+      "local_checkout_revision": "d63ca6b7eece1e17c7746361d1728d262e668942",
+      "sha256": "bb4d83c49ece76c7c3f6b7a65bde9aa8b9612244a5d6fefc3535229867ca6c6b",
+      "role": "Local working-file formulas inspected on 2026-12-09; containing checkout revision is not asserted to contain these exact bytes. Private implementation not copied into this archive."
+    },
+    {
+      "repository": "pascalMontmory/cryptovar",
+      "path": "modules/radar/src/radar_metrics.py",
+      "local_checkout_revision": "d63ca6b7eece1e17c7746361d1728d262e668942",
+      "sha256": "7fe01b70492dab550d8deabf130942a12bfd0d1912b10bf6e66737c66711eee2",
+      "role": "Local working-file formulas inspected on 2026-12-09; containing checkout revision is not asserted to contain these exact bytes. Private implementation not copied into this archive."
+    },
+    {
+      "repository": "pascalMontmory/cryptovar",
+      "path": "modules/var/src/engines.py",
+      "local_checkout_revision": "d63ca6b7eece1e17c7746361d1728d262e668942",
+      "sha256": "e561ea02d333ca11947c80f0275a9b43ec71655cb499274ad93c082ecc1219c4",
+      "role": "Local working-file formulas inspected on 2026-12-09; containing checkout revision is not asserted to contain these exact bytes. Private implementation not copied into this archive."
     }
   ],
   "private_repository_inventory": {

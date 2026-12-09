@@ -20,7 +20,7 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "3b50f8d094489315c8092cdfeac1cc5a8db7f3cffe973278b62bb47760bf06c4",
-      "published_sha256": "a72e09149df752df04e3e3f6fa6faf8ba25aa7199a548e0b5a1c0a5f6c1fab7f",
+      "published_sha256": "064838099ab009c7931d0501cf9b69bef0b8a95da1a7b60001f6ab7f346add70",
       "byte_identical": false,
       "publication_change": "Packaging-only adaptation: combined programme roots, complete theorem inventory and axiom audit including the PRNG/TACM and TwinTransfer update."
     },
@@ -2095,7 +2095,7 @@
       "file": "lean/PRNG.lean",
       "source_kind": "New Lean formalization in this public archive",
       "formalization_date": "2026-12-09",
-      "published_sha256": "7c87a9d328572f993f1cc579c4c392df0017eb86e057e4daafa849dc48219fc5",
+      "published_sha256": "68a68e739dfb6041f131c26adb958f9d3c6e774ab4923dfc573e154ec0e2fedd",
       "inspiration_index": "provenance/prng-tacm-sources.json",
       "historical_timestamp_coverage": false
     },
@@ -2272,6 +2272,78 @@
       "source_kind": "New Lean formalization in this public archive",
       "formalization_date": "2026-12-09",
       "published_sha256": "3460b77eeeacbf3f735a077036f33ca3d6da6797e1bcb74cc3dad25360e11d07",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/LawOperations.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "96de5431db34357b072684843d16542d8d0bc1a808281289432308d61e21f47a",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/FlowMSE.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "2cf67a1b9121bb97c549ff71274d76aad471f642793a4d4d0ff7d5954db1744a",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/PallasArithmetic.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "6bf03e275716ca79a15a3bcd110d8da3554a10c5d69be99dcb9d74a48f4fd429",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/MarkovOptimization.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "bbf22ffd261805c8d86eb4b5dd5feda13c9d575720502c4cad78b9a2ce8ec2a8",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/Threefry.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "47dca51eb8a4988cd927888ed95f40e4eaf37a501ca8a1e06f1762f4d757b4cc",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/WideMultiply.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "70d2822da5832e8fc13874a6ef82e940c0630c53be7debad2f4f7055417f36e9",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/Pearson.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "a2e718c4bb81e6d151c9edaa8c52fba8bf2173ee211af86bd25446a37670adfc",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/RadarDiagnostics.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "dfb9aeb3a0da9596326b3834764abb6893f80222564c41933c2ad728e148ab99",
+      "inspiration_index": "provenance/prng-tacm-sources.json",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/PRNG/DropoutIndex.lean",
+      "source_kind": "New Lean formalization in this public archive",
+      "formalization_date": "2026-12-09",
+      "published_sha256": "8bb21f85a5599bc1fc3e9a8a293330b1aca4a60e675cbe0521474f081b4d487f",
       "inspiration_index": "provenance/prng-tacm-sources.json",
       "historical_timestamp_coverage": false
     }

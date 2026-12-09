@@ -1,9 +1,9 @@
 # TACM — couverture des formules et limites de la formalisation
 
-[Accueil](../README.fr.md) · [Catalogue des 145 énoncés PRNG/TACM](prng-tacm.md) · [Sources](../provenance/prng-tacm-sources.json)
+[Accueil](../README.fr.md) · [Catalogue des 200 énoncés PRNG/TACM](prng-tacm.md) · [Sources](../provenance/prng-tacm-sources.json)
 
 **État du 9 décembre 2026 : audit des familles retrouvées, formalisation partielle du corpus complet.**
-Les 145 théorèmes et lemmes PRNG/TACM publiés sont contrôlés par Lean. Ce nombre
+Les 200 théorèmes et lemmes PRNG/TACM publiés sont contrôlés par Lean. Ce nombre
 ne signifie pas que les 19 familles TACM 2.0, les 23 sections v1.1 ou les
 15 formules v1.0b sont intégralement démontrées en Lean. Plusieurs anciennes
 garanties sont fausses ; d’autres nécessitent encore une formalisation
@@ -48,7 +48,7 @@ Lean vérifie les déductions ; ces fichiers ne démontrent pas les hypothèses
 | T6 — Mémoire cachée et non-normalité | **Certificats finis vérifiés.** [Cycle 0011 : paires uniformes et défaut d’indépendance des triplets](../lean/PRNG/DiagnosticObstructions.lean) ; [opérateur à quatre états, moyenne en deux pas mais pas en un](../lean/PRNG/NonNormalChain.lean). | Pas de développement général des processus conditionnels ni de formalisation séparée du spectre de cet opérateur. |
 | T7 — Approximation markovienne | **Partiel.** [Contraction des noyaux, perturbation, somme des erreurs entre lois intermédiaires, borne sur les observables](../lean/PRNG/FiniteKernel.lean). | Construction des lois de chemins et démonstration que les défauts conditionnels du texte donnent les hypothèses de chaque étape non formalisées. |
 | T8 — Variance sous dépendance contrôlée | **Partiel.** [Somme géométrique pondérée et borne issue d’une identité/décroissance des covariances](../lean/PRNG/VarianceBounds.lean), [Popoviciu](../lean/PRNG/FiniteLaw.lean), [Chebyshev avec biais](../lean/PRNG/FiniteProbability.lean). | Déduction depuis une chaîne stationnaire et une contraction L², identification spectrale réversible, contraction de Dobrushin et budget complet d’échantillonnage non formalisés. |
-| T9 — Biais et MSE via les lois du flux | **Partiel.** [Borne d’oscillation en TV et identité biais–variance](../lean/PRNG/FiniteLaw.lean). | Construction des marginales/paires, développement de la MSE complète du flux et borne quantifiée par diamètre des bacs non formalisés. |
+| T9 — Biais et MSE via les lois du flux | **Vérifié pour un espace fini de seeds et de sorties.** [Construction des marginales et lois de paires](../lean/PRNG/LawOperations.lean), [biais, développement exact de MSE et borne utilisant toutes les paires](../lean/PRNG/FlowMSE.lean). | Les distances TV doivent être établies sur les vraies lois ; un histogramme observé ne les fournit pas. Extension aux sorties continues et terme de diamètre des bacs non formalisés. |
 | T10 — Paires chevauchantes | **Partiel.** [Quatre identités de sous-espaces pour l’opérateur de covariance écrit](../lean/PRNG/OverlapCovariance.lean). | Dérivation de cette covariance, dimensions et complétude, TCL, loi limite en mélange de χ² et espérance finie non formalisés. Aucune loi asymptotique n’est présentée comme une loi exacte à taille finie. |
 | T11 — Variance d’une variance | **Partiel.** [Réduction algébrique depuis les identités de moments explicitement supposées](../lean/PRNG/MomentReduction.lean) ; [identités descriptives des réplications](../lean/PRNG/ReplicatedEstimates.lean). | Déduction des moments depuis l’indépendance IID et lois continues non formalisées. |
 | T12 — Calibration et biais invisible | **Partiel.** [Invariance de la variance par translation, MSE et biais, exemple de variance nulle](../lean/PRNG/ReplicatedEstimates.lean) ; [identité CDF d’un mélange d’intervalles pour le PIT discret randomisé](../lean/PRNG/CalibrationIntervals.lean). | Loi χ² gaussienne, intégrale de l’inverse de variance, construction probabiliste complète du PIT et indépendance de l’uniforme auxiliaire non formalisées. |
@@ -93,7 +93,7 @@ la garantie universelle sur les lois de seeds, sans prétendre être lui-même I
 | Section | Couverture et statut |
 | --- | --- |
 | 1 — Mesures empiriques | Lois finies explicites : T1/T9 partiels ; aucune confusion entre seed fixe et loi aléatoire. |
-| 2 — χ² marginal | Définition du diagnostic ; calibration multinomiale asymptotique non formalisée. |
+| 2 — χ² marginal | [Identités de Pearson, cas nul, fréquences et borne L1](../lean/PRNG/Pearson.lean) vérifiés. Espérance q−1 sous hypothèses explicites de moments. Calibration multinomiale asymptotique et p-valeurs non formalisées. |
 | 3 — Carte χ² 2D | Algèbre de covariance T10 partielle ; loi de référence des paires chevauchantes non certifiée par Lean. |
 | 4 — Gap projeté | Obstructions finies T6 ; conclusions générales de mélange non établies. |
 | 5 — Instabilité inter-seed | Descriptif ; équivalence/comparaison des normes non formalisée. |
@@ -137,7 +137,7 @@ certificats entiers Python/C. Les preuves PRNG/TACM de cette version sont
 de nouvelles formalisations du 9 décembre 2026, avec assistance Codex.
 
 Les résultats classiques gardent leur attribution : variance et biais,
-Popoviciu, Markov/Chebyshev, union/Bonferroni, entropie finie, allocation
+Popoviciu, Pearson, Cauchy–Schwarz, Markov/Chebyshev, union/Bonferroni, entropie finie, allocation
 de type Neyman et formulation convexe de l’Expected Shortfall. La version
 publique n’en revendique pas l’invention. La calibration χ² de la variance
 exige un modèle normal approprié ; voir aussi le
@@ -147,3 +147,5 @@ La minimisation définissant l’ES avec atomes est attribuée à
 
 Les pièces Securaw/OTS historiques ne couvrent pas ces nouveaux fichiers.
 Leur date de publication est celle de cette version GitHub, sans rétrodatation.
+
+Les [modules Pallas/Threefry, multiplication, dropout et radar](prng-pallas-and-tests.md) étendent ce corpus avec leurs hypothèses propres. La preuve du bloc Threefry ne concerne pas la sécurité de sa sortie tronquée.

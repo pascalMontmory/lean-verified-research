@@ -8120,6 +8120,124 @@
         "PRNG.VarianceBounds.geometric_identity",
         "PRNG.VarianceBounds.weighted_geometric_bound"
       ]
+    },
+    {
+      "file": "lean/PRNG/LawOperations.lean",
+      "program_id": "prng-tacm",
+      "scope": "Finite pushforward and product laws, with exact expectation identities. No assumption of generator independence is inserted.",
+      "declarations": [
+        "PRNG.FiniteLaw.expectation_bind",
+        "PRNG.FiniteLaw.expectation_map",
+        "PRNG.FiniteLaw.expectation_point",
+        "PRNG.FiniteLaw.expectation_product",
+        "PRNG.FiniteLaw.expectation_sum"
+      ]
+    },
+    {
+      "file": "lean/PRNG/FlowMSE.lean",
+      "program_id": "prng-tacm",
+      "scope": "Full finite seed-law mean-bias and MSE guarantees using every marginal and every ordered off-diagonal time-pair total-variation distance to the reference product law. No Markov or stationarity assumption; diagnostics do not automatically bound these distances.",
+      "declarations": [
+        "PRNG.FlowMSE.cross_bound",
+        "PRNG.FlowMSE.diagonal_bound",
+        "PRNG.FlowMSE.marginal_bias",
+        "PRNG.FlowMSE.mean_bias_bound",
+        "PRNG.FlowMSE.mse_all_pairs_bound",
+        "PRNG.FlowMSE.mse_expansion",
+        "PRNG.FlowMSE.rectangle_product_bounds"
+      ]
+    },
+    {
+      "file": "lean/PRNG/PallasArithmetic.lean",
+      "program_id": "prng-tacm",
+      "scope": "Exact specialized carry for x*(1+2*(x mod 2)), x<2^32, and injectivity of tiled addresses. Natural-number model; no JAX/XLA or native TPU execution proof.",
+      "declarations": [
+        "PRNG.PallasArithmetic.specialized_high_bound",
+        "PRNG.PallasArithmetic.specialized_product_exact",
+        "PRNG.PallasArithmetic.tiled_index_injective"
+      ]
+    },
+    {
+      "file": "lean/PRNG/MarkovOptimization.lean",
+      "program_id": "prng-tacm",
+      "scope": "Injective encoding of transition pairs and equality of finite histogram counts; uniform propagation identity; exact proof that appending negatives then truncating to the original length adds no antithetic samples. No floating-point/runtime guarantee.",
+      "declarations": [
+        "PRNG.MarkovOptimization.encoded_count_eq",
+        "PRNG.MarkovOptimization.full_length_antithetic_noop",
+        "PRNG.MarkovOptimization.pair_code_injective",
+        "PRNG.MarkovOptimization.uniform_propagation_row_sum"
+      ]
+    },
+    {
+      "file": "lean/PRNG/Threefry.lean",
+      "program_id": "prng-tacm",
+      "scope": "BitVec32 inverse of the ARX mix for the archived rotations, injectivity of key additions and of the 20-round 64-bit block with explicit subkeys. The 32-bit XOR fold has a collision; block injectivity does not certify the folded PRNG or cryptographic quality. Threefry is credited to Random123.",
+      "declarations": [
+        "PRNG.Threefry.add_key_injective",
+        "PRNG.Threefry.block20_injective",
+        "PRNG.Threefry.group_mix_injective",
+        "PRNG.Threefry.mix_injective",
+        "PRNG.Threefry.rotate_inverse_general",
+        "PRNG.Threefry.rotation_inverse",
+        "PRNG.Threefry.stages_injective",
+        "PRNG.Threefry.unmix_mix",
+        "PRNG.Threefry.xor_cancel",
+        "PRNG.Threefry.xor_fold_collision"
+      ]
+    },
+    {
+      "file": "lean/PRNG/WideMultiply.lean",
+      "program_id": "prng-tacm",
+      "scope": "Exact natural-number decomposition of portable 16-bit partial products, high-word quotient and bounds on t/u for 16-bit limbs. No whole-program compiler equivalence.",
+      "declarations": [
+        "PRNG.WideMultiply.high_eq_quotient",
+        "PRNG.WideMultiply.intermediate_bounds",
+        "PRNG.WideMultiply.low_part_bound",
+        "PRNG.WideMultiply.partial_product_decomposition"
+      ]
+    },
+    {
+      "file": "lean/PRNG/Pearson.lean",
+      "program_id": "prng-tacm",
+      "scope": "Pearson statistic nonnegativity, zero characterization with strictly positive expectations, expansions, frequency scaling and empirical L1 discrepancy bound. Expected statistic q-1 is conditional on explicit count moments. No chi-square convergence, p-value calibration or unknown stream-law bound.",
+      "declarations": [
+        "PRNG.Pearson.expansion",
+        "PRNG.Pearson.expectation_from_count_moments",
+        "PRNG.Pearson.frequency_identity",
+        "PRNG.Pearson.l1_squared_le_uniform_pearson",
+        "PRNG.Pearson.nonneg",
+        "PRNG.Pearson.uniform_expansion",
+        "PRNG.Pearson.zero_iff"
+      ]
+    },
+    {
+      "file": "lean/PRNG/RadarDiagnostics.lean",
+      "program_id": "prng-tacm",
+      "scope": "Finite real correlation energy, Cauchy-Schwarz, scaling and PSLR/absolute-amplitude ISLR bounds. The ratio upper bounds require explicit sidelobe bounds. Includes the algebraic fs-squared difference between periodogram scales; no FFT, spectral-density normalization or radar/sonar performance certification.",
+      "declarations": [
+        "PRNG.RadarDiagnostics.correlation_cauchy_schwarz",
+        "PRNG.RadarDiagnostics.correlation_scale",
+        "PRNG.RadarDiagnostics.energy_nonneg",
+        "PRNG.RadarDiagnostics.islr_nonneg",
+        "PRNG.RadarDiagnostics.peak_nonneg",
+        "PRNG.RadarDiagnostics.periodogram_scale_relation",
+        "PRNG.RadarDiagnostics.pslr_le_islr",
+        "PRNG.RadarDiagnostics.pslr_nonneg",
+        "PRNG.RadarDiagnostics.ratio_bounds",
+        "PRNG.RadarDiagnostics.zero_energy_convention",
+        "PRNG.RadarDiagnostics.zero_lag_energy"
+      ]
+    },
+    {
+      "file": "lean/PRNG/DropoutIndex.lean",
+      "program_id": "prng-tacm",
+      "scope": "Injectivity of two-layer reserved word addresses, explicit no-wrap condition and reversibility of the digital XOR shift used in Sobol applications. No mask independence, key-splitting semantics, Gray-code recurrence or Sobol discrepancy theorem.",
+      "declarations": [
+        "PRNG.DropoutIndex.digital_shift_injective",
+        "PRNG.DropoutIndex.digital_shift_inverse",
+        "PRNG.DropoutIndex.no_uint64_wrap",
+        "PRNG.DropoutIndex.reserved_address_injective"
+      ]
     }
   ],
   "scope_note": "Only the precise Lean declarations are kernel-checked; equation references are contextual and do not certify every statement in the referenced source."

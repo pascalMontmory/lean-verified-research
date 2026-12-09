@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-09T19:11:08.493878+00:00",
+  "started_at": "2026-12-09T19:37:55.099143+00:00",
   "status": "passed",
   "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
   "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
@@ -35,7 +35,7 @@
     }
   ],
   "source_hashes": {
-    "lean/Audit.lean": "a72e09149df752df04e3e3f6fa6faf8ba25aa7199a548e0b5a1c0a5f6c1fab7f",
+    "lean/Audit.lean": "064838099ab009c7931d0501cf9b69bef0b8a95da1a7b60001f6ab7f346add70",
     "lean/Complexity.lean": "445d6027ff119c20483d5d9b9441c83292d5427082408fee6a32f42f2a381f92",
     "lean/EnincaFinance.lean": "2d5d31d3029ec5fa7d75753a6e5818a60aa4391fe419ec09642727e8c0776899",
     "lean/EnincaMath.lean": "bbe6864d2e843e0b3f03b06f2b60ad81a144be0d59b24b8fc73a4e2d1cf855f1",
@@ -44,7 +44,7 @@
     "lean/JanusAudit.lean": "7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e",
     "lean/Montmory.lean": "804065027d3999d8d5035402840bad22032b10a7e1a6e15ea9a54645837ed8a5",
     "lean/OpenContributions.lean": "4b0ba8bda4767cd747163e50e730f8c7389bc7f4fb2cfa8204061d8dc1e7b6d1",
-    "lean/PRNG.lean": "7c87a9d328572f993f1cc579c4c392df0017eb86e057e4daafa849dc48219fc5",
+    "lean/PRNG.lean": "68a68e739dfb6041f131c26adb958f9d3c6e774ab4923dfc573e154ec0e2fedd",
     "lean/SchwarzschildHilbert.lean": "2c838b086d78eb854cb4439e2cea1f8947e3a5975d26f4f397eeb7d2a1d982cc",
     "lean/SpectralTransfer.lean": "78abe0ae27d4a97b8f9a2ddb1c1d46b217f43f400afdf6ff4ab02d5328547f7d",
     "lean/Transfer.lean": "7cb8bb65a87386dd74ea613edd63cc88e0ed3879999b5b00acc4966994137ab1",
@@ -157,6 +157,7 @@
     "lean/PRNG/CalibrationIntervals.lean": "323f4b4f32ee511c47b904e300f7132eef579a4b6559df8d687cdbdedac921b1",
     "lean/PRNG/Counter.lean": "197f21c60e7c6da3a4762437c4e89851ca40de9f5cae15a394a5efca5025493e",
     "lean/PRNG/DiagnosticObstructions.lean": "cfb1001d2ce5ac95240d5c61a1d5b6cf4b6b970d91da5dfbc6f57ca3f3653bf3",
+    "lean/PRNG/DropoutIndex.lean": "8bb21f85a5599bc1fc3e9a8a293330b1aca4a60e675cbe0521474f081b4d487f",
     "lean/PRNG/Entropy.lean": "8452cd1e71b66e4efce85888621c1d53df828927094a748291670ae2e9e6c957",
     "lean/PRNG/ExpectedShortfall.lean": "e3455948ba5c892c3807b4f5a5144d00b017d92340922e46a331f6b61f8d7928",
     "lean/PRNG/Feistel.lean": "2d3055b612e4dee16a48d1b5d20f1dfd62741d0c61f8aca72745d0f68bf336e3",
@@ -165,25 +166,33 @@
     "lean/PRNG/FiniteLaw.lean": "84b89bdf9d121af932b6b756d176fbd88dd7fa4820c86cae654d6682c1116afb",
     "lean/PRNG/FiniteProbability.lean": "6928007228b54813454b4642da1cf6c8483a9c63ef4c9f3684a40938df071d4e",
     "lean/PRNG/FiniteSupport.lean": "69755fa0122778974ec6971aa5faa2f7a675478e8df159f9e8a99d2a73b4d89a",
+    "lean/PRNG/FlowMSE.lean": "2cf67a1b9121bb97c549ff71274d76aad471f642793a4d4d0ff7d5954db1744a",
     "lean/PRNG/HistogramCounterexample.lean": "9e74895d4d900d90f3d12a14a06dc5c679155087d707209731a739b37ba7a7f3",
     "lean/PRNG/LCGRecovery.lean": "f6ac0cc1438654cef6393107b620736c2dbcf9e3dc4cd7bf946f1c7e18c0acbb",
+    "lean/PRNG/LawOperations.lean": "96de5431db34357b072684843d16542d8d0bc1a808281289432308d61e21f47a",
+    "lean/PRNG/MarkovOptimization.lean": "bbf22ffd261805c8d86eb4b5dd5feda13c9d575720502c4cad78b9a2ce8ec2a8",
     "lean/PRNG/MixerCollision.lean": "026f55b23a3ba3e938c808092a3b36797036bfeecd41d29a5350fa9d915369f9",
     "lean/PRNG/MomentReduction.lean": "80726f89e579819512bf1502f08d6bfcff52919a937bbb76fb02224577c85734",
     "lean/PRNG/NonNormalChain.lean": "5b086b9dc0ecae89ba1a3d037a790abad9128bdfb87633a9964dcaf2c57493cb",
     "lean/PRNG/OverlapCovariance.lean": "bf29d522220301238bffed547ccb1062c47593e1df4937a6d1af981f5d93ecda",
+    "lean/PRNG/PallasArithmetic.lean": "6bf03e275716ca79a15a3bcd110d8da3554a10c5d69be99dcb9d74a48f4fd429",
+    "lean/PRNG/Pearson.lean": "a2e718c4bb81e6d151c9edaa8c52fba8bf2173ee211af86bd25446a37670adfc",
+    "lean/PRNG/RadarDiagnostics.lean": "dfb9aeb3a0da9596326b3834764abb6893f80222564c41933c2ad728e148ab99",
     "lean/PRNG/ReplicatedEstimates.lean": "a898bcc24fb2aadbc96e4f9a601a8a9d8cb59ff78dc38306f8e10e0c7e155658",
+    "lean/PRNG/Threefry.lean": "47dca51eb8a4988cd927888ed95f40e4eaf37a501ca8a1e06f1762f4d757b4cc",
     "lean/PRNG/TimeBudget.lean": "259e383107644f8cb9af66232ab9fb7d29954985da7c9882a5d7a544b836d260",
     "lean/PRNG/TransitionFlow.lean": "0312b03085b184704118dbc4ac1c5c28f8bb2789b598ed2131a76574127ff4b6",
     "lean/PRNG/VarianceBounds.lean": "3460b77eeeacbf3f735a077036f33ca3d6da6797e1bcb74cc3dad25360e11d07",
+    "lean/PRNG/WideMultiply.lean": "70d2822da5832e8fc13874a6ef82e940c0630c53be7debad2f4f7055417f36e9",
     "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
     "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12",
     "lean/programs.json": "74eb1e369174b7b5f655785e1cc50bd970b49d91b54392dbd9912eb9f092bdde",
-    "lean/declarations.json": "bc3a5605470c727cbdd16e0a10ff7f0401ee3ad18229da51be0a939033043840",
+    "lean/declarations.json": "fc12ce29e45fbe93db845a62314290a6573c32e28fc6b93f88d5ecc23bac3c7b",
     "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
     "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
   },
-  "theorem_count": 861,
-  "module_count": 138,
+  "theorem_count": 916,
+  "module_count": 147,
   "compiled_modules": [
     "JanusAudit/Lorentz",
     "JanusAudit/MomentumAction",
@@ -305,23 +314,32 @@
     "PRNG/Counter",
     "PRNG/DiagnosticObstructions",
     "PRNG/FiniteLaw",
+    "PRNG/FiniteKernel",
+    "PRNG/LawOperations",
+    "PRNG/MarkovOptimization",
+    "PRNG/Threefry",
+    "PRNG/DropoutIndex",
     "PRNG/Entropy",
     "PRNG/FiniteProbability",
     "PRNG/ExpectedShortfall",
     "PRNG/Feistel",
     "PRNG/FiniteSupport",
     "PRNG/FiniteDynamics",
-    "PRNG/FiniteKernel",
     "PRNG/ReplicatedEstimates",
+    "PRNG/FlowMSE",
     "PRNG/HistogramCounterexample",
     "PRNG/LCGRecovery",
     "PRNG/MixerCollision",
     "PRNG/MomentReduction",
     "PRNG/NonNormalChain",
     "PRNG/OverlapCovariance",
+    "PRNG/PallasArithmetic",
+    "PRNG/Pearson",
+    "PRNG/RadarDiagnostics",
     "PRNG/TimeBudget",
     "PRNG/TransitionFlow",
     "PRNG/VarianceBounds",
+    "PRNG/WideMultiply",
     "PRNG"
   ],
   "command": "python3 scripts/verify.py",
@@ -3034,6 +3052,21 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "PRNG.DropoutIndex.digital_shift_injective": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.DropoutIndex.digital_shift_inverse": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.DropoutIndex.reserved_address_injective": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
     "PRNG.ExpectedShortfall.atom_corrected_formula": [
       "propext",
       "Quot.sound",
@@ -3166,6 +3199,11 @@
       "Quot.sound",
       "Classical.choice"
     ],
+    "PRNG.FiniteLaw.expectation_bind": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
     "PRNG.FiniteLaw.expectation_bounds": [
       "propext",
       "Quot.sound",
@@ -3181,6 +3219,11 @@
       "Quot.sound",
       "Classical.choice"
     ],
+    "PRNG.FiniteLaw.expectation_map": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
     "PRNG.FiniteLaw.expectation_mono": [
       "propext",
       "Quot.sound",
@@ -3191,7 +3234,22 @@
       "Quot.sound",
       "Classical.choice"
     ],
+    "PRNG.FiniteLaw.expectation_point": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.FiniteLaw.expectation_product": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
     "PRNG.FiniteLaw.expectation_smul": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.FiniteLaw.expectation_sum": [
       "propext",
       "Quot.sound",
       "Classical.choice"
@@ -3324,6 +3382,41 @@
       "Quot.sound",
       "Classical.choice"
     ],
+    "PRNG.FlowMSE.cross_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.FlowMSE.diagonal_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.FlowMSE.marginal_bias": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.FlowMSE.mean_bias_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.FlowMSE.mse_all_pairs_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.FlowMSE.mse_expansion": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.FlowMSE.rectangle_product_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "PRNG.HistogramCounterexample.balanced_seed_chiSquare_zero": [
       "propext",
       "Classical.choice",
@@ -3388,6 +3481,26 @@
       "Quot.sound"
     ],
     "PRNG.LCGRecovery.two_outputs_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.MarkovOptimization.encoded_count_eq": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.MarkovOptimization.full_length_antithetic_noop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.MarkovOptimization.pair_code_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.MarkovOptimization.uniform_propagation_row_sum": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -3466,6 +3579,111 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "PRNG.PallasArithmetic.specialized_high_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.PallasArithmetic.specialized_product_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.PallasArithmetic.tiled_index_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.Pearson.expansion": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.Pearson.expectation_from_count_moments": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.Pearson.frequency_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.Pearson.l1_squared_le_uniform_pearson": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.Pearson.nonneg": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.Pearson.uniform_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.Pearson.zero_iff": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RadarDiagnostics.correlation_cauchy_schwarz": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RadarDiagnostics.correlation_scale": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RadarDiagnostics.energy_nonneg": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RadarDiagnostics.islr_nonneg": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RadarDiagnostics.peak_nonneg": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RadarDiagnostics.periodogram_scale_relation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.RadarDiagnostics.pslr_le_islr": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RadarDiagnostics.pslr_nonneg": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RadarDiagnostics.ratio_bounds": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RadarDiagnostics.zero_energy_convention": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.RadarDiagnostics.zero_lag_energy": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
     "PRNG.ReplicatedEstimates.centered_sum_zero": [
       "propext",
       "Classical.choice",
@@ -3515,6 +3733,52 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "PRNG.Threefry.add_key_injective": [
+      "propext"
+    ],
+    "PRNG.Threefry.block20_injective": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.Threefry.group_mix_injective": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.Threefry.mix_injective": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.Threefry.rotate_inverse_general": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.Threefry.rotation_inverse": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.Threefry.stages_injective": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.Threefry.unmix_mix": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.Threefry.xor_cancel": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.Threefry.xor_fold_collision": [
+      "propext"
     ],
     "PRNG.TimeBudget.finite_budget_bound": [
       "propext",
@@ -3580,6 +3844,26 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "PRNG.WideMultiply.high_eq_quotient": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PRNG.WideMultiply.intermediate_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.WideMultiply.low_part_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PRNG.WideMultiply.partial_product_decomposition": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
     ],
     "PairBlockThreshold.abs_pair_local_le": [
       "propext",
@@ -4493,6 +4777,7 @@
     "Exact.padding_false": [],
     "Exact.reduce_append": [],
     "PRNG.DiagnosticObstructions.high_bits_not_additive": [],
+    "PRNG.DropoutIndex.no_uint64_wrap": [],
     "PRNG.FiniteSupport.truncated_output_collision": [],
     "PRNG.LCGRecovery.minimum_witness": []
   },
@@ -4617,24 +4902,33 @@
     "PRNG/Counter": "509419498352003a21630b667c9c92df62b996caec73c6b7c1bbf0823af05402",
     "PRNG/DiagnosticObstructions": "bc5be0d687b580a5093f65f5c0617c3c43e7b06993b7a7732e88c53fe5b7439d",
     "PRNG/FiniteLaw": "d5a443ddab539fd4adbc1b67149c4fa6e8a40f8215464f5274c3af90a353a53f",
+    "PRNG/FiniteKernel": "8380c367078ce774eb0dbd2829b32067bd3aad0437f257034afed879760e479d",
+    "PRNG/LawOperations": "a623a055d0167861e9c027d9e8f8840758b819ed320f9688c1f2de2ed23e2094",
+    "PRNG/MarkovOptimization": "73931b42c9761a539be443b720610f9c3ef6a2ccf47e90d8eda88d329bab53c6",
+    "PRNG/Threefry": "c75d82c94f998bbbdfbd5da3e8ba3a5ab9eb64b3b6b4a2a47b6a4489fcf066ad",
+    "PRNG/DropoutIndex": "f08b43320d08a94c61ea1e59d650253c2eae193b5cf5273471a9ff4b7fd1a6d1",
     "PRNG/Entropy": "fa5c1a7dadb0381bf8a05470ecc4c11a4aff0c1612ad87709c5e552e0986ad26",
     "PRNG/FiniteProbability": "979f2daf087178370e3d8252e05d4c4e2d766803d594418cc68f160dda72a838",
     "PRNG/ExpectedShortfall": "d6d781233703fa348050f6ddabb984fa1570ca0fc3c50a20db94dd5ca618c3de",
     "PRNG/Feistel": "e63cce9b92043193716402b0cd7d03ccf83dd59fa0f67b604d87f5a186a6b5ac",
     "PRNG/FiniteSupport": "b62288f15da34052ac909f57880bc9e44c90abb5214c62625a2837e941ba0ff6",
     "PRNG/FiniteDynamics": "1cba95a16f07c993256bf96831aef94a9079a7f02b0309659762bb4dc136d1ce",
-    "PRNG/FiniteKernel": "8380c367078ce774eb0dbd2829b32067bd3aad0437f257034afed879760e479d",
     "PRNG/ReplicatedEstimates": "91e7bb66ede664a193d510fd85ed0c831d391f7287f5b73e6369967189b45e38",
+    "PRNG/FlowMSE": "b48193b488a05b9d3f2c34b3326c05cd96e265e8ca71cc462281422cd3eb41a4",
     "PRNG/HistogramCounterexample": "b8fb594de5a702d1e807edabe4bbc13da4fa26d6873f8a051cf617aace915e01",
     "PRNG/LCGRecovery": "e3cc5f03115195b191635dfc687da89372d82cc4b6a7b65f8cb64c4db2332949",
     "PRNG/MixerCollision": "a42e60eb09575a2c86303485a8620899831cc12397e381b4595131a34437aca7",
     "PRNG/MomentReduction": "40b35e214ddc631ae7f2b96e2e2835871af3b08f53fee991bd66e98c6d7803ab",
     "PRNG/NonNormalChain": "df6b8c3982517fe72e5edadc64302efa218a6c083e4207c89eeba70b15e42cac",
     "PRNG/OverlapCovariance": "004b3408b9b05a44a8afbd13ccc30ff860f58f675f617b779c8a9c70532cc638",
+    "PRNG/PallasArithmetic": "1b3c7fc41bc3d33f134842794df8fb9411c72eb1f0be264aa3a8c1e23127e985",
+    "PRNG/Pearson": "37620659faee29e35a3fc52b83a2e991bdd110aab1356826eb4a0ce4d213b013",
+    "PRNG/RadarDiagnostics": "9b7d4542e6a56a078019eea4d4490df4d3c6e1b0fccfbaf69ff206c21bf44d97",
     "PRNG/TimeBudget": "39d9f0a6f69c03c137c6d407d8eb309394af172da20530fbea4e9ae15ec33e36",
     "PRNG/TransitionFlow": "3147f7bf2697e3dcab936c2f72967eb633535e4811ab171df30804eeeda14b52",
     "PRNG/VarianceBounds": "11175c5f829465d0b4c108fe51103d8165fc55ac9e8464bbc0e4effd16247cb9",
-    "PRNG": "ea16b2526fc08ecb6bfda8cc219ae22e33d6a8a2a144c13aaffb03cb32b2bda4"
+    "PRNG/WideMultiply": "be364f516b82ef5066eb1fb76870e239c53d7a40f188ec8c85b367f475c5f41f",
+    "PRNG": "246c382fe828ec2f2496e5829613b88ad5f92423e4520937228eda8af3ddafc4"
   },
-  "finished_at": "2026-12-09T19:31:40.273443+00:00"
+  "finished_at": "2026-12-09T19:59:18.914907+00:00"
 }
