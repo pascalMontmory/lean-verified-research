@@ -1,13 +1,13 @@
 # latest.json ‚Äî copie de lecture
 
-[Fichier original](latest.json) ¬∑ SHA-256 : `35ee3b8ed21a05a5b825bf894875ee56e1a6ae22b312dbd14a5829b26eb13d53`.
+[Fichier original](latest.json) ¬∑ SHA-256 : `2ad2521841a5573711b98d291f573d571591d4f91a25a96e9691d3b5e9c37d50`.
 
 Copie int√©grale pour la relecture documentaire. Le fichier original reste la r√©f√©rence.
 
 ````json
 {
   "schema_version": 1,
-  "started_at": "2026-12-09T23:09:21.614080+00:00",
+  "started_at": "2026-12-10T12:29:24.016474+00:00",
   "status": "passed",
   "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
   "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
@@ -42,21 +42,22 @@ Copie int√©grale pour la relecture documentaire. Le fichier original reste la r√
     }
   ],
   "source_hashes": {
-    "lean/Audit.lean": "81d1a5eeb8d88180fded942186276c8f4eac3ae5ba13345f6b2e8c2cdd735083",
+    "lean/Audit.lean": "56238dbcacc90b9bc11433d3410028e47ac41e5ae3797e30bfa66d07690e0dde",
     "lean/CollatzMontmory.lean": "fe8728ba1b0e0e904fdd63d6eb7c3887f50e1404ab71e9ea9b219977042bea5b",
     "lean/Complexity.lean": "445d6027ff119c20483d5d9b9441c83292d5427082408fee6a32f42f2a381f92",
+    "lean/ECDLP.lean": "88f41fbaab6be70066ffb58d99e260726390713e78fa7b8f1ca2acb4c57d320b",
     "lean/EnincaFinance.lean": "2d5d31d3029ec5fa7d75753a6e5818a60aa4391fe419ec09642727e8c0776899",
     "lean/EnincaMath.lean": "bbe6864d2e843e0b3f03b06f2b60ad81a144be0d59b24b8fc73a4e2d1cf855f1",
     "lean/EnincaVortex.lean": "a307b88041e2a63f6f556868c16bcb0a1e342f5f08719e9883620b8ad04aeae1",
     "lean/Exact.lean": "3fa2e2433815affc3e940db11cd08dc1bc743e5191b18e1fed76a7928d77b4e4",
-    "lean/JanusAudit.lean": "7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e",
+    "lean/JanusAudit.lean": "b537d81e2844217391fc8062aa800bf9cfb1cf03a1f1d0830084cb997b9fefbb",
     "lean/Montmory.lean": "804065027d3999d8d5035402840bad22032b10a7e1a6e15ea9a54645837ed8a5",
     "lean/OpenContributions.lean": "4b0ba8bda4767cd747163e50e730f8c7389bc7f4fb2cfa8204061d8dc1e7b6d1",
     "lean/PRNG.lean": "24be6721909199cb23d7bbd5f408620a1557f9e6b41dad485937f61e50bc0545",
     "lean/SchwarzschildHilbert.lean": "2c838b086d78eb854cb4439e2cea1f8947e3a5975d26f4f397eeb7d2a1d982cc",
     "lean/SpectralTransfer.lean": "78abe0ae27d4a97b8f9a2ddb1c1d46b217f43f400afdf6ff4ab02d5328547f7d",
     "lean/Transfer.lean": "7cb8bb65a87386dd74ea613edd63cc88e0ed3879999b5b00acc4966994137ab1",
-    "lean/lakefile.lean": "c9da1037a5917fbbbde82c5b773075d0095f241cf2f1c920a34a6c46b6b1be9a",
+    "lean/lakefile.lean": "1a76d505f41bdb9135c489482e0685a5ec422478bfb70f1af2a2f415f96b6e36",
     "lean/JanusAudit/Acceleration.lean": "c6ee6ff7581418c473789296170c94494c45b8f577bc5358abfed420ce66ef72",
     "lean/JanusAudit/ChargeConjugation.lean": "ec2becb533016c1f9a4b2b2a76c45ea326e333b161bcaf0ed904243e9af0ab6e",
     "lean/JanusAudit/DustConstraints.lean": "db6b4d28370dced3b640e58586b72127e4fca764ab8bd28af7c51e6a2ce0ddc3",
@@ -83,6 +84,7 @@ Copie int√©grale pour la relecture documentaire. Le fichier original reste la r√
     "lean/JanusAudit/HilbertRelative.lean": "5eb145614bdbb10e304013e5d970b1e597ec383df5bd1e1938b3e5b3db50ceaf",
     "lean/JanusAudit/HilbertVolume.lean": "79c59051b6c816f63d06d0ba2cf6e64313bd4b5df56c893c6c0b818fbdeb68f0",
     "lean/JanusAudit/Hydrostatic.lean": "4d9defe8469dd1f8a89a68f80949867d036e529d7f723d903ac85b7cfff152a6",
+    "lean/JanusAudit/KineticCylindrical.lean": "b5feb69fb31c63c1b7cbfc8442fbc0217366a06ef8a3010bf5460453bdd31c3d",
     "lean/JanusAudit/KineticGaussian.lean": "bd861f42ce174d01b8d62b02fe7fc9f4f55101951fbb9225d87e7c768b6e5a48",
     "lean/JanusAudit/KineticLocal.lean": "c1a2683ac7a84f3c13549ad7caf67be3c102cf363a31fb59316b4a4a2a4544ca",
     "lean/JanusAudit/KineticMeasure.lean": "708aa92d72fede50b393d5a9fef4b09e2aa387789f1e6f0616c0383fcbfc72d2",
@@ -90,8 +92,10 @@ Copie int√©grale pour la relecture documentaire. Le fichier original reste la r√
     "lean/JanusAudit/LinkedVariationLocalization.lean": "1ad5b9e26ed1bacb73a11cdc546ba8038bbc7d6e36e7251861acffbc9722e946",
     "lean/JanusAudit/LinkedVariationTests.lean": "1663478e9c15dfc3052b44a34e553cb3ac0a35106408355860d2e9fe216c9032",
     "lean/JanusAudit/Lorentz.lean": "a8964529fdb9ad1ff28f73e4e99518d1633d893ddbf336686ddec88ce277a730",
+    "lean/JanusAudit/MatterCrossVariation.lean": "f136540185ed29850159e1aa330ca2652b657e4858cb085ce185823e084caa15",
     "lean/JanusAudit/MomentumAction.lean": "27760b60459d7cabfe0f7888ee1ff01fc6839ce2288b5da3c3dbf0cee0125b19",
     "lean/JanusAudit/PressureEquivariance.lean": "c6e984b6e7143bb54d5adc51125e0fea64cd9b9b6147ddd77d830056b4b4ae4e",
+    "lean/JanusAudit/ScalarRadialExchange.lean": "9877309879115dc32fa2fed866fff47945ead2d7ac3e2b47fbbfe8b461087d42",
     "lean/JanusAudit/StaticConnection.lean": "8e7f8c5d55477f58b1223d2eb9adf2ba718a5734ca5b06c05476e047bcb10464",
     "lean/JanusAudit/StaticDivergence.lean": "88206e28bb5ed8a7d139ed6953665d041eaf5cb0bdbc0520b1230a6067d9a3ae",
     "lean/JanusAudit/StaticEinstein.lean": "9f25ad986a41040dd5596401c61efbcfb8f36dfdb1d82c51641b97476e477da1",
@@ -211,15 +215,17 @@ Copie int√©grale pour la relecture documentaire. Le fichier original reste la r√
     "lean/CollatzMontmory/FilteredNormalization.lean": "6cf35cee1736f86c3ab7e7727424566c542d5d810d16f8293ca58eb9c916154e",
     "lean/CollatzMontmory/OddDynamics.lean": "678e7f7689337d2af52fa915ad7e4d7d368704250f5e4baf4a49e5055fc765fb",
     "lean/CollatzMontmory/Rebounds.lean": "35beb072f0590a8f749e4e7a372a6088b7c184e63dd9d69d131a19186ac66174",
+    "lean/ECDLP/ArithmeticPacking.lean": "8da1fffe4057ef10cf4d446d4ce8a62933d3a048a95d3ec09e448455d0f3dc0e",
+    "lean/ECDLP/Obstructions.lean": "43b7c2f6e730cb542722a64663d5a144d7e65aaabf420fb7866e0468366bbcb3",
     "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
     "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12",
-    "lean/programs.json": "802f9bc77f9211d7ff94d705469658a5806ef4c296a341e7d974d1f5b670867f",
-    "lean/declarations.json": "5567cf84a7565f26269de901a20697b8669ddf7d6015da63987a678cf422bafc",
+    "lean/programs.json": "92b018c9410a598e6d142491322772fc7b827276f3b4346d88beab0b11bd9103",
+    "lean/declarations.json": "46b4c95ce09c380c58abc58e31f57d419e4dd99ea1156d0a803c5af5743ade08",
     "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
     "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
   },
-  "theorem_count": 1090,
-  "module_count": 167,
+  "theorem_count": 1146,
+  "module_count": 173,
   "compiled_modules": [
     "JanusAudit/Lorentz",
     "JanusAudit/MomentumAction",
@@ -266,6 +272,9 @@ Copie int√©grale pour la relecture documentaire. Le fichier original reste la r√
     "JanusAudit/KineticGaussian",
     "JanusAudit/KineticMeasure",
     "JanusAudit/StaticDivergence",
+    "JanusAudit/MatterCrossVariation",
+    "JanusAudit/KineticCylindrical",
+    "JanusAudit/ScalarRadialExchange",
     "JanusAudit",
     "SchwarzschildHilbert/RadialRegularity",
     "SchwarzschildHilbert/FirstIntegralNonconstant",
@@ -387,7 +396,10 @@ Copie int√©grale pour la relecture documentaire. Le fichier original reste la r√
     "CollatzMontmory/BoundCertificates",
     "CollatzMontmory/FilteredNormalization",
     "CollatzMontmory/Rebounds",
-    "CollatzMontmory"
+    "CollatzMontmory",
+    "ECDLP/ArithmeticPacking",
+    "ECDLP/Obstructions",
+    "ECDLP"
   ],
   "command": "python3 scripts/verify.py",
   "dependency_mode": "explicit pinned offline cache",
@@ -5667,6 +5679,272 @@ Copie int√©grale pour la relecture documentaire. Le fichier original reste la r√
       "propext",
       "Quot.sound"
     ],
+    "JanusAudit.matter_cross_material_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.matter_cross_density_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.matter_cross_path_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.matter_cross_lorentz_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.matter_cross_eta_volume": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.matter_cross_same_first_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.matter_cross_first_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.matter_cross_second_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.matter_cross_underdetermined": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.matter_cross_no_reconstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.matter_cross_isovolume_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.matter_cross_isovolume_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.matter_cross_isovolume_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.cyl_radius_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.cyl_velocity_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.cyl_characteristic_rates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.cyl_distribution_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.cyl_general_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.cyl_cartesian_partials": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.cyl_transport_differential": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.cyl_transport_from_cartesian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.cyl_fderiv_components": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.cyl_transport_partials": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.cyl_connection_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.cyl_axis_collapse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_lagrangian_value_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_lagrangian_velocity_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_lagrangian_metric_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_measure_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_measure_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_rest_force_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_momentum_from_lagrangian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_source_hilbert_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_own_euler_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_radial_off_shell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_radial_exchange": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_radial_conserved_of_decoupled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_radial_conserved_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JanusAudit.pc2_decoupled_inverse_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ECDLPArithmetic.block_count_tradeoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ECDLPArithmetic.carry_telescope": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ECDLPArithmetic.cooley_tukey_phase": [
+      "propext"
+    ],
+    "ECDLPArithmetic.cooley_tukey_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ECDLPArithmetic.packing_parameter_ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ECDLPArithmetic.product_as_weighted_convolution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ECDLPArithmetic.proposed_parameters": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ECDLPCompression.cm_orbit_automatic_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ECDLPCompression.even_completion": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "ECDLPCompression.exponent_balance_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ECDLPCompression.exponent_balance_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ECDLPCompression.invariant_predictor_pair": [
+      "propext"
+    ],
+    "ECDLPCompression.local_constraint_is_trivial": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "ECDLPCompression.negation_flips_parity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ECDLPCompression.semaev3_symmetric": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ECDLPCompression.short_clause_not_implied": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
     "AdaptiveBranchCounterexample.adaptive_transcripts_differ_on_pair": [],
     "AdaptiveBranchCounterexample.frozen_branch_agreement_does_not_imply_adaptive_agreement": [],
     "AdaptiveBranchCounterexample.frozen_branch_map_agrees_on_pair": [],
@@ -5680,7 +5958,8 @@ Copie int√©grale pour la relecture documentaire. Le fichier original reste la r√
     "PRNG.DiagnosticObstructions.high_bits_not_additive": [],
     "PRNG.DropoutIndex.no_uint64_wrap": [],
     "PRNG.FiniteSupport.truncated_output_collision": [],
-    "PRNG.LCGRecovery.minimum_witness": []
+    "PRNG.LCGRecovery.minimum_witness": [],
+    "ECDLPArithmetic.bounded_residue_unique": []
   },
   "object_sha256": {
     "JanusAudit/Lorentz": "68e06f165a12c12ffe2f60c596bb056c4f7c46a3bc9789e9a29d72aa4bea18ae",
@@ -5728,7 +6007,10 @@ Copie int√©grale pour la relecture documentaire. Le fichier original reste la r√
     "JanusAudit/KineticGaussian": "db4de6f36c4a3cfa362f02f6908526c5da9e1ee89f456413f2ff1b1c3c238838",
     "JanusAudit/KineticMeasure": "ecdf216c121f0f2d55cfd484f6a08bdfa435fa37650c0aa8a0d788c636db186c",
     "JanusAudit/StaticDivergence": "6ecbe8ffaceb6239128d23b7065beb85441fa1597830dbb6ac706c544d3d3152",
-    "JanusAudit": "039f5ba3fc159689b9c80cbaa75ad47da3d8833cb8bc646702d1b7591b1a236a",
+    "JanusAudit/MatterCrossVariation": "3e9a498475d850a9d8e6242d1a15bcf38764c0b38a4157231b5234a8efe0dfca",
+    "JanusAudit/KineticCylindrical": "461ad59ff87cd3bd50e6bf385cd3ef07d059801567f6f899475314d23d85a7d3",
+    "JanusAudit/ScalarRadialExchange": "2b6ab52498aa1da751b3bafe54f943cb65984a31d2bc233a3277327edb949020",
+    "JanusAudit": "4857d82fc8cf09bbaac350f306270c0a9cb669f7a8cb2cbf4bc8be8ff28f211b",
     "SchwarzschildHilbert/RadialRegularity": "37c7d0cab486a8c06dbab58b2df8b8c8c685409edb8176f39fe63f9e3b5bc61c",
     "SchwarzschildHilbert/FirstIntegralNonconstant": "69e04d78fc8333b2f3c6c649156446ec98b6b4c762d3cd995c27fcf965c1efbc",
     "SchwarzschildHilbert/DrosteRadialAcceleration": "f4d3a640fdd4c8be864f35c2d6241dddadd7428d3cc6a4cd26df2393f6314965",
@@ -5849,8 +6131,11 @@ Copie int√©grale pour la relecture documentaire. Le fichier original reste la r√
     "CollatzMontmory/BoundCertificates": "0c841c5ac630f962e0e153a97bda8335e42dc6051a19200fa6c2d670a43ab879",
     "CollatzMontmory/FilteredNormalization": "b9946459de1c0417af42dc16750f44bc06e97426264cf29a67f0fbb67e3dad59",
     "CollatzMontmory/Rebounds": "a8b14f63ad9984bf0911b4c97f32ced92c06f0e9065dddb3ee2ca2ed655ddc5e",
-    "CollatzMontmory": "66bc1de5f0b49c01a57fefa9c5058cc164e76bd231380cfe921567c7cd7c2863"
+    "CollatzMontmory": "66bc1de5f0b49c01a57fefa9c5058cc164e76bd231380cfe921567c7cd7c2863",
+    "ECDLP/ArithmeticPacking": "2ba8502c970643434a94b6a6da5d4f5478e7ede7f86593a8070644c075d867a6",
+    "ECDLP/Obstructions": "76718fd195a2807d1c7345a4800dc99c3702ecf3af9342d433ba087eb70ce226",
+    "ECDLP": "b050af787eb810cfcfe4bf69404289f58fe9b04a8b7af852499b9c4c6a692682"
   },
-  "finished_at": "2026-12-09T23:31:54.892339+00:00"
+  "finished_at": "2026-12-10T12:54:57.365017+00:00"
 }
 ````

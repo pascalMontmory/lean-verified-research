@@ -19,13 +19,13 @@ Les manifestes recensent aussi des pièces historiques non redistribuées ici. L
 
 ## Lot du laboratoire — 540 théorèmes
 
-Le manifeste du lot est [conservé ici](batch/7e6a5b7bd1510335527fbeabc3bf580502784b1df17c80ade30fda9de941fd1f/manifest.json) et son événement est [consultable dans Securaw](https://www.timechain2.com/securaw/proof.php?event=fileproof-20261209025343-8376). Il référence 540 théorèmes et 90 fichiers publics correspondent exactement à ses empreintes.
+Le manifeste du lot est [conservé ici](batch/7e6a5b7bd1510335527fbeabc3bf580502784b1df17c80ade30fda9de941fd1f/manifest.json) et son événement est [consultable dans Securaw](https://www.timechain2.com/securaw/proof.php?event=fileproof-20261209025343-8376). Il référence 540 théorèmes et 89 fichiers publics correspondent exactement à ses empreintes.
 
 Le [reçu OTS du bloc TimeChain](batch/7e6a5b7bd1510335527fbeabc3bf580502784b1df17c80ade30fda9de941fd1f/timechain-block.ots) a été [revérifié](batch/7e6a5b7bd1510335527fbeabc3bf580502784b1df17c80ade30fda9de941fd1f/public-block-verification.json) : bloc Bitcoin **979361**, horodaté **2026-12-09T03:13:46+00:00**.
 
 Ce reçu OTS engage le **hash du bloc TimeChain**, pas directement le SHA-256 du manifeste scientifique. Le rattachement du manifeste à l’événement reste une attestation du service Securaw, documentée par les réponses `level2.json`, `level3.json` et `level4.json`. Il ne faut donc pas le présenter comme un horodatage OTS direct des 540 théorèmes.
 
-Les ajouts Montmory/Riemann, spectraux, complexité et algèbre binaire ne sont pas couverts par ce lot. Aucun reçu ancien ne leur est attribué.
+Les 606 déclarations ajoutées depuis ce lot, dont les 39 déclarations Janus et les 17 lemmes ECDLP publiés le 10 décembre, ne sont pas couvertes par ce lot historique. Aucun reçu ancien ne leur est attribué. Le point d'entrée Janus a changé pour importer les nouveaux modules : il ne figure plus parmi les fichiers publics correspondant à l'ancien manifeste. Celui-ci et toutes les pièces originales restent inchangés.
 
 ## Vérifier soi-même
 

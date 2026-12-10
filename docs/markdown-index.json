@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "verification_receipt_sha256": "35ee3b8ed21a05a5b825bf894875ee56e1a6ae22b312dbd14a5829b26eb13d53",
+  "verification_receipt_sha256": "2ad2521841a5573711b98d291f573d571591d4f91a25a96e9691d3b5e9c37d50",
   "sources": [
     {
       "source": "lean/Audit.lean",
       "markdown": "lean/Audit.md",
-      "source_sha256": "81d1a5eeb8d88180fded942186276c8f4eac3ae5ba13345f6b2e8c2cdd735083",
+      "source_sha256": "56238dbcacc90b9bc11433d3410028e47ac41e5ae3797e30bfa66d07690e0dde",
       "declaration_count": 0
     },
     {
@@ -18,6 +18,12 @@
       "source": "lean/Complexity.lean",
       "markdown": "lean/Complexity.md",
       "source_sha256": "445d6027ff119c20483d5d9b9441c83292d5427082408fee6a32f42f2a381f92",
+      "declaration_count": 0
+    },
+    {
+      "source": "lean/ECDLP.lean",
+      "markdown": "lean/ECDLP.md",
+      "source_sha256": "88f41fbaab6be70066ffb58d99e260726390713e78fa7b8f1ca2acb4c57d320b",
       "declaration_count": 0
     },
     {
@@ -47,7 +53,7 @@
     {
       "source": "lean/JanusAudit.lean",
       "markdown": "lean/JanusAudit.md",
-      "source_sha256": "7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e",
+      "source_sha256": "b537d81e2844217391fc8062aa800bf9cfb1cf03a1f1d0830084cb997b9fefbb",
       "declaration_count": 0
     },
     {
@@ -89,7 +95,7 @@
     {
       "source": "lean/lakefile.lean",
       "markdown": "lean/lakefile.md",
-      "source_sha256": "c9da1037a5917fbbbde82c5b773075d0095f241cf2f1c920a34a6c46b6b1be9a",
+      "source_sha256": "1a76d505f41bdb9135c489482e0685a5ec422478bfb70f1af2a2f415f96b6e36",
       "declaration_count": 0
     },
     {
@@ -249,6 +255,12 @@
       "declaration_count": 6
     },
     {
+      "source": "lean/JanusAudit/KineticCylindrical.lean",
+      "markdown": "lean/JanusAudit/KineticCylindrical.md",
+      "source_sha256": "b5feb69fb31c63c1b7cbfc8442fbc0217366a06ef8a3010bf5460453bdd31c3d",
+      "declaration_count": 12
+    },
+    {
       "source": "lean/JanusAudit/KineticGaussian.lean",
       "markdown": "lean/JanusAudit/KineticGaussian.md",
       "source_sha256": "bd861f42ce174d01b8d62b02fe7fc9f4f55101951fbb9225d87e7c768b6e5a48",
@@ -291,6 +303,12 @@
       "declaration_count": 8
     },
     {
+      "source": "lean/JanusAudit/MatterCrossVariation.lean",
+      "markdown": "lean/JanusAudit/MatterCrossVariation.md",
+      "source_sha256": "f136540185ed29850159e1aa330ca2652b657e4858cb085ce185823e084caa15",
+      "declaration_count": 13
+    },
+    {
       "source": "lean/JanusAudit/MomentumAction.lean",
       "markdown": "lean/JanusAudit/MomentumAction.md",
       "source_sha256": "27760b60459d7cabfe0f7888ee1ff01fc6839ce2288b5da3c3dbf0cee0125b19",
@@ -301,6 +319,12 @@
       "markdown": "lean/JanusAudit/PressureEquivariance.md",
       "source_sha256": "c6e984b6e7143bb54d5adc51125e0fea64cd9b9b6147ddd77d830056b4b4ae4e",
       "declaration_count": 11
+    },
+    {
+      "source": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "markdown": "lean/JanusAudit/ScalarRadialExchange.md",
+      "source_sha256": "9877309879115dc32fa2fed866fff47945ead2d7ac3e2b47fbbfe8b461087d42",
+      "declaration_count": 14
     },
     {
       "source": "lean/JanusAudit/StaticConnection.lean",
@@ -1015,6 +1039,18 @@
       "markdown": "lean/CollatzMontmory/Rebounds.md",
       "source_sha256": "35beb072f0590a8f749e4e7a372a6088b7c184e63dd9d69d131a19186ac66174",
       "declaration_count": 12
+    },
+    {
+      "source": "lean/ECDLP/ArithmeticPacking.lean",
+      "markdown": "lean/ECDLP/ArithmeticPacking.md",
+      "source_sha256": "8da1fffe4057ef10cf4d446d4ce8a62933d3a048a95d3ec09e448455d0f3dc0e",
+      "declaration_count": 8
+    },
+    {
+      "source": "lean/ECDLP/Obstructions.lean",
+      "markdown": "lean/ECDLP/Obstructions.md",
+      "source_sha256": "43b7c2f6e730cb542722a64663d5a144d7e65aaabf420fb7866e0468366bbcb3",
+      "declaration_count": 9
     }
   ]
 }

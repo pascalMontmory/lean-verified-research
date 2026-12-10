@@ -45,3 +45,6 @@ lean_lib PRNG where
 
 @[default_target]
 lean_lib CollatzMontmory where
+
+@[default_target]
+lean_lib ECDLP where

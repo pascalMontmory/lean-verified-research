@@ -22,14 +22,14 @@ def relative(source, destination):
     return os.path.relpath(ROOT / destination, (ROOT / source).parent)
 
 
-def rebase(text, old, new):
+def rebase(text, old, new, pending=()):
     def replace(match):
         label, target = match.groups()
         if '://' in target or target.startswith(('mailto:', '#')):
             return match.group(0)
         path, sep, fragment = target.partition('#')
         resolved = (ROOT / old).parent.joinpath(path).resolve()
-        if not resolved.is_file():
+        if not resolved.is_file() and resolved not in pending:
             return match.group(0)
         # Guide links point to Markdown companions for machine readers.
         if resolved.suffix == '.lean':
@@ -111,7 +111,8 @@ def build():
         if directory.is_dir():
             target = f'lean/{namespace}/README.md'
             overview = old.split('## Catalogue exhaustif des preuves')[0].strip()
-            overview = rebase(overview, doc, target)
+            overview = rebase(overview, doc, target,
+                             {(ROOT / path).resolve() for path in result})
             overview += '\n\n## Lecture complète sans ouvrir les fichiers Lean\n\n'
             overview += f'**{n} déclarations dans {len(files)} modules.** '
             overview += 'Chaque lien Markdown contient les énoncés et les preuves intégrales, '
@@ -180,7 +181,7 @@ Le reçu couvre les sources dont il contient les empreintes. La présentation Ma
 ne constitue pas une nouvelle compilation. Voir les [limites du contrôle](../docs/proof-scope.md)
 et les [instructions de reproduction](../docs/reproduction.md).
 '''
-    result['docs/README.md'] = '# Guides mathématiques des 13 projets\n\n'
+    result['docs/README.md'] = f'# Guides mathématiques des {len(rows)} projets\n\n'
     result['docs/README.md'] += '[Sources complètes en Markdown](../lean/README.md) · [Fidélité et limites](proof-scope.md) · [Reproduction](reproduction.md)\n\n'
     result['docs/README.md'] += '| Projet | Déclarations | Formules et hypothèses |\n| --- | ---: | --- |\n'
     for title, namespace, n, target, doc in rows:

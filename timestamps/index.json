@@ -101,7 +101,6 @@
         "lean/EnincaVortex/RadialComparison.lean",
         "lean/EnincaVortex/SpeciesBalance.lean",
         "lean/EnincaVortex/TemperatureEquivalence.lean",
-        "lean/JanusAudit.lean",
         "lean/JanusAudit/Acceleration.lean",
         "lean/JanusAudit/ChargeConjugation.lean",
         "lean/JanusAudit/DustConstraints.lean",

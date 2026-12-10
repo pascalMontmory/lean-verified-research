@@ -8545,6 +8545,1753 @@
         "PRNG.RiskConditioning.risk_objective_preserved",
         "PRNG.RiskConditioning.tail_mse_gain"
       ]
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16
+        ],
+        "equations": [
+          "80",
+          "81",
+          "86",
+          "90",
+          "91"
+        ],
+        "occurrence": "unique",
+        "relation": "audit obstruction, explicitly not a transcription of published matter"
+      },
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "equation_ids": [
+        "eq-2024-action"
+      ],
+      "claim_ids": [],
+      "scope": "Actual polynomial directional derivative of L_c(M,phi)=phi^2+c phi(M00-1) along M+tK, phi+t psi. All real parameters; no derivative premise. Audit construction with fixed coordinate covector e0, not published matter.",
+      "declarations": [
+        "JanusAudit.matter_cross_material_hasDerivAt"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16
+        ],
+        "equations": [
+          "80",
+          "81",
+          "86",
+          "90",
+          "91"
+        ],
+        "occurrence": "unique",
+        "relation": "audit obstruction, explicitly not a transcription of published matter"
+      },
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "equation_ids": [
+        "eq-2024-action"
+      ],
+      "claim_ids": [],
+      "scope": "Actual simultaneous directional derivative of D_c(N,M,phi)=mu(N)L_c(M,phi), assuming det N!=0 only. Reuses the integrated volume derivative. No action integration or field equation.",
+      "declarations": [
+        "JanusAudit.matter_cross_density_hasDerivAt"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16
+        ],
+        "equations": [
+          "80",
+          "81",
+          "86",
+          "90",
+          "91"
+        ],
+        "occurrence": "unique",
+        "relation": "audit obstruction, explicitly not a transcription of published matter"
+      },
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "equation_ids": [
+        "eq-2024-action"
+      ],
+      "claim_ids": [],
+      "scope": "Exact diagonal normal form eta+tK=diag(1+t,-1+t,-1,-1), all real t. Auxiliary for signature qualification of the audit witness.",
+      "declarations": [
+        "JanusAudit.matter_cross_path_diagonal"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16
+        ],
+        "equations": [
+          "80",
+          "81",
+          "86",
+          "90",
+          "91"
+        ],
+        "occurrence": "unique",
+        "relation": "audit obstruction, explicitly not a transcription of published matter"
+      },
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "equation_ids": [
+        "eq-2024-action"
+      ],
+      "claim_ids": [],
+      "scope": "Symmetric witness path with determinant t^2-1 nonzero and diagonal signs +--- for -1<t<1. This is a local Lorentz domain, not a physical singularity theorem at the boundary.",
+      "declarations": [
+        "JanusAudit.matter_cross_lorentz_path"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16
+        ],
+        "equations": [
+          "80",
+          "81",
+          "86",
+          "90",
+          "91"
+        ],
+        "occurrence": "unique",
+        "relation": "audit obstruction, explicitly not a transcription of published matter"
+      },
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "equation_ids": [
+        "eq-2024-action"
+      ],
+      "claim_ids": [],
+      "scope": "Exact eta determinant -1 and volume 1, nondegenerate four-dimensional audit base.",
+      "declarations": [
+        "JanusAudit.matter_cross_eta_volume"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16
+        ],
+        "equations": [
+          "80",
+          "81",
+          "86",
+          "90",
+          "91"
+        ],
+        "occurrence": "unique",
+        "relation": "audit obstruction, explicitly not a transcription of published matter"
+      },
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "equation_ids": [
+        "eq-2024-action"
+      ],
+      "claim_ids": [],
+      "scope": "At M=eta, every density in the c-family agrees for all N and phi; the entire N+tH restricted functions agree, hence all first-metric data agree.",
+      "declarations": [
+        "JanusAudit.matter_cross_same_first_data"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16
+        ],
+        "equations": [
+          "80",
+          "81",
+          "86",
+          "90",
+          "91"
+        ],
+        "occurrence": "unique",
+        "relation": "audit obstruction, explicitly not a transcription of published matter"
+      },
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "equation_ids": [
+        "eq-2024-action"
+      ],
+      "claim_ids": [],
+      "scope": "Actual shared first-metric derivative equals -mu(N) tr(N^-1 H) phi^2/2 under det N!=0. Ensures derivative equality is not an artifact of totalized deriv.",
+      "declarations": [
+        "JanusAudit.matter_cross_first_hasDerivAt"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16
+        ],
+        "equations": [
+          "80",
+          "81",
+          "86",
+          "90",
+          "91"
+        ],
+        "occurrence": "unique",
+        "relation": "audit obstruction, explicitly not a transcription of published matter"
+      },
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "equation_ids": [
+        "eq-2024-action"
+      ],
+      "claim_ids": [],
+      "scope": "At N=M=eta, phi=1, variation K=diag(1,1,0,0) in M has actual density derivative c. Both metrics are nondegenerate Lorentz at the base.",
+      "declarations": [
+        "JanusAudit.matter_cross_second_hasDerivAt"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16
+        ],
+        "equations": [
+          "80",
+          "81",
+          "86",
+          "90",
+          "91"
+        ],
+        "occurrence": "unique",
+        "relation": "audit obstruction, explicitly not a transcription of published matter"
+      },
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "equation_ids": [
+        "eq-2024-action"
+      ],
+      "claim_ids": [],
+      "scope": "Exact c=0 versus c=1 witness: equal values and all first-metric derivatives but cross derivatives 0 and 1 at the same metrics and scalar. Does not refute specified Janus matter.",
+      "declarations": [
+        "JanusAudit.matter_cross_underdetermined"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16
+        ],
+        "equations": [
+          "80",
+          "81",
+          "86",
+          "90",
+          "91"
+        ],
+        "occurrence": "unique",
+        "relation": "audit obstruction, explicitly not a transcription of published matter"
+      },
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "equation_ids": [
+        "eq-2024-action"
+      ],
+      "claim_ids": [],
+      "scope": "At the single base N=M=eta, phi=1, no function of the density value, all first-metric directional derivatives (every H), and two volume values reconstructs the cross derivative for all c in this explicit audit family. This does not claim failure when the entire material functional is specified away from this base.",
+      "declarations": [
+        "JanusAudit.matter_cross_no_reconstruction"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16
+        ],
+        "equations": [
+          "80",
+          "81",
+          "86",
+          "90",
+          "91"
+        ],
+        "occurrence": "unique",
+        "relation": "audit obstruction, explicitly not a transcription of published matter"
+      },
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "equation_ids": [
+        "eq-2024-action"
+      ],
+      "claim_ids": [],
+      "scope": "For t > -1, the explicitly diagonal inverse metric diag(1+t,-(1+t)^-1,-1,-1) is symmetric with determinant -1, volume 1 and signs +---. Exact volume preservation extends the earlier affine witness; it does not prove a physical singularity or limit at t=-1.",
+      "declarations": [
+        "JanusAudit.matter_cross_isovolume_path"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16
+        ],
+        "equations": [
+          "80",
+          "81",
+          "86",
+          "90",
+          "91"
+        ],
+        "occurrence": "unique",
+        "relation": "audit obstruction, explicitly not a transcription of published matter"
+      },
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "equation_ids": [
+        "eq-2024-action"
+      ],
+      "claim_ids": [],
+      "scope": "The exact-volume-preserving inverse-metric path at t=0 equals eta. Hence the previously proved density and all first-metric data at eta apply unchanged; no new material premise.",
+      "declarations": [
+        "JanusAudit.matter_cross_isovolume_base"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16
+        ],
+        "equations": [
+          "80",
+          "81",
+          "86",
+          "90",
+          "91"
+        ],
+        "occurrence": "unique",
+        "relation": "audit obstruction, explicitly not a transcription of published matter"
+      },
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "equation_ids": [
+        "eq-2024-action"
+      ],
+      "claim_ids": [],
+      "scope": "For the same audit family with N=eta and scalar phi=1, D_c along diag(1+t,-(1+t)^-1,-1,-1) is exactly 1+c*t and has actual derivative c at zero. Algebraic identity for all real t; Lorentz interpretation only on t>-1. Combined with the path theorem, both volumes are exactly constant while c=0 and c=1 yield distinct cross variations.",
+      "declarations": [
+        "JanusAudit.matter_cross_isovolume_density"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/KineticCylindrical.lean",
+      "program_id": "janus",
+      "pages": [
+        2
+      ],
+      "equation_ids": [
+        "eq-2025-vlasov"
+      ],
+      "claim_ids": [],
+      "source_id": "src-2025-kinetic",
+      "corpus_id": "doc-d717dd21e86f",
+      "locator": {
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          "Page 2 of 12, article 121"
+        ],
+        "equations": [
+          "8",
+          "9"
+        ],
+        "occurrence": "unique",
+        "inspection": "author_visual_pages_1_2_3_20261210",
+        "relation": "derived axisymmetric cylindrical transport, not a printed cylindrical equation"
+      },
+      "publication_doi": "10.1007/s10509-025-04511-x",
+      "publication_version": "ASS 370:121 (2025), retained publisher PDF, 12 pages",
+      "publication_sha256": "84138c7a8ecc29aeb87d9de5f599bcca98b779293edc668c7917bdd18d21a641",
+      "declarations": [
+        "JanusAudit.cyl_radius_path"
+      ],
+      "scope": "Actual derivative of sqrt(x(t)^2+y(t)^2), assuming derivatives of x,y and positive radicand only. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation."
+    },
+    {
+      "file": "lean/JanusAudit/KineticCylindrical.lean",
+      "program_id": "janus",
+      "pages": [
+        2
+      ],
+      "equation_ids": [
+        "eq-2025-vlasov"
+      ],
+      "claim_ids": [],
+      "source_id": "src-2025-kinetic",
+      "corpus_id": "doc-d717dd21e86f",
+      "locator": {
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          "Page 2 of 12, article 121"
+        ],
+        "equations": [
+          "8",
+          "9"
+        ],
+        "occurrence": "unique",
+        "inspection": "author_visual_pages_1_2_3_20261210",
+        "relation": "derived axisymmetric cylindrical transport, not a printed cylindrical equation"
+      },
+      "publication_doi": "10.1007/s10509-025-04511-x",
+      "publication_version": "ASS 370:121 (2025), retained publisher PDF, 12 pages",
+      "publication_sha256": "84138c7a8ecc29aeb87d9de5f599bcca98b779293edc668c7917bdd18d21a641",
+      "declarations": [
+        "JanusAudit.cyl_velocity_path"
+      ],
+      "scope": "Actual quotient/product derivatives of the radial and azimuthal absolute velocities along arbitrary differentiable Cartesian paths. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation."
+    },
+    {
+      "file": "lean/JanusAudit/KineticCylindrical.lean",
+      "program_id": "janus",
+      "pages": [
+        2
+      ],
+      "equation_ids": [
+        "eq-2025-vlasov"
+      ],
+      "claim_ids": [],
+      "source_id": "src-2025-kinetic",
+      "corpus_id": "doc-d717dd21e86f",
+      "locator": {
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          "Page 2 of 12, article 121"
+        ],
+        "equations": [
+          "8",
+          "9"
+        ],
+        "occurrence": "unique",
+        "inspection": "author_visual_pages_1_2_3_20261210",
+        "relation": "derived axisymmetric cylindrical transport, not a printed cylindrical equation"
+      },
+      "publication_doi": "10.1007/s10509-025-04511-x",
+      "publication_version": "ASS 370:121 (2025), retained publisher PDF, 12 pages",
+      "publication_sha256": "84138c7a8ecc29aeb87d9de5f599bcca98b779293edc668c7917bdd18d21a641",
+      "declarations": [
+        "JanusAudit.cyl_characteristic_rates"
+      ],
+      "scope": "Derives radial rate p, radial acceleration gR+q^2/R and azimuthal acceleration gphi-p*q/R from Cartesian x'=u,y'=v,u'=gx,v'=gy at one point. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation."
+    },
+    {
+      "file": "lean/JanusAudit/KineticCylindrical.lean",
+      "program_id": "janus",
+      "pages": [
+        2
+      ],
+      "equation_ids": [
+        "eq-2025-vlasov"
+      ],
+      "claim_ids": [],
+      "source_id": "src-2025-kinetic",
+      "corpus_id": "doc-d717dd21e86f",
+      "locator": {
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          "Page 2 of 12, article 121"
+        ],
+        "equations": [
+          "8",
+          "9"
+        ],
+        "occurrence": "unique",
+        "inspection": "author_visual_pages_1_2_3_20261210",
+        "relation": "derived axisymmetric cylindrical transport, not a printed cylindrical equation"
+      },
+      "publication_doi": "10.1007/s10509-025-04511-x",
+      "publication_version": "ASS 370:121 (2025), retained publisher PDF, 12 pages",
+      "publication_sha256": "84138c7a8ecc29aeb87d9de5f599bcca98b779293edc668c7917bdd18d21a641",
+      "declarations": [
+        "JanusAudit.cyl_distribution_path"
+      ],
+      "scope": "Chain rule for a Frechet-differentiable axisymmetric distribution along a Cartesian characteristic, with the derived moving-frame rates. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation."
+    },
+    {
+      "file": "lean/JanusAudit/KineticCylindrical.lean",
+      "program_id": "janus",
+      "pages": [
+        2
+      ],
+      "equation_ids": [
+        "eq-2025-vlasov"
+      ],
+      "claim_ids": [],
+      "source_id": "src-2025-kinetic",
+      "corpus_id": "doc-d717dd21e86f",
+      "locator": {
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          "Page 2 of 12, article 121"
+        ],
+        "equations": [
+          "8",
+          "9"
+        ],
+        "occurrence": "unique",
+        "inspection": "author_visual_pages_1_2_3_20261210",
+        "relation": "derived axisymmetric cylindrical transport, not a printed cylindrical equation"
+      },
+      "publication_doi": "10.1007/s10509-025-04511-x",
+      "publication_version": "ASS 370:121 (2025), retained publisher PDF, 12 pages",
+      "publication_sha256": "84138c7a8ecc29aeb87d9de5f599bcca98b779293edc668c7917bdd18d21a641",
+      "declarations": [
+        "JanusAudit.cyl_general_path"
+      ],
+      "scope": "General chain rule for the cylindrical pullback along any differentiable Cartesian phase path; supplies the actual six partials. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation."
+    },
+    {
+      "file": "lean/JanusAudit/KineticCylindrical.lean",
+      "program_id": "janus",
+      "pages": [
+        2
+      ],
+      "equation_ids": [
+        "eq-2025-vlasov"
+      ],
+      "claim_ids": [],
+      "source_id": "src-2025-kinetic",
+      "corpus_id": "doc-d717dd21e86f",
+      "locator": {
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          "Page 2 of 12, article 121"
+        ],
+        "equations": [
+          "8",
+          "9"
+        ],
+        "occurrence": "unique",
+        "inspection": "author_visual_pages_1_2_3_20261210",
+        "relation": "derived axisymmetric cylindrical transport, not a printed cylindrical equation"
+      },
+      "publication_doi": "10.1007/s10509-025-04511-x",
+      "publication_version": "ASS 370:121 (2025), retained publisher PDF, 12 pages",
+      "publication_sha256": "84138c7a8ecc29aeb87d9de5f599bcca98b779293edc668c7917bdd18d21a641",
+      "declarations": [
+        "JanusAudit.cyl_cartesian_partials"
+      ],
+      "scope": "All six genuine Cartesian partial derivatives of the cylindrical pullback at an arbitrary off-axis point, with absolute Cartesian velocity fixed in spatial derivatives. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation."
+    },
+    {
+      "file": "lean/JanusAudit/KineticCylindrical.lean",
+      "program_id": "janus",
+      "pages": [
+        2
+      ],
+      "equation_ids": [
+        "eq-2025-vlasov"
+      ],
+      "claim_ids": [],
+      "source_id": "src-2025-kinetic",
+      "corpus_id": "doc-d717dd21e86f",
+      "locator": {
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          "Page 2 of 12, article 121"
+        ],
+        "equations": [
+          "8",
+          "9"
+        ],
+        "occurrence": "unique",
+        "inspection": "author_visual_pages_1_2_3_20261210",
+        "relation": "derived axisymmetric cylindrical transport, not a printed cylindrical equation"
+      },
+      "publication_doi": "10.1007/s10509-025-04511-x",
+      "publication_version": "ASS 370:121 (2025), retained publisher PDF, 12 pages",
+      "publication_sha256": "84138c7a8ecc29aeb87d9de5f599bcca98b779293edc668c7917bdd18d21a641",
+      "declarations": [
+        "JanusAudit.cyl_transport_differential"
+      ],
+      "scope": "Combines the six actual partials using linearity of the differential; the Cartesian transport is defined by deriv, not by the desired cylindrical formula. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation."
+    },
+    {
+      "file": "lean/JanusAudit/KineticCylindrical.lean",
+      "program_id": "janus",
+      "pages": [
+        2
+      ],
+      "equation_ids": [
+        "eq-2025-vlasov"
+      ],
+      "claim_ids": [],
+      "source_id": "src-2025-kinetic",
+      "corpus_id": "doc-d717dd21e86f",
+      "locator": {
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          "Page 2 of 12, article 121"
+        ],
+        "equations": [
+          "8",
+          "9"
+        ],
+        "occurrence": "unique",
+        "inspection": "author_visual_pages_1_2_3_20261210",
+        "relation": "derived axisymmetric cylindrical transport, not a printed cylindrical equation"
+      },
+      "publication_doi": "10.1007/s10509-025-04511-x",
+      "publication_version": "ASS 370:121 (2025), retained publisher PDF, 12 pages",
+      "publication_sha256": "84138c7a8ecc29aeb87d9de5f599bcca98b779293edc668c7917bdd18d21a641",
+      "declarations": [
+        "JanusAudit.cyl_transport_from_cartesian"
+      ],
+      "scope": "Cartesian six-partial transport equals the differential applied to (p,w,gR+q^2/R,gphi-p*q/R,gz); established with affine paths and uniqueness of derivatives. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation."
+    },
+    {
+      "file": "lean/JanusAudit/KineticCylindrical.lean",
+      "program_id": "janus",
+      "pages": [
+        2
+      ],
+      "equation_ids": [
+        "eq-2025-vlasov"
+      ],
+      "claim_ids": [],
+      "source_id": "src-2025-kinetic",
+      "corpus_id": "doc-d717dd21e86f",
+      "locator": {
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          "Page 2 of 12, article 121"
+        ],
+        "equations": [
+          "8",
+          "9"
+        ],
+        "occurrence": "unique",
+        "inspection": "author_visual_pages_1_2_3_20261210",
+        "relation": "derived axisymmetric cylindrical transport, not a printed cylindrical equation"
+      },
+      "publication_doi": "10.1007/s10509-025-04511-x",
+      "publication_version": "ASS 370:121 (2025), retained publisher PDF, 12 pages",
+      "publication_sha256": "84138c7a8ecc29aeb87d9de5f599bcca98b779293edc668c7917bdd18d21a641",
+      "declarations": [
+        "JanusAudit.cyl_fderiv_components"
+      ],
+      "scope": "Expansion of an arbitrary five-dimensional real Frechet derivative into five actual coordinate partial derivatives; no off-axis condition needed for this linear-calculus helper. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation."
+    },
+    {
+      "file": "lean/JanusAudit/KineticCylindrical.lean",
+      "program_id": "janus",
+      "pages": [
+        2
+      ],
+      "equation_ids": [
+        "eq-2025-vlasov"
+      ],
+      "claim_ids": [],
+      "source_id": "src-2025-kinetic",
+      "corpus_id": "doc-d717dd21e86f",
+      "locator": {
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          "Page 2 of 12, article 121"
+        ],
+        "equations": [
+          "8",
+          "9"
+        ],
+        "occurrence": "unique",
+        "inspection": "author_visual_pages_1_2_3_20261210",
+        "relation": "derived axisymmetric cylindrical transport, not a printed cylindrical equation"
+      },
+      "publication_doi": "10.1007/s10509-025-04511-x",
+      "publication_version": "ASS 370:121 (2025), retained publisher PDF, 12 pages",
+      "publication_sha256": "84138c7a8ecc29aeb87d9de5f599bcca98b779293edc668c7917bdd18d21a641",
+      "declarations": [
+        "JanusAudit.cyl_transport_partials"
+      ],
+      "scope": "Main off-axis axisymmetric transport formula p*partial_R F+w*partial_z F+(gR+q^2/R)*partial_p F+(gphi-p*q/R)*partial_q F+gz*partial_w F, derived from actual Cartesian derivatives. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation."
+    },
+    {
+      "file": "lean/JanusAudit/KineticCylindrical.lean",
+      "program_id": "janus",
+      "pages": [
+        2
+      ],
+      "equation_ids": [
+        "eq-2025-vlasov"
+      ],
+      "claim_ids": [],
+      "source_id": "src-2025-kinetic",
+      "corpus_id": "doc-d717dd21e86f",
+      "locator": {
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          "Page 2 of 12, article 121"
+        ],
+        "equations": [
+          "8",
+          "9"
+        ],
+        "occurrence": "unique",
+        "inspection": "author_visual_pages_1_2_3_20261210",
+        "relation": "derived axisymmetric cylindrical transport, not a printed cylindrical equation"
+      },
+      "publication_doi": "10.1007/s10509-025-04511-x",
+      "publication_version": "ASS 370:121 (2025), retained publisher PDF, 12 pages",
+      "publication_sha256": "84138c7a8ecc29aeb87d9de5f599bcca98b779293edc668c7917bdd18d21a641",
+      "declarations": [
+        "JanusAudit.cyl_connection_witness"
+      ],
+      "scope": "Exact signed coordinate probe F=q at (x,y,z,u,v,w)=(1,0,0,1,1,0), g=0, has Cartesian transport -1. Non-vacuity and moving-frame witness; F is not asserted to be a nonnegative integrable density. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation."
+    },
+    {
+      "file": "lean/JanusAudit/KineticCylindrical.lean",
+      "program_id": "janus",
+      "pages": [
+        2
+      ],
+      "equation_ids": [
+        "eq-2025-vlasov"
+      ],
+      "claim_ids": [],
+      "source_id": "src-2025-kinetic",
+      "corpus_id": "doc-d717dd21e86f",
+      "locator": {
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          "Page 2 of 12, article 121"
+        ],
+        "equations": [
+          "8",
+          "9"
+        ],
+        "occurrence": "unique",
+        "inspection": "author_visual_pages_1_2_3_20261210",
+        "relation": "derived axisymmetric cylindrical transport, not a printed cylindrical equation"
+      },
+      "publication_doi": "10.1007/s10509-025-04511-x",
+      "publication_version": "ASS 370:121 (2025), retained publisher PDF, 12 pages",
+      "publication_sha256": "84138c7a8ecc29aeb87d9de5f599bcca98b779293edc668c7917bdd18d21a641",
+      "declarations": [
+        "JanusAudit.cyl_axis_collapse"
+      ],
+      "scope": "At x=y=0, the totalized cylindrical map identifies two distinct transverse velocities for every z,w. Coordinate information loss only, no physical singularity inference. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation."
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "Actual value derivative of the specified quadratic own scalar Lagrangian: m*phi; all real arguments. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_lagrangian_value_derivative"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "Actual radial velocity derivative: -gInvRR*phiPrime; all real arguments. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_lagrangian_velocity_derivative"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "Actual inverse radial metric derivative with scalar jet fixed: -phiPrime^2/2; all real arguments. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_lagrangian_metric_derivative"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "Reduced static density exp((nu+lambda)/2)*r^2 is nonzero for r!=0; no endpoint or physical singularity conclusion. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_measure_ne_zero"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "For r!=0, reduced h/g density ratio equals radialVolumeFactor nub lamb nu lam; barred numerator, no assumption of constancy. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_measure_ratio"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "Actual phi derivative of the remainder density equals mu_h*beta*psi. Remainder L_h=-X_h(psi)/2+n*psi^2/2+beta*phi*psi has no phi derivative. No field or barred metric differentiability required for this partial derivative. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_rest_force_eq"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "Actual velocity derivative of the own density equals the defined radial canonical momentum, with fields and metric values held fixed. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_momentum_from_lagrangian"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "Componentwise Hilbert rule (84) evaluated for a radial jet gives the anisotropic mixed source diag(K+V,-K+V,K+V,K+V); computed metric derivative, not a general functional variation theorem. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_source_hilbert_diagonal"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "Explicit reduced Euler operator mu_g*[m*phi-exp(-lambda)*(phiSecond+((nuPrime-lambdaPrime)/2+2/r)*phiPrime)]. HasDerivAt nu,lambda,phi and deriv phi at r; r!=0. No conservation premise. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_own_euler_eq"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "Full positive coordinate radial divergence from staticConnection equals the computed scalar Euler residual times phiPrime. Pointwise derivatives nu,lambda,phi,deriv phi; r!=0 and sin(theta)!=0. No matter equation assumed. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_radial_off_shell"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "On the explicit full phi Euler-Lagrange equation (own density Euler + remainder force =0), Div_g(T)_r = -q*beta*psi*phiPrime with q=mu_h/mu_g. Pointwise derivatives as above, regular spherical chart. The psi and Einstein equations are not needed for this implication and are not solved. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_radial_exchange"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "Structural beta=0 removes phi from remainder. The explicit full phi material equation implies radial conservation; no conservation hypothesis and no division by phi,phiPrime or beta. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_radial_conserved_of_decoupled"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "Under the same full phi material equation and regularity, radial conservation iff beta=0 or psi=0 or phiPrime=0. Positivity of q excludes a zero-volume-ratio branch on the regular chart. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_radial_conserved_iff"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "program_id": "janus",
+      "source_id": "src-2024-epjc",
+      "corpus_id": "doc-0771c7ed1ee7",
+      "locator": {
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "printed_pages": [
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "equations": [
+          "80",
+          "84",
+          "94",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "110a",
+          "110b"
+        ],
+        "occurrence": "unique",
+        "relation": "PC2-radial derived audit obligation; scalar completion is not printed Janus matter; (94) excluded"
+      },
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "equation_ids": [
+        "eq-2024-separate-conservation",
+        "eq-2024-static-metrics"
+      ],
+      "claim_ids": [
+        "claim-2024-bianchi-splitting"
+      ],
+      "scope": "Nonconstant witness phi=1/r,psi=0,m=n=beta=0 on the flat static background: full phi material equation and radial conservation hold for r!=0,sin(theta)!=0. Does not solve the Einstein equations for the nonzero stress. Audit model only; no global Janus or empirical validation.",
+      "declarations": [
+        "JanusAudit.pc2_decoupled_inverse_witness"
+      ]
+    },
+    {
+      "file": "lean/ECDLP/ArithmeticPacking.lean",
+      "program_id": "ecdlp-obstructions",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "scope": "Exact Cooley-Tukey phase/sum factorization under w^(a*b)=1, finite weighted convolution and carry identities, bounded residue uniqueness, and explicit real parameter inequalities. No complete FFT implementation, finite-field construction, contraction algorithm or ECDLP runtime bound.",
+      "declarations": [
+        "ECDLPArithmetic.block_count_tradeoff",
+        "ECDLPArithmetic.bounded_residue_unique",
+        "ECDLPArithmetic.carry_telescope",
+        "ECDLPArithmetic.cooley_tukey_phase",
+        "ECDLPArithmetic.cooley_tukey_sum",
+        "ECDLPArithmetic.packing_parameter_ceiling",
+        "ECDLPArithmetic.product_as_weighted_convolution",
+        "ECDLPArithmetic.proposed_parameters"
+      ]
+    },
+    {
+      "file": "lean/ECDLP/Obstructions.lean",
+      "program_id": "ecdlp-obstructions",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "scope": "Exact exponent-envelope inequality for b>=0 and m,t>0; polynomial Semaev identity; CM-orbit zero under beta^2+beta+1=0; finite parity-completion and locality obstructions, complement parity, and a Boolean prediction-pair identity. No elliptic-curve group formalization, cryptanalytic attack or speedup.",
+      "declarations": [
+        "ECDLPCompression.cm_orbit_automatic_zero",
+        "ECDLPCompression.even_completion",
+        "ECDLPCompression.exponent_balance_attained",
+        "ECDLPCompression.exponent_balance_bound",
+        "ECDLPCompression.invariant_predictor_pair",
+        "ECDLPCompression.local_constraint_is_trivial",
+        "ECDLPCompression.negation_flips_parity",
+        "ECDLPCompression.semaev3_symmetric",
+        "ECDLPCompression.short_clause_not_implied"
+      ]
     }
   ],
   "scope_note": "Only the precise Lean declarations are kernel-checked; equation references are contextual and do not certify every statement in the referenced source."

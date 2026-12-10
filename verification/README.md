@@ -1,9 +1,9 @@
 # Résultat de vérification — lecture Markdown
 
-**PASS : 1090 déclarations, 167 modules compilés dans un répertoire neuf.**
+**PASS : 1146 déclarations, 173 modules compilés dans un répertoire neuf.**
 
-- Début : `2026-12-09T23:09:21.614080+00:00`.
-- Fin : `2026-12-09T23:31:54.892339+00:00`.
+- Début : `2026-12-10T12:29:24.016474+00:00`.
+- Fin : `2026-12-10T12:54:57.365017+00:00`.
 - Version : `Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)`.
 - Axiomes autorisés : `propext`, `Classical.choice`, `Quot.sound`.
 

@@ -48,3 +48,15 @@ The Collatz–Montmory modules formalize classical parity and affine-memory iden
 Control variates, conditional-mean-zero innovations and martingale controls are classical. The new formal certificate package makes conservative moment bounds, coefficient error, runtime cost and kernel mismatch explicit. [Scope and references](docs/monte-carlo-controls.en.md) identify these antecedents and distinguish mathematical witnesses from implementation experiments.
 
 The [integer simulation budgets](docs/monte-carlo-draw-budget.en.md) formalize classical finite-MSE and conditioning arguments. Geyer (1995) supplies a clear antecedent for conditioning that worsens dependent averages; McKeague and Wefelmeyer (2000) study a different transition-kernel operator with an asymptotic guarantee. The four-state witness in this archive makes no scientific-priority claim.
+
+
+The ECDLP modules retain the original mathematical source bytes and their
+scope restrictions. Cooley–Tukey factorization, convolution and Semaev's
+polynomial are prior mathematics; this archive claims neither their invention
+nor a full ECDLP algorithm or speedup. [The public guide](docs/ecdlp-obstructions.md)
+separates exact algebraic lemmas from unformalized algorithmic claims.
+
+The 10 December Janus additions include explicitly constructed matter audit
+models. They are not attributed to the published Janus matter model. Their
+counterexamples and conditional radial exchange law retain that distinction
+in the [Janus guide](docs/janus.md).

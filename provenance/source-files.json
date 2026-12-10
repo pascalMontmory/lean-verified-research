@@ -20,9 +20,9 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "3b50f8d094489315c8092cdfeac1cc5a8db7f3cffe973278b62bb47760bf06c4",
-      "published_sha256": "81d1a5eeb8d88180fded942186276c8f4eac3ae5ba13345f6b2e8c2cdd735083",
+      "published_sha256": "56238dbcacc90b9bc11433d3410028e47ac41e5ae3797e30bfa66d07690e0dde",
       "byte_identical": false,
-      "publication_change": "Packaging-only adaptation: combined programme roots, complete theorem inventory and axiom audit including the PRNG/TACM and TwinTransfer update."
+      "publication_change": "Public archive packaging: import the Janus update and ECDLP modules; audit all 1146 declarations. Mathematical module sources remain byte-identical to their recorded originals."
     },
     {
       "file": "lean/EnincaFinance.lean",
@@ -565,8 +565,9 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e",
-      "published_sha256": "7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e",
-      "byte_identical": true
+      "published_sha256": "b537d81e2844217391fc8062aa800bf9cfb1cf03a1f1d0830084cb997b9fefbb",
+      "byte_identical": false,
+      "publication_change": "Public archive packaging: import the Janus update and ECDLP modules; audit all 1146 declarations. Mathematical module sources remain byte-identical to their recorded originals."
     },
     {
       "file": "lean/JanusAudit/Acceleration.lean",
@@ -1552,9 +1553,9 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "baeec6da39e71a2361928a336aa8e849b4ebc1276b96676c43e8771b5d00017b",
-      "published_sha256": "c9da1037a5917fbbbde82c5b773075d0095f241cf2f1c920a34a6c46b6b1be9a",
+      "published_sha256": "1a76d505f41bdb9135c489482e0685a5ec422478bfb70f1af2a2f415f96b6e36",
       "byte_identical": false,
-      "publication_change": "Packaging-only adaptation: combined programme roots, complete theorem inventory and axiom audit including the PRNG/TACM and TwinTransfer update."
+      "publication_change": "Public archive packaging: import the Janus update and ECDLP modules; audit all 1146 declarations. Mathematical module sources remain byte-identical to their recorded originals."
     },
     {
       "file": "lean/lean-toolchain",
@@ -1587,9 +1588,9 @@
         "2026-11-26T11:18:25+00:00"
       ],
       "source_sha256": "61e4ad5a9f512c46d6caa39d3c54351299ebeee96713c266a1ef2ce2ffbdcc91",
-      "published_sha256": "802f9bc77f9211d7ff94d705469658a5806ef4c296a341e7d974d1f5b670867f",
+      "published_sha256": "92b018c9410a598e6d142491322772fc7b827276f3b4346d88beab0b11bd9103",
       "byte_identical": false,
-      "publication_change": "Packaging-only adaptation: combined programme roots, complete theorem inventory and axiom audit including the PRNG/TACM and TwinTransfer update."
+      "publication_change": "Public catalogue extended to include the ECDLP algebra and obstruction modules, with no transfer of hypotheses between programmes."
     },
     {
       "file": "lean/Montmory.lean",
@@ -2505,6 +2506,120 @@
       "formalization_date": "2026-12-09",
       "published_sha256": "afd0d4529b129e1e2ecdb692fdebd47b08ce1d572392dd696b0d5ad9aa8cbf0e",
       "scope_document": "docs/monte-carlo-draw-budget.md",
+      "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/JanusAudit/MatterCrossVariation.lean",
+      "source_revision": "d015e13fb721214111f551544a2689e4373c1d6e",
+      "last_change": [
+        "7c8c1ac4bdce803de69206b5001e048b82f90099",
+        "2026-12-10T02:48:13+00:00",
+        "2026-12-10T02:48:13+00:00"
+      ],
+      "source_sha256": "f136540185ed29850159e1aa330ca2652b657e4858cb085ce185823e084caa15",
+      "published_sha256": "f136540185ed29850159e1aa330ca2652b657e4858cb085ce185823e084caa15",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-10",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261210T043525131939592Z-3444258",
+        "finished_at": "2026-12-10T04:53:59Z",
+        "exit_code": 0
+      },
+      "publication_note": "Operational candidate-status metadata is omitted from the public catalogue; exact mathematical source bytes are unchanged. The public verification receipt governs this publication."
+    },
+    {
+      "file": "lean/JanusAudit/KineticCylindrical.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/JanusAudit/KineticCylindrical.lean",
+      "source_revision": "d015e13fb721214111f551544a2689e4373c1d6e",
+      "last_change": [
+        "a4b5494bd60fdeeb2c0ea4cadb3fc380978eaf62",
+        "2026-12-10T04:10:24+00:00",
+        "2026-12-10T04:10:24+00:00"
+      ],
+      "source_sha256": "b5feb69fb31c63c1b7cbfc8442fbc0217366a06ef8a3010bf5460453bdd31c3d",
+      "published_sha256": "b5feb69fb31c63c1b7cbfc8442fbc0217366a06ef8a3010bf5460453bdd31c3d",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-10",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261210T043525131939592Z-3444258",
+        "finished_at": "2026-12-10T04:53:59Z",
+        "exit_code": 0
+      },
+      "publication_note": "Operational candidate-status metadata is omitted from the public catalogue; exact mathematical source bytes are unchanged. The public verification receipt governs this publication."
+    },
+    {
+      "file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/JanusAudit/ScalarRadialExchange.lean",
+      "source_revision": "d015e13fb721214111f551544a2689e4373c1d6e",
+      "last_change": [
+        "d015e13fb721214111f551544a2689e4373c1d6e",
+        "2026-12-10T05:15:32+00:00",
+        "2026-12-10T05:15:32+00:00"
+      ],
+      "source_sha256": "9877309879115dc32fa2fed866fff47945ead2d7ac3e2b47fbbfe8b461087d42",
+      "published_sha256": "9877309879115dc32fa2fed866fff47945ead2d7ac3e2b47fbbfe8b461087d42",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-10",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261210T043525131939592Z-3444258",
+        "finished_at": "2026-12-10T04:53:59Z",
+        "exit_code": 0
+      },
+      "publication_note": "Operational candidate-status metadata is omitted from the public catalogue; exact mathematical source bytes are unchanged. The public verification receipt governs this publication."
+    },
+    {
+      "file": "lean/ECDLP/ArithmeticPacking.lean",
+      "source_project": "FondamentalWork-eth-twins-20261102",
+      "source_repository": "pascalMontmory/FondamentalWork",
+      "original_file": "Math/ECDLP-ETH/lean/ArithmeticPacking.lean",
+      "source_revision": "449b53c43df01e45cac538fb7ce6cf585725659f",
+      "last_change": [
+        "6d41aafff62e10239da8261808d61f6013ad8ac6",
+        "2026-11-02T18:05:42+00:00",
+        "2026-11-02T18:05:42+00:00"
+      ],
+      "source_sha256": "8da1fffe4057ef10cf4d446d4ce8a62933d3a048a95d3ec09e448455d0f3dc0e",
+      "published_sha256": "8da1fffe4057ef10cf4d446d4ce8a62933d3a048a95d3ec09e448455d0f3dc0e",
+      "byte_identical": true,
+      "source_kind": "Recovered local research source copied without alteration",
+      "import_date": "2026-12-10",
+      "historical_timestamp_coverage": false,
+      "publication_note": "Historical compilation is not the publication check; these exact sources are included in the fresh public verification."
+    },
+    {
+      "file": "lean/ECDLP/Obstructions.lean",
+      "source_project": "FondamentalWork-eth-twins-20261102",
+      "source_repository": "pascalMontmory/FondamentalWork",
+      "original_file": "Math/ECDLP-ETH/lean/Obstructions.lean",
+      "source_revision": "449b53c43df01e45cac538fb7ce6cf585725659f",
+      "last_change": [
+        "30c247179d4c9eb9c041c2ed3a9269284c81a3d2",
+        "2026-11-02T17:40:31+00:00",
+        "2026-11-02T17:40:31+00:00"
+      ],
+      "source_sha256": "43b7c2f6e730cb542722a64663d5a144d7e65aaabf420fb7866e0468366bbcb3",
+      "published_sha256": "43b7c2f6e730cb542722a64663d5a144d7e65aaabf420fb7866e0468366bbcb3",
+      "byte_identical": true,
+      "source_kind": "Recovered local research source copied without alteration",
+      "import_date": "2026-12-10",
+      "historical_timestamp_coverage": false,
+      "publication_note": "Historical compilation is not the publication check; these exact sources are included in the fresh public verification."
+    },
+    {
+      "file": "lean/ECDLP.lean",
+      "source_kind": "Public archive module root",
+      "import_date": "2026-12-10",
+      "published_sha256": "88f41fbaab6be70066ffb58d99e260726390713e78fa7b8f1ca2acb4c57d320b",
       "historical_timestamp_coverage": false
     }
   ],

@@ -4,9 +4,9 @@
 
 Ce document contient **la source complète**, déclarations, hypothèses et preuves, pour les lecteurs qui accèdent aux fichiers Markdown mais pas aux fichiers `.lean`. Le bloc ci-dessous est une copie exacte du fichier source ; ce changement de format n'ajoute aucune preuve.
 
-- SHA-256 de la source : `c9da1037a5917fbbbde82c5b773075d0095f241cf2f1c920a34a6c46b6b1be9a`.
+- SHA-256 de la source : `1a76d505f41bdb9135c489482e0685a5ec422478bfb70f1af2a2f415f96b6e36`.
 - Déclarations de ce fichier dans le catalogue : **0**.
-- Recompilation et audit du projet terminés : `2026-12-09T23:31:54.892339+00:00`.
+- Recompilation et audit du projet terminés : `2026-12-10T12:54:57.365017+00:00`.
 
 Ce fichier est un point d'entrée, une configuration ou le pilote d'audit ; il n'ajoute pas de déclaration au compteur.
 
@@ -62,4 +62,7 @@ lean_lib PRNG where
 
 @[default_target]
 lean_lib CollatzMontmory where
+
+@[default_target]
+lean_lib ECDLP where
 ````

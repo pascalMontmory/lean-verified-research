@@ -2,11 +2,11 @@
 
 [English](README.md) · [Reçu de vérification](verification/latest.json) · [Horodatages](timestamps/README.md) · [Citation](CITATION.cff)
 
-Publication : **Pascal Montmory** · instantané du **9 décembre 2026**.
+Publication : **Pascal Montmory** · instantané du **10 décembre 2026**.
 
 Cette collection réunit les énoncés formels, leurs preuves, leurs hypothèses,
 les références de portée et les contrôles reproductibles de nos recherches.
-Elle contient **1090 théorèmes dans 167 modules**, avec Lean **4.8.0** et Mathlib
+Elle contient **1146 théorèmes dans 173 modules**, avec Lean **4.8.0** et Mathlib
 fixé au commit `b5eba595428809e96f3ed113bc7ba776c5f801ac`.
 
 Le contrôle formel atteste chaque énoncé **sous ses hypothèses explicites**.
@@ -17,7 +17,7 @@ une découverte originale, un résultat expérimental ou une rentabilité financ
 
 | Dossier | Théorèmes | Catalogue et portée |
 | --- | ---: | --- |
-| Janus | 274 | [Lire](docs/janus.md) |
+| Janus | 313 | [Lire](docs/janus.md) |
 | Schwarzschild–Hilbert | 77 | [Lire](docs/schwarzschild-hilbert.md) |
 | EnincaMath | 52 | [Lire](docs/enincamath.md) |
 | EnincaFinance | 54 | [Lire](docs/eninca-finance.md) |
@@ -30,12 +30,17 @@ une découverte originale, un résultat expérimental ou une rentabilité financ
 | Transfert sur les premiers jumeaux filtrés | 50 | [Lire](docs/filtered-twin-primes.md) |
 | PRNG, TACM et Monte Carlo | 317 | [Lire](docs/prng-tacm.md) · [Couverture et limites](docs/tacm-coverage.md) |
 | Collatz–Montmory : dynamique, bornes et normalisation conditionnelle | 57 | [Lire](docs/collatz-montmory.md) · [Portée](docs/collatz-montmory-scope.md) |
+| ECDLP : identités algébriques et obstructions | 17 | [Lire](docs/ecdlp-obstructions.md) |
 
 Les résultats élémentaires, contre-exemples et obstructions conservent leur portée.
 Le nombre de théorèmes ne mesure ni le nombre de découvertes ni leur importance.
 Les définitions et lemmes auxiliaires nécessaires sont inclus dans les sources.
 
 Chaque page de projet présente les équations principales en notation mathématique, leurs hypothèses et les liens vers les preuves. Les catalogues complets restent accessibles dans les volets dépliables. [Chaque dossier de preuves dispose d'un guide Markdown et chaque fichier Lean d'un compagnon Markdown intégral](lean/README.md) : les énoncés et les preuves peuvent être relus sans ouvrir de `.lean`. Le [vérificateur](scripts/README.md), les [journaux et le reçu](verification/README.md) sont également lisibles en Markdown. Voir [la fidélité des énoncés, les témoins et les limites des contrôles](docs/proof-scope.md).
+
+## Mise à jour Janus et lemmes ECDLP retrouvés
+
+Cette version ajoute 39 déclarations Janus intégrées au laboratoire : sous-détermination d'une variation matérielle croisée, transport cylindrique hors de l'axe et loi conditionnelle d'échange radial scalaire. Les exemples matériels sont des modèles d'audit explicitement définis ; ils n'établissent pas toute la théorie Janus. Elle ajoute aussi 17 lemmes algébriques et obstructions ECDLP retrouvés, sans prétention à une accélération cryptanalytique. [Formules Janus](docs/janus.md) · [Portée ECDLP](docs/ecdlp-obstructions.md).
 
 ## Nombre de simulations et gain certifié
 
@@ -55,7 +60,7 @@ Chaque page de projet présente les équations principales en notation mathémat
 
 ## Vérification
 
-**Contrôle réussi le 9 décembre 2026 : 167 modules recompilés et 1090 théorèmes audités.**
+**Contrôle réussi le 10 décembre 2026 : 173 modules recompilés et 1146 théorèmes audités.**
 
 Le [reçu complet](verification/latest.json) indique les heures, les modules
 recompilés, les empreintes des sources, les versions et les axiomes de chaque
@@ -110,7 +115,7 @@ ait été démontrée.
 Les [empreintes et métadonnées des sources](provenance/source-files.json)
 identifient les versions importées. Les dates historiques copiées de Git sont
 des métadonnées locales, pas des attestations publiques indépendantes.
-La présente publication est datée du 9 décembre 2026 ; elle ne rétrodate aucun résultat.
+La publication initiale date du 9 décembre 2026 ; cet instantané est daté du 10 décembre 2026, sans rétrodatation.
 
 Les crédits et limites sont précisés dans [ATTRIBUTION.md](ATTRIBUTION.md).
 Le code original est sous [Apache-2.0](LICENSE), et la documentation originale
@@ -119,7 +124,7 @@ précise le traitement des copies Markdown, contenus tiers et pièces historique
 Les dépôts de recherche privés et leurs historiques opérationnels ne sont pas
 nécessaires pour reproduire les preuves publiées.
 
-Cette version porte le tag `v2026.12.09.6`. La version initiale reste identifiée par `v2026.12.09`.
+Cette version porte le tag `v2026.12.10`. La version initiale reste identifiée par `v2026.12.09`.
 Pour citer un résultat, utiliser [CITATION.cff](CITATION.cff) en précisant la version
 ou le commit consulté. Les [consignes de contribution](CONTRIBUTING.md) décrivent
 les exigences de preuve, de documentation et de conservation des pièces historiques.

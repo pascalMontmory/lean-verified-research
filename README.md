@@ -1,12 +1,12 @@
 # Verified Lean Research
 
-**1090 theorems · 167 modules · 13 research areas**
+**1146 theorems · 173 modules · 14 research areas**
 
 [Français](README.fr.md) · [Verification report](verification/latest.json) · [Timestamp evidence](timestamps/README.md) · [Citation](CITATION.cff)
 
 A versioned collection of mathematical statements and proofs developed in
 Pascal Montmory’s research projects. Each published theorem was recompiled with
-Lean 4.8.0 and audited for its axiom dependencies on **9 December 2026**.
+Lean 4.8.0 and audited for its axiom dependencies on **10 December 2026**.
 
 The statements, domains and hypotheses in the Lean sources define the exact
 scope of each result. Formal verification alone does not establish physical
@@ -16,8 +16,8 @@ validity, experimental confirmation, financial profitability or originality.
 
 | Check | Result and evidence |
 | --- | --- |
-| Project compilation | **167 / 167 modules passed**, in a fresh build directory — [log](verification/build.log) |
-| Theorem audit | **1090 / 1090 passed** — [axiom reports](verification/axioms.txt) |
+| Project compilation | **173 / 173 modules passed**, in a fresh build directory — [log](verification/build.log) |
+| Theorem audit | **1146 / 1146 passed** — [axiom reports](verification/axioms.txt) |
 | Allowed axioms | Only `propext`, `Classical.choice` and `Quot.sound` |
 | Lean | `4.8.0`, compiler commit `df668f00e6c0` |
 | Mathlib | Pinned to `b5eba595428809e96f3ed113bc7ba776c5f801ac` |
@@ -31,7 +31,7 @@ source hashes, dependency revisions, compiler identity and per-theorem axioms.
 
 | Area | Theorems | Catalogue and exact scope |
 | --- | ---: | --- |
-| Janus | 274 | [Statements and sources](docs/janus.md) |
+| Janus | 313 | [Statements and sources](docs/janus.md) |
 | Schwarzschild–Hilbert | 77 | [Statements and sources](docs/schwarzschild-hilbert.md) |
 | EnincaMath | 52 | [Statements and sources](docs/enincamath.md) |
 | EnincaFinance | 54 | [Statements and sources](docs/eninca-finance.md) |
@@ -44,6 +44,7 @@ source hashes, dependency revisions, compiler identity and per-theorem axioms.
 | Filtered twin-prime transfer | 50 | [Statements and sources](docs/filtered-twin-primes.md) |
 | PRNG, TACM and Monte Carlo | 317 | [Statements and sources](docs/prng-tacm.md) · [Coverage and remaining gaps](docs/tacm-coverage.md) |
 | Collatz–Montmory: dynamics, bounds and conditional normalization | 57 | [Statements](docs/collatz-montmory.md) · [Exact scope](docs/collatz-montmory-scope.en.md) |
+| ECDLP algebra and compression obstructions | 17 | [Statements and exact scope](docs/ecdlp-obstructions.md) |
 
 The catalogues link every theorem to its source declaration. They retain the
 original scope notes in English within a French navigation framework. Definitions
@@ -51,6 +52,10 @@ and supporting lemmas are included. The theorem count is an inventory count,
 not a count of discoveries or a measure of mathematical significance.
 
 Every project page now displays its main equations in mathematical notation, with hypotheses and direct proof links. The complete declaration catalogues remain available in expandable sections. [Every source folder has a Markdown guide, and every Lean file has a complete Markdown companion](lean/README.md), so readers can inspect statements and proofs without opening `.lean` files. The [verifier](scripts/README.md), [logs and receipt](verification/README.md) are also readable as Markdown. See [statement fidelity, witnesses and verification limits](docs/proof-scope.md).
+
+## Janus update and recovered ECDLP lemmas
+
+The 10 December update imports 39 integrated Janus declarations: matter cross-variation underdetermination, off-axis cylindrical transport, and a conditional radial scalar exchange law. The matter examples are explicitly defined audit models; they do not establish the full Janus theory. Seventeen recovered ECDLP algebra and obstruction lemmas are also included, without claiming a cryptanalytic speedup. [Janus formulas](docs/janus.md) · [ECDLP scope](docs/ecdlp-obstructions.md).
 
 ## Certified Monte Carlo draw budgets
 
@@ -96,11 +101,11 @@ and Mempool on 9 December 2026.
 | Evidence | Coverage |
 | --- | --- |
 | Four direct manifest OTS receipts | Historical versions concerning two Janus theorems |
-| One Securaw batch with a TimeChain block OTS receipt | A manifest listing 540 theorems; 90 public files match its recorded hashes |
+| One Securaw batch with a TimeChain block OTS receipt | A manifest listing 540 theorems; 89 public files match its recorded hashes |
 
 For the batch, OTS commits to the **TimeChain block hash**. The association between
 that block and the scientific manifest is attested by Securaw. It is not a direct
-OTS commitment to the manifest. The additional 550 theorems are not covered by
+OTS commitment to the manifest. The additional 606 theorems are not covered by
 that historical batch.
 
 The [evidence index and verification instructions](timestamps/README.md) state
@@ -131,10 +136,10 @@ for Markdown source copies, third-party material and historical records.
 
 [Source provenance](provenance/source-files.json) records imported revisions and
 file hashes. Historical Git dates are metadata, not independent public timestamp
-attestations. This archive is published on 9 December 2026 without backdating.
+attestations. The initial archive was published on 9 December 2026; this snapshot is dated 10 December 2026 without backdating.
 
 Use [CITATION.cff](CITATION.cff) and include the version or commit consulted when
-citing a result. This snapshot is tagged `v2026.12.09.6`; the initial snapshot remains at `v2026.12.09`.
+citing a result. This snapshot is tagged `v2026.12.10`; the initial snapshot remains at `v2026.12.09`.
 See [CONTRIBUTING.md](CONTRIBUTING.md) for proof and documentation requirements.
 
 | Directory | Contents |

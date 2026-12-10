@@ -1,6 +1,6 @@
 # render_markdown.py — copie de lecture
 
-[Fichier original](render_markdown.py) · SHA-256 : `02b59439ce95ec6e27d9d7fe397f3aa7636afebf66ce95e730937f999930c580`.
+[Fichier original](render_markdown.py) · SHA-256 : `d4b460d26d72d4050ccdd1594e84bd7d68a403fe2474328c31ef624bbd6a459a`.
 
 Copie intégrale pour la relecture documentaire. Le fichier original reste la référence.
 
@@ -29,14 +29,14 @@ def relative(source, destination):
     return os.path.relpath(ROOT / destination, (ROOT / source).parent)
 
 
-def rebase(text, old, new):
+def rebase(text, old, new, pending=()):
     def replace(match):
         label, target = match.groups()
         if '://' in target or target.startswith(('mailto:', '#')):
             return match.group(0)
         path, sep, fragment = target.partition('#')
         resolved = (ROOT / old).parent.joinpath(path).resolve()
-        if not resolved.is_file():
+        if not resolved.is_file() and resolved not in pending:
             return match.group(0)
         # Guide links point to Markdown companions for machine readers.
         if resolved.suffix == '.lean':
@@ -118,7 +118,8 @@ def build():
         if directory.is_dir():
             target = f'lean/{namespace}/README.md'
             overview = old.split('## Catalogue exhaustif des preuves')[0].strip()
-            overview = rebase(overview, doc, target)
+            overview = rebase(overview, doc, target,
+                             {(ROOT / path).resolve() for path in result})
             overview += '\n\n## Lecture complète sans ouvrir les fichiers Lean\n\n'
             overview += f'**{n} déclarations dans {len(files)} modules.** '
             overview += 'Chaque lien Markdown contient les énoncés et les preuves intégrales, '
@@ -187,7 +188,7 @@ Le reçu couvre les sources dont il contient les empreintes. La présentation Ma
 ne constitue pas une nouvelle compilation. Voir les [limites du contrôle](../docs/proof-scope.md)
 et les [instructions de reproduction](../docs/reproduction.md).
 '''
-    result['docs/README.md'] = '# Guides mathématiques des 13 projets\n\n'
+    result['docs/README.md'] = f'# Guides mathématiques des {len(rows)} projets\n\n'
     result['docs/README.md'] += '[Sources complètes en Markdown](../lean/README.md) · [Fidélité et limites](proof-scope.md) · [Reproduction](reproduction.md)\n\n'
     result['docs/README.md'] += '| Projet | Déclarations | Formules et hypothèses |\n| --- | ---: | --- |\n'
     for title, namespace, n, target, doc in rows:

@@ -13,7 +13,8 @@
     "binary-linear-algebra": "Exact",
     "filtered-twin-primes": "Transfer",
     "prng-tacm": "PRNG",
-    "collatz-montmory": "CollatzMontmory"
+    "collatz-montmory": "CollatzMontmory",
+    "ecdlp-obstructions": "ECDLP"
   },
   "implicit_cross_programme_hypotheses": false
 }

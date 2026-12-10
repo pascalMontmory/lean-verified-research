@@ -2,7 +2,7 @@
 
 [Accueil](../../README.fr.md) · [English overview](../../README.md) · [Vérification](../../verification/latest.json)
 
-274 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
+313 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
@@ -10,7 +10,7 @@ Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte s
 
 Les équations suivantes sont des reformulations lisibles de résultats déjà
 formalisés. Chaque encadré précise ce qui est supposé et ce qui est démontré.
-Le catalogue détaillé des 274 déclarations se trouve en bas de page.
+Le catalogue détaillé des 313 déclarations se trouve en bas de page.
 
 ### Symétries de Lorentz
 
@@ -229,9 +229,120 @@ la fermeture de Poisson ou la validité du modèle galactique.
 [Lean : kinetic88_integrable](KineticGaussian.md) ·
 [Lean : kinetic88_normalized](KineticGaussian.md).
 
+### Mise à jour du 10 décembre : trois obligations supplémentaires
+
+Les 39 déclarations ajoutées sont réparties entre variation matérielle croisée
+(13), transport cylindrique (12) et échange radial scalaire (14). Les deux
+constructions matérielles ci-dessous sont des modèles d'audit explicitement
+définis, pas une identification de la matière publiée dans Janus.
+
+#### Une variation croisée n'est pas déterminée par les premières données
+
+Pour des matrices inverses de métriques $N,M$, un scalaire $\phi$ et un
+paramètre réel $c$, posons $\mu(N)=\sqrt{|\det(N^{-1})|}$ et
+
+$$
+L_c(M,\phi)=\phi^2+c\phi(M_{00}-1),\qquad D_c(N,M,\phi)=\mu(N)L_c(M,\phi).
+$$
+
+La dérivée simultanée est calculée depuis ces fonctions, sous $\det N\ne0$ :
+
+$$
+\left.\frac{d}{dt}D_c(N+tH,M+tK,\phi+t\psi)\right|_{t=0}
+=-\frac{\mu(N)}2\operatorname{tr}(N^{-1}H)L_c(M,\phi)
++\mu(N)\bigl(2\phi\psi+c[\psi(M_{00}-1)+\phi K_{00}]\bigr).
+$$
+
+Avec $\eta=\operatorname{diag}(1,-1,-1,-1)$, toutes les fonctions
+$D_c(N,\eta,\phi)=\mu(N)\phi^2$ coïncident. Pourtant, sur le chemin
+lorentzien à volume constant
+
+$$
+M(t)=\operatorname{diag}(1+t,-(1+t)^{-1},-1,-1),\quad t>-1,
+\qquad \det M(t)=-1,
+$$
+
+$$
+D_c(\eta,M(t),1)=1+ct,\qquad
+\left.\frac{d}{dt}D_c(\eta,M(t),1)\right|_{t=0}=c.
+$$
+
+C'est un témoin exact de sous-détermination : la valeur, toutes les variations
+selon la première métrique et les deux volumes ne suffisent pas à reconstruire
+cette variation croisée. Le covecteur de coordonnée utilisé est fixé ; aucune
+covariance générale, action intégrée ou équation de champ n'est établie ici.
+[Dérivée](MatterCrossVariation.md) ·
+[Chemin et obstruction](MatterCrossVariation.md).
+
+#### Transport cylindrique dérivé des coordonnées cartésiennes
+
+Hors de l'axe, pour $R=\sqrt{x^2+y^2}>0$, les vitesses absolues sont
+
+$$
+p=\frac{xu+yv}{R},\qquad q=\frac{-yu+xv}{R}.
+$$
+
+Pour des trajectoires différentiables avec $x'=u$, $y'=v$, $u'=g_x$,
+$v'=g_y$, Lean calcule
+
+$$
+R'=p,\qquad p'=g_R+\frac{q^2}{R},\qquad
+q'=g_\theta-\frac{pq}{R},
+$$
+
+où $g_R=(xg_x+yg_y)/R$ et $g_\theta=(-yg_x+xg_y)/R$.
+Pour une fonction $F(R,z,p,q,w)$ différentiable au sens de Fréchet au point
+considéré, l'opérateur cartésien de transport de son image réciproque vaut
+
+$$
+\mathcal T(F\circ C)
+=p\,\partial_R F+w\,\partial_z F
++\left(g_R+\frac{q^2}{R}\right)\partial_pF
++\left(g_\theta-\frac{pq}{R}\right)\partial_qF+g_z\partial_wF,
+$$
+
+avec $C(x,y,z,u,v,w)=(R,z,p,q,w)$. Les dérivées partielles sont calculées,
+pas posées comme hypothèses. Le témoin $F=q$, $(x,y,u,v)=(1,0,1,1)$,
+$z=w=g_x=g_y=g_z=0$ donne $\mathcal T(F\circ C)=-1$.
+La perte d'information à $R=0$ est également vérifiée. Le module ne prouve
+ni solution de Vlasov, ni stationnarité, ni fermeture de Poisson, ni passage
+aux vitesses résiduelles principales de l'article.
+[Transport, témoin et limite sur l'axe](KineticCylindrical.md).
+
+#### Échange radial dans un modèle scalaire couplé
+
+Sur une carte sphérique régulière, $r\ne0$ et $\sin\theta\ne0$, posons
+
+$$
+\mu=e^{(\nu+\lambda)/2}r^2,\qquad
+\bar\mu=e^{(\bar\nu+\bar\lambda)/2}r^2,\qquad Q=\bar\mu/\mu>0.
+$$
+
+Le lagrangien propre est $L=-I(\phi')^2/2+m\phi^2/2$, évalué en
+$I=-e^{-\lambda}$ ; le second lagrangien comprend le couplage
+$\beta\phi\psi$. Pour les dérivées exigées dans le module et l'équation
+matérielle réduite $E_\phi+F_\phi=0$, calculée depuis ces lagrangiens :
+
+$$
+\nabla_\mu T^\mu{}_r=-Q\beta\psi\phi',
+\qquad
+\nabla_\mu T^\mu{}_r=0
+\ \Longleftrightarrow\
+\beta=0\ \lor\ \psi=0\ \lor\ \phi'=0.
+$$
+
+Le tenseur mixte est celui défini dans le module, généralement anisotrope.
+Le témoin $\nu=\lambda=\bar\nu=\bar\lambda=0$, $\phi=1/r$, $\psi=0$,
+$m=n=\beta=0$ satisfait l'équation matérielle et la conservation radiale.
+Cela ne résout pas les équations d'Einstein avec cette source. Seule la
+composante radiale positive est traitée ; ni la conservation générale du
+secteur négatif, ni l'identification à l'énergie (94), ni une variation
+globale d'action en dimension quatre ne sont démontrées.
+[Échange, critère et témoin](ScalarRadialExchange.md).
+
 ## Lecture complète sans ouvrir les fichiers Lean
 
-**274 déclarations dans 45 modules.** Chaque lien Markdown contient les énoncés et les preuves intégrales, avec la même empreinte que la source contrôlée.
+**313 déclarations dans 48 modules.** Chaque lien Markdown contient les énoncés et les preuves intégrales, avec la même empreinte que la source contrôlée.
 
 | Module | Déclarations | Lecture Markdown | Source compilée |
 | --- | ---: | --- | --- |
@@ -280,3 +391,6 @@ la fermeture de Poisson ou la validité du modèle galactique.
 | ChargeConjugation | 6 | [ChargeConjugation.md](ChargeConjugation.md) | [ChargeConjugation.lean](ChargeConjugation.lean) |
 | StaticRadialEinstein | 4 | [StaticRadialEinstein.md](StaticRadialEinstein.md) | [StaticRadialEinstein.lean](StaticRadialEinstein.lean) |
 | StaticDivergence | 6 | [StaticDivergence.md](StaticDivergence.md) | [StaticDivergence.lean](StaticDivergence.lean) |
+| MatterCrossVariation | 13 | [MatterCrossVariation.md](MatterCrossVariation.md) | [MatterCrossVariation.lean](MatterCrossVariation.lean) |
+| KineticCylindrical | 12 | [KineticCylindrical.md](KineticCylindrical.md) | [KineticCylindrical.lean](KineticCylindrical.lean) |
+| ScalarRadialExchange | 14 | [ScalarRadialExchange.md](ScalarRadialExchange.md) | [ScalarRadialExchange.lean](ScalarRadialExchange.lean) |

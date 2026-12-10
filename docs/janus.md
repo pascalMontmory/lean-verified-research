@@ -2,7 +2,7 @@
 
 [Accueil](../README.fr.md) · [English overview](../README.md) · [Vérification](../verification/latest.json)
 
-274 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
+313 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
@@ -10,7 +10,7 @@ Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte s
 
 Les équations suivantes sont des reformulations lisibles de résultats déjà
 formalisés. Chaque encadré précise ce qui est supposé et ce qui est démontré.
-Le catalogue détaillé des 274 déclarations se trouve en bas de page.
+Le catalogue détaillé des 313 déclarations se trouve en bas de page.
 
 ### Symétries de Lorentz
 
@@ -229,12 +229,123 @@ la fermeture de Poisson ou la validité du modèle galactique.
 [Lean : kinetic88_integrable](../lean/JanusAudit/KineticGaussian.lean#L17) ·
 [Lean : kinetic88_normalized](../lean/JanusAudit/KineticGaussian.lean#L37).
 
+### Mise à jour du 10 décembre : trois obligations supplémentaires
+
+Les 39 déclarations ajoutées sont réparties entre variation matérielle croisée
+(13), transport cylindrique (12) et échange radial scalaire (14). Les deux
+constructions matérielles ci-dessous sont des modèles d'audit explicitement
+définis, pas une identification de la matière publiée dans Janus.
+
+#### Une variation croisée n'est pas déterminée par les premières données
+
+Pour des matrices inverses de métriques $N,M$, un scalaire $\phi$ et un
+paramètre réel $c$, posons $\mu(N)=\sqrt{|\det(N^{-1})|}$ et
+
+$$
+L_c(M,\phi)=\phi^2+c\phi(M_{00}-1),\qquad D_c(N,M,\phi)=\mu(N)L_c(M,\phi).
+$$
+
+La dérivée simultanée est calculée depuis ces fonctions, sous $\det N\ne0$ :
+
+$$
+\left.\frac{d}{dt}D_c(N+tH,M+tK,\phi+t\psi)\right|_{t=0}
+=-\frac{\mu(N)}2\operatorname{tr}(N^{-1}H)L_c(M,\phi)
++\mu(N)\bigl(2\phi\psi+c[\psi(M_{00}-1)+\phi K_{00}]\bigr).
+$$
+
+Avec $\eta=\operatorname{diag}(1,-1,-1,-1)$, toutes les fonctions
+$D_c(N,\eta,\phi)=\mu(N)\phi^2$ coïncident. Pourtant, sur le chemin
+lorentzien à volume constant
+
+$$
+M(t)=\operatorname{diag}(1+t,-(1+t)^{-1},-1,-1),\quad t>-1,
+\qquad \det M(t)=-1,
+$$
+
+$$
+D_c(\eta,M(t),1)=1+ct,\qquad
+\left.\frac{d}{dt}D_c(\eta,M(t),1)\right|_{t=0}=c.
+$$
+
+C'est un témoin exact de sous-détermination : la valeur, toutes les variations
+selon la première métrique et les deux volumes ne suffisent pas à reconstruire
+cette variation croisée. Le covecteur de coordonnée utilisé est fixé ; aucune
+covariance générale, action intégrée ou équation de champ n'est établie ici.
+[Dérivée](../lean/JanusAudit/MatterCrossVariation.md) ·
+[Chemin et obstruction](../lean/JanusAudit/MatterCrossVariation.md).
+
+#### Transport cylindrique dérivé des coordonnées cartésiennes
+
+Hors de l'axe, pour $R=\sqrt{x^2+y^2}>0$, les vitesses absolues sont
+
+$$
+p=\frac{xu+yv}{R},\qquad q=\frac{-yu+xv}{R}.
+$$
+
+Pour des trajectoires différentiables avec $x'=u$, $y'=v$, $u'=g_x$,
+$v'=g_y$, Lean calcule
+
+$$
+R'=p,\qquad p'=g_R+\frac{q^2}{R},\qquad
+q'=g_\theta-\frac{pq}{R},
+$$
+
+où $g_R=(xg_x+yg_y)/R$ et $g_\theta=(-yg_x+xg_y)/R$.
+Pour une fonction $F(R,z,p,q,w)$ différentiable au sens de Fréchet au point
+considéré, l'opérateur cartésien de transport de son image réciproque vaut
+
+$$
+\mathcal T(F\circ C)
+=p\,\partial_R F+w\,\partial_z F
++\left(g_R+\frac{q^2}{R}\right)\partial_pF
++\left(g_\theta-\frac{pq}{R}\right)\partial_qF+g_z\partial_wF,
+$$
+
+avec $C(x,y,z,u,v,w)=(R,z,p,q,w)$. Les dérivées partielles sont calculées,
+pas posées comme hypothèses. Le témoin $F=q$, $(x,y,u,v)=(1,0,1,1)$,
+$z=w=g_x=g_y=g_z=0$ donne $\mathcal T(F\circ C)=-1$.
+La perte d'information à $R=0$ est également vérifiée. Le module ne prouve
+ni solution de Vlasov, ni stationnarité, ni fermeture de Poisson, ni passage
+aux vitesses résiduelles principales de l'article.
+[Transport, témoin et limite sur l'axe](../lean/JanusAudit/KineticCylindrical.md).
+
+#### Échange radial dans un modèle scalaire couplé
+
+Sur une carte sphérique régulière, $r\ne0$ et $\sin\theta\ne0$, posons
+
+$$
+\mu=e^{(\nu+\lambda)/2}r^2,\qquad
+\bar\mu=e^{(\bar\nu+\bar\lambda)/2}r^2,\qquad Q=\bar\mu/\mu>0.
+$$
+
+Le lagrangien propre est $L=-I(\phi')^2/2+m\phi^2/2$, évalué en
+$I=-e^{-\lambda}$ ; le second lagrangien comprend le couplage
+$\beta\phi\psi$. Pour les dérivées exigées dans le module et l'équation
+matérielle réduite $E_\phi+F_\phi=0$, calculée depuis ces lagrangiens :
+
+$$
+\nabla_\mu T^\mu{}_r=-Q\beta\psi\phi',
+\qquad
+\nabla_\mu T^\mu{}_r=0
+\ \Longleftrightarrow\
+\beta=0\ \lor\ \psi=0\ \lor\ \phi'=0.
+$$
+
+Le tenseur mixte est celui défini dans le module, généralement anisotrope.
+Le témoin $\nu=\lambda=\bar\nu=\bar\lambda=0$, $\phi=1/r$, $\psi=0$,
+$m=n=\beta=0$ satisfait l'équation matérielle et la conservation radiale.
+Cela ne résout pas les équations d'Einstein avec cette source. Seule la
+composante radiale positive est traitée ; ni la conservation générale du
+secteur négatif, ni l'identification à l'énergie (94), ni une variation
+globale d'action en dimension quatre ne sont démontrées.
+[Échange, critère et témoin](../lean/JanusAudit/ScalarRadialExchange.md).
+
 ## Catalogue exhaustif des preuves
 
-Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **274 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
+Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **313 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
 
 <details>
-<summary>Ouvrir les 274 déclarations et leurs sources Lean</summary>
+<summary>Ouvrir les 313 déclarations et leurs sources Lean</summary>
 
 ## Lorentz
 
@@ -1445,5 +1556,173 @@ Same assumptions as positive divergence. Proves D_r=0 iff epsilon*dp=-nu_prime*(
 - [`JanusAudit.static_positive_zero_parameter_iff`](../lean/JanusAudit/StaticDivergence.lean#L113)
 
 At epsilon=0, only pointwise metric differentiability and regular chart needed: D_r=0 iff nu_prime=0 or rho=0 or c=0. Pressure arbitrary, no differentiability assumed. Fixed-metric specialization, not a Newtonian limit. Coordinates x0,r,theta,phi; signature +---. Physical interpretation r>0, 0<theta<pi. Centre and axes excluded without physical singularity claim. No action-derived conservation, epsilon-mass normalization, full TOV or empirical validation. Candidate pending fresh common compilation and two independent reviews.
+
+## MatterCrossVariation
+
+[Source intégrale](../lean/JanusAudit/MatterCrossVariation.lean) · [Lecture Markdown](../lean/JanusAudit/MatterCrossVariation.md)
+
+- [`JanusAudit.matter_cross_material_hasDerivAt`](../lean/JanusAudit/MatterCrossVariation.lean#L21)
+
+Actual polynomial directional derivative of L_c(M,phi)=phi^2+c phi(M00-1) along M+tK, phi+t psi. All real parameters; no derivative premise. Audit construction with fixed coordinate covector e0, not published matter.
+
+- [`JanusAudit.matter_cross_density_hasDerivAt`](../lean/JanusAudit/MatterCrossVariation.lean#L33)
+
+Actual simultaneous directional derivative of D_c(N,M,phi)=mu(N)L_c(M,phi), assuming det N!=0 only. Reuses the integrated volume derivative. No action integration or field equation.
+
+- [`JanusAudit.matter_cross_path_diagonal`](../lean/JanusAudit/MatterCrossVariation.lean#L51)
+
+Exact diagonal normal form eta+tK=diag(1+t,-1+t,-1,-1), all real t. Auxiliary for signature qualification of the audit witness.
+
+- [`JanusAudit.matter_cross_lorentz_path`](../lean/JanusAudit/MatterCrossVariation.lean#L60)
+
+Symmetric witness path with determinant t^2-1 nonzero and diagonal signs +--- for -1<t<1. This is a local Lorentz domain, not a physical singularity theorem at the boundary.
+
+- [`JanusAudit.matter_cross_eta_volume`](../lean/JanusAudit/MatterCrossVariation.lean#L78)
+
+Exact eta determinant -1 and volume 1, nondegenerate four-dimensional audit base.
+
+- [`JanusAudit.matter_cross_same_first_data`](../lean/JanusAudit/MatterCrossVariation.lean#L85)
+
+At M=eta, every density in the c-family agrees for all N and phi; the entire N+tH restricted functions agree, hence all first-metric data agree.
+
+- [`JanusAudit.matter_cross_first_hasDerivAt`](../lean/JanusAudit/MatterCrossVariation.lean#L93)
+
+Actual shared first-metric derivative equals -mu(N) tr(N^-1 H) phi^2/2 under det N!=0. Ensures derivative equality is not an artifact of totalized deriv.
+
+- [`JanusAudit.matter_cross_second_hasDerivAt`](../lean/JanusAudit/MatterCrossVariation.lean#L101)
+
+At N=M=eta, phi=1, variation K=diag(1,1,0,0) in M has actual density derivative c. Both metrics are nondegenerate Lorentz at the base.
+
+- [`JanusAudit.matter_cross_underdetermined`](../lean/JanusAudit/MatterCrossVariation.lean#L158)
+
+Exact c=0 versus c=1 witness: equal values and all first-metric derivatives but cross derivatives 0 and 1 at the same metrics and scalar. Does not refute specified Janus matter.
+
+- [`JanusAudit.matter_cross_no_reconstruction`](../lean/JanusAudit/MatterCrossVariation.lean#L181)
+
+At the single base N=M=eta, phi=1, no function of the density value, all first-metric directional derivatives (every H), and two volume values reconstructs the cross derivative for all c in this explicit audit family. This does not claim failure when the entire material functional is specified away from this base.
+
+- [`JanusAudit.matter_cross_isovolume_path`](../lean/JanusAudit/MatterCrossVariation.lean#L118)
+
+For t > -1, the explicitly diagonal inverse metric diag(1+t,-(1+t)^-1,-1,-1) is symmetric with determinant -1, volume 1 and signs +---. Exact volume preservation extends the earlier affine witness; it does not prove a physical singularity or limit at t=-1.
+
+- [`JanusAudit.matter_cross_isovolume_base`](../lean/JanusAudit/MatterCrossVariation.lean#L136)
+
+The exact-volume-preserving inverse-metric path at t=0 equals eta. Hence the previously proved density and all first-metric data at eta apply unchanged; no new material premise.
+
+- [`JanusAudit.matter_cross_isovolume_density`](../lean/JanusAudit/MatterCrossVariation.lean#L141)
+
+For the same audit family with N=eta and scalar phi=1, D_c along diag(1+t,-(1+t)^-1,-1,-1) is exactly 1+c*t and has actual derivative c at zero. Algebraic identity for all real t; Lorentz interpretation only on t>-1. Combined with the path theorem, both volumes are exactly constant while c=0 and c=1 yield distinct cross variations.
+
+## KineticCylindrical
+
+[Source intégrale](../lean/JanusAudit/KineticCylindrical.lean) · [Lecture Markdown](../lean/JanusAudit/KineticCylindrical.md)
+
+- [`JanusAudit.cyl_radius_path`](../lean/JanusAudit/KineticCylindrical.lean#L21)
+
+Actual derivative of sqrt(x(t)^2+y(t)^2), assuming derivatives of x,y and positive radicand only. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation.
+
+- [`JanusAudit.cyl_velocity_path`](../lean/JanusAudit/KineticCylindrical.lean#L32)
+
+Actual quotient/product derivatives of the radial and azimuthal absolute velocities along arbitrary differentiable Cartesian paths. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation.
+
+- [`JanusAudit.cyl_characteristic_rates`](../lean/JanusAudit/KineticCylindrical.lean#L54)
+
+Derives radial rate p, radial acceleration gR+q^2/R and azimuthal acceleration gphi-p*q/R from Cartesian x'=u,y'=v,u'=gx,v'=gy at one point. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation.
+
+- [`JanusAudit.cyl_distribution_path`](../lean/JanusAudit/KineticCylindrical.lean#L88)
+
+Chain rule for a Frechet-differentiable axisymmetric distribution along a Cartesian characteristic, with the derived moving-frame rates. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation.
+
+- [`JanusAudit.cyl_general_path`](../lean/JanusAudit/KineticCylindrical.lean#L114)
+
+General chain rule for the cylindrical pullback along any differentiable Cartesian phase path; supplies the actual six partials. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation.
+
+- [`JanusAudit.cyl_cartesian_partials`](../lean/JanusAudit/KineticCylindrical.lean#L133)
+
+All six genuine Cartesian partial derivatives of the cylindrical pullback at an arbitrary off-axis point, with absolute Cartesian velocity fixed in spatial derivatives. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation.
+
+- [`JanusAudit.cyl_transport_differential`](../lean/JanusAudit/KineticCylindrical.lean#L173)
+
+Combines the six actual partials using linearity of the differential; the Cartesian transport is defined by deriv, not by the desired cylindrical formula. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation.
+
+- [`JanusAudit.cyl_transport_from_cartesian`](../lean/JanusAudit/KineticCylindrical.lean#L191)
+
+Cartesian six-partial transport equals the differential applied to (p,w,gR+q^2/R,gphi-p*q/R,gz); established with affine paths and uniqueness of derivatives. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation.
+
+- [`JanusAudit.cyl_fderiv_components`](../lean/JanusAudit/KineticCylindrical.lean#L215)
+
+Expansion of an arbitrary five-dimensional real Frechet derivative into five actual coordinate partial derivatives; no off-axis condition needed for this linear-calculus helper. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation.
+
+- [`JanusAudit.cyl_transport_partials`](../lean/JanusAudit/KineticCylindrical.lean#L249)
+
+Main off-axis axisymmetric transport formula p*partial_R F+w*partial_z F+(gR+q^2/R)*partial_p F+(gphi-p*q/R)*partial_q F+gz*partial_w F, derived from actual Cartesian derivatives. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation.
+
+- [`JanusAudit.cyl_connection_witness`](../lean/JanusAudit/KineticCylindrical.lean#L270)
+
+Exact signed coordinate probe F=q at (x,y,z,u,v,w)=(1,0,0,1,1,0), g=0, has Cartesian transport -1. Non-vacuity and moving-frame witness; F is not asserted to be a nonnegative integrable density. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation.
+
+- [`JanusAudit.cyl_axis_collapse`](../lean/JanusAudit/KineticCylindrical.lean#L281)
+
+At x=y=0, the totalized cylindrical map identifies two distinct transverse velocities for every z,w. Coordinate information loss only, no physical singularity inference. Real coordinates, R=sqrt(x^2+y^2); transport results assume x^2+y^2>0 and Frechet differentiability of F at the cylindrical state. Absolute velocities, no explicit azimuthal-position dependence or time derivative. No residual-velocity shift, principal-axis identification, Poisson closure, stationarity, axis extension, physical singularity or empirical validation.
+
+## ScalarRadialExchange
+
+[Source intégrale](../lean/JanusAudit/ScalarRadialExchange.lean) · [Lecture Markdown](../lean/JanusAudit/ScalarRadialExchange.md)
+
+- [`JanusAudit.pc2_lagrangian_value_derivative`](../lean/JanusAudit/ScalarRadialExchange.lean#L58)
+
+Actual value derivative of the specified quadratic own scalar Lagrangian: m*phi; all real arguments. Audit model only; no global Janus or empirical validation.
+
+- [`JanusAudit.pc2_lagrangian_velocity_derivative`](../lean/JanusAudit/ScalarRadialExchange.lean#L65)
+
+Actual radial velocity derivative: -gInvRR*phiPrime; all real arguments. Audit model only; no global Janus or empirical validation.
+
+- [`JanusAudit.pc2_lagrangian_metric_derivative`](../lean/JanusAudit/ScalarRadialExchange.lean#L72)
+
+Actual inverse radial metric derivative with scalar jet fixed: -phiPrime^2/2; all real arguments. Audit model only; no global Janus or empirical validation.
+
+- [`JanusAudit.pc2_measure_ne_zero`](../lean/JanusAudit/ScalarRadialExchange.lean#L78)
+
+Reduced static density exp((nu+lambda)/2)*r^2 is nonzero for r!=0; no endpoint or physical singularity conclusion. Audit model only; no global Janus or empirical validation.
+
+- [`JanusAudit.pc2_measure_ratio`](../lean/JanusAudit/ScalarRadialExchange.lean#L84)
+
+For r!=0, reduced h/g density ratio equals radialVolumeFactor nub lamb nu lam; barred numerator, no assumption of constancy. Audit model only; no global Janus or empirical validation.
+
+- [`JanusAudit.pc2_rest_force_eq`](../lean/JanusAudit/ScalarRadialExchange.lean#L92)
+
+Actual phi derivative of the remainder density equals mu_h*beta*psi. Remainder L_h=-X_h(psi)/2+n*psi^2/2+beta*phi*psi has no phi derivative. No field or barred metric differentiability required for this partial derivative. Audit model only; no global Janus or empirical validation.
+
+- [`JanusAudit.pc2_momentum_from_lagrangian`](../lean/JanusAudit/ScalarRadialExchange.lean#L101)
+
+Actual velocity derivative of the own density equals the defined radial canonical momentum, with fields and metric values held fixed. Audit model only; no global Janus or empirical validation.
+
+- [`JanusAudit.pc2_source_hilbert_diagonal`](../lean/JanusAudit/ScalarRadialExchange.lean#L113)
+
+Componentwise Hilbert rule (84) evaluated for a radial jet gives the anisotropic mixed source diag(K+V,-K+V,K+V,K+V); computed metric derivative, not a general functional variation theorem. Audit model only; no global Janus or empirical validation.
+
+- [`JanusAudit.pc2_own_euler_eq`](../lean/JanusAudit/ScalarRadialExchange.lean#L127)
+
+Explicit reduced Euler operator mu_g*[m*phi-exp(-lambda)*(phiSecond+((nuPrime-lambdaPrime)/2+2/r)*phiPrime)]. HasDerivAt nu,lambda,phi and deriv phi at r; r!=0. No conservation premise. Audit model only; no global Janus or empirical validation.
+
+- [`JanusAudit.pc2_radial_off_shell`](../lean/JanusAudit/ScalarRadialExchange.lean#L146)
+
+Full positive coordinate radial divergence from staticConnection equals the computed scalar Euler residual times phiPrime. Pointwise derivatives nu,lambda,phi,deriv phi; r!=0 and sin(theta)!=0. No matter equation assumed. Audit model only; no global Janus or empirical validation.
+
+- [`JanusAudit.pc2_radial_exchange`](../lean/JanusAudit/ScalarRadialExchange.lean#L166)
+
+On the explicit full phi Euler-Lagrange equation (own density Euler + remainder force =0), Div_g(T)_r = -q*beta*psi*phiPrime with q=mu_h/mu_g. Pointwise derivatives as above, regular spherical chart. The psi and Einstein equations are not needed for this implication and are not solved. Audit model only; no global Janus or empirical validation.
+
+- [`JanusAudit.pc2_radial_conserved_of_decoupled`](../lean/JanusAudit/ScalarRadialExchange.lean#L190)
+
+Structural beta=0 removes phi from remainder. The explicit full phi material equation implies radial conservation; no conservation hypothesis and no division by phi,phiPrime or beta. Audit model only; no global Janus or empirical validation.
+
+- [`JanusAudit.pc2_radial_conserved_iff`](../lean/JanusAudit/ScalarRadialExchange.lean#L204)
+
+Under the same full phi material equation and regularity, radial conservation iff beta=0 or psi=0 or phiPrime=0. Positivity of q excludes a zero-volume-ratio branch on the regular chart. Audit model only; no global Janus or empirical validation.
+
+- [`JanusAudit.pc2_decoupled_inverse_witness`](../lean/JanusAudit/ScalarRadialExchange.lean#L220)
+
+Nonconstant witness phi=1/r,psi=0,m=n=beta=0 on the flat static background: full phi material equation and radial conservation hold for r!=0,sin(theta)!=0. Does not solve the Einstein equations for the nonzero stress. Audit model only; no global Janus or empirical validation.
 
 </details>

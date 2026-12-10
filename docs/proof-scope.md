@@ -40,6 +40,22 @@ hypothèses, un témoin satisfaisant ces hypothèses lorsque disponible, et les
 conclusions explicitement exclues. Une hypothèse qui contient la conclusion
 visée ne constitue pas sa dérivation depuis le modèle.
 
+## Témoins ajoutés le 10 décembre
+
+- **Janus, variation croisée :** deux densités ont les mêmes premières données
+  mais des dérivées croisées distinctes ; le chemin lorentzien à volume constant
+  est construit explicitement. Il s'agit d'un modèle d'audit.
+- **Janus, transport cylindrique :** un mouvement cartésien libre donne un terme
+  de connexion égal à $-1$ ; l'échec des coordonnées sur l'axe est démontré.
+- **Janus, échange radial :** le champ $\phi=1/r$ hors du centre, avec couplage
+  nul et fond plat, satisfait l'équation matérielle réduite et la conservation
+  radiale. Ce témoin ne résout pas les équations d'Einstein avec sa source.
+- **ECDLP :** les paramètres $\delta=1/8$, $\varepsilon=1/128$ donnent un témoin
+  exact des contraintes affichées. Les identités et obstructions publiées ne
+  constituent pas une preuve d'algorithme de logarithme discret.
+
+[Formules et hypothèses Janus](janus.md) · [Portée ECDLP](ecdlp-obstructions.md).
+
 ## Ce que les contrôles actuels vérifient
 
 Le [vérificateur](../scripts/verify.py) compile les modules du projet dans un

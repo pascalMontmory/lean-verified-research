@@ -4,9 +4,9 @@
 
 Ce document contient **la source complète**, déclarations, hypothèses et preuves, pour les lecteurs qui accèdent aux fichiers Markdown mais pas aux fichiers `.lean`. Le bloc ci-dessous est une copie exacte du fichier source ; ce changement de format n'ajoute aucune preuve.
 
-- SHA-256 de la source : `7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e`.
+- SHA-256 de la source : `b537d81e2844217391fc8062aa800bf9cfb1cf03a1f1d0830084cb997b9fefbb`.
 - Déclarations de ce fichier dans le catalogue : **0**.
-- Recompilation et audit du projet terminés : `2026-12-09T23:31:54.892339+00:00`.
+- Recompilation et audit du projet terminés : `2026-12-10T12:54:57.365017+00:00`.
 
 Ce fichier est un point d'entrée, une configuration ou le pilote d'audit ; il n'ajoute pas de déclaration au compteur.
 
@@ -62,4 +62,7 @@ import JanusAudit.KineticGaussian
 import JanusAudit.KineticMeasure
 
 import JanusAudit.StaticDivergence
+import JanusAudit.MatterCrossVariation
+import JanusAudit.KineticCylindrical
+import JanusAudit.ScalarRadialExchange
 ````

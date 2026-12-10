@@ -1,10 +1,10 @@
-# Guides mathématiques des 13 projets
+# Guides mathématiques des 14 projets
 
 [Sources complètes en Markdown](../lean/README.md) · [Fidélité et limites](proof-scope.md) · [Reproduction](reproduction.md)
 
 | Projet | Déclarations | Formules et hypothèses |
 | --- | ---: | --- |
-| Janus | 274 | [Lire](janus.md) |
+| Janus | 313 | [Lire](janus.md) |
 | Schwarzschild–Hilbert | 77 | [Lire](schwarzschild-hilbert.md) |
 | EnincaMath | 52 | [Lire](enincamath.md) |
 | EnincaFinance | 54 | [Lire](eninca-finance.md) |
@@ -17,5 +17,6 @@
 | Premiers jumeaux filtrés — transfert exact | 50 | [Lire](filtered-twin-primes.md) |
 | PRNG et TACM — catalogue Lean | 317 | [Lire](prng-tacm.md) |
 | Collatz–Montmory — catalogue Lean | 57 | [Lire](collatz-montmory.md) |
+| ECDLP — identités algébriques et obstructions | 17 | [Lire](ecdlp-obstructions.md) |
 
 Les preuves intégrales, les scripts et les journaux disposent de copies Markdown. Les index et reçus identifient les sources exactes contrôlées.

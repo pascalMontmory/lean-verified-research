@@ -1,3 +1,4 @@
+import ECDLP
 import JanusAudit
 import SchwarzschildHilbert
 import EnincaMath
@@ -1104,3 +1105,60 @@ set_option linter.hashCommand false
 #print axioms TwinTransfer.two_block_separation
 #print axioms TwinTransfer.uniform_cutoff_transfer
 #print axioms TwinTransfer.violationCount_eq_zero
+
+#print axioms JanusAudit.matter_cross_material_hasDerivAt
+#print axioms JanusAudit.matter_cross_density_hasDerivAt
+#print axioms JanusAudit.matter_cross_path_diagonal
+#print axioms JanusAudit.matter_cross_lorentz_path
+#print axioms JanusAudit.matter_cross_eta_volume
+#print axioms JanusAudit.matter_cross_same_first_data
+#print axioms JanusAudit.matter_cross_first_hasDerivAt
+#print axioms JanusAudit.matter_cross_second_hasDerivAt
+#print axioms JanusAudit.matter_cross_underdetermined
+#print axioms JanusAudit.matter_cross_no_reconstruction
+#print axioms JanusAudit.matter_cross_isovolume_path
+#print axioms JanusAudit.matter_cross_isovolume_base
+#print axioms JanusAudit.matter_cross_isovolume_density
+#print axioms JanusAudit.cyl_radius_path
+#print axioms JanusAudit.cyl_velocity_path
+#print axioms JanusAudit.cyl_characteristic_rates
+#print axioms JanusAudit.cyl_distribution_path
+#print axioms JanusAudit.cyl_general_path
+#print axioms JanusAudit.cyl_cartesian_partials
+#print axioms JanusAudit.cyl_transport_differential
+#print axioms JanusAudit.cyl_transport_from_cartesian
+#print axioms JanusAudit.cyl_fderiv_components
+#print axioms JanusAudit.cyl_transport_partials
+#print axioms JanusAudit.cyl_connection_witness
+#print axioms JanusAudit.cyl_axis_collapse
+#print axioms JanusAudit.pc2_lagrangian_value_derivative
+#print axioms JanusAudit.pc2_lagrangian_velocity_derivative
+#print axioms JanusAudit.pc2_lagrangian_metric_derivative
+#print axioms JanusAudit.pc2_measure_ne_zero
+#print axioms JanusAudit.pc2_measure_ratio
+#print axioms JanusAudit.pc2_rest_force_eq
+#print axioms JanusAudit.pc2_momentum_from_lagrangian
+#print axioms JanusAudit.pc2_source_hilbert_diagonal
+#print axioms JanusAudit.pc2_own_euler_eq
+#print axioms JanusAudit.pc2_radial_off_shell
+#print axioms JanusAudit.pc2_radial_exchange
+#print axioms JanusAudit.pc2_radial_conserved_of_decoupled
+#print axioms JanusAudit.pc2_radial_conserved_iff
+#print axioms JanusAudit.pc2_decoupled_inverse_witness
+#print axioms ECDLPArithmetic.block_count_tradeoff
+#print axioms ECDLPArithmetic.bounded_residue_unique
+#print axioms ECDLPArithmetic.carry_telescope
+#print axioms ECDLPArithmetic.cooley_tukey_phase
+#print axioms ECDLPArithmetic.cooley_tukey_sum
+#print axioms ECDLPArithmetic.packing_parameter_ceiling
+#print axioms ECDLPArithmetic.product_as_weighted_convolution
+#print axioms ECDLPArithmetic.proposed_parameters
+#print axioms ECDLPCompression.cm_orbit_automatic_zero
+#print axioms ECDLPCompression.even_completion
+#print axioms ECDLPCompression.exponent_balance_attained
+#print axioms ECDLPCompression.exponent_balance_bound
+#print axioms ECDLPCompression.invariant_predictor_pair
+#print axioms ECDLPCompression.local_constraint_is_trivial
+#print axioms ECDLPCompression.negation_flips_parity
+#print axioms ECDLPCompression.semaev3_symmetric
+#print axioms ECDLPCompression.short_clause_not_implied

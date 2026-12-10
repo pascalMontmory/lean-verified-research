@@ -45,3 +45,6 @@ import JanusAudit.KineticGaussian
 import JanusAudit.KineticMeasure
 
 import JanusAudit.StaticDivergence
+import JanusAudit.MatterCrossVariation
+import JanusAudit.KineticCylindrical
+import JanusAudit.ScalarRadialExchange

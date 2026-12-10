@@ -6,7 +6,7 @@ Chaque dossier de projet dispose de son README : formules, hypothèses, limites 
 
 | Projet | Déclarations | Dossier ou source Markdown | Guide des formules |
 | --- | ---: | --- | --- |
-| Janus | 274 | [JanusAudit](JanusAudit/README.md) | [Équations](../docs/janus.md) |
+| Janus | 313 | [JanusAudit](JanusAudit/README.md) | [Équations](../docs/janus.md) |
 | Schwarzschild–Hilbert | 77 | [SchwarzschildHilbert](SchwarzschildHilbert/README.md) | [Équations](../docs/schwarzschild-hilbert.md) |
 | EnincaMath | 52 | [EnincaMath](EnincaMath/README.md) | [Équations](../docs/enincamath.md) |
 | EnincaFinance | 54 | [EnincaFinance](EnincaFinance/README.md) | [Équations](../docs/eninca-finance.md) |
@@ -19,6 +19,7 @@ Chaque dossier de projet dispose de son README : formules, hypothèses, limites 
 | Premiers jumeaux filtrés — transfert exact | 50 | [Transfer](Transfer/README.md) | [Équations](../docs/filtered-twin-primes.md) |
 | PRNG et TACM — catalogue Lean | 317 | [PRNG](PRNG/README.md) | [Équations](../docs/prng-tacm.md) |
 | Collatz–Montmory — catalogue Lean | 57 | [CollatzMontmory](CollatzMontmory/README.md) | [Équations](../docs/collatz-montmory.md) |
+| ECDLP — identités algébriques et obstructions | 17 | [ECDLP](ECDLP/README.md) | [Équations](../docs/ecdlp-obstructions.md) |
 
 [Audit des axiomes : source complète](Audit.md) · [Configuration Lake](lakefile.md)
 
