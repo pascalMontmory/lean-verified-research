@@ -6,11 +6,11 @@ Chaque dossier de projet dispose de son README : formules, hypothèses, limites 
 
 | Projet | Déclarations | Dossier ou source Markdown | Guide des formules |
 | --- | ---: | --- | --- |
-| Janus | 313 | [JanusAudit](JanusAudit/README.md) | [Équations](../docs/janus.md) |
+| Janus | 320 | [JanusAudit](JanusAudit/README.md) | [Équations](../docs/janus.md) |
 | Schwarzschild–Hilbert | 77 | [SchwarzschildHilbert](SchwarzschildHilbert/README.md) | [Équations](../docs/schwarzschild-hilbert.md) |
 | EnincaMath | 52 | [EnincaMath](EnincaMath/README.md) | [Équations](../docs/enincamath.md) |
 | EnincaFinance | 54 | [EnincaFinance](EnincaFinance/README.md) | [Équations](../docs/eninca-finance.md) |
-| EnincaVortex | 82 | [EnincaVortex](EnincaVortex/README.md) | [Équations](../docs/enincavortex.md) |
+| EnincaVortex | 168 | [EnincaVortex](EnincaVortex/README.md) | [Équations](../docs/enincavortex.md) |
 | Contributions ouvertes | 1 | [OpenContributions](OpenContributions/README.md) | [Équations](../docs/open-contributions.md) |
 | Séries arithmétiques et identités de Farey | 30 | [Montmory](Montmory/README.md) | [Équations](../docs/montmory-riemann.md) |
 | Certificats spectraux | 25 | [SpectralTransfer](SpectralTransfer.md) | [Équations](../docs/spectral-transfer.md) |

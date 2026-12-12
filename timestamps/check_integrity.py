@@ -21,7 +21,31 @@ def checked(name):
     return path
 
 
+def check_release():
+    """Bind the current Lean inventory to its detached OTS receipt."""
+    manifest = checked('provenance/publication-manifest.json')
+    data = json.loads(manifest.read_text())
+    directory = 'timestamps/releases/v' + data['version']
+    if checked(directory + '/manifest.json').read_bytes() != manifest.read_bytes():
+        raise ValueError('Release manifest differs from the publication manifest')
+    receipt = checked(directory + '/manifest.json.ots').read_bytes()
+    # OpenTimestamps detached file magic, version 1 and SHA-256 tag.
+    header = bytes.fromhex('004f70656e54696d657374616d7073000050726f6f6600bf89e2e884e892940108')
+    if not receipt.startswith(header + hashlib.sha256(manifest.read_bytes()).digest()):
+        raise ValueError('Unexpected detached timestamp header or digest')
+    for section in ('source_sha256', 'metadata_sha256'):
+        for name, digest in data[section].items():
+            if sha(checked(name)) != digest:
+                raise ValueError('Release hash mismatch for ' + name)
+    sources = {p.relative_to(ROOT).as_posix() for p in (ROOT / 'lean').rglob('*.lean')
+               if '.lake' not in p.parts}
+    if sources != set(data['source_sha256']):
+        raise ValueError('Incomplete Lean inventory')
+    print('Release', data['version'], 'manifest and OTS digest match (no chain check)')
+
+
 def main():
+    check_release()
     index = json.loads((ROOT / 'timestamps/index.json').read_text())
     total = set()
     for item in index['items']:

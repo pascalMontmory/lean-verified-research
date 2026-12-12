@@ -6,7 +6,7 @@ Ce document contient **la source complète**, déclarations, hypothèses et preu
 
 - SHA-256 de la source : `f6ac0cc1438654cef6393107b620736c2dbcf9e3dc4cd7bf946f1c7e18c0acbb`.
 - Déclarations de ce fichier dans le catalogue : **5**.
-- Recompilation et audit du projet terminés : `2026-12-10T12:54:57.365017+00:00`.
+- Recompilation et audit du projet terminés : `2026-12-12T01:00:57.680202+00:00`.
 
 ## Énoncés indexés
 

@@ -2,7 +2,7 @@
 
 [Accueil](../../README.fr.md) · [English overview](../../README.md) · [Vérification](../../verification/latest.json)
 
-313 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
+320 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
@@ -10,7 +10,7 @@ Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte s
 
 Les équations suivantes sont des reformulations lisibles de résultats déjà
 formalisés. Chaque encadré précise ce qui est supposé et ce qui est démontré.
-Le catalogue détaillé des 313 déclarations se trouve en bas de page.
+Le catalogue détaillé des 320 déclarations se trouve en bas de page.
 
 ### Symétries de Lorentz
 
@@ -340,9 +340,33 @@ secteur négatif, ni l'identification à l'énergie (94), ni une variation
 globale d'action en dimension quatre ne sont démontrées.
 [Échange, critère et témoin](ScalarRadialExchange.md).
 
+### Temps de Jeans et contraste de densité
+
+Pour $G>0$, $\rho>0$ et $\sigma=|\bar\rho|>0$, l’équation (107) donne
+
+$$
+\tau(G,\rho)=\frac{1}{\sqrt{4\pi G\rho}},\qquad
+\frac{\tau(G,\sigma)}{\tau(G,\rho)}=\sqrt{\frac{\rho}{\sigma}}.
+$$
+
+Pour $\varepsilon\geq 0$, la condition exacte est
+
+$$
+\tau(G,\sigma)\leq \varepsilon\,\tau(G,\rho)
+\quad\Longleftrightarrow\quad \rho\leq\varepsilon^2\sigma.
+$$
+
+Un temps dix fois plus court exige donc une densité au moins cent fois plus grande.
+Avec $\rho=1$ et $\sigma=4$, le temps est seulement divisé par deux.
+Les sept énoncés portent sur cette formule scalaire. Ils laissent ouverte la
+question de la formation non linéaire de structures. La valeur nulle de
+l’expression Lean pour $G\rho\leq 0$ dépend des conventions de calcul dans Lean.
+
+[Énoncés et preuves du module JeansTimes](JeansTimes.md)
+
 ## Lecture complète sans ouvrir les fichiers Lean
 
-**313 déclarations dans 48 modules.** Chaque lien Markdown contient les énoncés et les preuves intégrales, avec la même empreinte que la source contrôlée.
+**320 déclarations dans 49 modules.** Chaque lien Markdown contient les énoncés et les preuves intégrales, avec la même empreinte que la source contrôlée.
 
 | Module | Déclarations | Lecture Markdown | Source compilée |
 | --- | ---: | --- | --- |
@@ -394,3 +418,4 @@ globale d'action en dimension quatre ne sont démontrées.
 | MatterCrossVariation | 13 | [MatterCrossVariation.md](MatterCrossVariation.md) | [MatterCrossVariation.lean](MatterCrossVariation.lean) |
 | KineticCylindrical | 12 | [KineticCylindrical.md](KineticCylindrical.md) | [KineticCylindrical.lean](KineticCylindrical.lean) |
 | ScalarRadialExchange | 14 | [ScalarRadialExchange.md](ScalarRadialExchange.md) | [ScalarRadialExchange.lean](ScalarRadialExchange.lean) |
+| JeansTimes | 7 | [JeansTimes.md](JeansTimes.md) | [JeansTimes.lean](JeansTimes.lean) |

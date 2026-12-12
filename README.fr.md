@@ -2,11 +2,11 @@
 
 [English](README.md) · [Reçu de vérification](verification/latest.json) · [Horodatages](timestamps/README.md) · [Citation](CITATION.cff)
 
-Publication : **Pascal Montmory** · instantané du **10 décembre 2026**.
+Publication : **Pascal Montmory** · instantané du **12 décembre 2026**.
 
 Cette collection réunit les énoncés formels, leurs preuves, leurs hypothèses,
 les références de portée et les contrôles reproductibles de nos recherches.
-Elle contient **1146 théorèmes dans 173 modules**, avec Lean **4.8.0** et Mathlib
+Elle contient **1239 théorèmes dans 181 modules**, avec Lean **4.8.0** et Mathlib
 fixé au commit `b5eba595428809e96f3ed113bc7ba776c5f801ac`.
 
 Le contrôle formel atteste chaque énoncé **sous ses hypothèses explicites**.
@@ -17,11 +17,11 @@ une découverte originale, un résultat expérimental ou une rentabilité financ
 
 | Dossier | Théorèmes | Catalogue et portée |
 | --- | ---: | --- |
-| Janus | 313 | [Lire](docs/janus.md) |
+| Janus | 320 | [Lire](docs/janus.md) |
 | Schwarzschild–Hilbert | 77 | [Lire](docs/schwarzschild-hilbert.md) |
 | EnincaMath | 52 | [Lire](docs/enincamath.md) |
 | EnincaFinance | 54 | [Lire](docs/eninca-finance.md) |
-| EnincaVortex | 82 | [Lire](docs/enincavortex.md) |
+| EnincaVortex | 168 | [Lire](docs/enincavortex.md) |
 | Contributions ouvertes | 1 | [Lire](docs/open-contributions.md) |
 | Séries arithmétiques — dossier Montmory/Riemann | 30 | [Lire](docs/montmory-riemann.md) |
 | Certificats spectraux | 25 | [Lire](docs/spectral-transfer.md) |
@@ -38,9 +38,13 @@ Les définitions et lemmes auxiliaires nécessaires sont inclus dans les sources
 
 Chaque page de projet présente les équations principales en notation mathématique, leurs hypothèses et les liens vers les preuves. Les catalogues complets restent accessibles dans les volets dépliables. [Chaque dossier de preuves dispose d'un guide Markdown et chaque fichier Lean d'un compagnon Markdown intégral](lean/README.md) : les énoncés et les preuves peuvent être relus sans ouvrir de `.lean`. Le [vérificateur](scripts/README.md), les [journaux et le reçu](verification/README.md) sont également lisibles en Markdown. Voir [la fidélité des énoncés, les témoins et les limites des contrôles](docs/proof-scope.md).
 
+## Temps de Jeans et modèles de vortex
+
+Les [sept preuves sur le temps de Jeans](docs/janus.md) précisent le contraste de densité nécessaire pour réduire ce temps d’un facteur dix. Les [86 preuves sur les vortex](docs/enincavortex.md) étudient la fermeture calorique, l’admission sèche et la réponse axiale à une conversion prescrite. L’effet sur la vitesse tangentielle d’un vortex réel reste ouvert.
+
 ## Mise à jour Janus et lemmes ECDLP retrouvés
 
-Cette version ajoute 39 déclarations Janus intégrées au laboratoire : sous-détermination d'une variation matérielle croisée, transport cylindrique hors de l'axe et loi conditionnelle d'échange radial scalaire. Les exemples matériels sont des modèles d'audit explicitement définis ; ils n'établissent pas toute la théorie Janus. Elle ajoute aussi 17 lemmes algébriques et obstructions ECDLP retrouvés, sans prétention à une accélération cryptanalytique. [Formules Janus](docs/janus.md) · [Portée ECDLP](docs/ecdlp-obstructions.md).
+La version du 10 décembre ajoute 39 déclarations Janus intégrées au laboratoire : sous-détermination d'une variation matérielle croisée, transport cylindrique hors de l'axe et loi conditionnelle d'échange radial scalaire. Les exemples matériels sont des modèles d'audit explicitement définis ; ils n'établissent pas toute la théorie Janus. Elle ajoute aussi 17 lemmes algébriques et obstructions ECDLP retrouvés, sans prétention à une accélération cryptanalytique. [Formules Janus](docs/janus.md) · [Portée ECDLP](docs/ecdlp-obstructions.md).
 
 ## Nombre de simulations et gain certifié
 
@@ -60,7 +64,7 @@ Cette version ajoute 39 déclarations Janus intégrées au laboratoire : sous-d�
 
 ## Vérification
 
-**Contrôle réussi le 10 décembre 2026 : 173 modules recompilés et 1146 théorèmes audités.**
+**Contrôle réussi le 12 décembre 2026 : 181 modules recompilés et 1239 théorèmes audités.**
 
 Le [reçu complet](verification/latest.json) indique les heures, les modules
 recompilés, les empreintes des sources, les versions et les axiomes de chaque
@@ -90,6 +94,8 @@ Une [procédure hors ligne](docs/reproduction.md) est également fournie.
 
 ## Securaw, OpenTimestamps et Bitcoin
 
+Les [empreintes de cette version](timestamps/releases/v2026.12.12/manifest.json) disposent d’un [reçu OpenTimestamps](timestamps/releases/v2026.12.12/manifest.json.ots). La confirmation Bitcoin est à vérifier séparément.
+
 Les [preuves d’horodatage disponibles](timestamps/README.md) sont jointes avec
 leurs manifestes originaux, reçus `.ots`, certificats et correspondances
 SHA-256 aux fichiers publics. Elles concernent seulement les versions et
@@ -115,7 +121,7 @@ ait été démontrée.
 Les [empreintes et métadonnées des sources](provenance/source-files.json)
 identifient les versions importées. Les dates historiques copiées de Git sont
 des métadonnées locales, pas des attestations publiques indépendantes.
-La publication initiale date du 9 décembre 2026 ; cet instantané est daté du 10 décembre 2026, sans rétrodatation.
+La publication initiale date du 9 décembre 2026 ; cet instantané est daté du 12 décembre 2026, sans rétrodatation.
 
 Les crédits et limites sont précisés dans [ATTRIBUTION.md](ATTRIBUTION.md).
 Le code original est sous [Apache-2.0](LICENSE), et la documentation originale
@@ -124,7 +130,7 @@ précise le traitement des copies Markdown, contenus tiers et pièces historique
 Les dépôts de recherche privés et leurs historiques opérationnels ne sont pas
 nécessaires pour reproduire les preuves publiées.
 
-Cette version porte le tag `v2026.12.10`. La version initiale reste identifiée par `v2026.12.09`.
+Cette version porte le tag `v2026.12.12`. La version initiale reste identifiée par `v2026.12.09`.
 Pour citer un résultat, utiliser [CITATION.cff](CITATION.cff) en précisant la version
 ou le commit consulté. Les [consignes de contribution](CONTRIBUTING.md) décrivent
 les exigences de preuve, de documentation et de conservation des pièces historiques.

@@ -1,12 +1,12 @@
 # Verified Lean Research
 
-**1146 theorems · 173 modules · 14 research areas**
+**1239 theorems · 181 modules · 14 research areas**
 
 [Français](README.fr.md) · [Verification report](verification/latest.json) · [Timestamp evidence](timestamps/README.md) · [Citation](CITATION.cff)
 
 A versioned collection of mathematical statements and proofs developed in
 Pascal Montmory’s research projects. Each published theorem was recompiled with
-Lean 4.8.0 and audited for its axiom dependencies on **10 December 2026**.
+Lean 4.8.0 and audited for its axiom dependencies on **12 December 2026**.
 
 The statements, domains and hypotheses in the Lean sources define the exact
 scope of each result. Formal verification alone does not establish physical
@@ -16,8 +16,8 @@ validity, experimental confirmation, financial profitability or originality.
 
 | Check | Result and evidence |
 | --- | --- |
-| Project compilation | **173 / 173 modules passed**, in a fresh build directory — [log](verification/build.log) |
-| Theorem audit | **1146 / 1146 passed** — [axiom reports](verification/axioms.txt) |
+| Project compilation | **181 / 181 modules passed**, in a fresh build directory — [log](verification/build.log) |
+| Theorem audit | **1239 / 1239 passed** — [axiom reports](verification/axioms.txt) |
 | Allowed axioms | Only `propext`, `Classical.choice` and `Quot.sound` |
 | Lean | `4.8.0`, compiler commit `df668f00e6c0` |
 | Mathlib | Pinned to `b5eba595428809e96f3ed113bc7ba776c5f801ac` |
@@ -31,11 +31,11 @@ source hashes, dependency revisions, compiler identity and per-theorem axioms.
 
 | Area | Theorems | Catalogue and exact scope |
 | --- | ---: | --- |
-| Janus | 313 | [Statements and sources](docs/janus.md) |
+| Janus | 320 | [Statements and sources](docs/janus.md) |
 | Schwarzschild–Hilbert | 77 | [Statements and sources](docs/schwarzschild-hilbert.md) |
 | EnincaMath | 52 | [Statements and sources](docs/enincamath.md) |
 | EnincaFinance | 54 | [Statements and sources](docs/eninca-finance.md) |
-| EnincaVortex | 82 | [Statements and sources](docs/enincavortex.md) |
+| EnincaVortex | 168 | [Statements and sources](docs/enincavortex.md) |
 | Open contributions | 1 | [Statements and sources](docs/open-contributions.md) |
 | Arithmetic series — Montmory/Riemann research | 30 | [Statements and sources](docs/montmory-riemann.md) |
 | Spectral certificates | 25 | [Statements and sources](docs/spectral-transfer.md) |
@@ -52,6 +52,10 @@ and supporting lemmas are included. The theorem count is an inventory count,
 not a count of discoveries or a measure of mathematical significance.
 
 Every project page now displays its main equations in mathematical notation, with hypotheses and direct proof links. The complete declaration catalogues remain available in expandable sections. [Every source folder has a Markdown guide, and every Lean file has a complete Markdown companion](lean/README.md), so readers can inspect statements and proofs without opening `.lean` files. The [verifier](scripts/README.md), [logs and receipt](verification/README.md) are also readable as Markdown. See [statement fidelity, witnesses and verification limits](docs/proof-scope.md).
+
+## Jeans time and vortex models
+
+[Seven Jeans time results](docs/janus.md) quantify the density contrast required for a tenfold reduction in time. [Eighty-six vortex results](docs/enincavortex.md) cover caloric closure, dry intake and axial speed under prescribed conversion. The effect on tangential speed in a real intake vortex remains open.
 
 ## Janus update and recovered ECDLP lemmas
 
@@ -93,6 +97,8 @@ Lean or all of Mathlib from scratch. See the [offline procedure and trust scope]
 
 ## Securaw, OpenTimestamps and Bitcoin
 
+The [release manifest](timestamps/releases/v2026.12.12/manifest.json) has an [OpenTimestamps receipt](timestamps/releases/v2026.12.12/manifest.json.ots). Bitcoin confirmation requires separate verification.
+
 Existing manifests, certificates and `.ots` receipts are preserved with their
 original bytes. Their correspondence with the public files is independently
 checkable using SHA-256. Bitcoin receipts were checked against both Blockstream
@@ -101,11 +107,11 @@ and Mempool on 9 December 2026.
 | Evidence | Coverage |
 | --- | --- |
 | Four direct manifest OTS receipts | Historical versions concerning two Janus theorems |
-| One Securaw batch with a TimeChain block OTS receipt | A manifest listing 540 theorems; 89 public files match its recorded hashes |
+| One Securaw batch with a TimeChain block OTS receipt | A manifest listing 540 theorems; 88 public files match its recorded hashes |
 
 For the batch, OTS commits to the **TimeChain block hash**. The association between
 that block and the scientific manifest is attested by Securaw. It is not a direct
-OTS commitment to the manifest. The additional 606 theorems are not covered by
+OTS commitment to the manifest. The additional 699 theorems are not covered by
 that historical batch.
 
 The [evidence index and verification instructions](timestamps/README.md) state
@@ -136,10 +142,10 @@ for Markdown source copies, third-party material and historical records.
 
 [Source provenance](provenance/source-files.json) records imported revisions and
 file hashes. Historical Git dates are metadata, not independent public timestamp
-attestations. The initial archive was published on 9 December 2026; this snapshot is dated 10 December 2026 without backdating.
+attestations. The initial archive was published on 9 December 2026; this snapshot is dated 12 December 2026 without backdating.
 
 Use [CITATION.cff](CITATION.cff) and include the version or commit consulted when
-citing a result. This snapshot is tagged `v2026.12.10`; the initial snapshot remains at `v2026.12.09`.
+citing a result. This snapshot is tagged `v2026.12.12`; the initial snapshot remains at `v2026.12.09`.
 See [CONTRIBUTING.md](CONTRIBUTING.md) for proof and documentation requirements.
 
 | Directory | Contents |

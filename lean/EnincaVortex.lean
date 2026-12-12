@@ -5,3 +5,10 @@ import EnincaVortex.EnthalpyTransport
 import EnincaVortex.EnergyEnthalpy
 import EnincaVortex.TemperatureEquivalence
 import EnincaVortex.CaloricPhase
+import EnincaVortex.CaloricTemperature
+import EnincaVortex.IsochoricEquivalence
+import EnincaVortex.IsochoricOracle
+import EnincaVortex.DryAdmission
+import EnincaVortex.DryPressureCompatibility
+import EnincaVortex.AnnularAdmission
+import EnincaVortex.LatentMechanical

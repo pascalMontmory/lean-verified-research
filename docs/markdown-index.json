@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "verification_receipt_sha256": "2ad2521841a5573711b98d291f573d571591d4f91a25a96e9691d3b5e9c37d50",
+  "verification_receipt_sha256": "838b990faea8d4691be957c8299b6767685928e5f56b2f3ff311fd8a5326f20e",
   "sources": [
     {
       "source": "lean/Audit.lean",
       "markdown": "lean/Audit.md",
-      "source_sha256": "56238dbcacc90b9bc11433d3410028e47ac41e5ae3797e30bfa66d07690e0dde",
+      "source_sha256": "db8a90a517bfdeaeda4a822e2e67f84367a7be0e100cc7dd53d032ff10482b00",
       "declaration_count": 0
     },
     {
@@ -41,7 +41,7 @@
     {
       "source": "lean/EnincaVortex.lean",
       "markdown": "lean/EnincaVortex.md",
-      "source_sha256": "a307b88041e2a63f6f556868c16bcb0a1e342f5f08719e9883620b8ad04aeae1",
+      "source_sha256": "aa16365b9db1b7609f3b44b42946971c5eb8fe0e8b9a29875ff9386751465bef",
       "declaration_count": 0
     },
     {
@@ -53,7 +53,7 @@
     {
       "source": "lean/JanusAudit.lean",
       "markdown": "lean/JanusAudit.md",
-      "source_sha256": "b537d81e2844217391fc8062aa800bf9cfb1cf03a1f1d0830084cb997b9fefbb",
+      "source_sha256": "83800623aaea6a73613195a4c85285a56c0aa8e7e5538021342e8fb662df2c46",
       "declaration_count": 0
     },
     {
@@ -253,6 +253,12 @@
       "markdown": "lean/JanusAudit/Hydrostatic.md",
       "source_sha256": "4d9defe8469dd1f8a89a68f80949867d036e529d7f723d903ac85b7cfff152a6",
       "declaration_count": 6
+    },
+    {
+      "source": "lean/JanusAudit/JeansTimes.lean",
+      "markdown": "lean/JanusAudit/JeansTimes.md",
+      "source_sha256": "10cdd58a2c366489c2d5fc022d51994fc85ac0184cabdeea090458d792a9379c",
+      "declaration_count": 7
     },
     {
       "source": "lean/JanusAudit/KineticCylindrical.lean",
@@ -561,6 +567,12 @@
       "declaration_count": 4
     },
     {
+      "source": "lean/EnincaVortex/AnnularAdmission.lean",
+      "markdown": "lean/EnincaVortex/AnnularAdmission.md",
+      "source_sha256": "86f433ed44be78f16542a8bd5e8cde34c62dd2a5c5002855e9c3ffe7b1b3d21a",
+      "declaration_count": 12
+    },
+    {
       "source": "lean/EnincaVortex/BaroclinicGeometry.lean",
       "markdown": "lean/EnincaVortex/BaroclinicGeometry.md",
       "source_sha256": "1fa7297a10498fcf875063b41d3fab29be4141fb21b55e73972abc65575e93d2",
@@ -573,6 +585,24 @@
       "declaration_count": 13
     },
     {
+      "source": "lean/EnincaVortex/CaloricTemperature.lean",
+      "markdown": "lean/EnincaVortex/CaloricTemperature.md",
+      "source_sha256": "c7d525cbcdf9701636d87913a67156479ceb0a252202a64ec3293b6b90d78136",
+      "declaration_count": 21
+    },
+    {
+      "source": "lean/EnincaVortex/DryAdmission.lean",
+      "markdown": "lean/EnincaVortex/DryAdmission.md",
+      "source_sha256": "5221f684c079f3cbc68ba15434911b29bf6da45735168dcb5fe8451b6f9b16c9",
+      "declaration_count": 5
+    },
+    {
+      "source": "lean/EnincaVortex/DryPressureCompatibility.lean",
+      "markdown": "lean/EnincaVortex/DryPressureCompatibility.md",
+      "source_sha256": "150307db2f7f7f5f594af815ee2c9f1d0d87b65c41620b69c5aa3affa8c08892",
+      "declaration_count": 10
+    },
+    {
       "source": "lean/EnincaVortex/EnergyEnthalpy.lean",
       "markdown": "lean/EnincaVortex/EnergyEnthalpy.md",
       "source_sha256": "1670f92f2f1f2640c993d5b9828a87e4785510cf73a3c7000b6cbcf31f572df0",
@@ -583,6 +613,24 @@
       "markdown": "lean/EnincaVortex/EnthalpyTransport.md",
       "source_sha256": "7d91e9f609811389c0b90f5e115187cfeb03e95a112fbe4a12197dc0cd4cc66e",
       "declaration_count": 5
+    },
+    {
+      "source": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "markdown": "lean/EnincaVortex/IsochoricEquivalence.md",
+      "source_sha256": "86afc606d49d81cdb8b0c53b194d1e2391fe1131677f0e881e86609a20dfe72c",
+      "declaration_count": 12
+    },
+    {
+      "source": "lean/EnincaVortex/IsochoricOracle.lean",
+      "markdown": "lean/EnincaVortex/IsochoricOracle.md",
+      "source_sha256": "0fdc833b9fbb2d98f5af7f6ef42f59e41d4cddc0d6f118e71d02903103931600",
+      "declaration_count": 13
+    },
+    {
+      "source": "lean/EnincaVortex/LatentMechanical.lean",
+      "markdown": "lean/EnincaVortex/LatentMechanical.md",
+      "source_sha256": "f2b7a4226f7d5f9de8c447a990e2771918ecb17eda2029d22bed097381332afa",
+      "declaration_count": 13
     },
     {
       "source": "lean/EnincaVortex/RadialComparison.lean",

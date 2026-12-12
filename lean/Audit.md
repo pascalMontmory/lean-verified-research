@@ -4,9 +4,9 @@
 
 Ce document contient **la source complète**, déclarations, hypothèses et preuves, pour les lecteurs qui accèdent aux fichiers Markdown mais pas aux fichiers `.lean`. Le bloc ci-dessous est une copie exacte du fichier source ; ce changement de format n'ajoute aucune preuve.
 
-- SHA-256 de la source : `56238dbcacc90b9bc11433d3410028e47ac41e5ae3797e30bfa66d07690e0dde`.
+- SHA-256 de la source : `db8a90a517bfdeaeda4a822e2e67f84367a7be0e100cc7dd53d032ff10482b00`.
 - Déclarations de ce fichier dans le catalogue : **0**.
-- Recompilation et audit du projet terminés : `2026-12-10T12:54:57.365017+00:00`.
+- Recompilation et audit du projet terminés : `2026-12-12T01:00:57.680202+00:00`.
 
 Ce fichier est un point d'entrée, une configuration ou le pilote d'audit ; il n'ajoute pas de déclaration au compteur.
 
@@ -1179,4 +1179,98 @@ set_option linter.hashCommand false
 #print axioms ECDLPCompression.negation_flips_parity
 #print axioms ECDLPCompression.semaev3_symmetric
 #print axioms ECDLPCompression.short_clause_not_implied
+
+#print axioms JanusAudit.jeansTime_pos
+#print axioms JanusAudit.jeansTime_ratio
+#print axioms JanusAudit.jeansTime_le_factor_iff
+#print axioms JanusAudit.jeansTime_lt_iff
+#print axioms JanusAudit.jeansTime_le_tenth_iff
+#print axioms JanusAudit.jeansTime_strict_order_not_tenth
+#print axioms JanusAudit.jeansTime_of_nonpos_product
+#print axioms EnincaVortex.CaloricTemperature.capacity_reduction
+#print axioms EnincaVortex.CaloricTemperature.capacity_hasDerivAt
+#print axioms EnincaVortex.CaloricTemperature.energy_hasDerivAt
+#print axioms EnincaVortex.CaloricTemperature.temperature_residual
+#print axioms EnincaVortex.CaloricTemperature.compatibility_iff
+#print axioms EnincaVortex.CaloricTemperature.compatibility_iff_of_pos
+#print axioms EnincaVortex.CaloricTemperature.c2_interval_test
+#print axioms EnincaVortex.CaloricTemperature.c2_interval_compatibility
+#print axioms EnincaVortex.CaloricTemperature.zero_liquid_compatibility
+#print axioms EnincaVortex.CaloricTemperature.zero_temperature_compatibility
+#print axioms EnincaVortex.CaloricTemperature.all_liquid_capacity
+#print axioms EnincaVortex.CaloricTemperature.all_water_capacity
+#print axioms EnincaVortex.CaloricTemperature.zero_capacities
+#print axioms EnincaVortex.CaloricTemperature.zero_capacity_derivative
+#print axioms EnincaVortex.CaloricTemperature.quadratic_smooth
+#print axioms EnincaVortex.CaloricTemperature.quadratic_deriv
+#print axioms EnincaVortex.CaloricTemperature.quadratic_second
+#print axioms EnincaVortex.CaloricTemperature.quadratic_nonaffine
+#print axioms EnincaVortex.CaloricTemperature.quadratic_positive_witness
+#print axioms EnincaVortex.CaloricTemperature.affine_derivatives
+#print axioms EnincaVortex.CaloricTemperature.affine_test_separation
+#print axioms EnincaVortex.IsochoricEquivalence.energy_from_mixture
+#print axioms EnincaVortex.IsochoricEquivalence.physical_coefficients_positive
+#print axioms EnincaVortex.IsochoricEquivalence.energy_hasDerivAt
+#print axioms EnincaVortex.IsochoricEquivalence.energy_temperature_iff
+#print axioms EnincaVortex.IsochoricEquivalence.pressure_hasDerivAt
+#print axioms EnincaVortex.IsochoricEquivalence.pressure_rate_from_energy
+#print axioms EnincaVortex.IsochoricEquivalence.rates_from_energy
+#print axioms EnincaVortex.IsochoricEquivalence.zero_capacity_compatibility
+#print axioms EnincaVortex.IsochoricEquivalence.no_conversion_rates
+#print axioms EnincaVortex.IsochoricEquivalence.compensated_rates_negative
+#print axioms EnincaVortex.IsochoricEquivalence.heating_pressure_decrease_witness
+#print axioms EnincaVortex.IsochoricEquivalence.positive_rates_iff
+#print axioms EnincaVortex.IsochoricOracle.phase_hasDerivAt
+#print axioms EnincaVortex.IsochoricOracle.integratedEnergy_hasDerivAt
+#print axioms EnincaVortex.IsochoricOracle.energy_reconstruction
+#print axioms EnincaVortex.IsochoricOracle.temperature_initial
+#print axioms EnincaVortex.IsochoricOracle.temperature_hasDerivAt
+#print axioms EnincaVortex.IsochoricOracle.oracle_energy_balance
+#print axioms EnincaVortex.IsochoricOracle.affine_of_constant_derivative
+#print axioms EnincaVortex.IsochoricOracle.solution_unique_on_interval
+#print axioms EnincaVortex.IsochoricOracle.no_conversion
+#print axioms EnincaVortex.IsochoricOracle.zero_capacity_reconstruction
+#print axioms EnincaVortex.IsochoricOracle.synthetic_bounds
+#print axioms EnincaVortex.IsochoricOracle.synthetic_endpoints
+#print axioms EnincaVortex.IsochoricOracle.synthetic_solution
+#print axioms EnincaVortex.DryAdmission.transverse_acceleration
+#print axioms EnincaVortex.DryAdmission.stationary_swirl_obstruction
+#print axioms EnincaVortex.DryAdmission.no_slip_obstruction
+#print axioms EnincaVortex.DryAdmission.exact_rotating_failure
+#print axioms EnincaVortex.DryAdmission.zero_swirl_transverse_witness
+#print axioms EnincaVortex.DryPressureCompatibility.ground_noSlip
+#print axioms EnincaVortex.DryPressureCompatibility.velocity_derivatives
+#print axioms EnincaVortex.DryPressureCompatibility.mechanical_terms
+#print axioms EnincaVortex.DryPressureCompatibility.affine_derivative_increment
+#print axioms EnincaVortex.DryPressureCompatibility.rectangle_pressure_compatibility
+#print axioms EnincaVortex.DryPressureCompatibility.admission_pressure_obstruction
+#print axioms EnincaVortex.DryPressureCompatibility.kinematic_witness
+#print axioms EnincaVortex.DryPressureCompatibility.boundary_flux_density
+#print axioms EnincaVortex.DryPressureCompatibility.vertical_terms
+#print axioms EnincaVortex.DryPressureCompatibility.noSwirl_pressure_solution
+#print axioms EnincaVortex.AnnularAdmission.rational_derivatives
+#print axioms EnincaVortex.AnnularAdmission.pressure_derivatives
+#print axioms EnincaVortex.AnnularAdmission.planar_euler
+#print axioms EnincaVortex.AnnularAdmission.radial_and_tangential_traces
+#print axioms EnincaVortex.AnnularAdmission.vertical_and_wall
+#print axioms EnincaVortex.AnnularAdmission.circle_integrand
+#print axioms EnincaVortex.AnnularAdmission.circulation_eq
+#print axioms EnincaVortex.AnnularAdmission.circulation_nonzero
+#print axioms EnincaVortex.AnnularAdmission.annular_witness
+#print axioms EnincaVortex.AnnularAdmission.fields_smooth
+#print axioms EnincaVortex.AnnularAdmission.spatial_euler
+#print axioms EnincaVortex.AnnularAdmission.cylindrical_certificate
+#print axioms EnincaVortex.LatentMechanical.position_derivatives
+#print axioms EnincaVortex.LatentMechanical.velocity_derivative
+#print axioms EnincaVortex.LatentMechanical.thermodynamic_derivatives
+#print axioms EnincaVortex.LatentMechanical.mechanical_energy_system
+#print axioms EnincaVortex.LatentMechanical.common_initial_data
+#print axioms EnincaVortex.LatentMechanical.boundary_flux
+#print axioms EnincaVortex.LatentMechanical.admissible_bounds
+#print axioms EnincaVortex.LatentMechanical.opposite_speed_responses
+#print axioms EnincaVortex.LatentMechanical.uniform_conversion_no_speed_effect
+#print axioms EnincaVortex.LatentMechanical.affine_integral
+#print axioms EnincaVortex.LatentMechanical.total_phase_rate
+#print axioms EnincaVortex.LatentMechanical.total_energy_formula
+#print axioms EnincaVortex.LatentMechanical.integrated_energy_balance
 ````

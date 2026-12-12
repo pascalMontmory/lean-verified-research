@@ -2,6 +2,12 @@
 
 Ces pièces horodatent des contenus précis. Elles sont distinctes du contrôle des théorèmes par le noyau Lean. Les fichiers originaux ne sont ni réécrits ni rétrodatés.
 
+## Manifestes de publication
+
+Chaque reçu engage le SHA-256 du manifeste de sa version. Le manifeste recense les sources Lean et les métadonnées. Une réponse de calendrier ne suffit pas à confirmer un ancrage Bitcoin. Vérifier la copie locale du reçu avec `ots verify` après mise à jour.
+
+- [v2026.12.12](releases/v2026.12.12/manifest.json) · [Reçu](releases/v2026.12.12/manifest.json.ots) · SHA-256 `379f3961c0f4422d8ca51c163010736818c7227e04ab6161df6e1e64e4980502`
+
 ## Reçus directs sur les manifestes
 
 Les quatre reçus ci-dessous ont été revérifiés le 9 décembre 2026 auprès de Blockstream et Mempool : engagement SHA-256, chemin OTS, racine de Merkle, en-tête et preuve de travail du bloc. La présence dans la chaîne repose sur ces deux explorateurs publics, sans nœud Bitcoin complet local.
@@ -19,13 +25,13 @@ Les manifestes recensent aussi des pièces historiques non redistribuées ici. L
 
 ## Lot du laboratoire — 540 théorèmes
 
-Le manifeste du lot est [conservé ici](batch/7e6a5b7bd1510335527fbeabc3bf580502784b1df17c80ade30fda9de941fd1f/manifest.json) et son événement est [consultable dans Securaw](https://www.timechain2.com/securaw/proof.php?event=fileproof-20261209025343-8376). Il référence 540 théorèmes et 89 fichiers publics correspondent exactement à ses empreintes.
+Le manifeste du lot est [conservé ici](batch/7e6a5b7bd1510335527fbeabc3bf580502784b1df17c80ade30fda9de941fd1f/manifest.json) et son événement est [consultable dans Securaw](https://www.timechain2.com/securaw/proof.php?event=fileproof-20261209025343-8376). Il référence 540 théorèmes et 88 fichiers publics correspondent exactement à ses empreintes.
 
 Le [reçu OTS du bloc TimeChain](batch/7e6a5b7bd1510335527fbeabc3bf580502784b1df17c80ade30fda9de941fd1f/timechain-block.ots) a été [revérifié](batch/7e6a5b7bd1510335527fbeabc3bf580502784b1df17c80ade30fda9de941fd1f/public-block-verification.json) : bloc Bitcoin **979361**, horodaté **2026-12-09T03:13:46+00:00**.
 
 Ce reçu OTS engage le **hash du bloc TimeChain**, pas directement le SHA-256 du manifeste scientifique. Le rattachement du manifeste à l’événement reste une attestation du service Securaw, documentée par les réponses `level2.json`, `level3.json` et `level4.json`. Il ne faut donc pas le présenter comme un horodatage OTS direct des 540 théorèmes.
 
-Les 606 déclarations ajoutées depuis ce lot, dont les 39 déclarations Janus et les 17 lemmes ECDLP publiés le 10 décembre, ne sont pas couvertes par ce lot historique. Aucun reçu ancien ne leur est attribué. Le point d'entrée Janus a changé pour importer les nouveaux modules : il ne figure plus parmi les fichiers publics correspondant à l'ancien manifeste. Celui-ci et toutes les pièces originales restent inchangés.
+Les 699 déclarations ajoutées depuis ce lot, dont les 39 déclarations Janus et les 17 lemmes ECDLP publiés le 10 décembre, ne sont pas couvertes par ce lot historique. Aucun reçu ancien ne leur est attribué. Les imports des points d’entrée Janus et EnincaVortex ont changé. L’index les exclut des correspondances avec l’ancien manifeste. Celui-ci et toutes les pièces originales restent inchangés.
 
 ## Vérifier soi-même
 

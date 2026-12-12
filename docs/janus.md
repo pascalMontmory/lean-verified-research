@@ -2,7 +2,7 @@
 
 [Accueil](../README.fr.md) · [English overview](../README.md) · [Vérification](../verification/latest.json)
 
-313 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
+320 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
@@ -10,7 +10,7 @@ Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte s
 
 Les équations suivantes sont des reformulations lisibles de résultats déjà
 formalisés. Chaque encadré précise ce qui est supposé et ce qui est démontré.
-Le catalogue détaillé des 313 déclarations se trouve en bas de page.
+Le catalogue détaillé des 320 déclarations se trouve en bas de page.
 
 ### Symétries de Lorentz
 
@@ -340,12 +340,36 @@ secteur négatif, ni l'identification à l'énergie (94), ni une variation
 globale d'action en dimension quatre ne sont démontrées.
 [Échange, critère et témoin](../lean/JanusAudit/ScalarRadialExchange.md).
 
+### Temps de Jeans et contraste de densité
+
+Pour $G>0$, $\rho>0$ et $\sigma=|\bar\rho|>0$, l’équation (107) donne
+
+$$
+\tau(G,\rho)=\frac{1}{\sqrt{4\pi G\rho}},\qquad
+\frac{\tau(G,\sigma)}{\tau(G,\rho)}=\sqrt{\frac{\rho}{\sigma}}.
+$$
+
+Pour $\varepsilon\geq 0$, la condition exacte est
+
+$$
+\tau(G,\sigma)\leq \varepsilon\,\tau(G,\rho)
+\quad\Longleftrightarrow\quad \rho\leq\varepsilon^2\sigma.
+$$
+
+Un temps dix fois plus court exige donc une densité au moins cent fois plus grande.
+Avec $\rho=1$ et $\sigma=4$, le temps est seulement divisé par deux.
+Les sept énoncés portent sur cette formule scalaire. Ils laissent ouverte la
+question de la formation non linéaire de structures. La valeur nulle de
+l’expression Lean pour $G\rho\leq 0$ dépend des conventions de calcul dans Lean.
+
+[Énoncés et preuves du module JeansTimes](../lean/JanusAudit/JeansTimes.md)
+
 ## Catalogue exhaustif des preuves
 
-Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **313 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
+Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **320 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
 
 <details>
-<summary>Ouvrir les 313 déclarations et leurs sources Lean</summary>
+<summary>Ouvrir les 320 déclarations et leurs sources Lean</summary>
 
 ## Lorentz
 
@@ -1724,5 +1748,37 @@ Under the same full phi material equation and regularity, radial conservation if
 - [`JanusAudit.pc2_decoupled_inverse_witness`](../lean/JanusAudit/ScalarRadialExchange.lean#L220)
 
 Nonconstant witness phi=1/r,psi=0,m=n=beta=0 on the flat static background: full phi material equation and radial conservation hold for r!=0,sin(theta)!=0. Does not solve the Einstein equations for the nonzero stress. Audit model only; no global Janus or empirical validation.
+
+## JeansTimes
+
+[Source intégrale](../lean/JanusAudit/JeansTimes.lean) · [Lecture Markdown](../lean/JanusAudit/JeansTimes.md)
+
+- [`JanusAudit.jeansTime_pos`](../lean/JanusAudit/JeansTimes.lean#L26)
+
+Positivity of the printed time expression for G>0 and rho>0. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation.
+
+- [`JanusAudit.jeansTime_ratio`](../lean/JanusAudit/JeansTimes.lean#L32)
+
+Exact ratio t(G,sigma)/t(G,rho)=sqrt(rho/sigma) for G,rho,sigma>0; sigma represents abs(rhoBar). No density ordering assumed. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation.
+
+- [`JanusAudit.jeansTime_le_factor_iff`](../lean/JanusAudit/JeansTimes.lean#L43)
+
+Sharp quantitative criterion t(G,sigma)<=epsilon*t(G,rho) iff rho<=epsilon^2*sigma for G,rho,sigma>0 and epsilon>=0. A small epsilon requires its explicit density condition; not inferred from rho<sigma. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation.
+
+- [`JanusAudit.jeansTime_lt_iff`](../lean/JanusAudit/JeansTimes.lean#L51)
+
+Strict order reversal t(G,sigma)<t(G,rho) iff rho<sigma for G,rho,sigma>0. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation.
+
+- [`JanusAudit.jeansTime_le_tenth_iff`](../lean/JanusAudit/JeansTimes.lean#L60)
+
+Factor-ten criterion t(G,sigma)<=t(G,rho)/10 iff 100*rho<=sigma for G,rho,sigma>0. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation.
+
+- [`JanusAudit.jeansTime_strict_order_not_tenth`](../lean/JanusAudit/JeansTimes.lean#L74)
+
+Exact counterexample G=1,rho=1,sigma=4: the barred time is strictly shorter but is not at most one tenth of the other time. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation.
+
+- [`JanusAudit.jeansTime_of_nonpos_product`](../lean/JanusAudit/JeansTimes.lean#L84)
+
+Totalized real expression equals zero when G*rho<=0, including G=0 or rho=0. This is not a physical limit or a divergence theorem. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation.
 
 </details>

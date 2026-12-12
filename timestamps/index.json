@@ -93,7 +93,6 @@
         "lean/EnincaMath/SuperthresholdBound.lean",
         "lean/EnincaMath/TerminalEnergyGap.lean",
         "lean/EnincaMath/TerminalSupremum.lean",
-        "lean/EnincaVortex.lean",
         "lean/EnincaVortex/BaroclinicGeometry.lean",
         "lean/EnincaVortex/CaloricPhase.lean",
         "lean/EnincaVortex/EnergyEnthalpy.lean",

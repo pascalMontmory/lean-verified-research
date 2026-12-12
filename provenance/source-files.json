@@ -20,9 +20,9 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "3b50f8d094489315c8092cdfeac1cc5a8db7f3cffe973278b62bb47760bf06c4",
-      "published_sha256": "56238dbcacc90b9bc11433d3410028e47ac41e5ae3797e30bfa66d07690e0dde",
+      "published_sha256": "db8a90a517bfdeaeda4a822e2e67f84367a7be0e100cc7dd53d032ff10482b00",
       "byte_identical": false,
-      "publication_change": "Public archive packaging: import the Janus update and ECDLP modules; audit all 1146 declarations. Mathematical module sources remain byte-identical to their recorded originals."
+      "publication_change": "Public module imports and audit updated for 2026.12.12"
     },
     {
       "file": "lean/EnincaFinance.lean",
@@ -429,8 +429,9 @@
         "2026-12-01T16:20:24+00:00"
       ],
       "source_sha256": "a307b88041e2a63f6f556868c16bcb0a1e342f5f08719e9883620b8ad04aeae1",
-      "published_sha256": "a307b88041e2a63f6f556868c16bcb0a1e342f5f08719e9883620b8ad04aeae1",
-      "byte_identical": true
+      "published_sha256": "aa16365b9db1b7609f3b44b42946971c5eb8fe0e8b9a29875ff9386751465bef",
+      "byte_identical": false,
+      "publication_change": "Public module imports and audit updated for 2026.12.12"
     },
     {
       "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
@@ -565,9 +566,9 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "7f568ad4e66c772d20c63ac2cf59814260b9bc6cf32d581ca37197d3903c547e",
-      "published_sha256": "b537d81e2844217391fc8062aa800bf9cfb1cf03a1f1d0830084cb997b9fefbb",
+      "published_sha256": "83800623aaea6a73613195a4c85285a56c0aa8e7e5538021342e8fb662df2c46",
       "byte_identical": false,
-      "publication_change": "Public archive packaging: import the Janus update and ECDLP modules; audit all 1146 declarations. Mathematical module sources remain byte-identical to their recorded originals."
+      "publication_change": "Public module imports and audit updated for 2026.12.12"
     },
     {
       "file": "lean/JanusAudit/Acceleration.lean",
@@ -2621,6 +2622,182 @@
       "import_date": "2026-12-10",
       "published_sha256": "88f41fbaab6be70066ffb58d99e260726390713e78fa7b8f1ca2acb4c57d320b",
       "historical_timestamp_coverage": false
+    },
+    {
+      "file": "lean/JanusAudit/JeansTimes.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/JanusAudit/JeansTimes.lean",
+      "source_revision": "e7eaba17d5e8ff31608c872720126cea7bde40a9",
+      "last_change": [
+        "51e3d6bd57eed8fbf26f6ac9f3972c0047abda3c",
+        "2026-12-10T12:33:20+00:00",
+        "2026-12-10T12:33:20+00:00"
+      ],
+      "source_sha256": "10cdd58a2c366489c2d5fc022d51994fc85ac0184cabdeea090458d792a9379c",
+      "published_sha256": "10cdd58a2c366489c2d5fc022d51994fc85ac0184cabdeea090458d792a9379c",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-12",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261211T235543739035098Z-59410",
+        "finished_at": "2026-12-12T00:15:58Z",
+        "exit_code": 0
+      }
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "source_revision": "e7eaba17d5e8ff31608c872720126cea7bde40a9",
+      "last_change": [
+        "5f0bdd2b00538f51fe3a90b5e1ea6dfe07d2b4ea",
+        "2026-12-10T13:47:00+00:00",
+        "2026-12-10T13:47:00+00:00"
+      ],
+      "source_sha256": "c7d525cbcdf9701636d87913a67156479ceb0a252202a64ec3293b6b90d78136",
+      "published_sha256": "c7d525cbcdf9701636d87913a67156479ceb0a252202a64ec3293b6b90d78136",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-12",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261211T235543739035098Z-59410",
+        "finished_at": "2026-12-12T00:15:58Z",
+        "exit_code": 0
+      }
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "source_revision": "e7eaba17d5e8ff31608c872720126cea7bde40a9",
+      "last_change": [
+        "a7367b0fab244b3e9ad622f10ad4e63e2634d528",
+        "2026-12-10T15:32:14+00:00",
+        "2026-12-10T15:32:14+00:00"
+      ],
+      "source_sha256": "86afc606d49d81cdb8b0c53b194d1e2391fe1131677f0e881e86609a20dfe72c",
+      "published_sha256": "86afc606d49d81cdb8b0c53b194d1e2391fe1131677f0e881e86609a20dfe72c",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-12",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261211T235543739035098Z-59410",
+        "finished_at": "2026-12-12T00:15:58Z",
+        "exit_code": 0
+      }
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "source_revision": "e7eaba17d5e8ff31608c872720126cea7bde40a9",
+      "last_change": [
+        "44274e0f7f15c09db60a797adfe7fb01bea456dd",
+        "2026-12-10T17:04:35+00:00",
+        "2026-12-10T17:04:35+00:00"
+      ],
+      "source_sha256": "0fdc833b9fbb2d98f5af7f6ef42f59e41d4cddc0d6f118e71d02903103931600",
+      "published_sha256": "0fdc833b9fbb2d98f5af7f6ef42f59e41d4cddc0d6f118e71d02903103931600",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-12",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261211T235543739035098Z-59410",
+        "finished_at": "2026-12-12T00:15:58Z",
+        "exit_code": 0
+      }
+    },
+    {
+      "file": "lean/EnincaVortex/DryAdmission.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/EnincaVortex/DryAdmission.lean",
+      "source_revision": "e7eaba17d5e8ff31608c872720126cea7bde40a9",
+      "last_change": [
+        "3a7f347b148fd21bd7b7be2fe28fabbd5cc232b0",
+        "2026-12-10T20:58:16+00:00",
+        "2026-12-10T20:58:16+00:00"
+      ],
+      "source_sha256": "5221f684c079f3cbc68ba15434911b29bf6da45735168dcb5fe8451b6f9b16c9",
+      "published_sha256": "5221f684c079f3cbc68ba15434911b29bf6da45735168dcb5fe8451b6f9b16c9",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-12",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261211T235543739035098Z-59410",
+        "finished_at": "2026-12-12T00:15:58Z",
+        "exit_code": 0
+      }
+    },
+    {
+      "file": "lean/EnincaVortex/DryPressureCompatibility.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/EnincaVortex/DryPressureCompatibility.lean",
+      "source_revision": "e7eaba17d5e8ff31608c872720126cea7bde40a9",
+      "last_change": [
+        "246f55c2bc972a1165bfd70b7fc02a6f75959606",
+        "2026-12-10T22:49:24+00:00",
+        "2026-12-10T22:49:24+00:00"
+      ],
+      "source_sha256": "150307db2f7f7f5f594af815ee2c9f1d0d87b65c41620b69c5aa3affa8c08892",
+      "published_sha256": "150307db2f7f7f5f594af815ee2c9f1d0d87b65c41620b69c5aa3affa8c08892",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-12",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261211T235543739035098Z-59410",
+        "finished_at": "2026-12-12T00:15:58Z",
+        "exit_code": 0
+      }
+    },
+    {
+      "file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "source_revision": "e7eaba17d5e8ff31608c872720126cea7bde40a9",
+      "last_change": [
+        "53848e354851ea2343af16185eed377003f72eba",
+        "2026-12-11T01:59:58+00:00",
+        "2026-12-11T01:59:58+00:00"
+      ],
+      "source_sha256": "86f433ed44be78f16542a8bd5e8cde34c62dd2a5c5002855e9c3ffe7b1b3d21a",
+      "published_sha256": "86f433ed44be78f16542a8bd5e8cde34c62dd2a5c5002855e9c3ffe7b1b3d21a",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-12",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261211T235543739035098Z-59410",
+        "finished_at": "2026-12-12T00:15:58Z",
+        "exit_code": 0
+      }
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/EnincaVortex/LatentMechanical.lean",
+      "source_revision": "e7eaba17d5e8ff31608c872720126cea7bde40a9",
+      "last_change": [
+        "c0746bdba19dbbff7c84b395e7d0c7797aaf19b1",
+        "2026-12-11T03:36:38+00:00",
+        "2026-12-11T03:36:38+00:00"
+      ],
+      "source_sha256": "f2b7a4226f7d5f9de8c447a990e2771918ecb17eda2029d22bed097381332afa",
+      "published_sha256": "f2b7a4226f7d5f9de8c447a990e2771918ecb17eda2029d22bed097381332afa",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-12",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261211T235543739035098Z-59410",
+        "finished_at": "2026-12-12T00:15:58Z",
+        "exit_code": 0
+      }
     }
   ],
   "initial_source_snapshot_commit": "3e7318064edb18964979f68dc8cd3db1230e8684",

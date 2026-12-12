@@ -2,7 +2,7 @@
 
 [Accueil](../../README.fr.md) · [English overview](../../README.md) · [Vérification](../../verification/latest.json)
 
-82 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
+168 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
@@ -122,9 +122,68 @@ latente. Un contre-exemple à chaleur latente constante positive est conservé.
 [Lean : phase_compatibility_iff](CaloricPhase.md) ·
 [Lean : constant_positive_witness](CaloricPhase.md).
 
+### Température et changement de phase à volume constant
+
+À fraction liquide $q$ fixée, si $L'$ est dérivable au point $T$, le modèle de
+[capacité calorifique](CaloricTemperature.md) donne
+
+$$
+\partial_T e-C_v=-qT L''(T).
+$$
+
+Pour $q,T>0$, la compatibilité au point considéré équivaut donc à $L''(T)=0$.
+Lorsque $q=0$ ou $T=0$, le résidu s’annule indépendamment de cette courbure.
+
+Avec des coefficients constants, un taux de conversion prescrit $\sigma$ et
+un décalage d’énergie nul, la cellule isochore admet la trajectoire
+
+$$
+q(t)=q_0+\sigma t,\qquad e(t)=e_0-\chi L\sigma t,\qquad
+T(t)=\frac{e(t)+Lq(t)}{B+R_v q(t)}.
+$$
+
+La reconstruction physique de la température exige un dénominateur non nul.
+Les [identités de mélange](IsochoricEquivalence.md)
+et la [solution de référence](IsochoricOracle.md)
+décrivent une cellule sans écoulement spatial.
+
+### Admission sèche et circulation
+
+Deux constructions délimitent les hypothèses utilisables. Le [champ linéaire](DryAdmission.md)
+impose $a=b=0$ si les deux composantes horizontales s’annulent au mur en
+$(r,0)$ avec $r>0$. Pour le [champ polynomial](DryPressureCompatibility.md)
+qui s’annule déjà au sol, les gradients de pression imposés sur le carré
+unité à $z=1$ sont incompatibles si $ab\rho\ne0$.
+
+Sur un anneau hors de l’axe, en autorisant le glissement, un autre champ
+résout les équations stationnaires d’Euler avec
+
+$$
+u_r=-\frac{c}{r},\qquad u_\theta=\frac{k}{r},\qquad
+p=p_0-\frac{\rho(c^2+k^2)}{2r^2},\qquad \Gamma=2\pi k.
+$$
+
+La circulation est fournie à l’entrée. La [construction annulaire](AnnularAdmission.md)
+ne décrit pas sa génération à partir du repos.
+
+### Pourquoi le signe de la réponse mécanique peut changer
+
+Dans le [modèle axial](LatentMechanical.md), la conversion
+et la vitesse sont données par
+
+$$
+s(a)=\tfrac14+ba,\qquad u_\chi(t)=1-\tfrac12(1-\chi)bt^2.
+$$
+
+À $t=1$, la vitesse de référence avec $\chi=1$ vaut 1. Pour $\chi=0$, elle
+vaut $15/16$ si $b=1/8$ et $17/16$ si $b=-1/8$. Pour $b=0$, les deux vitesses
+coïncident. Le débit total de conversion sur $[-1,1]$ reste le même dans
+les trois cas. Les vitesses comparées sont axiales. L’effet de la chaleur
+latente sur la vitesse tangentielle d’un vortex réel reste ouvert.
+
 ## Lecture complète sans ouvrir les fichiers Lean
 
-**82 déclarations dans 7 modules.** Chaque lien Markdown contient les énoncés et les preuves intégrales, avec la même empreinte que la source contrôlée.
+**168 déclarations dans 14 modules.** Chaque lien Markdown contient les énoncés et les preuves intégrales, avec la même empreinte que la source contrôlée.
 
 | Module | Déclarations | Lecture Markdown | Source compilée |
 | --- | ---: | --- | --- |
@@ -135,3 +194,10 @@ latente. Un contre-exemple à chaleur latente constante positive est conservé.
 | EnergyEnthalpy | 8 | [EnergyEnthalpy.md](EnergyEnthalpy.md) | [EnergyEnthalpy.lean](EnergyEnthalpy.lean) |
 | TemperatureEquivalence | 8 | [TemperatureEquivalence.md](TemperatureEquivalence.md) | [TemperatureEquivalence.lean](TemperatureEquivalence.lean) |
 | CaloricPhase | 13 | [CaloricPhase.md](CaloricPhase.md) | [CaloricPhase.lean](CaloricPhase.lean) |
+| CaloricTemperature | 21 | [CaloricTemperature.md](CaloricTemperature.md) | [CaloricTemperature.lean](CaloricTemperature.lean) |
+| IsochoricEquivalence | 12 | [IsochoricEquivalence.md](IsochoricEquivalence.md) | [IsochoricEquivalence.lean](IsochoricEquivalence.lean) |
+| IsochoricOracle | 13 | [IsochoricOracle.md](IsochoricOracle.md) | [IsochoricOracle.lean](IsochoricOracle.lean) |
+| DryAdmission | 5 | [DryAdmission.md](DryAdmission.md) | [DryAdmission.lean](DryAdmission.lean) |
+| DryPressureCompatibility | 10 | [DryPressureCompatibility.md](DryPressureCompatibility.md) | [DryPressureCompatibility.lean](DryPressureCompatibility.lean) |
+| AnnularAdmission | 12 | [AnnularAdmission.md](AnnularAdmission.md) | [AnnularAdmission.lean](AnnularAdmission.lean) |
+| LatentMechanical | 13 | [LatentMechanical.md](LatentMechanical.md) | [LatentMechanical.lean](LatentMechanical.lean) |

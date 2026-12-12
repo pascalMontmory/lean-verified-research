@@ -1,6 +1,6 @@
 # axioms.txt — copie de lecture
 
-[Fichier original](axioms.txt) · SHA-256 : `b140d0d029a1db61b1ae2fffb4982cab0a297684f366ad469d7cc8e7f11bf5cf`.
+[Fichier original](axioms.txt) · SHA-256 : `c3a385783efff3df5d419dc200ec37e79b66adeb69c7d92d99d03ac9a5a9dab6`.
 
 Copie intégrale pour la relecture documentaire. Le fichier original reste la référence.
 
@@ -1197,4 +1197,117 @@ Copie intégrale pour la relecture documentaire. Le fichier original reste la r�
 'ECDLPCompression.negation_flips_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ECDLPCompression.semaev3_symmetric' depends on axioms: [propext, Quot.sound]
 'ECDLPCompression.short_clause_not_implied' depends on axioms: [propext, Quot.sound, Classical.choice]
+'JanusAudit.jeansTime_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JanusAudit.jeansTime_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JanusAudit.jeansTime_le_factor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JanusAudit.jeansTime_lt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JanusAudit.jeansTime_le_tenth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JanusAudit.jeansTime_strict_order_not_tenth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JanusAudit.jeansTime_of_nonpos_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.capacity_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.capacity_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.energy_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.temperature_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.compatibility_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.compatibility_iff_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.c2_interval_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.c2_interval_compatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.zero_liquid_compatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.zero_temperature_compatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EnincaVortex.CaloricTemperature.all_liquid_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.all_water_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.zero_capacities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.zero_capacity_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.quadratic_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.quadratic_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.quadratic_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.quadratic_nonaffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.quadratic_positive_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.affine_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.CaloricTemperature.affine_test_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricEquivalence.energy_from_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricEquivalence.physical_coefficients_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EnincaVortex.IsochoricEquivalence.energy_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricEquivalence.energy_temperature_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricEquivalence.pressure_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricEquivalence.pressure_rate_from_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricEquivalence.rates_from_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricEquivalence.zero_capacity_compatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EnincaVortex.IsochoricEquivalence.no_conversion_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricEquivalence.compensated_rates_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EnincaVortex.IsochoricEquivalence.heating_pressure_decrease_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EnincaVortex.IsochoricEquivalence.positive_rates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricOracle.phase_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricOracle.integratedEnergy_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricOracle.energy_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricOracle.temperature_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricOracle.temperature_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricOracle.oracle_energy_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricOracle.affine_of_constant_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricOracle.solution_unique_on_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricOracle.no_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricOracle.zero_capacity_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricOracle.synthetic_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricOracle.synthetic_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.IsochoricOracle.synthetic_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.DryAdmission.transverse_acceleration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.DryAdmission.stationary_swirl_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.DryAdmission.no_slip_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.DryAdmission.exact_rotating_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.DryAdmission.zero_swirl_transverse_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.DryPressureCompatibility.ground_noSlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.DryPressureCompatibility.velocity_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.DryPressureCompatibility.mechanical_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.DryPressureCompatibility.affine_derivative_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EnincaVortex.DryPressureCompatibility.rectangle_pressure_compatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EnincaVortex.DryPressureCompatibility.admission_pressure_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EnincaVortex.DryPressureCompatibility.kinematic_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.DryPressureCompatibility.boundary_flux_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.DryPressureCompatibility.vertical_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.DryPressureCompatibility.noSwirl_pressure_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EnincaVortex.AnnularAdmission.rational_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.AnnularAdmission.pressure_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.AnnularAdmission.planar_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.AnnularAdmission.radial_and_tangential_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.AnnularAdmission.vertical_and_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.AnnularAdmission.circle_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.AnnularAdmission.circulation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.AnnularAdmission.circulation_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.AnnularAdmission.annular_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.AnnularAdmission.fields_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.AnnularAdmission.spatial_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.AnnularAdmission.cylindrical_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentMechanical.position_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentMechanical.velocity_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentMechanical.thermodynamic_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentMechanical.mechanical_energy_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentMechanical.common_initial_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentMechanical.boundary_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentMechanical.admissible_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentMechanical.opposite_speed_responses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentMechanical.uniform_conversion_no_speed_effect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EnincaVortex.LatentMechanical.affine_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentMechanical.total_phase_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentMechanical.total_energy_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentMechanical.integrated_energy_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
 ````

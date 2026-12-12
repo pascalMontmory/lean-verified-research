@@ -3,8 +3,8 @@
 [Accueil](../README.fr.md) · [English overview](../README.md) · [Vérification](../verification/latest.json)
 
 Le chemin standard est donné dans le README. `lake exe cache get` récupère
-les dépendances épinglées ; `python3 scripts/verify.py` compile les 173 modules
-publics dans un répertoire neuf et contrôle les 1146 théorèmes.
+les dépendances épinglées ; `python3 scripts/verify.py` compile les 181 modules
+publics dans un répertoire neuf et contrôle les 1239 théorèmes.
 
 Pour un environnement hors ligne déjà préparé :
 
@@ -30,3 +30,12 @@ n’est pas une reconstruction du compilateur ni un contrôle par un second noya
 
 `python3 scripts/verify.py --preflight-only` ne vérifie que l’inventaire et
 les échappatoires textuelles ; ce n’est pas une compilation Lean.
+
+## Reprise du contrôle du 12 décembre
+
+Le premier processus a reçu un signal d’arrêt au module 124. Une adaptation
+locale du vérificateur a repris au début de ce module dans le même répertoire
+neuf, après contrôle des empreintes des sources et inventaire des 123 objets
+déjà produits. Elle a comparé les empreintes de ces objets avant et après
+l’audit complet des axiomes. Le reçu indique le moment de la reprise.
+La commande standard ci-dessus permet de tout recompiler en une seule passe.

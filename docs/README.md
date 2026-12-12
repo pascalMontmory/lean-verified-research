@@ -4,11 +4,11 @@
 
 | Projet | Déclarations | Formules et hypothèses |
 | --- | ---: | --- |
-| Janus | 313 | [Lire](janus.md) |
+| Janus | 320 | [Lire](janus.md) |
 | Schwarzschild–Hilbert | 77 | [Lire](schwarzschild-hilbert.md) |
 | EnincaMath | 52 | [Lire](enincamath.md) |
 | EnincaFinance | 54 | [Lire](eninca-finance.md) |
-| EnincaVortex | 82 | [Lire](enincavortex.md) |
+| EnincaVortex | 168 | [Lire](enincavortex.md) |
 | Contributions ouvertes | 1 | [Lire](open-contributions.md) |
 | Séries arithmétiques et identités de Farey | 30 | [Lire](montmory-riemann.md) |
 | Certificats spectraux | 25 | [Lire](spectral-transfer.md) |

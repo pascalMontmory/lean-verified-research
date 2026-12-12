@@ -10292,6 +10292,1408 @@
         "ECDLPCompression.semaev3_symmetric",
         "ECDLPCompression.short_clause_not_implied"
       ]
+    },
+    {
+      "file": "lean/JanusAudit/JeansTimes.lean",
+      "program_id": "janus",
+      "pages": [
+        17
+      ],
+      "equation_ids": [
+        "eq-2024-jeans-times"
+      ],
+      "claim_ids": [],
+      "scope": "Positivity of the printed time expression for G>0 and rho>0. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation. Candidate pending fresh common compilation and two independent final reviews.",
+      "declarations": [
+        "JanusAudit.jeansTime_pos"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/JeansTimes.lean",
+      "program_id": "janus",
+      "pages": [
+        17
+      ],
+      "equation_ids": [
+        "eq-2024-jeans-times"
+      ],
+      "claim_ids": [],
+      "scope": "Exact ratio t(G,sigma)/t(G,rho)=sqrt(rho/sigma) for G,rho,sigma>0; sigma represents abs(rhoBar). No density ordering assumed. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation. Candidate pending fresh common compilation and two independent final reviews.",
+      "declarations": [
+        "JanusAudit.jeansTime_ratio"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/JeansTimes.lean",
+      "program_id": "janus",
+      "pages": [
+        17
+      ],
+      "equation_ids": [
+        "eq-2024-jeans-times"
+      ],
+      "claim_ids": [],
+      "scope": "Sharp quantitative criterion t(G,sigma)<=epsilon*t(G,rho) iff rho<=epsilon^2*sigma for G,rho,sigma>0 and epsilon>=0. A small epsilon requires its explicit density condition; not inferred from rho<sigma. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation. Candidate pending fresh common compilation and two independent final reviews.",
+      "declarations": [
+        "JanusAudit.jeansTime_le_factor_iff"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/JeansTimes.lean",
+      "program_id": "janus",
+      "pages": [
+        17
+      ],
+      "equation_ids": [
+        "eq-2024-jeans-times"
+      ],
+      "claim_ids": [],
+      "scope": "Strict order reversal t(G,sigma)<t(G,rho) iff rho<sigma for G,rho,sigma>0. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation. Candidate pending fresh common compilation and two independent final reviews.",
+      "declarations": [
+        "JanusAudit.jeansTime_lt_iff"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/JeansTimes.lean",
+      "program_id": "janus",
+      "pages": [
+        17
+      ],
+      "equation_ids": [
+        "eq-2024-jeans-times"
+      ],
+      "claim_ids": [],
+      "scope": "Factor-ten criterion t(G,sigma)<=t(G,rho)/10 iff 100*rho<=sigma for G,rho,sigma>0. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation. Candidate pending fresh common compilation and two independent final reviews.",
+      "declarations": [
+        "JanusAudit.jeansTime_le_tenth_iff"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/JeansTimes.lean",
+      "program_id": "janus",
+      "pages": [
+        17
+      ],
+      "equation_ids": [
+        "eq-2024-jeans-times"
+      ],
+      "claim_ids": [],
+      "scope": "Exact counterexample G=1,rho=1,sigma=4: the barred time is strictly shorter but is not at most one tenth of the other time. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation. Candidate pending fresh common compilation and two independent final reviews.",
+      "declarations": [
+        "JanusAudit.jeansTime_strict_order_not_tenth"
+      ]
+    },
+    {
+      "file": "lean/JanusAudit/JeansTimes.lean",
+      "program_id": "janus",
+      "pages": [
+        17
+      ],
+      "equation_ids": [
+        "eq-2024-jeans-times"
+      ],
+      "claim_ids": [],
+      "scope": "Totalized real expression equals zero when G*rho<=0, including G=0 or rho=0. This is not a physical limit or a divergence theorem. Scalar algebra of (107) only; no dispersion derivation, nonlinear formation, common physical clock identification or empirical validation. Candidate pending fresh common compilation and two independent final reviews.",
+      "declarations": [
+        "JanusAudit.jeansTime_of_nonpos_product"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "Reuses literal_reduction to express C(T)=B+q*(cpv-cvv-deriv L T), B=(1-qt)*cva+qt*cvv; C defined by cvLiteral, never by deriv energy. Real parameters; no regularity needed for this expression identity.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.capacity_reduction"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "Given HasDerivAt (deriv L) ddL T, computes HasDerivAt C (-q*ddL) T. Constant capacities, q,qt. This local lemma alone does not establish differentiability of L; C2 wrapper supplies it for physical interpretation.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.capacity_hasDerivAt"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "Given HasDerivAt (deriv L) ddL T, product rule proves HasDerivAt (C(T)*T) (C(T)-q*T*ddL) T. No compatibility hypothesis, no division, all real parameters.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.energy_hasDerivAt"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "Given HasDerivAt (deriv L) ddL T, actual deriv energy T minus C(T) is -q*T*deriv(deriv L) T. C2 wrapper supplies the actual L derivative. Fixed composition and volume sub-contract; no energy evolution.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.temperature_residual"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "With the same actual second-derivative hypothesis, deriv energy=C iff q=0 or T=0 or deriv(deriv L) T=0. All real parameters, including vanishing capacities and boundary fractions.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.compatibility_iff"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "With q>0,T>0 and HasDerivAt (deriv L) ddL T, compatibility iff Lsecond(T)=0. No classification of all laws on an interval, no physical causality.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.compatibility_iff_of_pos"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "ContDiffOn R 2 L (Ioo a b), T in Ioo a b: derives HasDerivAt L (deriv L T) T, actual HasDerivAt energy (C-q*T*Lsecond) T, and residual -q*T*Lsecond. No assumed compatibility; constant capacities and composition.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.c2_interval_test"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "Under C2 on an open interval containing T and q>0,T>0, deriv energy=C iff deriv(deriv L) T=0. Specific volume fixed in the stated temperature-only constitutive contract.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.c2_interval_compatibility"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "q=0 gives HasDerivAt energy C without any regularity of L because the coefficient no longer depends on L. qt may be zero (dry) or positive (vapour); no vortex existence claim.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.zero_liquid_compatibility"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "At T=0 and HasDerivAt (deriv L) ddL 0, actual derivative equals C. Regular real extension outside adopted physical T>0, no thermodynamic zero-temperature inference.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.zero_temperature_compatibility"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "At q=qt, C=(1-qt)cva+qt*(cpv-Lprime). All water liquid; dry gas remains if qt<1. General residual specializes to -qt*T*Lsecond; boundary is not automatic compatibility.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.all_liquid_capacity"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "At qt=1, C=(1-q)cvv+q*(cpv-Lprime). No dry air. q=1 is an algebraic extension outside the nonzero-gas-volume approximation. General residual still applies.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.all_water_capacity"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "If cva=cvv=cpv=0, C=-q*deriv L and energy=-q*deriv L*T. No positivity or division by C; general derivative and nullity criterion still apply under regularity.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.zero_capacities"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "Under HasDerivAt (deriv L) ddL T and pointwise C(T)=0, HasDerivAt energy (-q*T*ddL) T. A zero effective capacity alone does not give a zero derivative; no inversion to obtain temperature evolution.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.zero_capacity_derivative"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "L(T)=1+T*T is ContDiff R 2 on all R, hence meets the open-interval regularity contract. Abstract polynomial witness, not calibrated latent heat.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.quadratic_smooth"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "Computes HasDerivAt quadraticLatent (2*T) T for all real T by scalar product rule; auxiliary audited separately.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.quadratic_deriv"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "Computes HasDerivAt (deriv quadraticLatent) 2 T for all real T, using the proved first derivative; auxiliary audited separately.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.quadratic_second"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "No real a,b represent quadraticLatent(T)=a+b*T for every real T, proved by values 0,1,-1. Non-affine synthetic witness, not a physical law identification.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.quadratic_nonaffine"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "For 1/2<T<3/2, L=1+T^2, qt=1/2,q=1/4,cpa=3,cpv=4,cva=cvv=2: L,cp,C,cpv-Lprime,R all positive, actual residual=-T/2, compatibility fails. Gas capacities are fixed positive constants. No empirical or solver claim.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.quadratic_positive_witness"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "For L=L0+ell*T, actual first derivative ell and actual derivative of deriv L equal to zero; all real parameters. Auxiliary for comparing two caloric tests.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.affine_derivatives"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CaloricTemperature.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E030"
+      ],
+      "claim_ids": [
+        "EV-CL007"
+      ],
+      "scope": "For affine L with L0!=0, actual HasDerivAt energy C proves temperature compatibility; reuses CaloricPhase.phase_residual to prove phase residual L0 and failure of phase compatibility. A passing temperature test alone is insufficient.",
+      "declarations": [
+        "EnincaVortex.CaloricTemperature.affine_test_separation"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E021"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Exact identification of fixed-reference energy with hMixture-R*T. Constant weighted reference b=(1-qt)*ba+qt*bv; no assumption about the published solver.",
+      "declarations": [
+        "EnincaVortex.IsochoricEquivalence.energy_from_mixture"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E021"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "For ca>Ra>0,c>Rv>0,0<=q<=qt<1, both C and R are positive; reuses CaloricPhase.constant_capacities_positive at constant L. No invariant-domain dynamics.",
+      "declarations": [
+        "EnincaVortex.IsochoricEquivalence.physical_coefficients_positive"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E021",
+        "EV-E022"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Actual temporal derivative of e(q(t),T(t)) for differentiable real q,T, all coefficients and b constant. C*theta+(Rv*T-L)*sigma; no balance assumed.",
+      "declarations": [
+        "EnincaVortex.IsochoricEquivalence.energy_hasDerivAt"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E022"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Equivalence of HasDerivAt energy (-chi*L*sigma) with I2 given actual q and T derivatives. Valid without C!=0; no energy or temperature equation presumed in deriving the equivalence.",
+      "declarations": [
+        "EnincaVortex.IsochoricEquivalence.energy_temperature_iff"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E031"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Actual pressure derivative from p=rho*(R0-Rv*q)*T, with constant density and differentiable q,T. No constant-pressure constraint.",
+      "declarations": [
+        "EnincaVortex.IsochoricEquivalence.pressure_hasDerivAt"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E022",
+        "EV-E031"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Energy balance implies undivided C*pprime=rho*(R*(1-chi)*L-Rv*T*(B+R0))*sigma. All real coefficients, no inversion and no spatial gradient.",
+      "declarations": [
+        "EnincaVortex.IsochoricEquivalence.pressure_rate_from_energy"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E022",
+        "EV-E031"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Explicit temperature and pressure rates from energy balance only under C!=0. No claim about totalized inverse at zero or fluid existence.",
+      "declarations": [
+        "EnincaVortex.IsochoricEquivalence.rates_from_energy"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E022"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "At C=0, energy balance is equivalent to ((1-chi)*L-Rv*T)*sigma=0; no division, unique temperature rate or divergence is inferred.",
+      "declarations": [
+        "EnincaVortex.IsochoricEquivalence.zero_capacity_compatibility"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E022",
+        "EV-E031"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "With sigma=0, zero energy derivative and C!=0, temperature and pressure derivatives vanish. Applies to dry/vapour-only cell, not to existence of an ingestion vortex.",
+      "declarations": [
+        "EnincaVortex.IsochoricEquivalence.no_conversion_rates"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E022",
+        "EV-E031"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "For compensated chi=1 and rho,Rv,T,sigma,C,R>0, temperature and pressure derivatives are negative at the point. Artificial heat extraction, no empirical or velocity claim.",
+      "declarations": [
+        "EnincaVortex.IsochoricEquivalence.compensated_rates_negative"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E022",
+        "EV-E031"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Exact affine tangent paths at one admissible synthetic state: qprime=1/8,Tprime=72/169,eprime=0,pprime=-32/169. Energy balance at one point only, not an interval solution; no numerical simulation.",
+      "declarations": [
+        "EnincaVortex.IsochoricEquivalence.heating_pressure_decrease_witness"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricEquivalence.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E022",
+        "EV-E031"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "For actual q,T derivatives and the fixed-reference energy balance, C>0,rho>0,sigma>0 give distinct necessary and sufficient criteria for positive temperature and pressure rates. No interval solution, density response, spatial pressure gradient or velocity conclusion.",
+      "declarations": [
+        "EnincaVortex.IsochoricEquivalence.positive_rates_iff"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E023"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "qstar has actual real derivative sigma; constant real q0 and sigma.",
+      "declarations": [
+        "EnincaVortex.IsochoricOracle.phase_hasDerivAt"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E023"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "estar has actual real derivative -chi*L*sigma; constant real coefficients.",
+      "declarations": [
+        "EnincaVortex.IsochoricOracle.integratedEnergy_hasDerivAt"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E023"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Reconstructed fixed-reference energy equals estar when C(qstar)!=0; no physical validation.",
+      "declarations": [
+        "EnincaVortex.IsochoricOracle.energy_reconstruction"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E023"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Tstar(0)=T0 when e0=C(q0)*T0-L*q0 and C(q0)!=0; initial compatibility is explicit.",
+      "declarations": [
+        "EnincaVortex.IsochoricOracle.temperature_initial"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E023"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Actual derivative of I3 equals (((1-chi)*L-Rv*Tstar)*sigma)/C(qstar) at C(qstar)!=0.",
+      "declarations": [
+        "EnincaVortex.IsochoricOracle.temperature_hasDerivAt"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E023"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Actual time derivative of the reconstructed energy is -chi*L*sigma at C(qstar)!=0, via the proved differential equivalence.",
+      "declarations": [
+        "EnincaVortex.IsochoricOracle.oracle_energy_balance"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E023"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Public mean-value auxiliary: real f with derivative v on a convex set containing 0,t satisfies f(t)=f(0)+v*t; derivative assumptions include endpoints.",
+      "declarations": [
+        "EnincaVortex.IsochoricOracle.affine_of_constant_derivative"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E023"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "On [0,H], H>=0, actual q and energy derivatives plus their initial data imply q=qstar,T=Tstar if C(qstar)!=0 throughout. No integrated formula assumed; full derivatives at endpoints required.",
+      "declarations": [
+        "EnincaVortex.IsochoricOracle.solution_unique_on_interval"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E023"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "When sigma=0 the quotient defining Tstar is constant, including Lean totalized zero-capacity values; physical reconstruction separately requires C!=0.",
+      "declarations": [
+        "EnincaVortex.IsochoricOracle.no_conversion"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E023"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "When C(q)=0 the algebraic energy relation is equivalent to e=-L*q, independent of T; no divergence or regular continuation proved.",
+      "declarations": [
+        "EnincaVortex.IsochoricOracle.zero_capacity_reconstruction"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E023"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Synthetic C/D only, chi=0 or 1 and t in [0,1]: 0<=qstar<=1/8, 3<=C<=13/4, 1<=R<=5/4, 1<=Tstar<=3.",
+      "declarations": [
+        "EnincaVortex.IsochoricOracle.synthetic_bounds"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E023"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Synthetic C/D exact initial temperatures and terminal q,T,e,p from I3 and the diagnostic equation of state; no simulation.",
+      "declarations": [
+        "EnincaVortex.IsochoricOracle.synthetic_endpoints"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/IsochoricOracle.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E023"
+      ],
+      "claim_ids": [
+        "EV-CL008"
+      ],
+      "scope": "Synthetic C/D actual phase, temperature and reconstructed-energy derivatives throughout [0,1]; capacity nonvanishing derived from bounds, not assumed.",
+      "declarations": [
+        "EnincaVortex.IsochoricOracle.synthetic_solution"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E032"
+      ],
+      "claim_ids": [
+        "EV-CL016"
+      ],
+      "scope": "Exact y component of convective acceleration of the Cartesian affine field; all real parameters; affine derivatives proved, no differential equation assumed.",
+      "declarations": [
+        "EnincaVortex.DryAdmission.transverse_acceleration"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E033"
+      ],
+      "claim_ids": [
+        "EV-CL017"
+      ],
+      "scope": "Conditional algebraic obstruction b=0 under rho>0,a>0,r>0 and the stated scalar momentum cancellation; the latter is not derived from the full PDE.",
+      "declarations": [
+        "EnincaVortex.DryAdmission.stationary_swirl_obstruction"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E034"
+      ],
+      "claim_ids": [
+        "EV-CL018"
+      ],
+      "scope": "Pointwise affine no-slip trace obstruction: r>0 and the two zero tangential traces imply a=b=0. Positivity of a is not a theorem premise.",
+      "declarations": [
+        "EnincaVortex.DryAdmission.no_slip_obstruction"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E035"
+      ],
+      "claim_ids": [
+        "EV-CL019"
+      ],
+      "scope": "Exact nonzero transverse acceleration -2 for the fixed affine test; with rho=1 it violates the proposed zero transverse balance.",
+      "declarations": [
+        "EnincaVortex.DryAdmission.exact_rotating_failure"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E036"
+      ],
+      "claim_ids": [
+        "EV-CL020"
+      ],
+      "scope": "Zero-swirl witness of the scalar transverse cancellation only; no positivity assumptions, no full pressure or boundary certificate.",
+      "declarations": [
+        "EnincaVortex.DryAdmission.zero_swirl_transverse_witness"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryPressureCompatibility.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E038"
+      ],
+      "claim_ids": [
+        "EV-CL021"
+      ],
+      "scope": "Ground trace only; no mass or momentum balance.",
+      "declarations": [
+        "EnincaVortex.DryPressureCompatibility.ground_noSlip"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryPressureCompatibility.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E039"
+      ],
+      "claim_ids": [
+        "EV-CL022"
+      ],
+      "scope": "Seven actual coordinate derivative identities; not full Navier-Stokes.",
+      "declarations": [
+        "EnincaVortex.DryPressureCompatibility.velocity_derivatives"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryPressureCompatibility.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E040"
+      ],
+      "claim_ids": [
+        "EV-CL023"
+      ],
+      "scope": "Divergence zero, two advective components, two Laplacians and axial vorticity only; no general density continuity, full momentum balance or integrated flux theorem.",
+      "declarations": [
+        "EnincaVortex.DryPressureCompatibility.mechanical_terms"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryPressureCompatibility.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E041"
+      ],
+      "claim_ids": [
+        "EV-CL024"
+      ],
+      "scope": "Mean-value argument on [0,1]; no fluid hypothesis or integral assumed.",
+      "declarations": [
+        "EnincaVortex.DryPressureCompatibility.affine_derivative_increment"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryPressureCompatibility.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E042"
+      ],
+      "claim_ids": [
+        "EV-CL025"
+      ],
+      "scope": "Necessary compatibility from four edge increments; no C2 or equality of mixed partials assumed; no sufficiency claim.",
+      "declarations": [
+        "EnincaVortex.DryPressureCompatibility.rectangle_pressure_compatibility"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryPressureCompatibility.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E037"
+      ],
+      "claim_ids": [
+        "EV-CL015"
+      ],
+      "scope": "Restricted polynomial family only; stationary constant-density constant-viscosity force-free horizontal mechanical specialization. No general EV-E001/002 certification or nonexistence of dry vortices.",
+      "declarations": [
+        "EnincaVortex.DryPressureCompatibility.admission_pressure_obstruction"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryPressureCompatibility.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E043"
+      ],
+      "claim_ids": [
+        "EV-CL026"
+      ],
+      "scope": "Pointwise trace, axial velocity and axial vorticity only; incompatible with force-free stationary pressure when rho != 0, not a solution.",
+      "declarations": [
+        "EnincaVortex.DryPressureCompatibility.kinematic_witness"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryPressureCompatibility.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E044"
+      ],
+      "claim_ids": [
+        "EV-CL027"
+      ],
+      "scope": "Radial numerator and top axial velocity only. On r=2 the first quantity is twice the outward normal velocity; no surface integral or total flux balance proved.",
+      "declarations": [
+        "EnincaVortex.DryPressureCompatibility.boundary_flux_density"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryPressureCompatibility.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E045"
+      ],
+      "claim_ids": [
+        "EV-CL028"
+      ],
+      "scope": "Actual vertical advection and Laplacian; not a pressure equation by themselves.",
+      "declarations": [
+        "EnincaVortex.DryPressureCompatibility.vertical_terms"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/DryPressureCompatibility.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E046"
+      ],
+      "claim_ids": [
+        "EV-CL029"
+      ],
+      "scope": "Three stationary mechanical component identities. Does not itself prove continuity, fluxes, boundaries, constitutive stress divergence, global regularity, energy closure or dry swirling existence; b=0 changes the swirl boundary data.",
+      "declarations": [
+        "EnincaVortex.DryPressureCompatibility.noSwirl_pressure_solution"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E047"
+      ],
+      "claim_ids": [
+        "EV-CL030"
+      ],
+      "scope": "HasDerivAt of the two coordinate slices of (A*x+B*y)/(x^2+y^2); denominator nonzero. No fluid conclusion.",
+      "declarations": [
+        "EnincaVortex.AnnularAdmission.rational_derivatives"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E048"
+      ],
+      "claim_ids": [
+        "EV-CL031"
+      ],
+      "scope": "Two actual coordinate derivatives of the explicit scalar pressure. No momentum equation by itself.",
+      "declarations": [
+        "EnincaVortex.AnnularAdmission.pressure_derivatives"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E049"
+      ],
+      "claim_ids": [
+        "EV-CL032"
+      ],
+      "scope": "Zero horizontal divergence, both stationary Euler momentum components, and zero local axial curl for the explicit field. Not general EV-E001/002.",
+      "declarations": [
+        "EnincaVortex.AnnularAdmission.planar_euler"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E050"
+      ],
+      "claim_ids": [
+        "EV-CL033"
+      ],
+      "scope": "Pointwise radial and tangential numerators -c,k. Not integrated surface fluxes.",
+      "declarations": [
+        "EnincaVortex.AnnularAdmission.radial_and_tangential_traces"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E051"
+      ],
+      "claim_ids": [
+        "EV-CL034"
+      ],
+      "scope": "Zero z derivatives of p,ux,uy and scalar equality 0=-dz p. uz=0 is the model definition, not an exported vector wall-trace theorem.",
+      "declarations": [
+        "EnincaVortex.AnnularAdmission.vertical_and_wall"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E052"
+      ],
+      "claim_ids": [
+        "EV-CL035"
+      ],
+      "scope": "Actual derivatives of r*cos(t),r*sin(t) give u(gamma).gamma prime=k.",
+      "declarations": [
+        "EnincaVortex.AnnularAdmission.circle_integrand"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E053"
+      ],
+      "claim_ids": [
+        "EV-CL036"
+      ],
+      "scope": "Actual interval integral along the parametrized circle equals 2*pi*k.",
+      "declarations": [
+        "EnincaVortex.AnnularAdmission.circulation_eq"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E054"
+      ],
+      "claim_ids": [
+        "EV-CL037"
+      ],
+      "scope": "Nonzero circulation for k!=0; no volume vorticity or generation from rest.",
+      "declarations": [
+        "EnincaVortex.AnnularAdmission.circulation_nonzero"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E055"
+      ],
+      "claim_ids": [
+        "EV-CL038"
+      ],
+      "scope": "Existence of one planar velocity-pressure triple satisfying local mass and two momentum equations, both cylindrical traces, and a nonzero circulation strictly inside a nonempty annulus. No joint C1, full 3D boundary problem or no-slip ground result.",
+      "declarations": [
+        "EnincaVortex.AnnularAdmission.annular_witness"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E056"
+      ],
+      "claim_ids": [
+        "EV-CL039"
+      ],
+      "scope": "Joint ContDiffAt real infinity of the two horizontal velocity components, zero vertical component and pressure at each Cartesian point off the axis.",
+      "declarations": [
+        "EnincaVortex.AnnularAdmission.fields_smooth"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E057"
+      ],
+      "claim_ids": [
+        "EV-CL040"
+      ],
+      "scope": "Three-dimensional divergence and all three stationary force-free Euler momentum components, defined by actual coordinate derivatives, for the explicit fields.",
+      "declarations": [
+        "EnincaVortex.AnnularAdmission.spatial_euler"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/AnnularAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E058"
+      ],
+      "claim_ids": [
+        "EV-CL041"
+      ],
+      "scope": "Same named fields satisfy joint smoothness and four local equations on the closed annular cylinder, both impermeable horizontal walls, both cylindrical traces, a nonzero circulation on an interior circle, and inward/outward suction signs.",
+      "declarations": [
+        "EnincaVortex.AnnularAdmission.cylindrical_certificate"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E059"
+      ],
+      "claim_ids": [
+        "EV-CL042"
+      ],
+      "scope": "X_t=u et X_a=1 pour les champs construits.",
+      "declarations": [
+        "EnincaVortex.LatentMechanical.position_derivatives"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E060"
+      ],
+      "claim_ids": [
+        "EV-CL043"
+      ],
+      "scope": "Dérivée effective de u : -(1-chi)*b*t ; aucun signe supposé.",
+      "declarations": [
+        "EnincaVortex.LatentMechanical.velocity_derivative"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E061"
+      ],
+      "claim_ids": [
+        "EV-CL044"
+      ],
+      "scope": "q_t=s, T_t=(1-chi)*s et p_a=(1-chi)*b*t dérivés des champs.",
+      "declarations": [
+        "EnincaVortex.LatentMechanical.thermodynamic_derivatives"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E062"
+      ],
+      "claim_ids": [
+        "EV-CL045"
+      ],
+      "scope": "Même famille mobile : carte unitaire, gradient de vitesse nul, phase, quantité de mouvement et énergie avec puits explicite.",
+      "declarations": [
+        "EnincaVortex.LatentMechanical.mechanical_energy_system"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E063"
+      ],
+      "claim_ids": [
+        "EV-CL046"
+      ],
+      "scope": "X=a, u=1, q=1/4, T=p=1 à t=0 pour tout chi,b.",
+      "declarations": [
+        "EnincaVortex.LatentMechanical.common_initial_data"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E064"
+      ],
+      "claim_ids": [
+        "EV-CL047"
+      ],
+      "scope": "Longueur 2 et flux net 2*(1-chi)*b*t*u ; traces dérivées, non imposées égales.",
+      "declarations": [
+        "EnincaVortex.LatentMechanical.boundary_flux"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E065"
+      ],
+      "claim_ids": [
+        "EV-CL048"
+      ],
+      "scope": "Bornes de s,q,T,u sur le rectangle pour chi=0 ou 1 et -1/8<=b<=1/8.",
+      "declarations": [
+        "EnincaVortex.LatentMechanical.admissible_bounds"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E066"
+      ],
+      "claim_ids": [
+        "EV-CL049"
+      ],
+      "scope": "Modules C/D à t=1 : atténuation pour b=1/8, amplification pour b=-1/8. Ne prouve pas une comparaison tangentielle.",
+      "declarations": [
+        "EnincaVortex.LatentMechanical.opposite_speed_responses"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E067"
+      ],
+      "claim_ids": [
+        "EV-CL050"
+      ],
+      "scope": "Pour b=0, s=1/4 et u=1 ; témoin mobile, pas cellule immobile.",
+      "declarations": [
+        "EnincaVortex.LatentMechanical.uniform_conversion_no_speed_effect"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E068"
+      ],
+      "claim_ids": [
+        "EV-CL051"
+      ],
+      "scope": "Intégrale effective de A+B*a sur [-1,1] égale à 2*A ; auxiliaire de flux et énergie.",
+      "declarations": [
+        "EnincaVortex.LatentMechanical.affine_integral"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E069"
+      ],
+      "claim_ids": [
+        "EV-CL052"
+      ],
+      "scope": "Intégrale de s sur [-1,1] égale à 1/2 pour tout b.",
+      "declarations": [
+        "EnincaVortex.LatentMechanical.total_phase_rate"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E070"
+      ],
+      "claim_ids": [
+        "EV-CL053"
+      ],
+      "scope": "Intégrale de E égale à 3/2-chi*t/2+u².",
+      "declarations": [
+        "EnincaVortex.LatentMechanical.total_energy_formula"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentMechanical.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E071"
+      ],
+      "claim_ids": [
+        "EV-CL054"
+      ],
+      "scope": "Dérivée de l’énergie intégrée égale au flux entrant moins le flux sortant et chi fois le taux total de conversion.",
+      "declarations": [
+        "EnincaVortex.LatentMechanical.integrated_energy_balance"
+      ]
     }
   ],
   "scope_note": "Only the precise Lean declarations are kernel-checked; equation references are contextual and do not certify every statement in the referenced source."
