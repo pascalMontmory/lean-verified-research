@@ -1,11 +1,16 @@
 Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
-[1/7] EnincaVortex/Torque.lean
-[2/7] EnincaVortex/Maximum.lean
-[3/7] EnincaVortex/Tilt.lean
-[4/7] EnincaVortex/Evolution.lean
-[5/7] EnincaVortex/Balance.lean
-[6/7] EnincaVortex/Loop.lean
-[7/7] EnincaVortex.lean
+[1/12] EnincaVortex/Torque.lean
+[2/12] EnincaVortex/Maximum.lean
+[3/12] EnincaVortex/Tilt.lean
+[4/12] EnincaVortex/Evolution.lean
+[5/12] EnincaVortex/Balance.lean
+[6/12] EnincaVortex/Loop.lean
+[7/12] EnincaVortex/Latent.lean
+[8/12] EnincaVortex/Compare.lean
+[9/12] EnincaVortex/Saturation.lean
+[10/12] EnincaVortex/Rotation.lean
+[11/12] EnincaVortex/Example.lean
+[12/12] EnincaVortex.lean
 'EnincaVortex.Torque.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'EnincaVortex.Torque.curl_component' depends on axioms: [propext, Classical.choice, Quot.sound]
 'EnincaVortex.Torque.divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -98,3 +103,54 @@ Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
 'EnincaVortex.Evolution.sustained' depends on axioms: [propext, Classical.choice, Quot.sound]
 'EnincaVortex.Evolution.tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
 'EnincaVortex.Evolution.vertical_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.dp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.dr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.ds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.heating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.thermal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.ablation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.dry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.ordering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.swirl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.three_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.LatentFlow.work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.dry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.exists_equil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.gap_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.onset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.sat_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.upstream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.vap_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.faster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.fixed_momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.same_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.Parcel.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.cold_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.exp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.speed_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Saturation.warm_range' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-12T16:07:09.315680+00:00",
+  "started_at": "2026-12-12T16:32:33.012263+00:00",
   "status": "passed",
   "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
   "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
@@ -35,24 +35,29 @@
     }
   ],
   "source_hashes": {
-    "lean/Audit.lean": "267b84f0d40f21f2c7ad81f4be4d01d2e43131c29563a6463fe57eee5d373a7f",
-    "lean/EnincaVortex.lean": "4dc62637aeae42060b59dca001ce52b1eb3a66a934c677e2614edcf897fb9589",
+    "lean/Audit.lean": "5f0316c9037fd4f974a898f4cc7f5bf930d5078a5bdefc8a4cd859e5242e8c23",
+    "lean/EnincaVortex.lean": "6314091f9effbc8309fc54782178911ddde7afab9673b4c0bb237ecc12dccad6",
     "lean/lakefile.lean": "1a76d505f41bdb9135c489482e0685a5ec422478bfb70f1af2a2f415f96b6e36",
     "lean/EnincaVortex/Balance.lean": "100a9a1b1226749f662383030865e6281647f6d7e8ec9bbbffb250a65aec8a6b",
+    "lean/EnincaVortex/Compare.lean": "e997b07e6fa2657c9b428c6007a26b1b36f77329ac4052e4e4b41e9bd5bfb4d3",
     "lean/EnincaVortex/Evolution.lean": "c52700e5c36ecfc634d5acbcf4ecae0e659c8cf82ed05db96196bade5971a654",
+    "lean/EnincaVortex/Example.lean": "2784aca9776450bf6958306530aa239098764977540b7765e3db50444fd1f0de",
+    "lean/EnincaVortex/Latent.lean": "1b0fdaf7bd841274a5b9f05c8770301f77f7ce391eeec2d493a94547cd706895",
     "lean/EnincaVortex/Loop.lean": "72ef05431fee0e4388b4967b4735b4f5f746e747addeaf9b38f600ac01580917",
     "lean/EnincaVortex/Maximum.lean": "9edfd0507e0b2c0fdef50b7da8382eb67ac7f34b5a0fccdcbbcd14d1f5648689",
+    "lean/EnincaVortex/Rotation.lean": "e46d3143ef7095724a103dfc8390e586595a3719d0f331865190ba0ee03c5413",
+    "lean/EnincaVortex/Saturation.lean": "d735a3ad9bcac72f135fa746e25cdf24516ec28244c162ee2e393a65b312a075",
     "lean/EnincaVortex/Tilt.lean": "60ae7af21f142edb031919e9f396fc87ce124e2ea50f7b4591cf5bfecedca7ba",
     "lean/EnincaVortex/Torque.lean": "4512df2270ef5a75007f9e8568fd5a86cb9d6a883938b213bd529fde5a97075c",
     "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
     "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12",
     "lean/programs.json": "fae24fbfa90d37f988c4a1d981adcc2816e1bf3f71899b771debc592ab52f947",
-    "lean/declarations.json": "d7fe007ff0364a67a231121da51c899d063686654f441bb296476230b08ac3b8",
+    "lean/declarations.json": "6ef1157915bf1c2f319fe923515c0ce7afa1f25c606af6128421ca520a337cbb",
     "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
     "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
   },
-  "theorem_count": 92,
-  "module_count": 7,
+  "theorem_count": 143,
+  "module_count": 12,
   "compiled_modules": [
     "EnincaVortex/Torque",
     "EnincaVortex/Maximum",
@@ -60,6 +65,11 @@
     "EnincaVortex/Evolution",
     "EnincaVortex/Balance",
     "EnincaVortex/Loop",
+    "EnincaVortex/Latent",
+    "EnincaVortex/Compare",
+    "EnincaVortex/Saturation",
+    "EnincaVortex/Rotation",
+    "EnincaVortex/Example",
     "EnincaVortex"
   ],
   "command": "python3 scripts/verify.py",
@@ -525,6 +535,261 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.angular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.axial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.conversion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.dp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.dr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.ds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.fraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.heating": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.limits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.motion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.physical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.radial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.scales": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.thermal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.ablation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.criterion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.dry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.gradient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.ordering": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.swirl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.three_cases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.total": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFlow.work": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.clear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.decreasing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.dry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.exists_equil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.feedback": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.gap_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.onset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.sat_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.upstream": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.vap_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.faster": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.fixed_momentum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.same_gradient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.Parcel.volume": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.cold_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.exp_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.factors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.reversal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.speed_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Saturation.warm_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "object_sha256": {
@@ -534,7 +799,12 @@
     "EnincaVortex/Evolution": "a2c337e4cd1692e57a828cd3ddae1a2c76f120d9094efbab6277f8b60ab0cff8",
     "EnincaVortex/Balance": "dec26389d334ed41e63d3648c3f1d81a2f9a743222627762f3d100380c62092c",
     "EnincaVortex/Loop": "f51ca1849ff97b4627bdff05e861e41f4bfe449e06146999e4e0a2e1ced0490b",
-    "EnincaVortex": "23140653a8dbaee3e19224011ce254303e7b51ba9211c83bacfdbaa76d7a20c2"
+    "EnincaVortex/Latent": "02c176ca735c52dca1512f4821e2f3ec08e47b85b05026033363ab6446afb7d7",
+    "EnincaVortex/Compare": "a7c646b083da287d2635f0cc4c927959a03b07adeeb224fbb4126460d89d39f4",
+    "EnincaVortex/Saturation": "ac7946bc14c5bbe348b2cf5310c70c4808e2d7adf732c28af75c8dfbd14ed2ac",
+    "EnincaVortex/Rotation": "4d16a2a32ef877420d16035fbc44469abf5d4c6c51870d34a1e71af4225c6316",
+    "EnincaVortex/Example": "9edc81e3d984c6427c9d99cd898276e81cd260f9f08eec1534204b8e05481ac5",
+    "EnincaVortex": "728c5e249241a56e976b0090984331fc3dc81157ad678ecc05acb9ed64ab8778"
   },
-  "finished_at": "2026-12-12T16:08:48.930831+00:00"
+  "finished_at": "2026-12-12T16:35:23.931111+00:00"
 }

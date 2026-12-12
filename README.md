@@ -53,7 +53,7 @@ not a count of discoveries or a measure of mathematical significance.
 
 Every project page now displays its main equations in mathematical notation, with hypotheses and direct proof links. The complete declaration catalogues remain available in expandable sections. [Every source folder has a Markdown guide, and every Lean file has a complete Markdown companion](lean/README.md), so readers can inspect statements and proofs without opening `.lean` files. The [verifier](scripts/README.md), [logs and receipt](verification/README.md) are also readable as Markdown. See [statement fidelity, witnesses and verification limits](docs/proof-scope.md).
 
-**Research supplement** · [Dry-air circulation](supplements/enincavortex/README.md) includes 92 separately checked Lean statements across four studies. These counts are separate from the tagged collection.
+**Research supplement** · [Circulation, latent heat and saturation](supplements/enincavortex/README.md) includes 143 separately checked Lean statements across six studies. These counts are separate from the tagged collection.
 
 ## Jeans time and vortex models
 

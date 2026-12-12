@@ -134,6 +134,92 @@
         "EnincaVortex.Evolution.tilt",
         "EnincaVortex.Evolution.vertical_rate"
       ]
+    },
+    {
+      "program_id": "enincavortex",
+      "file": "lean/EnincaVortex/Latent.lean",
+      "study": "latent",
+      "declarations": [
+        "EnincaVortex.LatentFlow.angular",
+        "EnincaVortex.LatentFlow.axial",
+        "EnincaVortex.LatentFlow.conversion",
+        "EnincaVortex.LatentFlow.dp",
+        "EnincaVortex.LatentFlow.dr",
+        "EnincaVortex.LatentFlow.ds",
+        "EnincaVortex.LatentFlow.fraction",
+        "EnincaVortex.LatentFlow.heating",
+        "EnincaVortex.LatentFlow.limits",
+        "EnincaVortex.LatentFlow.motion",
+        "EnincaVortex.LatentFlow.physical",
+        "EnincaVortex.LatentFlow.radial",
+        "EnincaVortex.LatentFlow.scales",
+        "EnincaVortex.LatentFlow.thermal"
+      ]
+    },
+    {
+      "program_id": "enincavortex",
+      "file": "lean/EnincaVortex/Compare.lean",
+      "study": "latent",
+      "declarations": [
+        "EnincaVortex.LatentFlow.ablation",
+        "EnincaVortex.LatentFlow.criterion",
+        "EnincaVortex.LatentFlow.dry",
+        "EnincaVortex.LatentFlow.gradient",
+        "EnincaVortex.LatentFlow.initial",
+        "EnincaVortex.LatentFlow.inside",
+        "EnincaVortex.LatentFlow.ordering",
+        "EnincaVortex.LatentFlow.swirl",
+        "EnincaVortex.LatentFlow.three_cases",
+        "EnincaVortex.LatentFlow.total",
+        "EnincaVortex.LatentFlow.uniform",
+        "EnincaVortex.LatentFlow.work"
+      ]
+    },
+    {
+      "program_id": "enincavortex",
+      "file": "lean/EnincaVortex/Saturation.lean",
+      "study": "saturation",
+      "declarations": [
+        "EnincaVortex.Saturation.Parcel.clear",
+        "EnincaVortex.Saturation.Parcel.decreasing",
+        "EnincaVortex.Saturation.Parcel.dry",
+        "EnincaVortex.Saturation.Parcel.exists_equil",
+        "EnincaVortex.Saturation.Parcel.feedback",
+        "EnincaVortex.Saturation.Parcel.gap_cont",
+        "EnincaVortex.Saturation.Parcel.onset",
+        "EnincaVortex.Saturation.Parcel.sat_strict",
+        "EnincaVortex.Saturation.Parcel.unique",
+        "EnincaVortex.Saturation.Parcel.upstream",
+        "EnincaVortex.Saturation.Parcel.vap_strict"
+      ]
+    },
+    {
+      "program_id": "enincavortex",
+      "file": "lean/EnincaVortex/Rotation.lean",
+      "study": "saturation",
+      "declarations": [
+        "EnincaVortex.Saturation.Parcel.expansion",
+        "EnincaVortex.Saturation.Parcel.faster",
+        "EnincaVortex.Saturation.Parcel.fixed_momentum",
+        "EnincaVortex.Saturation.Parcel.positive",
+        "EnincaVortex.Saturation.Parcel.ratio",
+        "EnincaVortex.Saturation.Parcel.same_gradient",
+        "EnincaVortex.Saturation.Parcel.volume"
+      ]
+    },
+    {
+      "program_id": "enincavortex",
+      "file": "lean/EnincaVortex/Example.lean",
+      "study": "saturation",
+      "declarations": [
+        "EnincaVortex.Saturation.bracket",
+        "EnincaVortex.Saturation.cold_range",
+        "EnincaVortex.Saturation.exp_bound",
+        "EnincaVortex.Saturation.factors",
+        "EnincaVortex.Saturation.reversal",
+        "EnincaVortex.Saturation.speed_bounds",
+        "EnincaVortex.Saturation.warm_range"
+      ]
     }
   ]
 }

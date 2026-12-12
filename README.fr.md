@@ -38,7 +38,7 @@ Les définitions et lemmes auxiliaires nécessaires sont inclus dans les sources
 
 Chaque page de projet présente les équations principales en notation mathématique, leurs hypothèses et les liens vers les preuves. Les catalogues complets restent accessibles dans les volets dépliables. [Chaque dossier de preuves dispose d'un guide Markdown et chaque fichier Lean d'un compagnon Markdown intégral](lean/README.md) : les énoncés et les preuves peuvent être relus sans ouvrir de `.lean`. Le [vérificateur](scripts/README.md), les [journaux et le reçu](verification/README.md) sont également lisibles en Markdown. Voir [la fidélité des énoncés, les témoins et les limites des contrôles](docs/proof-scope.md).
 
-**Supplément de recherche** · [Circulation en air sec](supplements/enincavortex/README.md) rassemble 92 énoncés Lean vérifiés séparément dans quatre études. Les effectifs de la version étiquetée restent inchangés.
+**Supplément de recherche** · [Circulation, chaleur latente et saturation](supplements/enincavortex/README.md) rassemble 143 énoncés Lean vérifiés séparément dans six études. Les effectifs de la version étiquetée restent inchangés.
 
 ## Temps de Jeans et modèles de vortex
 

@@ -1,4 +1,4 @@
-# EnincaVortex · 92 énoncés
+# EnincaVortex · 143 énoncés
 
 [Hypothèses et résultats](README.md) · [Dépendances axiomatiques](verification/axioms.txt)
 
@@ -123,3 +123,79 @@
 - [`EnincaVortex.Evolution.sustained`](lean/EnincaVortex/Loop.lean#L58)
 - [`EnincaVortex.Evolution.tilt`](lean/EnincaVortex/Loop.lean#L101)
 - [`EnincaVortex.Evolution.vertical_rate`](lean/EnincaVortex/Loop.lean#L83)
+
+## Latent · 14
+
+[Source](lean/EnincaVortex/Latent.lean) · [Lecture Markdown](lean/EnincaVortex/Latent.md)
+
+- [`EnincaVortex.LatentFlow.angular`](lean/EnincaVortex/Latent.lean#L79)
+- [`EnincaVortex.LatentFlow.axial`](lean/EnincaVortex/Latent.lean#L86)
+- [`EnincaVortex.LatentFlow.conversion`](lean/EnincaVortex/Latent.lean#L101)
+- [`EnincaVortex.LatentFlow.dp`](lean/EnincaVortex/Latent.lean#L64)
+- [`EnincaVortex.LatentFlow.dr`](lean/EnincaVortex/Latent.lean#L36)
+- [`EnincaVortex.LatentFlow.ds`](lean/EnincaVortex/Latent.lean#L42)
+- [`EnincaVortex.LatentFlow.fraction`](lean/EnincaVortex/Latent.lean#L127)
+- [`EnincaVortex.LatentFlow.heating`](lean/EnincaVortex/Latent.lean#L115)
+- [`EnincaVortex.LatentFlow.limits`](lean/EnincaVortex/Latent.lean#L108)
+- [`EnincaVortex.LatentFlow.motion`](lean/EnincaVortex/Latent.lean#L46)
+- [`EnincaVortex.LatentFlow.physical`](lean/EnincaVortex/Latent.lean#L139)
+- [`EnincaVortex.LatentFlow.radial`](lean/EnincaVortex/Latent.lean#L71)
+- [`EnincaVortex.LatentFlow.scales`](lean/EnincaVortex/Latent.lean#L25)
+- [`EnincaVortex.LatentFlow.thermal`](lean/EnincaVortex/Latent.lean#L89)
+
+## Compare · 12
+
+[Source](lean/EnincaVortex/Compare.lean) · [Lecture Markdown](lean/EnincaVortex/Compare.md)
+
+- [`EnincaVortex.LatentFlow.ablation`](lean/EnincaVortex/Compare.lean#L119)
+- [`EnincaVortex.LatentFlow.criterion`](lean/EnincaVortex/Compare.lean#L71)
+- [`EnincaVortex.LatentFlow.dry`](lean/EnincaVortex/Compare.lean#L149)
+- [`EnincaVortex.LatentFlow.gradient`](lean/EnincaVortex/Compare.lean#L57)
+- [`EnincaVortex.LatentFlow.initial`](lean/EnincaVortex/Compare.lean#L6)
+- [`EnincaVortex.LatentFlow.inside`](lean/EnincaVortex/Compare.lean#L12)
+- [`EnincaVortex.LatentFlow.ordering`](lean/EnincaVortex/Compare.lean#L32)
+- [`EnincaVortex.LatentFlow.swirl`](lean/EnincaVortex/Compare.lean#L23)
+- [`EnincaVortex.LatentFlow.three_cases`](lean/EnincaVortex/Compare.lean#L130)
+- [`EnincaVortex.LatentFlow.total`](lean/EnincaVortex/Compare.lean#L99)
+- [`EnincaVortex.LatentFlow.uniform`](lean/EnincaVortex/Compare.lean#L138)
+- [`EnincaVortex.LatentFlow.work`](lean/EnincaVortex/Compare.lean#L89)
+
+## Saturation · 11
+
+[Source](lean/EnincaVortex/Saturation.lean) · [Lecture Markdown](lean/EnincaVortex/Saturation.md)
+
+- [`EnincaVortex.Saturation.Parcel.clear`](lean/EnincaVortex/Saturation.lean#L104)
+- [`EnincaVortex.Saturation.Parcel.decreasing`](lean/EnincaVortex/Saturation.lean#L57)
+- [`EnincaVortex.Saturation.Parcel.dry`](lean/EnincaVortex/Saturation.lean#L108)
+- [`EnincaVortex.Saturation.Parcel.exists_equil`](lean/EnincaVortex/Saturation.lean#L78)
+- [`EnincaVortex.Saturation.Parcel.feedback`](lean/EnincaVortex/Saturation.lean#L111)
+- [`EnincaVortex.Saturation.Parcel.gap_cont`](lean/EnincaVortex/Saturation.lean#L45)
+- [`EnincaVortex.Saturation.Parcel.onset`](lean/EnincaVortex/Saturation.lean#L91)
+- [`EnincaVortex.Saturation.Parcel.sat_strict`](lean/EnincaVortex/Saturation.lean#L40)
+- [`EnincaVortex.Saturation.Parcel.unique`](lean/EnincaVortex/Saturation.lean#L68)
+- [`EnincaVortex.Saturation.Parcel.upstream`](lean/EnincaVortex/Saturation.lean#L129)
+- [`EnincaVortex.Saturation.Parcel.vap_strict`](lean/EnincaVortex/Saturation.lean#L34)
+
+## Rotation · 7
+
+[Source](lean/EnincaVortex/Rotation.lean) · [Lecture Markdown](lean/EnincaVortex/Rotation.md)
+
+- [`EnincaVortex.Saturation.Parcel.expansion`](lean/EnincaVortex/Rotation.lean#L17)
+- [`EnincaVortex.Saturation.Parcel.faster`](lean/EnincaVortex/Rotation.lean#L43)
+- [`EnincaVortex.Saturation.Parcel.fixed_momentum`](lean/EnincaVortex/Rotation.lean#L65)
+- [`EnincaVortex.Saturation.Parcel.positive`](lean/EnincaVortex/Rotation.lean#L13)
+- [`EnincaVortex.Saturation.Parcel.ratio`](lean/EnincaVortex/Rotation.lean#L31)
+- [`EnincaVortex.Saturation.Parcel.same_gradient`](lean/EnincaVortex/Rotation.lean#L56)
+- [`EnincaVortex.Saturation.Parcel.volume`](lean/EnincaVortex/Rotation.lean#L25)
+
+## Example · 7
+
+[Source](lean/EnincaVortex/Example.lean) · [Lecture Markdown](lean/EnincaVortex/Example.md)
+
+- [`EnincaVortex.Saturation.bracket`](lean/EnincaVortex/Example.lean#L10)
+- [`EnincaVortex.Saturation.cold_range`](lean/EnincaVortex/Example.lean#L25)
+- [`EnincaVortex.Saturation.exp_bound`](lean/EnincaVortex/Example.lean#L30)
+- [`EnincaVortex.Saturation.factors`](lean/EnincaVortex/Example.lean#L55)
+- [`EnincaVortex.Saturation.reversal`](lean/EnincaVortex/Example.lean#L81)
+- [`EnincaVortex.Saturation.speed_bounds`](lean/EnincaVortex/Example.lean#L71)
+- [`EnincaVortex.Saturation.warm_range`](lean/EnincaVortex/Example.lean#L37)
