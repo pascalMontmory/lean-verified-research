@@ -38,6 +38,8 @@ Les définitions et lemmes auxiliaires nécessaires sont inclus dans les sources
 
 Chaque page de projet présente les équations principales en notation mathématique, leurs hypothèses et les liens vers les preuves. Les catalogues complets restent accessibles dans les volets dépliables. [Chaque dossier de preuves dispose d'un guide Markdown et chaque fichier Lean d'un compagnon Markdown intégral](lean/README.md) : les énoncés et les preuves peuvent être relus sans ouvrir de `.lean`. Le [vérificateur](scripts/README.md), les [journaux et le reçu](verification/README.md) sont également lisibles en Markdown. Voir [la fidélité des énoncés, les témoins et les limites des contrôles](docs/proof-scope.md).
 
+**Supplément de recherche** · [Circulation en air sec](supplements/enincavortex/README.md) rassemble 92 énoncés Lean vérifiés séparément dans quatre études. Les effectifs de la version étiquetée restent inchangés.
+
 ## Temps de Jeans et modèles de vortex
 
 Les [sept preuves sur le temps de Jeans](docs/janus.md) précisent le contraste de densité nécessaire pour réduire ce temps d’un facteur dix. Les [86 preuves sur les vortex](docs/enincavortex.md) étudient la fermeture calorique, l’admission sèche et la réponse axiale à une conversion prescrite. L’effet sur la vitesse tangentielle d’un vortex réel reste ouvert.

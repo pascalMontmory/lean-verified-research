@@ -1,0 +1,540 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-12T16:07:09.315680+00:00",
+  "status": "passed",
+  "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
+  "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
+  "dependencies": [
+    {
+      "name": "batteries",
+      "revision": "551ff2d7dffd7af914cdbd01abbd449fe3e3d428"
+    },
+    {
+      "name": "Qq",
+      "revision": "53156671405fbbd5402ed17a79bd129b961bd8d6"
+    },
+    {
+      "name": "aesop",
+      "revision": "53ba96ad7666d4a2515292974631629b5ea5dfee"
+    },
+    {
+      "name": "proofwidgets",
+      "revision": "e6b6247c61280c77ade6bbf0bc3c66a44fe2e0c5"
+    },
+    {
+      "name": "Cli",
+      "revision": "a11566029bd9ec4f68a65394e8c3ff1af74c1a29"
+    },
+    {
+      "name": "importGraph",
+      "revision": "77e081815b30b0d30707e1c5b0c6a6761f7a2404"
+    },
+    {
+      "name": "mathlib",
+      "revision": "b5eba595428809e96f3ed113bc7ba776c5f801ac"
+    }
+  ],
+  "source_hashes": {
+    "lean/Audit.lean": "267b84f0d40f21f2c7ad81f4be4d01d2e43131c29563a6463fe57eee5d373a7f",
+    "lean/EnincaVortex.lean": "4dc62637aeae42060b59dca001ce52b1eb3a66a934c677e2614edcf897fb9589",
+    "lean/lakefile.lean": "1a76d505f41bdb9135c489482e0685a5ec422478bfb70f1af2a2f415f96b6e36",
+    "lean/EnincaVortex/Balance.lean": "100a9a1b1226749f662383030865e6281647f6d7e8ec9bbbffb250a65aec8a6b",
+    "lean/EnincaVortex/Evolution.lean": "c52700e5c36ecfc634d5acbcf4ecae0e659c8cf82ed05db96196bade5971a654",
+    "lean/EnincaVortex/Loop.lean": "72ef05431fee0e4388b4967b4735b4f5f746e747addeaf9b38f600ac01580917",
+    "lean/EnincaVortex/Maximum.lean": "9edfd0507e0b2c0fdef50b7da8382eb67ac7f34b5a0fccdcbbcd14d1f5648689",
+    "lean/EnincaVortex/Tilt.lean": "60ae7af21f142edb031919e9f396fc87ce124e2ea50f7b4591cf5bfecedca7ba",
+    "lean/EnincaVortex/Torque.lean": "4512df2270ef5a75007f9e8568fd5a86cb9d6a883938b213bd529fde5a97075c",
+    "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
+    "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12",
+    "lean/programs.json": "fae24fbfa90d37f988c4a1d981adcc2816e1bf3f71899b771debc592ab52f947",
+    "lean/declarations.json": "d7fe007ff0364a67a231121da51c899d063686654f441bb296476230b08ac3b8",
+    "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
+    "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
+  },
+  "theorem_count": 92,
+  "module_count": 7,
+  "compiled_modules": [
+    "EnincaVortex/Torque",
+    "EnincaVortex/Maximum",
+    "EnincaVortex/Tilt",
+    "EnincaVortex/Evolution",
+    "EnincaVortex/Balance",
+    "EnincaVortex/Loop",
+    "EnincaVortex"
+  ],
+  "command": "python3 scripts/verify.py",
+  "dependency_mode": "explicit pinned offline cache",
+  "exit_code": 0,
+  "axioms": {
+    "EnincaVortex.Torque.bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Torque.curl_component": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Torque.divergence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Torque.euler": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Torque.inflow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Torque.initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Torque.nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Torque.outflow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Torque.path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Torque.potential": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Torque.torque": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Torque.witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.angular_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.curvature": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.example_flow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.horizontal_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.incompressible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.left_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.no_swirl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.partials": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.radial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.vertical_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.vorticity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.wall_and_flux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Maximum.wall_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.acceleration_loop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.compatible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.edge_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.flux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.gradient_loop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.incompressible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.initial_curl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.initial_loop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.onset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.px": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.pz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.tilt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.ux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.vy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.wall": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.wx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.wz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.x_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.y_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Tilt.z_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Pt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Px": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Py": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Pz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Ut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Ux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Uxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Uy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Uyy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Uz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Uzz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Vt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Vx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Vxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Vy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Vyy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Vz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Vzz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Wt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Wx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Wxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Wy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Wyy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Wz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.Wzz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.htime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.qx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.qz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.U_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.V_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.W_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.div_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.qid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.flow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.initial_vertical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.loop_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.opposite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.rate_negative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.reversal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.slip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.sustained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.tilt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.Evolution.vertical_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "object_sha256": {
+    "EnincaVortex/Torque": "f86dafb2cc6ca1c6a8e53da4bd967a946cdf980912b59f59f8e868d9c78e94f5",
+    "EnincaVortex/Maximum": "0835c688b7d753946e902cd0e42c512919d7aa098efe7b9e3ed19f5b02584ea2",
+    "EnincaVortex/Tilt": "5fdba1b5af4746aee6a63b6dd3b821663351cd64370c37ca7663dbaadcca09f6",
+    "EnincaVortex/Evolution": "a2c337e4cd1692e57a828cd3ddae1a2c76f120d9094efbab6277f8b60ab0cff8",
+    "EnincaVortex/Balance": "dec26389d334ed41e63d3648c3f1d81a2f9a743222627762f3d100380c62092c",
+    "EnincaVortex/Loop": "f51ca1849ff97b4627bdff05e861e41f4bfe449e06146999e4e0a2e1ced0490b",
+    "EnincaVortex": "23140653a8dbaee3e19224011ce254303e7b51ba9211c83bacfdbaa76d7a20c2"
+  },
+  "finished_at": "2026-12-12T16:08:48.930831+00:00"
+}

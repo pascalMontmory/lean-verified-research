@@ -6,6 +6,8 @@
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
+[Supplément indépendant sur la circulation en air sec](../supplements/enincavortex/README.md) · 92 énoncés supplémentaires avec leur propre audit et leurs limites scientifiques.
+
 ## Équations et portée des preuves
 
 ### Vitesse radiale : critère exact de comparaison

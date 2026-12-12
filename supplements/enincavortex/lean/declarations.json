@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "program_id": "enincavortex",
+      "file": "lean/EnincaVortex/Torque.lean",
+      "study": "torque",
+      "declarations": [
+        "EnincaVortex.Torque.bound",
+        "EnincaVortex.Torque.curl_component",
+        "EnincaVortex.Torque.divergence",
+        "EnincaVortex.Torque.euler",
+        "EnincaVortex.Torque.inflow",
+        "EnincaVortex.Torque.initial",
+        "EnincaVortex.Torque.nonzero",
+        "EnincaVortex.Torque.outflow",
+        "EnincaVortex.Torque.path",
+        "EnincaVortex.Torque.potential",
+        "EnincaVortex.Torque.torque",
+        "EnincaVortex.Torque.witness"
+      ]
+    },
+    {
+      "program_id": "enincavortex",
+      "file": "lean/EnincaVortex/Maximum.lean",
+      "study": "maximum",
+      "declarations": [
+        "EnincaVortex.Maximum.angular_bound",
+        "EnincaVortex.Maximum.comparison",
+        "EnincaVortex.Maximum.curvature",
+        "EnincaVortex.Maximum.example_flow",
+        "EnincaVortex.Maximum.horizontal_balance",
+        "EnincaVortex.Maximum.incompressible",
+        "EnincaVortex.Maximum.left_max",
+        "EnincaVortex.Maximum.no_swirl",
+        "EnincaVortex.Maximum.partials",
+        "EnincaVortex.Maximum.radial",
+        "EnincaVortex.Maximum.transport",
+        "EnincaVortex.Maximum.vertical_balance",
+        "EnincaVortex.Maximum.vorticity",
+        "EnincaVortex.Maximum.wall_and_flux",
+        "EnincaVortex.Maximum.wall_normal"
+      ]
+    },
+    {
+      "program_id": "enincavortex",
+      "file": "lean/EnincaVortex/Tilt.lean",
+      "study": "tilt",
+      "declarations": [
+        "EnincaVortex.Tilt.acceleration_loop",
+        "EnincaVortex.Tilt.compatible",
+        "EnincaVortex.Tilt.edge_rate",
+        "EnincaVortex.Tilt.flux",
+        "EnincaVortex.Tilt.gradient_loop",
+        "EnincaVortex.Tilt.incompressible",
+        "EnincaVortex.Tilt.initial_curl",
+        "EnincaVortex.Tilt.initial_loop",
+        "EnincaVortex.Tilt.onset",
+        "EnincaVortex.Tilt.px",
+        "EnincaVortex.Tilt.pz",
+        "EnincaVortex.Tilt.tilt",
+        "EnincaVortex.Tilt.ux",
+        "EnincaVortex.Tilt.vy",
+        "EnincaVortex.Tilt.wall",
+        "EnincaVortex.Tilt.wx",
+        "EnincaVortex.Tilt.wz",
+        "EnincaVortex.Tilt.x_balance",
+        "EnincaVortex.Tilt.y_balance",
+        "EnincaVortex.Tilt.z_balance"
+      ]
+    },
+    {
+      "program_id": "enincavortex",
+      "file": "lean/EnincaVortex/Evolution.lean",
+      "study": "evolution",
+      "declarations": [
+        "EnincaVortex.Evolution.Pt",
+        "EnincaVortex.Evolution.Px",
+        "EnincaVortex.Evolution.Py",
+        "EnincaVortex.Evolution.Pz",
+        "EnincaVortex.Evolution.Ut",
+        "EnincaVortex.Evolution.Ux",
+        "EnincaVortex.Evolution.Uxx",
+        "EnincaVortex.Evolution.Uy",
+        "EnincaVortex.Evolution.Uyy",
+        "EnincaVortex.Evolution.Uz",
+        "EnincaVortex.Evolution.Uzz",
+        "EnincaVortex.Evolution.Vt",
+        "EnincaVortex.Evolution.Vx",
+        "EnincaVortex.Evolution.Vxx",
+        "EnincaVortex.Evolution.Vy",
+        "EnincaVortex.Evolution.Vyy",
+        "EnincaVortex.Evolution.Vz",
+        "EnincaVortex.Evolution.Vzz",
+        "EnincaVortex.Evolution.Wt",
+        "EnincaVortex.Evolution.Wx",
+        "EnincaVortex.Evolution.Wxx",
+        "EnincaVortex.Evolution.Wy",
+        "EnincaVortex.Evolution.Wyy",
+        "EnincaVortex.Evolution.Wz",
+        "EnincaVortex.Evolution.Wzz",
+        "EnincaVortex.Evolution.htime",
+        "EnincaVortex.Evolution.qx",
+        "EnincaVortex.Evolution.qz"
+      ]
+    },
+    {
+      "program_id": "enincavortex",
+      "file": "lean/EnincaVortex/Balance.lean",
+      "study": "evolution",
+      "declarations": [
+        "EnincaVortex.Evolution.U_law",
+        "EnincaVortex.Evolution.V_law",
+        "EnincaVortex.Evolution.W_law",
+        "EnincaVortex.Evolution.div_law",
+        "EnincaVortex.Evolution.qid"
+      ]
+    },
+    {
+      "program_id": "enincavortex",
+      "file": "lean/EnincaVortex/Loop.lean",
+      "study": "evolution",
+      "declarations": [
+        "EnincaVortex.Evolution.flow",
+        "EnincaVortex.Evolution.formula",
+        "EnincaVortex.Evolution.initial",
+        "EnincaVortex.Evolution.initial_vertical",
+        "EnincaVortex.Evolution.loop_rate",
+        "EnincaVortex.Evolution.opposite",
+        "EnincaVortex.Evolution.rate_negative",
+        "EnincaVortex.Evolution.reversal",
+        "EnincaVortex.Evolution.slip",
+        "EnincaVortex.Evolution.sustained",
+        "EnincaVortex.Evolution.tilt",
+        "EnincaVortex.Evolution.vertical_rate"
+      ]
+    }
+  ]
+}
