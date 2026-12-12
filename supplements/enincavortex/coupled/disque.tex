@@ -1,0 +1,94 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,tikz,microtype}
+\usepackage[margin=21mm,top=20mm,bottom=22mm]{geometry}
+\usepackage{fancyhdr,hyperref}
+\definecolor{navy}{HTML}{14314A}
+\definecolor{sea}{HTML}{006861}
+\definecolor{copper}{HTML}{AA4827}
+\hypersetup{colorlinks=true,urlcolor=sea,pdftitle={Vortex d'admission, air sec et condensation}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\sffamily\color{sea} VORTEX \quad / \quad EV-Q001 \qquad 12 décembre 2026}
+\fancyfoot[R]{\sffamily\color{navy}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\titre}[2]{{\color{sea}\sffamily\small\bfseries #1\par}\vspace{3pt}{\sffamily\color{navy}\bfseries\LARGE #2\par}\vspace{5pt}}
+\newcommand{\rub}[1]{\par\vspace{5pt}{\large\bfseries\sffamily\color{sea}#1\par}\nopagebreak}
+\newcommand{\enc}[1]{\par\smallskip\colorbox{sea!7}{\parbox{0.954\linewidth}{\vspace{4pt}\hspace{3pt}\begin{minipage}{0.975\linewidth}#1\end{minipage}\vspace{4pt}}}\par}
+\newcommand{\ms}{\,\mathrm{m\,s^{-1}}}
+\begin{document}\color{navy}
+\titre{01\quad VORTEX D'ADMISSION}{L'aspiration peut-elle augmenter\\ alors que le tourbillon ralentit ?}
+\enc{\textbf{Oui, dans les deux profils calculés.} L'air avance légèrement plus vite vers le moteur au bord du cœur. En même temps, sa vitesse de rotation maximale baisse. L'aspiration et la rotation sont deux composantes différentes de la vitesse.}
+\rub{Et si l'air est sec ?}
+Un tourbillon peut se former sans eau liquide. Le vent, les surfaces et l'aspiration peuvent concentrer la rotation. Les gouttelettes révèlent une partie de l'écoulement lorsque l'air humide se refroidit suffisamment. La disparition du filament blanc ne prouve donc pas la disparition du tourbillon.
+\rub{Ce que change ce calcul}
+On prend une section circulaire de 30 cm de rayon, centrée sur le vortex. On fixe le débit d'air traversant cette section, le flux de moment cinétique autour de l'axe et la vitesse de rotation au bord extérieur. Dans ce modèle, ces contraintes permettent de chercher ensemble l'aspiration au bord du cœur et la rotation maximale. Le débit du cœur peut varier.
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}\toprule
+&\multicolumn{2}{c}{Vitesse maximale de rotation (m/s)}\\
+État & Profil A & Profil B\\\midrule
+Air sec & 71,619 à 71,644 & 71,792 à 71,829\\
+Air humide, chaleur évacuée & 71,712 à 71,714 & 71,712 à 71,714\\
+Air humide, chaleur conservée & 71,497 à 71,522 & 71,370 à 71,411\\\bottomrule
+\end{tabular}
+\end{center}
+{\small Le profil A a une vitesse axiale uniforme. Le profil B a une énergie mécanique uniforme dans le cœur. Chaque colonne conserve ses propres flux de référence. Les intervalles sont calculés dans un modèle idéal et ne constituent pas des mesures sur avion.}
+\rub{Comment isoler la chaleur de condensation ?}
+Dans les deux lignes humides, l'air contient initialement la même quantité d'eau et la condensation est autorisée. Un témoin fictif évacue la chaleur dégagée. En la conservant, l'aspiration au bord du cœur passe de 50 m/s à 50,004--50,007 m/s pour A et à 50,006--50,009 m/s pour B. Dans les deux cas, le cœur s'élargit et la rotation ralentit. Comparer directement l'air sec à l'air humide changerait aussi la composition du fluide.
+\enc{\textbf{Pour un avion réel, la présence du filament blanc ne dit pas si le vortex accélère.} Il faut connaître la variation du débit et de la rotation transportée par l'air. Un même régime moteur ne fixe pas à lui seul ces deux grandeurs locales.}
+\small Références sur la formation et la visualisation des vortex — \href{https://doi.org/10.1017/jfm.2025.406}{J. Fluid Mech. (2025)}, \href{https://www.abcm.org.br/anais/encit/2010/PDF/ENC10-0484.pdf}{Trapp et Girardi (2010)}, \href{https://doi.org/10.1007/s12650-017-0444-4}{J. Visualization (2017)}. Les valeurs du tableau proviennent du présent calcul.
+\normalsize
+\newpage
+\titre{02\quad BILAN SUR LA SECTION}{Deux équations pour deux vitesses}
+Pour un vortex de Rankine, $B$ est le rayon extérieur, $a$ celui du cœur, $V=J/a$ le pic de vitesse tangentielle et $U$ la vitesse axiale au raccord. On choisit $J=3\,\mathrm{m^2/s}$ et $B=0{,}30$ m. Le profil vérifie
+\[
+  r v_\theta=J x\quad (x=r^2/a^2\le1),\qquad
+  r v_\theta=J\quad (a\le r\le B).
+\]
+\rub{Premier bilan, le débit massique}
+Dans le cœur, $u_z=\sqrt{U^2+K(x)V^2}$, où $K=0$ pour A et $K=2(1-x)$ pour B. Dans la couronne extérieure on choisit $u_z=U$. Posons $y=r^2/B^2$. Par équilibre radial, le travail de pression $W(p)=\int_p^H ds/\rho(s)$ vaut
+\[
+ W_c(x)=V^2(1-x/2)-50,\qquad W_e(y)=50(1/y-1)
+ \quad [\mathrm{J/kg}].
+\]
+On écrit $R(W)=\rho(p(W))$. Avec $I(x)=R(W_c(x))u_z(x)/V^2$, on obtient
+\[
+ \boxed{\ M=\frac{\dot m}{\pi J^2}
+ =\int_0^1 I(x)\,dx+\frac{U}{100}\int_{100/V^2}^1 R(W_e(y))\,dy.\ }
+\]
+\rub{Second bilan, le moment cinétique transporté}
+Le flux convectif autour de l'axe s'écrit $\dot L=\int \rho u_z\,r v_\theta\,dA$. Posons $L=\dot L/(\pi J^3)$. En soustrayant les deux bilans normalisés, la couronne disparaît exactement car $r v_\theta=J$ dans toute cette région.
+\[
+ \boxed{\ D=M-L=\int_0^1(1-x)I(x)\,dx.\ }
+\]
+Cette intégrale donne davantage de poids à l'air proche de l'axe. Fixer $D$ revient donc à imposer une contrainte différente de celle d'un débit du cœur constant.
+\rub{Existence et portée de la preuve}
+À $V$ donné, le débit croît strictement avec $U$. Si le débit cible est encadré, il fixe une valeur unique $U(V)$. Lean vérifie que cette valeur varie continûment avec $V$ sous les hypothèses de régularité. Si le second bilan change de signe par rapport à la cible aux deux extrémités, il existe au moins un couple solution. L'unicité globale du couple n'est pas revendiquée.
+\small Les contraintes sur $\dot m$, $\dot L$ et $J$ sont des hypothèses de comparaison. Le disque ne représente pas nécessairement toute l'entrée du moteur. Seul le transport convectif est compté. Les couples dus aux parois et aux contraintes visqueuses ne sont pas modélisés.
+\normalsize
+\newpage
+\titre{03\quad SENSIBILITÉ ET CONTRÔLES}{Quelle variation suffit à masquer l'effet thermique ?}
+Dans le témoin humide, $U_0=50\ms$ et $V_0\simeq71{,}713\ms$. À débit total et $J$ fixés, on change uniquement la valeur cible du flux de moment cinétique. Pour une variation relative $\varepsilon$, la seconde équation devient
+\[
+ D_{\rm cible}=M-(1+\varepsilon)L_0=D_0-\varepsilon(M-D_0).
+\]
+Pour retrouver le pic initial, on évalue le bilan avec chaleur conservée à $V_0$, après résolution du premier bilan pour $U$. Si $D_*$ est la valeur obtenue, il faut
+\[
+ \varepsilon_*=(D_0-D_*)/(M-D_0).
+\]
+Le calcul encadre cette hausse entre \textbf{0,0053 et 0,0059 \%} pour A et \textbf{0,0105 et 0,0117 \%} pour B. Ces valeurs d'égalité caractérisent cet exemple précis. Elles ne constituent pas des seuils universels pour un moteur.
+\rub{Essai avec une hausse imposée de 0,02 \%}
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}\toprule
+Pic tangentiel en m/s & Profil A & Profil B\\\midrule
+Chaleur évacuée & 72,441 à 72,466 & 72,288 à 72,326\\
+Chaleur conservée & 72,228 à 72,256 & 71,955 à 71,992\\\bottomrule
+\end{tabular}
+\end{center}
+Les deux lignes dépassent le témoin initial à 71,713 m/s. Dans chaque colonne, à flux augmenté identique, la chaleur conservée donne encore le pic le plus bas. Le changement de flux suffit ici à masquer le ralentissement thermique.
+\rub{Vérifications}
+Lean 4.8 a vérifié 18 nouveaux énoncés. Ils portent sur les bilans, la couronne extérieure, les tests de signe et l'existence conditionnelle. Les hypothèses de continuité et d'encadrement sont distinguées du calcul arithmétique. Le programme Python utilise des bornes entières dirigées avec des cellules de pression de 1 Pa et jusqu'à 8 192 anneaux par région. Il écarte des intervalles de vitesse entiers et conserve une enveloppe des solutions possibles. Les résultats décimaux ne sont pas vérifiés par le noyau Lean.
+\rub{Conditions de comparaison}
+\small Pression extérieure 100 kPa, température 15 °C et 10 g d'eau par kg d'air sec pour les cas humides. Pression centrale du témoin 94 kPa. Domaine de pression 93 à 100 kPa. Détente sèche suivie d'un ajustement local à pression constante avec liquide entraîné. Le calcul ne prédit pas comment une soufflante réelle modifie le débit et le flux de moment cinétique. Pour explorer cette question, il faut des profils de densité et de vitesse dans la même section et une comparaison thermique contrôlée.
+\end{document}

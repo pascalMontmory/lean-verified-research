@@ -1,0 +1,23 @@
+onset pressure bracket 98223-98224 Pa
+rings 2048 V0 micrometres/s 71712568 71713065
+shape 0 M/S bounds numerator (1133860464296, 1133904767843) switch U mm/s (50253, 50259)
+dry at 50000, peak mm/s (71848, 71852)
+U 50000 V mm/s hot (71535, 71538) cooled (71711, 71714)
+U 50500 V mm/s hot (71879, 71882) cooled (72058, 72061)
+U 51000 V mm/s hot (72220, 72223) cooled (72403, 72406)
+shape 1 M/S bounds numerator (1938501153606, 1939284961262) switch U mm/s (50699, 50812)
+dry at 50000, peak mm/s (71885, 71926)
+U 50000 V mm/s hot (71423, 71463) cooled (71692, 71733)
+U 50500 V mm/s hot (71602, 71642) cooled (71873, 71914)
+U 51000 V mm/s hot (71780, 71820) cooled (72054, 72095)
+rings 8192 V0 micrometres/s 71712568 71713065
+shape 0 M/S bounds numerator (1133864711245, 1133900518921) switch U mm/s (50254, 50258)
+dry at 50000, peak mm/s (71849, 71851)
+U 50000 V mm/s hot (71535, 71538) cooled (71711, 71714)
+U 50500 V mm/s hot (71879, 71882) cooled (72058, 72061)
+U 51000 V mm/s hot (72220, 72223) cooled (72403, 72406)
+shape 1 M/S bounds numerator (1938770690070, 1939015453063) switch U mm/s (50737, 50773)
+dry at 50000, peak mm/s (71899, 71911)
+U 50000 V mm/s hot (71436, 71449) cooled (71706, 71719)
+U 50500 V mm/s hot (71615, 71628) cooled (71887, 71900)
+U 51000 V mm/s hot (71794, 71807) cooled (72068, 72081)

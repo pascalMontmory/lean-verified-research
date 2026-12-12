@@ -4,6 +4,8 @@
 
 [Réponse courte](REPONSE.md) · [Fiche PDF](Vortex-saturation.pdf)
 
+[Suite des travaux sur le vortex sec et le bilan de section](coupled/README.md) · [Synthèse PDF](coupled/ami-1.pdf)
+
 **12 décembre 2026 · Pascal Montmory.** Supplément de recherche indépendant. Les quatre premières études distinguent le moment cinétique d’une particule, la vorticité locale et la circulation sur un contour fixe. Les deux suivantes examinent l’effet de la chaleur latente avec des hypothèses différentes. Les 143 déclarations incluent les lemmes de calcul. Aucune priorité scientifique ni admission par le laboratoire n’est revendiquée.
 
 **English.** These studies cover orbital angular momentum, a scalar maximum principle, initial vorticity tilting and a time-dependent viscous flow. The fourth study has a slip wall. It does not extend the preceding no-slip initial data. Two further studies compare prescribed heat release and local saturation adjustment. The calculations establish neither a stable inlet vortex nor an experimental prediction. The supplement has a separate verification record and is outside the tagged main release.

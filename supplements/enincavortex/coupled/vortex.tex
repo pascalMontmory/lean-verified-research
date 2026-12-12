@@ -1,0 +1,175 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,tikz,microtype}
+\usepackage[margin=21mm,top=20mm,bottom=22mm]{geometry}
+\usepackage{fancyhdr,hyperref}
+\definecolor{navy}{HTML}{14314A}
+\definecolor{sea}{HTML}{006861}
+\definecolor{copper}{HTML}{AA4827}
+\hypersetup{colorlinks=true,urlcolor=sea,pdftitle={Vortex d'admission, air sec et condensation}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\sffamily\color{sea} VORTEX \quad / \quad EV-Q001 \qquad 12 décembre 2026}
+\fancyfoot[R]{\sffamily\color{navy}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\titre}[2]{{\color{sea}\sffamily\small\bfseries #1\par}\vspace{3pt}{\sffamily\color{navy}\bfseries\LARGE #2\par}\vspace{5pt}}
+\newcommand{\rub}[1]{\par\vspace{5pt}{\large\bfseries\sffamily\color{sea}#1\par}\nopagebreak}
+\newcommand{\enc}[1]{\par\smallskip\colorbox{sea!7}{\parbox{0.954\linewidth}{\vspace{4pt}\hspace{3pt}\begin{minipage}{0.975\linewidth}#1\end{minipage}\vspace{4pt}}}\par}
+\newcommand{\ms}{\,\mathrm{m\,s^{-1}}}
+\begin{document}\color{navy}
+\titre{01\quad LA RÉPONSE EN UNE PAGE}{Le tourbillon à l'entrée d'un réacteur\\ existe-t-il aussi en air sec ?}
+\enc{\textbf{Oui.} L'air peut tourner sans contenir de gouttelettes. Lorsque l'air humide se refroidit suffisamment, une partie de la vapeur d'eau se condense. Les gouttelettes diffusent la lumière et rendent une partie du tourbillon visible.}
+\rub{D'où vient la rotation ?}
+Le vent, les surfaces de l'avion et le sol créent des différences de vitesse dans l'air. L'aspiration du réacteur peut étirer et concentrer une rotation déjà présente. Un vortex issu du sol et un tourbillon détaché du fuselage ont des origines distinctes. La nacelle peut elle aussi contribuer à la rotation [1, 2]. Tous ces phénomènes ne se produisent pas à chaque mise en puissance.
+\rub{La chaleur libérée par la condensation accélère-t-elle l'air ?}
+\textbf{Pas nécessairement.} On distingue la vitesse à laquelle l'air tourne autour de l'axe du tourbillon et celle à laquelle il avance vers le moteur. La chaleur libérée change la température et la densité. Si le cœur s'élargit à moment cinétique spécifique périphérique constant, la rotation maximale ralentit.
+\rub{Un exemple chiffré}
+On compare deux calculs avec le même air humide et la même quantité d'eau initiale. La condensation est possible dans les deux cas. Un témoin fictif évacue la chaleur dégagée, l'autre calcul la conserve. La vitesse d'aspiration au bord du cœur est fixée à 50 m/s.
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}\toprule
+&\multicolumn{2}{c}{Vitesse maximale de rotation}\\
+Profil dans le cœur & Chaleur évacuée & Chaleur conservée\\\midrule
+Vitesse axiale uniforme & 71,71 m/s & 71,54 m/s\\
+Énergie mécanique uniforme & 71,71 m/s & 71,44 m/s\\\bottomrule
+\end{tabular}
+\end{center}
+Les valeurs arrondies sont des estimations. Le débit du cœur reste le même à l'intérieur de chaque comparaison. Les deux lignes ont des débits de référence différents.
+\enc{\textbf{Ce qu'une photo permet de dire.} Un filament blanc peut révéler un vortex. Sa disparition ne prouve pas l'arrêt de la rotation. Sa largeur ou sa luminosité ne suffit pas à mesurer la vitesse ni l'effet de la chaleur.}
+\small Les calculs concernent un modèle idéal. Pour le moteur d'un avion particulier, les pressions, le débit du cœur et la rotation en périphérie restent à déterminer. Le dossier complet contient les équations et les preuves Lean.
+\rub{Comment lire ces résultats ?}
+À aspiration égale, le calcul isole la chaleur libérée. Comparer simplement deux journées, l'une humide et l'autre sèche, change aussi la quantité d'eau dans l'air. Un moteur réel peut aspirer un débit différent dans chacun des cas.
+
+\textbf{Lectures} \quad [1] \href{https://doi.org/10.1017/jfm.2025.406}{Formation du vortex de sol, JFM (2025)}. \quad [2] \href{https://www.abcm.org.br/anais/encit/2010/PDF/ENC10-0484.pdf}{Trapp et Girardi, ENCIT (2010)}.
+\normalsize
+\newpage
+\titre{02\quad AIR SEC}{Une solution sans aucune goutte d'eau}
+On étudie une coupe perpendiculaire au vortex. Le rayon du cœur est $a$, le rayon extérieur $B>a$, la pression extérieure $H$ et le moment cinétique spécifique extérieur $J>0$. Le modèle de Rankine donne
+\[
+ v_\theta(r)=\begin{cases} Jr/a^2 & 0\le r\le a,\\ J/r & a<r\le B,\end{cases}
+ \qquad V=\max v_\theta=J/a,\qquad \Gamma(B)=2\pi J .
+\]
+\begin{center}
+\begin{tikzpicture}[x=1.5cm,y=2.3cm,>=stealth]
+\fill[sea!6] (0,0) rectangle (1,1.08);
+\draw[->] (0,0)--(4.5,0) node[right] {$r/a$};
+\draw[->] (0,0)--(0,1.17) node[above] {$v_\theta/V$};
+\draw[dashed,gray] (1,0) node[below] {1}--(1,1)--(0,1) node[left] {1};
+\draw[very thick,sea] (0,0)--(1,1) plot[domain=1:4.2,samples=60] (\x,{1/\x});
+\fill[copper] (1,1) circle (1.7pt) node[right=3pt] {\small maximum};
+\node at (2.9,.68) {\small $v_\theta=J/r$};
+\node[anchor=west,text width=5.5cm] at (5,.56) {\small Le maximum est au raccord des deux branches. La condensation peut se limiter à une région plus étroite. Ce schéma représente la vitesse de l'air.};
+\end{tikzpicture}
+\end{center}
+\rub{Équilibre radial et pression}
+Dans l'air sec isotherme, $C=R_dT>0$ et $\rho=p/C$. En équilibre radial sans vitesse radiale, la pression compense l'accélération centripète. Une solution explicite est
+\[
+ \frac{1}{\rho}\frac{dp}{dr}=\frac{v_\theta^2}{r},\qquad
+ p(r)=H\exp\!\left[-\frac1C\int_r^B\frac{v_\theta(s)^2}{s}\,ds\right].
+\]
+Sur l'axe, on prolonge l'intégrande par zéro. Lean vérifie la dérivée, le raccord, la positivité et la dépression centrale
+\[
+ 0<p(0)=H\exp\!\left[-\frac{V^2-(J/B)^2/2}{C}\right]<H .
+\]
+Pour une teneur en eau nulle, la seule quantité de liquide admissible est zéro. Cette solution montre qu'un tourbillon est mécaniquement possible en air sec.
+\rub{Comment une rotation préexistante s'amplifie}
+Une seconde solution, locale et incompressible, illustre l'étirement. Pour un taux $k>0$, poser $\omega(t)=\omega_0 e^{2kt}$. Le champ et la pression par unité de masse sont
+\[
+ \mathbf u=(-kx-\omega y,\;\omega x-ky,\;2kz),\quad
+ \frac p\rho=\frac{\omega^2-k^2}{2}(x^2+y^2)-2k^2z^2+\text{constante}.
+\]
+Lean vérifie $\nabla\cdot\mathbf u=0$, $D\mathbf u/Dt=-\nabla(p/\rho)$ et la vorticité axiale $2\omega(t)$. Si $\omega_0=0$, elle reste nulle. Ce champ idéal ne décrit ni la couche limite au sol ni la géométrie complète d'une nacelle.
+\newpage
+\titre{03\quad CONDENSATION}{De la vapeur d'eau à la vitesse de rotation}
+\rub{Seuil de condensation}
+Pour les calculs des pages 3 et 4, l'air entre à $H=100\,000$ Pa et $T_0=288{,}15$ K. Il contient $w=0{,}010$ kg d'eau par kg d'air sec. On utilise une détente sèche suivie d'un ajustement local à pression constante. Les pressions sont en Pa, les températures en K.
+\begin{align*}
+ T_d(p)&=T_0(p/H)^{2/7},&
+ e_s(T)&=1228\exp\!\left[5420\left(\frac1{283{,}15}-\frac1T\right)\right],\\
+ e(p,q)&=p\frac{w-q}{0{,}622+w-q},&
+ T&=T_d(p)+h q .
+\end{align*}
+Le rapport massique liquide $q$ satisfait $0\le q\le w$, $e\le e_s(T)$ et $q(e_s(T)-e)=0$. À l'équilibre, $q>0$ si et seulement si $e(p,0)>e_s(T_d(p))$. Le calcul encadre le début de la condensation entre \textbf{98 223 et 98 224 Pa}. Ce critère ne prédit pas la visibilité optique, qui dépend aussi des gouttelettes.
+\rub{Ce que l'on compare}
+Le paramètre $h$ vaut zéro si la chaleur est évacuée et 2 450 K si elle est conservée. Il représente approximativement le rapport chaleur latente sur capacité thermique. Le liquide est entraîné et son volume propre est négligé. Le volume spécifique du mélange est
+\[
+ \alpha_h(p)=\frac{461\,(0{,}622+w-q)(T_d+hq)}{p(1+w)},\qquad \rho_h=1/\alpha_h.
+\]
+Cette loi locale simplifiée ne résout pas la cinétique de nucléation, les échanges avec les parois ni l'histoire thermique d'une particule. On ne peut pas convertir toute la chaleur latente directement en énergie cinétique tangentielle.
+\rub{Pression et profil axial}
+Posons $x=(r/a)^2$ dans le cœur, $D_h(p)=\int_p^H\alpha_h(s)\,ds$. Le bilan radial donne
+\[
+ D_h(p(x))=V^2(1-x/2)-\frac{(J/B)^2}{2},\qquad 0\le x\le1.
+\]
+Le calcul prend $B=0{,}30$ m et $J=3$ m$^2$/s, donc $(J/B)^2/2=50$ J/kg. Avec $U$ la vitesse axiale au raccord et $u_z$ celle au rayon considéré,
+\[
+ u_z(x)^2=U^2+K(x)V^2,\quad K(x)=
+ \begin{cases}0 & \text{vitesse axiale uniforme},\\
+  2(1-x)&\text{énergie mécanique uniforme}.\end{cases}
+\]
+La seconde hypothèse impose la même valeur de $(u_z^2+v_\theta^2)/2-D_h(p)$ dans le cœur. Le régime moteur ne sélectionne pas à lui seul l'un de ces profils.
+\newpage
+\titre{04\quad SEUIL D'ACCÉLÉRATION}{Ce qui fait changer le signe du résultat}
+\rub{Une équation de débit}
+En intégrant le flux de masse sur le disque $0\le r\le a$ avec $a=J/V$, on obtient
+\[
+ F_h(U,V)=\frac{\dot m_{\text{cœur}}}{\pi J^2}
+ =\int_0^1\rho_h(p(x))\frac{\sqrt{U^2+K(x)V^2}}{V^2}\,dx .
+\]
+Pour une densité positive qui ne croît pas avec le travail $D_h$, $F_h$ croît strictement avec $U$ et décroît strictement avec $V$ pour $U,V>0$. Lean vérifie ces deux sens de variation. Si $M$ est le débit normalisé de référence et $V_0$ son pic, on définit $U_*$ par $F_{2450}(U_*,V_0)=M$. Avec continuité et encadrement du débit, le seuil est unique. Pour une solution au même débit normalisé,
+\[
+ \boxed{\quad V>V_0\iff U>U_*\qquad V=V_0\iff U=U_*\quad}
+\]
+\rub{Encadrements dans l'exemple}
+Le témoin évacue la chaleur avec $U_0=50\ms$ et $p(0)=94\,000$ Pa. On obtient $71{,}712568\le V_0\le71{,}713065\ms$. Chaque profil conserve son propre débit.
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}\toprule
+Profil & $U_*$ en m/s & Hausse correspondante\\\midrule
+Vitesse uniforme & 50,254 à 50,258 & 0,508 à 0,516 \%\\
+Énergie uniforme & 50,737 à 50,773 & 1,474 à 1,546 \%\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+& &\multicolumn{2}{c}{Pic tangentiel $V$ en m/s}\\
+Profil & $U$ en m/s & Chaleur évacuée & Chaleur conservée\\\midrule
+Vitesse uniforme & 50,0 & 71,711 à 71,714 & 71,535 à 71,538\\
+& 50,5 & 72,058 à 72,061 & 71,879 à 71,882\\
+& 51,0 & 72,403 à 72,406 & 72,220 à 72,223\\\midrule
+Énergie uniforme & 50,0 & 71,706 à 71,719 & 71,436 à 71,449\\
+& 50,5 & 71,887 à 71,900 & 71,615 à 71,628\\
+& 51,0 & 72,068 à 72,081 & 71,794 à 71,807\\\bottomrule
+\end{tabular}
+\end{center}
+\enc{À $50{,}5\ms$, le pic avec chaleur conservée dépasse le témoin initial pour le premier profil seulement. \textbf{À aspiration identique}, il reste inférieur au témoin correspondant dans les six essais. Une hausse observée quand on change aussi l'aspiration ne peut donc pas être attribuée à la chaleur seule.}
+\small Le calcul complémentaire avec $w=0$, à $U=50\ms$ et aux débits respectifs, donne 71,849 à 71,851 m/s et 71,899 à 71,911 m/s. La composition change également dans cette comparaison.
+\normalsize
+\newpage
+\titre{05\quad VÉRIFICATION ET PORTÉE}{Ce qui a été démontré et ce qui reste à mesurer}
+\rub{Démonstrations formelles}
+Les 32 nouveaux énoncés ont été vérifiés avec Lean 4.8.0 et Mathlib. Les dépendances logiques relevées par l'audit sont \texttt{propext}, \texttt{Classical.choice} et \texttt{Quot.sound}. Aucun des nouveaux énoncés ne contient de preuve admise.
+\begin{center}\small
+\begin{tabular}{@{}llr@{}}\toprule
+Source & Résultat principal & Nombre\\\midrule
+\texttt{Dry.lean} & Équilibre radial sec et pression centrale & 7\\
+\texttt{Stretch.lean} & Équations d'Euler et étirement & 6\\
+\texttt{Thermal.lean} & Saturation, ordre du liquide et du volume & 7\\
+\texttt{Bridge.lean} & Équilibre unique et ordre de la densité & 4\\
+\texttt{Switch.lean} & Monotonie du débit et seuil unique & 5\\
+\texttt{Envelope.lean} & Bornes de débit et existence par continuité & 3\\\bottomrule
+\end{tabular}
+\end{center}
+Les hypothèses des théorèmes sont explicites. Le passage de la loi de détente aux comparaisons utilise $280\le T_d\le290$ K et $(T_2/T_1)^7=(p_2/p_1)^2$. Les théorèmes de seuil exigent régularité des intégrandes, continuité et encadrement là où ces conditions sont indiquées.
+\rub{Calcul numérique séparé}
+Le programme \texttt{signed.py} encadre les valeurs avec des entiers et des arrondis dirigés. La pression de 93 à 100 kPa est découpée par pas de 1 Pa. Les bornes sur chaque cellule incluent son intérieur. On encadre la puissance par racine septième et l'exponentielle par réduction d'argument. On intègre sur 2 048 puis 8 192 anneaux d'aire égale. La page 4 utilise le second calcul.
+
+Le calcul examine toutes les pressions admissibles de chaque côté des vitesses testées, en utilisant des bornes cumulées de volume. Les intervalles sont des bornes de calcul sous les hypothèses indiquées. Ils ne mesurent ni l'incertitude d'un essai ni l'écart entre le modèle et un avion. Le programme et ses valeurs décimales restent extérieurs au noyau de Lean.
+\rub{Pour passer à un réacteur réel}
+Il faudrait comparer, dans la même section normale à l'axe instantané, les profils de vitesses axiale et tangentielle, la pression statique, la température et les teneurs en vapeur et liquide. Une simulation couplée permettrait de faire varier le traitement de la chaleur en laissant évoluer le débit et la circulation. Le déclenchement précis du vortex au sol ou sur le fuselage dépend aussi de la géométrie et du vent.
+\rub{Références aérodynamiques}
+\small
+[1] \href{https://doi.org/10.1017/jfm.2025.406}{On the formation of a ground vortex in crossflow}, J. Fluid Mech. 1012, A14 (2025).\\
+{[2]} \href{https://www.abcm.org.br/anais/encit/2010/PDF/ENC10-0484.pdf}{Trapp et Girardi, Techniques for understanding engine inlet vortices using CFD}, ENCIT (2010).\\
+{[3]} \href{https://doi.org/10.1007/s12650-017-0444-4}{Numerical analysis of propeller induced ground vortices by actuator disk model} (2017).\\
+Ces études documentent les mécanismes et la visualisation. Les seuils de la page 4 proviennent du présent calcul.
+\end{document}

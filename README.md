@@ -55,6 +55,8 @@ Every project page now displays its main equations in mathematical notation, wit
 
 **Research supplement** · [Circulation, latent heat and saturation](supplements/enincavortex/README.md) includes 143 separately checked Lean statements across six studies. These counts are separate from the tagged collection.
 
+[Inlet vortex models, equations and Lean checks](supplements/enincavortex/coupled/README.md) · [One-page summary in French](supplements/enincavortex/coupled/ami-1.pdf). Independent research supplement.
+
 ## Jeans time and vortex models
 
 [Seven Jeans time results](docs/janus.md) quantify the density contrast required for a tenfold reduction in time. [Eighty-six vortex results](docs/enincavortex.md) cover caloric closure, dry intake and axial speed under prescribed conversion. The effect on tangential speed in a real intake vortex remains open.

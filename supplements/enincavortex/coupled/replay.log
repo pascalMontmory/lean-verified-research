@@ -1,0 +1,53 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+Lean Saturation
+Lean Rotation
+Lean Example
+Lean Pressure
+Lean Profile
+Lean Rankine
+Lean Threshold
+Lean Boundary
+Lean Flux
+Lean Axial
+Lean ProfileAxial
+Lean Comparison
+Lean Switch
+Lean Dry
+Lean Envelope
+Lean Stretch
+Lean Thermal
+Lean Bridge
+Lean Audit
+'EnincaVortex.Engine.load_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.dry_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.dry_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.dry_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.dry_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.dry_depression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.dry_rotating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Stretch.spin_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Stretch.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Stretch.continuity_curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Stretch.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Stretch.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Stretch.no_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.speed_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.rate_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.rate_rises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.switch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.unique_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.upper_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.lower_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Engine.bracket_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Thermal.sat_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Thermal.onset_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Thermal.liquid_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Thermal.volume_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Thermal.power_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Thermal.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Thermal.isentropic_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Thermal.equil_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Thermal.equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Thermal.volume_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnincaVortex.Thermal.density_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK
