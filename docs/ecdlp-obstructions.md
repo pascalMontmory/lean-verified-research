@@ -2,9 +2,100 @@
 
 [Accueil](../README.fr.md) · [English overview](../README.md) · [Vérification](../verification/README.md)
 
-**17 déclarations dans deux modules mathématiques**, importées sans modification
-de leurs sources historiques. Les dates Git et l'ancien journal de contrôle
-ne valent pas nouvel horodatage public ; le reçu courant couvre cette publication.
+**17 théorèmes dans le corpus du 12 décembre et 9 dans le complément du 16 décembre 2026.**
+Les deux ensembles ont des reçus de vérification distincts.
+[Corpus initial](../verification/latest.json) · [Complément](../supplements/ecdlp/verification/latest.json) · [Audit des neuf théorèmes](../supplements/ecdlp/verification/axioms.txt)
+
+## Complément du 16 décembre 2026 — deux coûts concurrents
+
+**Que gagne-t-on en changeant le découpage du calcul ?** Dans le modèle
+étudié par Kaiyi Zhang, le meilleur réglage donne déjà $\sqrt{12}$.
+Nous généralisons le calcul à deux coefficients pour déterminer lequel
+limite la borne. La preuve porte sur des fonctions réelles. Elle ne
+certifie ni l'algorithme de Zhang ni un temps de calcul sur secp256k1.
+
+### D'où vient le maximum ?
+
+Après l'équation (10.5), le [guide de Zhang](https://github.com/kzoacn/math/blob/90fe9f2b74a83b6138af0063688356711ea81b78/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/proof-guide.md)
+présente un majorant de la forme $D_*(Y^{10}+Y^6 n^{d/2})$.
+Le lemme [log_sum_rate](../supplements/ecdlp/lean/ECDLP/ExponentEnvelope.lean#L98)
+isole le passage analytique. Soient $u_n,v_n,D_n$ trois suites réelles
+strictement positives à partir d'un certain rang et $s_n\to+\infty$.
+Si leurs logarithmes naturels divisés par $s_n$ tendent respectivement
+vers $p,q,0$, alors
+
+$$
+\lim_{n\to\infty}\frac{\log(D_n(u_n+v_n))}{s_n}=\max(p,q).
+$$
+
+La somme est comprise entre le plus grand terme et son double.
+L'écart après normalisation est donc au plus $\log(2)/s_n$ pour $n$
+assez grand. La limite décrit le majorant. L'appliquer au manuscrit
+demande encore de vérifier les hypothèses pour ses paramètres arrondis.
+
+### Quand le minimum change-t-il ?
+
+Pour $x>0$ et $a,b$ réels, on définit
+
+$$
+F_{a,b}(x)=\max\left(\frac{a}{x},\frac{b}{x}+\frac{x}{2}\right).
+$$
+
+- Si $b>0$ et $a\le 2b$, poser $t=\sqrt{2b}$. Le minimum vaut $t$,
+  uniquement en $x=t$. L'écart est au moins $(x-t)^2/(2x)$.
+  Preuves [gap](../supplements/ecdlp/lean/ECDLP/ExponentEnvelope.lean#L12)
+  et [unique_min](../supplements/ecdlp/lean/ECDLP/ExponentEnvelope.lean#L20).
+- Si $a>0$ et $2b\le a$, poser $t=\sqrt{2(a-b)}$. Les deux termes
+  coïncident en $t$, unique minimum de valeur $a/t$.
+  Preuve [crossing_min](../supplements/ecdlp/lean/ECDLP/ExponentEnvelope.lean#L69).
+  L'hypothèse $a>0$ compte. Pour $a=0,b=-2$, les points 1 et 2 donnent
+  tous deux le minimum zéro.
+  [Contre-exemple formalisé](../supplements/ecdlp/lean/ECDLP/ExponentEnvelope.lean#L92).
+
+Pour $t>0$ et $a<t^2$, le [critère exact](../supplements/ecdlp/lean/ECDLP/ExponentEnvelope.lean#L43) est
+
+$$
+\left(\exists x>0,\ F_{a,b}(x)<t\right)\iff 2b<t^2.
+$$
+
+Avec [les coefficients 10 et 6 du guide](../supplements/ecdlp/lean/ECDLP/ExponentEnvelope.lean#L37),
+diminuer uniquement 10 laisse le minimum à $\sqrt{12}$. Tant que $a<12$,
+passer sous ce seuil équivaut à $b<6$. Pour $a=10$, le changement de
+régime a lieu à $b=5$. Ce seuil appartient à cette expression de coût.
+
+### Portée asymptotique
+
+Pour tous réels fixés $c,r>0$ et tout réel $n$ assez grand,
+
+$$
+c\sqrt{n\log n}<rn,\qquad
+\exp(c\sqrt{n\log n})<\exp(rn).
+$$
+
+Les preuves [sur les exposants](../supplements/ecdlp/lean/ECDLP/ExponentEnvelope.lean#L56)
+et [sur les exponentielles](../supplements/ecdlp/lean/ECDLP/ExponentEnvelope.lean#L88)
+ne donnent aucun seuil numérique à 256 bits.
+
+### Sources et vérification
+
+- Kaiyi Zhang, [A machine-checked subexponential algorithm for elliptic curve discrete logarithms, v1](https://github.com/kzoacn/math/releases/tag/ec-dlog-lean-v1).
+  L'auteur annonce une formalisation pour une constante existentielle
+  dans cette [révision](https://github.com/kzoacn/math/tree/da1a0f64cfafdffb6dc58934c458d2684a0ea0b2).
+- Kaiyi Zhang, [Elliptic Curve Discrete Logarithms in L[1/2] Time, v1](https://github.com/kzoacn/math/releases/tag/ec-dlog-sqrt12-v1).
+  Le théorème 1.2 concerne un autre algorithme. L'auteur donne une
+  démonstration mathématique pour la constante explicite et signale
+  une formalisation partielle. Le calcul du minimum pour 10 et 6 figure
+  déjà dans son guide.
+- Les messages de [Matt Corallo](https://x.com/TheBlueMatt/status/2133011040644571405)
+  et [Dennis Yao](https://x.com/DennisYao0306/status/2133065026273726722)
+  ont orienté la recherche bibliographique.
+
+[Reproduire le contrôle des neuf preuves](../supplements/ecdlp/README.md).
+La vérification locale couvre nos énoncés. Les preuves externes de Zhang
+n'ont pas été rejouées dans ce contrôle. Aucun horodatage antérieur du
+corpus ne couvre le complément.
+
+## Corpus du 12 décembre 2026 — 17 déclarations
 
 Ces lemmes concernent des identités algébriques, des inégalités explicites et
 des obstructions à certaines compressions. Ils ne formalisent pas un algorithme

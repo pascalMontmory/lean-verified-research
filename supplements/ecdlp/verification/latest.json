@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-16T23:04:14.276696+00:00",
+  "status": "passed",
+  "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
+  "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
+  "dependencies": [
+    {
+      "name": "batteries",
+      "revision": "551ff2d7dffd7af914cdbd01abbd449fe3e3d428"
+    },
+    {
+      "name": "Qq",
+      "revision": "53156671405fbbd5402ed17a79bd129b961bd8d6"
+    },
+    {
+      "name": "aesop",
+      "revision": "53ba96ad7666d4a2515292974631629b5ea5dfee"
+    },
+    {
+      "name": "proofwidgets",
+      "revision": "e6b6247c61280c77ade6bbf0bc3c66a44fe2e0c5"
+    },
+    {
+      "name": "Cli",
+      "revision": "a11566029bd9ec4f68a65394e8c3ff1af74c1a29"
+    },
+    {
+      "name": "importGraph",
+      "revision": "77e081815b30b0d30707e1c5b0c6a6761f7a2404"
+    },
+    {
+      "name": "mathlib",
+      "revision": "b5eba595428809e96f3ed113bc7ba776c5f801ac"
+    }
+  ],
+  "source_hashes": {
+    "lean/Audit.lean": "741ac3f7695a480b5a882cc3a3ea6bab841bf0d9a68b7175a2d3f64d01a7e21c",
+    "lean/ECDLP.lean": "e25a0b0b2429f1e8d8d59d455b778d8b2cd8129c9b4351d0c6ba47bdef675997",
+    "lean/lakefile.lean": "1a76d505f41bdb9135c489482e0685a5ec422478bfb70f1af2a2f415f96b6e36",
+    "lean/ECDLP/ExponentEnvelope.lean": "4bbd25bffd97d63147b80a6a9a9cfbc4b39bcffed84dd74520a2ec6d103934b5",
+    "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
+    "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12",
+    "lean/programs.json": "3dcb004d5fe1ed7dc7b1ceb2055a7c91b69fb20c482f34f460d1115f6252c6ad",
+    "lean/declarations.json": "d9ed6ad254ea19de969dd1876c2e843a55e2ab39efba8f15b728db81b5369a8e",
+    "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
+    "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
+  },
+  "theorem_count": 9,
+  "module_count": 2,
+  "compiled_modules": [
+    "ECDLP/ExponentEnvelope",
+    "ECDLP"
+  ],
+  "command": "python3 scripts/verify.py",
+  "dependency_mode": "pinned Lake packages",
+  "exit_code": 0,
+  "axioms": {
+    "ExponentEnvelope.gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExponentEnvelope.unique_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExponentEnvelope.sqrt12_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExponentEnvelope.improvement_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExponentEnvelope.eventually_below_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExponentEnvelope.crossing_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExponentEnvelope.eventual_exp_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExponentEnvelope.zero_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExponentEnvelope.log_sum_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "object_sha256": {
+    "ECDLP/ExponentEnvelope": "008ebd1b9032772b2d3ddb6167138bad88b2c5bb4c3087c539c2bcedbb229807",
+    "ECDLP": "9ded3fdd806e96c2318a1f0475536a353dd452d6a0c34001bf9bf6d387aea6e5"
+  },
+  "finished_at": "2026-12-16T23:04:46.561540+00:00"
+}

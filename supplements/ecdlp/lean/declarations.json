@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "program_id": "ecdlp-obstructions",
+      "file": "lean/ECDLP/ExponentEnvelope.lean",
+      "study": "exponent-envelope",
+      "declarations": [
+        "ExponentEnvelope.gap",
+        "ExponentEnvelope.unique_min",
+        "ExponentEnvelope.sqrt12_min",
+        "ExponentEnvelope.improvement_iff",
+        "ExponentEnvelope.eventually_below_linear",
+        "ExponentEnvelope.crossing_min",
+        "ExponentEnvelope.eventual_exp_comparison",
+        "ExponentEnvelope.zero_counterexample",
+        "ExponentEnvelope.log_sum_rate"
+      ]
+    }
+  ]
+}
