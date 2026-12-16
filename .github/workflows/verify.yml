@@ -27,6 +27,8 @@ jobs:
           lint: 'false'
           use-mathlib-cache: 'true'
           use-github-cache: 'true'
+      - name: Rebuild ECDLP supplement and compare with reviewed evidence
+        run: python3 supplements/ecdlp/verify.py --check
       - name: Recompile all project modules and audit every theorem
         run: python3 scripts/verify.py
       - name: Check correspondence with existing timestamp manifests

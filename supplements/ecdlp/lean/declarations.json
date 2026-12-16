@@ -16,6 +16,24 @@
         "ExponentEnvelope.zero_counterexample",
         "ExponentEnvelope.log_sum_rate"
       ]
+    },
+    {
+      "program_id": "ecdlp-obstructions",
+      "file": "lean/ECDLP/CostTransfer.lean",
+      "study": "cost-transfer",
+      "declarations": [
+        "CostTransfer.of_limit",
+        "CostTransfer.dominated",
+        "CostTransfer.product",
+        "CostTransfer.sum",
+        "CostTransfer.constant",
+        "CostTransfer.ceil_bound",
+        "CostTransfer.trace_bound",
+        "CostTransfer.exp_rate",
+        "CostTransfer.strict_majorant",
+        "CostTransfer.same_rate_iff",
+        "CostTransfer.missing_overhead"
+      ]
     }
   ]
 }

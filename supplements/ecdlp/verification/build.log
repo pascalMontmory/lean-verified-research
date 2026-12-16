@@ -1,6 +1,7 @@
 Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
-[1/2] ECDLP/ExponentEnvelope.lean
-[2/2] ECDLP.lean
+[1/3] ECDLP/ExponentEnvelope.lean
+[2/3] ECDLP/CostTransfer.lean
+[3/3] ECDLP.lean
 'ExponentEnvelope.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ExponentEnvelope.unique_min' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ExponentEnvelope.sqrt12_min' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -10,3 +11,14 @@ Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
 'ExponentEnvelope.eventual_exp_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ExponentEnvelope.zero_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ExponentEnvelope.log_sum_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CostTransfer.of_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CostTransfer.dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CostTransfer.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CostTransfer.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CostTransfer.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CostTransfer.ceil_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CostTransfer.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CostTransfer.exp_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CostTransfer.strict_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CostTransfer.same_rate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CostTransfer.missing_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]

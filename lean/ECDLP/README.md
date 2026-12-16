@@ -2,9 +2,35 @@
 
 [Accueil](../../README.fr.md) · [English overview](../../README.md) · [Vérification](../../verification/README.md)
 
-**17 théorèmes dans le corpus du 12 décembre et 9 dans le complément du 16 décembre 2026.**
+**17 théorèmes dans le corpus du 12 décembre et 20 dans le complément du 16 décembre 2026.**
 Les deux ensembles ont des reçus de vérification distincts.
-[Corpus initial](../../verification/latest.json) · [Complément](../../supplements/ecdlp/verification/latest.json) · [Audit des neuf théorèmes](../../supplements/ecdlp/verification/axioms.txt)
+[Corpus initial](../../verification/latest.json) · [Complément](../../supplements/ecdlp/verification/latest.json) · [Audit des vingt théorèmes](../../supplements/ecdlp/verification/axioms.txt)
+
+## Du coût arithmétique aux pas machine — 11 nouveaux théorèmes
+
+**Une borne sur des opérations facturées suffit-elle à borner le temps machine ?**
+Il faut aussi couvrir toutes les étapes et contrôler les frais annexes.
+Notre [étude CT-01 à CT-06](../../supplements/ecdlp/TRANSFER.md) précise les
+hypothèses et distingue les démonstrations locales des propositions externes.
+
+À l'échelle $s_n$ tendant vers $+\infty$, supposons que la somme des charges,
+le facteur uniforme de conversion et les frais annexes aient des taux
+logarithmiques supérieurs respectifs $p,q,b$. Sous les conditions de positivité
+et de couverture de [CT-03](../../supplements/ecdlp/TRANSFER.md), le taux
+supérieur garanti pour le coût total est
+
+$$
+\max(p+q,b).
+$$
+
+Si $q=0$ et $b\le p$, la majoration initiale est conservée.
+Deux contre-exemples montrent pourquoi une majoration seule ne fournit
+pas une limite exacte et pourquoi les frais omis comptent. Les preuves
+ne valident aucune implémentation particulière de l'algorithme de Zhang.
+
+[Module Lean](../../supplements/ecdlp/lean/ECDLP/CostTransfer.md) ·
+[Deux relectures et limites](../../supplements/ecdlp/REVIEWS.md) ·
+[Reproduire](../../supplements/ecdlp/README.md)
 
 ## Complément du 16 décembre 2026 — deux coûts concurrents
 
@@ -90,7 +116,7 @@ ne donnent aucun seuil numérique à 256 bits.
   et [Dennis Yao](https://x.com/DennisYao0306/status/2133065026273726722)
   ont orienté la recherche bibliographique.
 
-[Reproduire le contrôle des neuf preuves](../../supplements/ecdlp/README.md).
+[Reproduire le contrôle du complément](../../supplements/ecdlp/README.md).
 La vérification locale couvre nos énoncés. Les preuves externes de Zhang
 n'ont pas été rejouées dans ce contrôle. Aucun horodatage antérieur du
 corpus ne couvre le complément.

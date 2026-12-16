@@ -11,3 +11,14 @@ set_option linter.hashCommand false
 #print axioms ExponentEnvelope.eventual_exp_comparison
 #print axioms ExponentEnvelope.zero_counterexample
 #print axioms ExponentEnvelope.log_sum_rate
+#print axioms CostTransfer.of_limit
+#print axioms CostTransfer.dominated
+#print axioms CostTransfer.product
+#print axioms CostTransfer.sum
+#print axioms CostTransfer.constant
+#print axioms CostTransfer.ceil_bound
+#print axioms CostTransfer.trace_bound
+#print axioms CostTransfer.exp_rate
+#print axioms CostTransfer.strict_majorant
+#print axioms CostTransfer.same_rate_iff
+#print axioms CostTransfer.missing_overhead
