@@ -34,6 +34,20 @@
         "CostTransfer.same_rate_iff",
         "CostTransfer.missing_overhead"
       ]
+    },
+    {
+      "program_id": "ecdlp-obstructions",
+      "file": "lean/ECDLP/MeanWorst.lean",
+      "study": "mean-worst",
+      "declarations": [
+        "MeanWorst.mean_le_cap",
+        "MeanWorst.event_bound",
+        "MeanWorst.uniform_factor_iff",
+        "MeanWorst.peak_rate",
+        "MeanWorst.rare_pair",
+        "MeanWorst.separation",
+        "MeanWorst.tail_decay"
+      ]
     }
   ]
 }

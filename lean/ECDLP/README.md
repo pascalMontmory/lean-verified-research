@@ -2,9 +2,30 @@
 
 [Accueil](../../README.fr.md) · [English overview](../../README.md) · [Vérification](../../verification/README.md)
 
-**17 théorèmes dans le corpus du 12 décembre et 20 dans le complément du 16 décembre 2026.**
+**17 théorèmes dans le corpus du 12 décembre et 27 dans le complément du 16 décembre 2026.**
 Les deux ensembles ont des reçus de vérification distincts.
-[Corpus initial](../../verification/latest.json) · [Complément](../../supplements/ecdlp/verification/latest.json) · [Audit des vingt théorèmes](../../supplements/ecdlp/verification/axioms.txt)
+[Corpus initial](../../verification/latest.json) · [Complément](../../supplements/ecdlp/verification/latest.json) · [Audit des vingt-sept théorèmes](../../supplements/ecdlp/verification/axioms.txt)
+
+## Espérance et pire cas — 7 nouveaux théorèmes
+
+Dans le [résumé de Kiltz, version 1](https://hexagonmath.org/pdf/2612.03048v1#page=1),
+la garantie de temps change selon les renseignements disponibles sur
+l'ordre. Quelle différence cela fait-il de borner une espérance ?
+
+**Une moyenne égale à 1 est compatible avec un pire coût arbitrairement élevé.**
+Pour $R>1$, attribuer le coût $R$ à une issue de probabilité $1/R$ et
+le coût zéro à l'autre suffit. Même si les deux probabilités sont positives,
+le pire coût peut croître comme $\exp(p s_n)$ pour tout $p>0$ à une échelle
+$s_n\to+\infty$.
+
+Pour une loi finie de poids $w_i$ et $K>0$, le critère uniforme est exact.
+Chaque coût est au plus $K$ fois la moyenne **pour toute famille de coûts
+non négatifs** si et seulement si chaque poids vaut au moins $1/K$.
+La preuve ne suppose aucune loi particulière pour les algorithmes cités.
+
+[Étude, hypothèses et contre-exemple](../../supplements/ecdlp/MEAN-WORST.md) ·
+[Preuves Lean](../../supplements/ecdlp/lean/ECDLP/MeanWorst.md) ·
+[Relectures](../../supplements/ecdlp/REVIEWS.md)
 
 ## Du coût arithmétique aux pas machine — 11 nouveaux théorèmes
 
@@ -29,7 +50,7 @@ pas une limite exacte et pourquoi les frais omis comptent. Les preuves
 ne valident aucune implémentation particulière de l'algorithme de Zhang.
 
 [Module Lean](../../supplements/ecdlp/lean/ECDLP/CostTransfer.md) ·
-[Deux relectures et limites](../../supplements/ecdlp/REVIEWS.md) ·
+[Relectures du transfert](https://github.com/pascalMontmory/lean-verified-research/blob/36c4ec12ad5607e87e32f0f7ed7b741dc169dafe/supplements/ecdlp/REVIEWS.md) ·
 [Reproduire](../../supplements/ecdlp/README.md)
 
 ## Complément du 16 décembre 2026 — deux coûts concurrents

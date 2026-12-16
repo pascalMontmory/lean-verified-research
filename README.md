@@ -12,7 +12,7 @@ The statements, domains and hypotheses in the Lean sources define the exact
 scope of each result. Formal verification alone does not establish physical
 validity, experimental confirmation, financial profitability or originality.
 
-**16 December 2026 supplement** — [Twenty additional Lean theorems on cost transfer, logarithmic growth and optimal bounds](docs/ecdlp-obstructions.md) have a [separate verification report](supplements/ecdlp/verification/latest.json). They are outside the 1,239-theorem snapshot.
+**16 December 2026 supplement** — [Twenty-seven additional Lean theorems on expected and worst-case costs, cost transfer, logarithmic growth and optimal bounds](docs/ecdlp-obstructions.md) have a [separate verification report](supplements/ecdlp/verification/latest.json). They are outside the 1,239-theorem snapshot.
 
 ## Verification status
 

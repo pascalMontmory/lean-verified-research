@@ -1,7 +1,8 @@
 Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
-[1/3] ECDLP/ExponentEnvelope.lean
-[2/3] ECDLP/CostTransfer.lean
-[3/3] ECDLP.lean
+[1/4] ECDLP/ExponentEnvelope.lean
+[2/4] ECDLP/CostTransfer.lean
+[3/4] ECDLP/MeanWorst.lean
+[4/4] ECDLP.lean
 'ExponentEnvelope.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ExponentEnvelope.unique_min' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ExponentEnvelope.sqrt12_min' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -22,3 +23,10 @@ Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
 'CostTransfer.strict_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CostTransfer.same_rate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CostTransfer.missing_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeanWorst.mean_le_cap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MeanWorst.event_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MeanWorst.uniform_factor_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MeanWorst.peak_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeanWorst.rare_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeanWorst.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeanWorst.tail_decay' depends on axioms: [propext, Classical.choice, Quot.sound]

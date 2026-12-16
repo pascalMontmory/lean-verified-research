@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-16T23:13:45.173685+00:00",
+  "started_at": "2026-12-16T23:25:13.079975+00:00",
   "status": "passed",
   "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
   "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
@@ -35,23 +35,25 @@
     }
   ],
   "source_hashes": {
-    "lean/Audit.lean": "7a2457bdb87bc022df56c5d63ecfc75e807706d6d8caa75c4dffed3d93afd3a0",
-    "lean/ECDLP.lean": "15990f7688c4bb4100b1c952fa9fb2302fa17fa30d1df07ec16e7350adea4564",
+    "lean/Audit.lean": "0f797f627624962a41c325db2d4f65375eee9f7d36877f0169e53b01d53ed0f0",
+    "lean/ECDLP.lean": "264ceaaf9b87302749a26430e50147f8de751577a596d0c27d231d7bfe179dc6",
     "lean/lakefile.lean": "1a76d505f41bdb9135c489482e0685a5ec422478bfb70f1af2a2f415f96b6e36",
     "lean/ECDLP/CostTransfer.lean": "99c0cd0ac6667f50bff0f0619e857ecb4a3c4ebf9110f565cd94375d3c0b9050",
     "lean/ECDLP/ExponentEnvelope.lean": "4bbd25bffd97d63147b80a6a9a9cfbc4b39bcffed84dd74520a2ec6d103934b5",
+    "lean/ECDLP/MeanWorst.lean": "f467496ac9c90e0ac5e74ce1efb0cf10dc3f91c5f0f8e7c0d71e4026b74c0cd7",
     "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
     "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12",
     "lean/programs.json": "3dcb004d5fe1ed7dc7b1ceb2055a7c91b69fb20c482f34f460d1115f6252c6ad",
-    "lean/declarations.json": "3c93d9408730a65a85f73c485315f9ca632b6a8f13296751c1e7bc5d0effc9d9",
+    "lean/declarations.json": "50553b7db56f90e1462b3a09dcd847dee9b9559aacc3bba1aa62a156a5746b74",
     "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
     "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
   },
-  "theorem_count": 20,
-  "module_count": 3,
+  "theorem_count": 27,
+  "module_count": 4,
   "compiled_modules": [
     "ECDLP/ExponentEnvelope",
     "ECDLP/CostTransfer",
+    "ECDLP/MeanWorst",
     "ECDLP"
   ],
   "command": "python3 scripts/verify.py",
@@ -157,12 +159,48 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "MeanWorst.mean_le_cap": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "MeanWorst.event_bound": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "MeanWorst.uniform_factor_iff": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "MeanWorst.peak_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MeanWorst.rare_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MeanWorst.separation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MeanWorst.tail_decay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "object_sha256": {
     "ECDLP/ExponentEnvelope": "008ebd1b9032772b2d3ddb6167138bad88b2c5bb4c3087c539c2bcedbb229807",
     "ECDLP/CostTransfer": "107e97fb8b489ee9b562fdf14fa0b4656c93251c2687ba1d76a48ebee701d837",
-    "ECDLP": "81038ca48f38301d724e7ce395b7af64181fe0fe69940af6e5fcc713afea5377"
+    "ECDLP/MeanWorst": "cf44f5db858d883ac2883731bbab0faf96f8b22434900f57eeca671ef2e13b49",
+    "ECDLP": "4d362ef589e84152988a7d0e3edcdfa4be5f8716e1985e926ba70136869518fb"
   },
-  "finished_at": "2026-12-16T23:14:18.703934+00:00"
+  "finished_at": "2026-12-16T23:25:44.498486+00:00"
 }

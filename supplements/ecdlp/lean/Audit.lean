@@ -22,3 +22,10 @@ set_option linter.hashCommand false
 #print axioms CostTransfer.strict_majorant
 #print axioms CostTransfer.same_rate_iff
 #print axioms CostTransfer.missing_overhead
+#print axioms MeanWorst.mean_le_cap
+#print axioms MeanWorst.event_bound
+#print axioms MeanWorst.uniform_factor_iff
+#print axioms MeanWorst.peak_rate
+#print axioms MeanWorst.rare_pair
+#print axioms MeanWorst.separation
+#print axioms MeanWorst.tail_decay

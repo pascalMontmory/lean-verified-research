@@ -5,11 +5,12 @@
 [Reçu](verification/latest.json) · [Compilation](verification/build.log) ·
 [Axiomes](verification/axioms.txt)
 
-Ce complément regroupe **20 théorèmes**, vérifiés séparément du corpus
+Ce complément regroupe **27 théorèmes**, vérifiés séparément du corpus
 du 12 décembre 2026.
 
 - [Neuf théorèmes sur deux coûts concurrents](lean/ECDLP/ExponentEnvelope.lean).
 - [Onze théorèmes de transfert](TRANSFER.md) et leur [module Lean](lean/ECDLP/CostTransfer.lean).
+- [Sept théorèmes sur la moyenne et le pire cas](MEAN-WORST.md) et leur [module Lean](lean/ECDLP/MeanWorst.lean).
 - [Relectures, hypothèses et points ouverts](REVIEWS.md).
 
 Depuis la racine du dépôt, après la [préparation des dépendances](../../docs/reproduction.md)
