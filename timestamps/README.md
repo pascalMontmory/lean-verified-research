@@ -2,6 +2,41 @@
 
 Ces pièces horodatent des contenus précis. Elles sont distinctes du contrôle des théorèmes par le noyau Lean. Les fichiers originaux ne sont ni réécrits ni rétrodatés.
 
+## ECDLP · 44 théorèmes au 16 décembre 2026
+
+Le [manifeste](releases/ecdlp-2866287/manifest.json) fixe 38 fichiers de
+la [révision 2866287](https://github.com/pascalMontmory/lean-verified-research/tree/286628795789b1c82ffa25890097d7aeac23d00a)
+et identifie 17 déclarations du corpus initial et 27 du complément. Depuis
+un clone contenant cette révision, `python3 timestamps/ecdlp_manifest.py`
+reconstruit le manifeste depuis les objets Git et compare les octets.
+
+SHA-256 du manifeste
+`bf72d4682dd1e94a7858c015ab98e81a699ea7abbe3b3d5f8ccb60941edf46ec`.
+
+| Objet engagé | Pièces du 16 décembre à 23 h 31 UTC | État au dépôt initial |
+|---|---|---|
+| Manifeste scientifique | [OTS direct](releases/ecdlp-2866287/manifest.json.ots) · [contrôle](releases/ecdlp-2866287/direct-verification.json) | Quatre calendriers, confirmation Bitcoin en attente |
+| Bloc TimeChain 29618678 | [OTS du bloc](releases/ecdlp-2866287/timechain-block.ots) · [contrôle](releases/ecdlp-2866287/timechain-verification.json) | Confirmation Bitcoin en attente |
+
+[Securaw](https://www.timechain2.com/securaw/proof.php?event=fileproof-20261216233128-2268)
+relie le SHA-256 du manifeste à cet événement. Les réponses publiques de
+[niveau 2](releases/ecdlp-2866287/level2.json) et de
+[niveau 3](releases/ecdlp-2866287/level3.json) déclarent valides le
+rattachement et l'inclusion. Le contrôle distinct d'autorisation de couche
+est indiqué indisponible. Le [niveau 4 initial](releases/ecdlp-2866287/level4.json)
+attend Bitcoin. Le numéro 29618678 désigne un bloc interne à TimeChain.
+Le reçu OTS direct permet de vérifier le manifeste indépendamment de ce lien.
+
+### Version du 12 décembre
+
+La [copie enrichie du reçu](releases/v2026.12.12/manifest.upgraded.ots)
+et le [contrôle Bitcoin](releases/v2026.12.12/bitcoin-verification.json)
+établissent quatre attestations dans les blocs 979741, 979742, 979748
+et 979760. Le premier bloc porte l'heure du 12 décembre à 02 h 04 min 30 s
+UTC. Vérification des en-têtes auprès de Blockstream et Mempool, sans
+nœud complet local. Cette version couvre les deux sources des 17 premiers
+théorèmes ECDLP. Les 27 suivants appartiennent au manifeste du 16 décembre.
+
 ## Manifestes de publication
 
 Chaque reçu engage le SHA-256 du manifeste de sa version. Le manifeste recense les sources Lean et les métadonnées. Une réponse de calendrier ne suffit pas à confirmer un ancrage Bitcoin. Vérifier la copie locale du reçu avec `ots verify` après mise à jour.

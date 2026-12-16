@@ -1,0 +1,11 @@
+{
+  "state": "bitcoin_pending",
+  "committed_digest": "bf72d4682dd1e94a7858c015ab98e81a699ea7abbe3b3d5f8ccb60941edf46ec",
+  "receipt_sha256": "7ced81e188abc73fe408a09d2b4af4b427faca1dbc449c2a1f9e15bdee0a02da",
+  "commitment_kind": "sha256 of manifest bytes",
+  "checked_at": "2026-12-16T23:31:27.783146+00:00",
+  "eninca_endpoints_used": false,
+  "verification_backend": "Two independent public Bitcoin explorers; not a self-operated full node.",
+  "bitcoin_attestations": [],
+  "upgrade_exit_code": 0
+}

@@ -1,0 +1,10 @@
+{
+  "state": "bitcoin_pending",
+  "committed_digest": "3acabda4366a6c0af9d8931c39d7e96d1079be9a2a9ab09f4b6821b66889d0eb",
+  "receipt_sha256": "ca644bf40ebc05f2bdf6d61ca66a5dac4ea85abdf3c4f909518c935c12ffcffc",
+  "commitment_kind": "digest supplied explicitly; not a file-hash verification",
+  "checked_at": "2026-12-16T23:32:09.773470+00:00",
+  "eninca_endpoints_used": false,
+  "verification_backend": "Two independent public Bitcoin explorers; not a self-operated full node.",
+  "bitcoin_attestations": []
+}

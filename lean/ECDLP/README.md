@@ -6,6 +6,26 @@
 Les deux ensembles ont des reçus de vérification distincts.
 [Corpus initial](../../verification/latest.json) · [Complément](../../supplements/ecdlp/verification/latest.json) · [Audit des vingt-sept théorèmes](../../supplements/ecdlp/verification/axioms.txt)
 
+[Manifeste des 44 théorèmes et preuves OTS](../../timestamps/README.md) ·
+[Événement Securaw](https://www.timechain2.com/securaw/proof.php?event=fileproof-20261216233128-2268)
+
+## Que vérifions-nous par rapport au message de Dennis Yao ?
+
+Le [message de Dennis Yao](https://x.com/DennisYao0306/status/2133065026273726722)
+relaie [Matt Corallo](https://x.com/TheBlueMatt/status/2133011040644571405)
+sur la portée asymptotique du [résultat annoncé par Zhang](https://github.com/kzoacn/math/releases/tag/ec-dlog-lean-v1).
+Les trois modules du complément séparent trois questions nécessaires pour
+interpréter une annonce de complexité.
+
+| Question | Ce que Lean établit ici | Ce qui reste à justifier pour une publication externe |
+|---|---|---|
+| Une borne sous-exponentielle finit-elle par être plus petite ? | Pour toutes constantes positives fixées, la comparaison vaut à partir d'un certain rang. | Le rang effectif, en particulier la situation à 256 bits. |
+| Le prix des opérations prédit-il le coût machine ? | Un transfert de majoration sous des hypothèses explicites de couverture et de frais. | Une réalisation de ces hypothèses sur les opérations réelles. |
+| Un temps en espérance borne-t-il toutes les exécutions ? | Un contre-exemple à deux issues et un critère uniforme exact dans le cadre fini. | La loi des exécutions et la portée des quantificateurs. Cette distinction intervient dans la comparaison avec Kiltz. |
+
+Aucun des modules ne vérifie de bout en bout le théorème de Zhang. Ils
+n'établissent ni une amélioration de sa constante ni un coût pratique.
+
 ## Espérance et pire cas — 7 nouveaux théorèmes
 
 Dans le [résumé de Kiltz, version 1](https://hexagonmath.org/pdf/2612.03048v1#page=1),
