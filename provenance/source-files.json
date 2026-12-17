@@ -20,9 +20,9 @@
         "2026-11-25T16:03:31+00:00"
       ],
       "source_sha256": "3b50f8d094489315c8092cdfeac1cc5a8db7f3cffe973278b62bb47760bf06c4",
-      "published_sha256": "db8a90a517bfdeaeda4a822e2e67f84367a7be0e100cc7dd53d032ff10482b00",
+      "published_sha256": "906e5bd105f3d784b609c22550377822a338dce2946e649033c7e6d4f5584ccc",
       "byte_identical": false,
-      "publication_change": "Public module imports and audit updated for 2026.12.12"
+      "publication_change": "Public module imports and audit updated for 2026.12.17"
     },
     {
       "file": "lean/EnincaFinance.lean",
@@ -429,9 +429,9 @@
         "2026-12-01T16:20:24+00:00"
       ],
       "source_sha256": "a307b88041e2a63f6f556868c16bcb0a1e342f5f08719e9883620b8ad04aeae1",
-      "published_sha256": "aa16365b9db1b7609f3b44b42946971c5eb8fe0e8b9a29875ff9386751465bef",
+      "published_sha256": "054348413c54b572444dc7cc66274a85315e33b7c14ff1fd95586e23dd7c46ba",
       "byte_identical": false,
-      "publication_change": "Public module imports and audit updated for 2026.12.12"
+      "publication_change": "Public module imports and audit updated for 2026.12.17"
     },
     {
       "file": "lean/EnincaVortex/BaroclinicGeometry.lean",
@@ -2796,6 +2796,116 @@
       "source_verification": {
         "run_id": "20261211T235543739035098Z-59410",
         "finished_at": "2026-12-12T00:15:58Z",
+        "exit_code": 0
+      }
+    },
+    {
+      "file": "lean/EnincaVortex/LatentRotating.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/EnincaVortex/LatentRotating.lean",
+      "source_revision": "b52a1589464548340a4e8be72985f7bf0a0120ee",
+      "last_change": [
+        "652b0f93d413055c46aca8bd8f3b84a874fd2581",
+        "2026-12-12T01:22:02+00:00",
+        "2026-12-12T01:22:02+00:00"
+      ],
+      "source_sha256": "757c21c32d554bf861f6531c6b239f69d0d691d1ea7b27a018691094367dc489",
+      "published_sha256": "757c21c32d554bf861f6531c6b239f69d0d691d1ea7b27a018691094367dc489",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-17",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261217T222423106298083Z-3781466",
+        "finished_at": "2026-12-17T22:50:14Z",
+        "exit_code": 0
+      }
+    },
+    {
+      "file": "lean/EnincaVortex/LatentIntegral.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/EnincaVortex/LatentIntegral.lean",
+      "source_revision": "b52a1589464548340a4e8be72985f7bf0a0120ee",
+      "last_change": [
+        "70cdfaf970d6ab115f7d5342814c1699e297a27d",
+        "2026-12-12T02:37:01+00:00",
+        "2026-12-12T02:37:01+00:00"
+      ],
+      "source_sha256": "df04ee2f9a8d46aa1ab4a26a9a418ec9b089faa105aee25a1e5e8825e81bf892",
+      "published_sha256": "df04ee2f9a8d46aa1ab4a26a9a418ec9b089faa105aee25a1e5e8825e81bf892",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-17",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261217T222423106298083Z-3781466",
+        "finished_at": "2026-12-17T22:50:14Z",
+        "exit_code": 0
+      }
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/EnincaVortex/CoreAdmission.lean",
+      "source_revision": "b52a1589464548340a4e8be72985f7bf0a0120ee",
+      "last_change": [
+        "aecf060582da857cc75d9a4fa38e3fbdfc97acfe",
+        "2026-12-12T05:11:57+00:00",
+        "2026-12-12T05:11:57+00:00"
+      ],
+      "source_sha256": "bff080b83b6892b536ab5f5478fb377086892d11800be962022e4d6648d32421",
+      "published_sha256": "bff080b83b6892b536ab5f5478fb377086892d11800be962022e4d6648d32421",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-17",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261217T222423106298083Z-3781466",
+        "finished_at": "2026-12-17T22:50:14Z",
+        "exit_code": 0
+      }
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/EnincaVortex/LatentFixed.lean",
+      "source_revision": "b52a1589464548340a4e8be72985f7bf0a0120ee",
+      "last_change": [
+        "85aa5289a037f6b16f7a967cdf01b09d4b39ac4c",
+        "2026-12-12T06:21:33+00:00",
+        "2026-12-12T06:21:33+00:00"
+      ],
+      "source_sha256": "9f1d5013c895add61d2a734a2e55029a921a0f0170fc8a6cba6690640ff8737a",
+      "published_sha256": "9f1d5013c895add61d2a734a2e55029a921a0f0170fc8a6cba6690640ff8737a",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-17",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261217T222423106298083Z-3781466",
+        "finished_at": "2026-12-17T22:50:14Z",
+        "exit_code": 0
+      }
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "source_project": "jp-petit-lean-audit",
+      "original_file": "lean/EnincaVortex/CorePath.lean",
+      "source_revision": "b52a1589464548340a4e8be72985f7bf0a0120ee",
+      "last_change": [
+        "968f9936fafa966ea68be9cf4e7b9f4c533ff69b",
+        "2026-12-12T07:37:06+00:00",
+        "2026-12-12T07:37:06+00:00"
+      ],
+      "source_sha256": "058b7d0b4131056c1608de081c06bb0e69c17626f0348e56697eb8b671d44ce6",
+      "published_sha256": "058b7d0b4131056c1608de081c06bb0e69c17626f0348e56697eb8b671d44ce6",
+      "byte_identical": true,
+      "source_kind": "Integrated laboratory source copied without alteration",
+      "import_date": "2026-12-17",
+      "historical_timestamp_coverage": false,
+      "source_verification": {
+        "run_id": "20261217T222423106298083Z-3781466",
+        "finished_at": "2026-12-17T22:50:14Z",
         "exit_code": 0
       }
     }

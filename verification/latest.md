@@ -1,13 +1,13 @@
 # latest.json — copie de lecture
 
-[Fichier original](latest.json) · SHA-256 : `838b990faea8d4691be957c8299b6767685928e5f56b2f3ff311fd8a5326f20e`.
+[Fichier original](latest.json) · SHA-256 : `c39006a0b31bfe0c50ef27d77c6331d911a39a423b5072c730be43f2e3268a24`.
 
 Copie intégrale pour la relecture documentaire. Le fichier original reste la référence.
 
 ````json
 {
   "schema_version": 1,
-  "started_at": "2026-12-12T00:33:33+00:00",
+  "started_at": "2026-12-17T23:41:37.069256+00:00",
   "status": "passed",
   "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
   "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
@@ -42,13 +42,13 @@ Copie intégrale pour la relecture documentaire. Le fichier original reste la r�
     }
   ],
   "source_hashes": {
-    "lean/Audit.lean": "db8a90a517bfdeaeda4a822e2e67f84367a7be0e100cc7dd53d032ff10482b00",
+    "lean/Audit.lean": "906e5bd105f3d784b609c22550377822a338dce2946e649033c7e6d4f5584ccc",
     "lean/CollatzMontmory.lean": "fe8728ba1b0e0e904fdd63d6eb7c3887f50e1404ab71e9ea9b219977042bea5b",
     "lean/Complexity.lean": "445d6027ff119c20483d5d9b9441c83292d5427082408fee6a32f42f2a381f92",
     "lean/ECDLP.lean": "88f41fbaab6be70066ffb58d99e260726390713e78fa7b8f1ca2acb4c57d320b",
     "lean/EnincaFinance.lean": "2d5d31d3029ec5fa7d75753a6e5818a60aa4391fe419ec09642727e8c0776899",
     "lean/EnincaMath.lean": "bbe6864d2e843e0b3f03b06f2b60ad81a144be0d59b24b8fc73a4e2d1cf855f1",
-    "lean/EnincaVortex.lean": "aa16365b9db1b7609f3b44b42946971c5eb8fe0e8b9a29875ff9386751465bef",
+    "lean/EnincaVortex.lean": "054348413c54b572444dc7cc66274a85315e33b7c14ff1fd95586e23dd7c46ba",
     "lean/Exact.lean": "3fa2e2433815affc3e940db11cd08dc1bc743e5191b18e1fed76a7928d77b4e4",
     "lean/JanusAudit.lean": "83800623aaea6a73613195a4c85285a56c0aa8e7e5538021342e8fb662df2c46",
     "lean/Montmory.lean": "804065027d3999d8d5035402840bad22032b10a7e1a6e15ea9a54645837ed8a5",
@@ -140,13 +140,18 @@ Copie intégrale pour la relecture documentaire. Le fichier original reste la r�
     "lean/EnincaVortex/BaroclinicGeometry.lean": "1fa7297a10498fcf875063b41d3fab29be4141fb21b55e73972abc65575e93d2",
     "lean/EnincaVortex/CaloricPhase.lean": "75b3d74215aefcb9acaf5cb3831aa8d0d5cbc8e456b2c3951bdd4d07add6c087",
     "lean/EnincaVortex/CaloricTemperature.lean": "c7d525cbcdf9701636d87913a67156479ceb0a252202a64ec3293b6b90d78136",
+    "lean/EnincaVortex/CoreAdmission.lean": "bff080b83b6892b536ab5f5478fb377086892d11800be962022e4d6648d32421",
+    "lean/EnincaVortex/CorePath.lean": "058b7d0b4131056c1608de081c06bb0e69c17626f0348e56697eb8b671d44ce6",
     "lean/EnincaVortex/DryAdmission.lean": "5221f684c079f3cbc68ba15434911b29bf6da45735168dcb5fe8451b6f9b16c9",
     "lean/EnincaVortex/DryPressureCompatibility.lean": "150307db2f7f7f5f594af815ee2c9f1d0d87b65c41620b69c5aa3affa8c08892",
     "lean/EnincaVortex/EnergyEnthalpy.lean": "1670f92f2f1f2640c993d5b9828a87e4785510cf73a3c7000b6cbcf31f572df0",
     "lean/EnincaVortex/EnthalpyTransport.lean": "7d91e9f609811389c0b90f5e115187cfeb03e95a112fbe4a12197dc0cd4cc66e",
     "lean/EnincaVortex/IsochoricEquivalence.lean": "86afc606d49d81cdb8b0c53b194d1e2391fe1131677f0e881e86609a20dfe72c",
     "lean/EnincaVortex/IsochoricOracle.lean": "0fdc833b9fbb2d98f5af7f6ef42f59e41d4cddc0d6f118e71d02903103931600",
+    "lean/EnincaVortex/LatentFixed.lean": "9f1d5013c895add61d2a734a2e55029a921a0f0170fc8a6cba6690640ff8737a",
+    "lean/EnincaVortex/LatentIntegral.lean": "df04ee2f9a8d46aa1ab4a26a9a418ec9b089faa105aee25a1e5e8825e81bf892",
     "lean/EnincaVortex/LatentMechanical.lean": "f2b7a4226f7d5f9de8c447a990e2771918ecb17eda2029d22bed097381332afa",
+    "lean/EnincaVortex/LatentRotating.lean": "757c21c32d554bf861f6531c6b239f69d0d691d1ea7b27a018691094367dc489",
     "lean/EnincaVortex/RadialComparison.lean": "0435cb6f408ee0797ce13e479ec26ea21ff2f11a5c13ae11ddd7f8dadd4f8b57",
     "lean/EnincaVortex/SpeciesBalance.lean": "1b0c80c648b045d92dcf847a7ab143e3795eb9eb30f992b6d6dd19f772ce6689",
     "lean/EnincaVortex/TemperatureEquivalence.lean": "ac6166f7a3c6aabb009fd9453c36a36a09228d6f25d10c70a962035b6619059a",
@@ -228,200 +233,203 @@ Copie intégrale pour la relecture documentaire. Le fichier original reste la r�
     "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
     "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12",
     "lean/programs.json": "92b018c9410a598e6d142491322772fc7b827276f3b4346d88beab0b11bd9103",
-    "lean/declarations.json": "b792d2097d2d08109069ba45bdb3bb8706d804d0e8f4b758816ff09fa48e981c",
+    "lean/declarations.json": "7239971c7b3cf5cb337e073e9dee3c7b76e1e3e132f06d6d6f6188dcf3e7f801",
     "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
-    "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
+    "scripts/verify.py": "dc8981ac7adcf58fe5e1924eb5b4a30cefabbb4fd6d07d2887aa350b7b42f4cc"
   },
-  "theorem_count": 1239,
-  "module_count": 181,
+  "theorem_count": 1316,
+  "module_count": 186,
   "compiled_modules": [
     "JanusAudit/Lorentz",
-    "JanusAudit/MomentumAction",
-    "JanusAudit/ChargeConjugation",
     "JanusAudit/FLRW",
+    "JanusAudit/MomentumAction",
     "JanusAudit/FLRWVolume",
     "JanusAudit/FLRWNegativeVolume",
-    "JanusAudit/Acceleration",
+    "JanusAudit/ChargeConjugation",
     "JanusAudit/TOVComparison",
     "JanusAudit/GeometricMass",
-    "JanusAudit/Hydrostatic",
     "JanusAudit/StaticMetrics",
-    "JanusAudit/WeightedConservation",
+    "JanusAudit/Hydrostatic",
     "JanusAudit/FirstIntegral",
     "JanusAudit/TimeChange",
+    "JanusAudit/Acceleration",
     "JanusAudit/DustConstraints",
+    "JanusAudit/WeightedConservation",
     "JanusAudit/FLRWCurvature",
     "JanusAudit/FLRWLocal",
     "JanusAudit/FLRWRegularity",
+    "JanusAudit/FLRWDivergence",
     "JanusAudit/FLRWRicci22",
     "JanusAudit/FLRWRicci22Witness",
-    "JanusAudit/FLRWDivergence",
     "JanusAudit/StaticConnection",
     "JanusAudit/StaticEinstein",
-    "JanusAudit/StaticRadialEinstein",
     "JanusAudit/StaticEinsteinWitness",
+    "JanusAudit/StaticRadialEinstein",
     "JanusAudit/FLRWRicciCompletion",
-    "JanusAudit/FLRWEinstein",
-    "JanusAudit/FLRWEinsteinDivergence",
-    "JanusAudit/FLRWIndexContraction",
     "JanusAudit/StaticMassCentral",
-    "JanusAudit/HilbertVolume",
     "JanusAudit/LinkedVariationTests",
     "JanusAudit/LinkedVariationLocalization",
+    "JanusAudit/HilbertVolume",
+    "JanusAudit/FLRWEinstein",
+    "JanusAudit/FLRWEinsteinDivergence",
     "JanusAudit/HilbertComponents",
     "JanusAudit/HilbertIntegral",
     "JanusAudit/HilbertCompact",
+    "JanusAudit/KineticLocal",
     "JanusAudit/HilbertCoordinates",
     "JanusAudit/HilbertRelative",
-    "JanusAudit/KineticLocal",
-    "JanusAudit/PressureEquivariance",
     "JanusAudit/HilbertBiVolume",
     "JanusAudit/KineticNormalization",
     "JanusAudit/KineticGaussian",
-    "JanusAudit/KineticMeasure",
     "JanusAudit/StaticDivergence",
     "JanusAudit/MatterCrossVariation",
-    "JanusAudit/KineticCylindrical",
-    "JanusAudit/ScalarRadialExchange",
+    "JanusAudit/KineticMeasure",
+    "JanusAudit/PressureEquivariance",
     "JanusAudit/JeansTimes",
-    "JanusAudit",
+    "JanusAudit/ScalarRadialExchange",
     "SchwarzschildHilbert/RadialRegularity",
     "SchwarzschildHilbert/FirstIntegralNonconstant",
-    "SchwarzschildHilbert/DrosteRadialAcceleration",
     "SchwarzschildHilbert/TimePreserved",
+    "JanusAudit/KineticCylindrical",
     "SchwarzschildHilbert/ExteriorPullback",
+    "SchwarzschildHilbert/DrosteRadialAcceleration",
+    "SchwarzschildHilbert/KruskalBranches",
     "SchwarzschildHilbert/ExteriorInverseRegularity",
     "SchwarzschildHilbert/ExteriorInverseDifferential",
-    "SchwarzschildHilbert/KruskalBranches",
     "SchwarzschildHilbert",
-    "EnincaMath/PrescribedKAttainment",
     "EnincaMath/GlobalAmplitudeThreshold",
-    "EnincaMath/StrictEnergyBound",
+    "JanusAudit/FLRWIndexContraction",
     "EnincaMath/GlobalC1Profile",
+    "JanusAudit",
+    "EnincaMath/PrescribedKAttainment",
     "EnincaMath/GlobalProfileBounds",
-    "EnincaMath/EffectiveProfile",
-    "EnincaMath/EffectiveProfileSignedBounds",
-    "EnincaMath/TerminalEnergyGap",
-    "EnincaMath/TerminalSupremum",
+    "EnincaMath/StrictEnergyBound",
     "EnincaMath/PositiveWeightControl",
+    "EnincaMath/EffectiveProfile",
     "EnincaMath/PositiveWeightDeviation",
+    "EnincaMath/EffectiveProfileSignedBounds",
     "EnincaMath/SuperthresholdAttainment",
-    "EnincaMath/SuperthresholdBound",
-    "EnincaMath",
+    "EnincaMath/TerminalEnergyGap",
     "EnincaFinance/SpotLedger",
-    "EnincaFinance/NetFee",
     "EnincaFinance/Reservation",
+    "EnincaFinance/NetFee",
     "EnincaFinance/ReservationCapacity",
     "EnincaFinance/IdentifiedReservation",
+    "EnincaMath/SuperthresholdBound",
     "EnincaFinance/ReservationOwnership",
     "EnincaFinance/FullRelease",
+    "EnincaMath/TerminalSupremum",
     "EnincaFinance/FullReleaseChecks",
     "EnincaFinance",
-    "EnincaVortex/RadialComparison",
+    "EnincaMath",
     "EnincaVortex/BaroclinicGeometry",
+    "EnincaVortex/RadialComparison",
     "EnincaVortex/SpeciesBalance",
     "EnincaVortex/EnthalpyTransport",
-    "EnincaVortex/EnergyEnthalpy",
-    "EnincaVortex/TemperatureEquivalence",
     "EnincaVortex/CaloricPhase",
-    "EnincaVortex/CaloricTemperature",
     "EnincaVortex/IsochoricEquivalence",
-    "EnincaVortex/IsochoricOracle",
+    "EnincaVortex/CaloricTemperature",
     "EnincaVortex/DryAdmission",
+    "EnincaVortex/IsochoricOracle",
     "EnincaVortex/DryPressureCompatibility",
+    "EnincaVortex/EnergyEnthalpy",
     "EnincaVortex/AnnularAdmission",
     "EnincaVortex/LatentMechanical",
-    "EnincaVortex",
+    "EnincaVortex/TemperatureEquivalence",
+    "EnincaVortex/CoreAdmission",
+    "EnincaVortex/LatentRotating",
     "OpenContributions/Erdos1160FilteredSum",
     "OpenContributions",
+    "EnincaVortex/LatentIntegral",
+    "EnincaVortex/CorePath",
     "Montmory/Basic",
     "Montmory/Series",
     "Montmory/CollatzFarey",
     "Montmory/ProjectionArithmetic",
-    "Montmory",
-    "SpectralTransfer",
     "Complexity/AdaptiveBranchCounterexample",
     "Complexity/AffineBallQuotaObstruction",
+    "Montmory",
     "Complexity/CenteredVersatileLift",
-    "Complexity/DirectionObstruction",
+    "EnincaVortex/LatentFixed",
+    "EnincaVortex",
     "Complexity/LocalTreeLogOverhead",
-    "Complexity/MedianAffineWalshQuota",
     "Complexity/PairBlockThreshold",
     "Complexity/QuadraticTreeGranularity",
+    "Complexity/MedianAffineWalshQuota",
     "Complexity/QuotaBallBinomialIdentity",
     "Complexity/SparseZeroCutoff",
     "Complexity/ThresholdAbelSummation",
     "Complexity/ThresholdQuadraticRankBound",
     "Complexity/TransferEncodingObstructions",
-    "Complexity",
     "Exact",
     "Transfer/Basic",
     "Transfer/Limits",
     "Transfer/CollatzCutoff",
-    "Transfer/SparseThreshold",
     "Transfer/Interpolation",
+    "Transfer/SparseThreshold",
     "Transfer",
+    "Complexity/DirectionObstruction",
+    "Complexity",
     "PRNG/Allocation",
     "PRNG/FiniteLaw",
+    "SpectralTransfer",
     "PRNG/FiniteKernel",
+    "PRNG/CalibrationIntervals",
     "PRNG/LawOperations",
     "PRNG/LagBlindSpot",
-    "PRNG/BenchmarkSpan",
-    "PRNG/CalibrationIntervals",
+    "PRNG/FiniteProbability",
     "PRNG/CertifiedControl",
     "PRNG/PredictableControl",
     "PRNG/MeanSquareSampling",
-    "PRNG/FiniteProbability",
     "PRNG/DrawBudget",
+    "PRNG/BenchmarkSpan",
     "PRNG/ConditionalAveraging",
-    "PRNG/CoarseControlCounterexample",
-    "PRNG/ControlExamples",
     "PRNG/Counter",
     "PRNG/DiagnosticObstructions",
     "PRNG/MarkovOptimization",
     "PRNG/Threefry",
-    "PRNG/DropoutIndex",
     "PRNG/Entropy",
-    "PRNG/ExpectedShortfall",
     "PRNG/Feistel",
+    "PRNG/ControlExamples",
     "PRNG/FiniteSupport",
+    "PRNG/ExpectedShortfall",
     "PRNG/FiniteDynamics",
     "PRNG/ReplicatedEstimates",
-    "PRNG/FlowMSE",
+    "PRNG/DropoutIndex",
     "PRNG/Pearson",
-    "PRNG/HistogramCamouflage",
-    "PRNG/HistogramCounterexample",
     "PRNG/KernelControlBias",
+    "PRNG/HistogramCounterexample",
+    "PRNG/HistogramCamouflage",
     "PRNG/LCGRecovery",
     "PRNG/VarianceBounds",
-    "PRNG/MarkovDrawBudget",
     "PRNG/MixerCollision",
-    "PRNG/MomentReduction",
     "PRNG/NonNormalChain",
     "PRNG/OverlapCovariance",
+    "PRNG/MarkovDrawBudget",
     "PRNG/PallasArithmetic",
+    "PRNG/MomentReduction",
     "PRNG/RadarDiagnostics",
     "PRNG/RiskConditioning",
     "PRNG/TimeBudget",
+    "PRNG/CoarseControlCounterexample",
     "PRNG/TransitionFlow",
-    "PRNG/WideMultiply",
-    "PRNG",
     "CollatzMontmory/OddDynamics",
+    "PRNG/WideMultiply",
     "CollatzMontmory/ArithmeticMemory",
     "CollatzMontmory/BoundChange",
-    "CollatzMontmory/BoundCertificates",
     "CollatzMontmory/FilteredNormalization",
+    "CollatzMontmory/BoundCertificates",
     "CollatzMontmory/Rebounds",
     "CollatzMontmory",
+    "PRNG/FlowMSE",
     "ECDLP/ArithmeticPacking",
+    "PRNG",
     "ECDLP/Obstructions",
     "ECDLP"
   ],
-  "command": "python3 scripts/verify.py (offline dependencies, resumed at module 124)",
+  "command": "python3 scripts/verify.py --jobs 5",
   "dependency_mode": "explicit pinned offline cache",
-  "resumed_at": "2026-12-12T00:49:33.926348+00:00",
-  "resume_after_modules": 123,
-  "interruption": "SIGTERM during module 124, restarted at that module in the same fresh build",
+  "jobs": 5,
   "exit_code": 0,
   "axioms": {
     "AffineBallQuotaObstruction.quota_pair_forces_midpoint_and_flip": [
@@ -6429,6 +6437,391 @@ Copie intégrale pour la relecture documentaire. Le fichier original reste la r�
       "Classical.choice",
       "Quot.sound"
     ],
+    "EnincaVortex.LatentRotating.radius_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.radius_derivatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.velocity_derivatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.temperature_derivatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.coupled_D": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.coupled_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.common_initial_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.strict_material_speed_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.material_rotation_and_species": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.material_boundary_accounting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.bounded_thermodynamic_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.annular_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.weighted_continuity": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "EnincaVortex.LatentRotating.weighted_local": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.integrated_rates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.annular_measure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.initial_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentRotating.annular_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.den_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.smooth_fields": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.pressure_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.width_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.profile_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.planar_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.velocity_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.pressure_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.euler": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.curl_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.axis_rotation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.side_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.initial_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.limits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CoreAdmission.cylinder_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.kinetics": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.fractions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.thermal_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.walls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.profile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.motion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.square_offset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.rigid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.pair_rigidity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.local_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.annular_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.degenerate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.solution_profile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.LatentFixed.certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.terminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.radius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.profile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.angular_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.motion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.zero_final": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.norm_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.unique_track": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.unique_from_top": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.shrink": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.segment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.initial_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.corner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.lateral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.rim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.before_top": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.moment_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.conserved": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.origin_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.axis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.off_axis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.polar_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.zero_radius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.passage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EnincaVortex.CorePath.provenance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "AdaptiveBranchCounterexample.adaptive_transcripts_differ_on_pair": [],
     "AdaptiveBranchCounterexample.frozen_branch_agreement_does_not_imply_adaptive_agreement": [],
     "AdaptiveBranchCounterexample.frozen_branch_map_agrees_on_pair": [],
@@ -6542,7 +6935,12 @@ Copie intégrale pour la relecture documentaire. Le fichier original reste la r�
     "EnincaVortex/DryPressureCompatibility": "c77c6a6079e0698463c7bc7524b715988e591372e99aa8c645d5a4b6aa1ed5d2",
     "EnincaVortex/AnnularAdmission": "6fa1dc5c6ccf569e0b4389604337931cd6d3294d01cbf9dd4b13232b4bd3ca82",
     "EnincaVortex/LatentMechanical": "92fe95b7b92c16414bfbb9dc35c32ac68a0c2c12c5cb6edc053a385d27672d35",
-    "EnincaVortex": "e80fece1297a6c19446b41b6c4ccfbfb8e266dcc38d066c878434721c56aeca6",
+    "EnincaVortex/LatentRotating": "c5b3a37a3880c01372dd0efea0a8ecfaba07958096cec5f2761f75bc27f7366e",
+    "EnincaVortex/LatentIntegral": "7a67f12a0a1812244d30a82b5f753a56d7fcbfbbbd879813a2e9cbea94ede093",
+    "EnincaVortex/CoreAdmission": "c50b5cf1b45d1cb3301be51c8791842f44a632f0e59614f4971b57eeada1ffa5",
+    "EnincaVortex/LatentFixed": "6c712fa9a5657dc105bffa5bb379fbe35908ed7105dc3aacaacbd2f4fa613254",
+    "EnincaVortex/CorePath": "43ea09da4cb1556595afe404e5817cccefd351e643f5dc00962cc4aceb981ccd",
+    "EnincaVortex": "3783b3012a5ce0b5c0f8e656ac9c5f7c0c1bf72c8af604610ab85f0fd7ab2e0f",
     "OpenContributions/Erdos1160FilteredSum": "01f14cd6f9df0107b72298db36c6dd2b4e1e235cc0d5580834195ae8fb6f0e89",
     "OpenContributions": "cf1d326c770df49e2cc7424b082f57cd7a9860d32834c9f3fd23df612d89a81b",
     "Montmory/Basic": "0359d90de6125e0b9b599698decba72eb949a96b6abfff62c476ee6d36f317ea",
@@ -6628,6 +7026,6 @@ Copie intégrale pour la relecture documentaire. Le fichier original reste la r�
     "ECDLP/Obstructions": "76718fd195a2807d1c7345a4800dc99c3702ecf3af9342d433ba087eb70ce226",
     "ECDLP": "b050af787eb810cfcfe4bf69404289f58fe9b04a8b7af852499b9c4c6a692682"
   },
-  "finished_at": "2026-12-12T01:00:57.680202+00:00"
+  "finished_at": "2026-12-17T23:57:18.664786+00:00"
 }
 ````

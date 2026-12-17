@@ -2,7 +2,7 @@
 
 [Accueil](../../README.fr.md) · [English overview](../../README.md) · [Vérification](../../verification/latest.json)
 
-168 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
+245 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
@@ -183,9 +183,75 @@ coïncident. Le débit total de conversion sur $[-1,1]$ reste le même dans
 les trois cas. Les vitesses comparées sont axiales. L’effet de la chaleur
 latente sur la vitesse tangentielle d’un vortex réel reste ouvert.
 
+### 17 décembre 2026
+
+[LatentRotating](LatentRotating.md) · 11 énoncé(s)
+
+[LatentIntegral](LatentIntegral.md) · 7 énoncé(s)
+
+[CoreAdmission](CoreAdmission.md) · 16 énoncé(s)
+
+[LatentFixed](LatentFixed.md) · 18 énoncé(s)
+
+[CorePath](CorePath.md) · 25 énoncé(s)
+
+### Vitesse tangentielle à étiquette matérielle fixée
+
+Dans la [construction en rotation](LatentRotating.md),
+les expériences D et C partagent les mêmes données initiales. D conserve
+l’énergie totale avec travail de pression et C retire le taux de conversion.
+Pour une étiquette $a>0$, les positions radiales et les vitesses vérifient
+
+$$
+r_D=\sqrt{a^2+t^3/3},\qquad r_C=a,\qquad
+|v_D|=1/r_D < 1/r_C=|v_C| \quad (t>0).
+$$
+
+À $t=0$, les vitesses sont égales. Les dérivées des composantes de vitesse
+à étiquette fixée sont distinctes des composantes de l’accélération physique,
+qui comportent aussi les termes géométriques $-v^2/r$ et $uv/r$.
+
+Les bornes thermodynamiques sont établies pour $1\le a\le 2$ et
+$0\le t\le 1/32$. Le taux est prescrit à partir de D, la rotation est
+initiale et les frontières mobiles diffèrent. Le bilan est local.
+L’interprétation causale pour un vortex d’admission réel reste ouverte.
+
+### Bilan sur l’anneau et comparaison à parois fixes
+
+Sur le même intervalle temporel, le [bilan intégré](LatentIntegral.md)
+pondère chaque énergie par la mesure matérielle $a\,da$. Par unité de hauteur et d’angle,
+
+$$
+\mathcal E_i(t)=\int_1^2 a E_i(t,a)\,da,\qquad
+\mathcal E_D'=F_D(t,1)-F_D(t,2),\qquad
+\mathcal E_C'=-\int_1^2 a s(t,a)\,da.
+$$
+
+Le travail des pressions aux deux frontières mobiles intervient dans cette comparaison.
+Une seconde [construction à parois fixes avec glissement](LatentFixed.md)
+pose $0\le k\le 1$, $q(0)=1/4$ et $q'=k(3/4-q)$. Pour $0\le t\le 1/32$,
+
+$$
+\mathcal E_D-\mathcal E_C=\tfrac32(q(t)-\tfrac14),\qquad
+|v_D(t,a)|=|v_C(t,a)|\quad (1\le a\le 2).
+$$
+
+Pour $k>0$ et $t>0$, la pression et l’énergie totale sont plus élevées dans D.
+L’égalité des vitesses tangentielles vaut pour les solutions de la classe définie
+dans ce modèle. Elle explique pourquoi une différence de pression ne suffit
+pas à déduire une accélération tangentielle dans cette configuration.
+
+### Écoulement sec avec cœur et trajectoires
+
+Le [modèle de cœur](CoreAdmission.md) vérifie les équations
+d’Euler dans un cylindre avec glissement au sol. La rotation est fournie au départ
+et à l’entrée. Pour une trajectoire dont le rayon au temps $t$ a pour carré $s$,
+le [calcul matériel](CorePath.md) donne
+$r^2(u)=s\exp(2a(t-u))$. Ces calculs concernent un écoulement sec.
+
 ## Lecture complète sans ouvrir les fichiers Lean
 
-**168 déclarations dans 14 modules.** Chaque lien Markdown contient les énoncés et les preuves intégrales, avec la même empreinte que la source contrôlée.
+**245 déclarations dans 19 modules.** Chaque lien Markdown contient les énoncés et les preuves intégrales, avec la même empreinte que la source contrôlée.
 
 | Module | Déclarations | Lecture Markdown | Source compilée |
 | --- | ---: | --- | --- |
@@ -203,3 +269,8 @@ latente sur la vitesse tangentielle d’un vortex réel reste ouvert.
 | DryPressureCompatibility | 10 | [DryPressureCompatibility.md](DryPressureCompatibility.md) | [DryPressureCompatibility.lean](DryPressureCompatibility.lean) |
 | AnnularAdmission | 12 | [AnnularAdmission.md](AnnularAdmission.md) | [AnnularAdmission.lean](AnnularAdmission.lean) |
 | LatentMechanical | 13 | [LatentMechanical.md](LatentMechanical.md) | [LatentMechanical.lean](LatentMechanical.lean) |
+| LatentRotating | 11 | [LatentRotating.md](LatentRotating.md) | [LatentRotating.lean](LatentRotating.lean) |
+| LatentIntegral | 7 | [LatentIntegral.md](LatentIntegral.md) | [LatentIntegral.lean](LatentIntegral.lean) |
+| CoreAdmission | 16 | [CoreAdmission.md](CoreAdmission.md) | [CoreAdmission.lean](CoreAdmission.lean) |
+| LatentFixed | 18 | [LatentFixed.md](LatentFixed.md) | [LatentFixed.lean](LatentFixed.lean) |
+| CorePath | 25 | [CorePath.md](CorePath.md) | [CorePath.lean](CorePath.lean) |

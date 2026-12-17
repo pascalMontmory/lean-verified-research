@@ -1,6 +1,6 @@
 # verify.py — copie de lecture
 
-[Fichier original](verify.py) · SHA-256 : `7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea`.
+[Fichier original](verify.py) · SHA-256 : `dc8981ac7adcf58fe5e1924eb5b4a30cefabbb4fd6d07d2887aa350b7b42f4cc`.
 
 Copie intégrale pour la relecture documentaire. Le fichier original reste la référence.
 
@@ -12,6 +12,7 @@ Run after `cd lean && lake exe cache get`. Python standard library only.
 Explicit dependency paths support an already prepared, pinned offline cache.
 """
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import collections
 import datetime
 import hashlib
@@ -83,6 +84,8 @@ def main():
     parser.add_argument('--dependency-path', help='Colon-separated pinned dependency object directories; never project objects')
     parser.add_argument('--packages-dir', type=Path, default=LEAN / '.lake/packages')
     parser.add_argument('--preflight-only', action='store_true')
+    parser.add_argument('--jobs', type=int, default=1, choices=range(1, 9),
+                        help='Maximum number of independent Lean modules compiled concurrently')
     args = parser.parse_args()
     expected, hashes = inventory()
     ordered = modules(LEAN)
@@ -134,15 +137,45 @@ def main():
     try:
         with (out / 'build.log').open('w') as log:
             log.write(version + '\n')
-            for index, name in enumerate(ordered, 1):
+            result['jobs'] = args.jobs
+            result['command'] += f' --jobs {args.jobs}'
+            futures = {}
+
+            def compile_module(name, dependencies):
+                for dep in dependencies:
+                    dep.result()
                 target = build / (name + '.olean')
                 target.parent.mkdir(parents=True, exist_ok=True)
-                label = f'[{index}/{len(ordered)}] {name}.lean'
-                print(label, flush=True)
-                log.write(label + '\n'); log.flush()
-                subprocess.run([compiler, '-j2', '-DwarningAsError=true', '-o', str(target), name + '.lean'],
-                               cwd=LEAN, env=environment, stdout=log, stderr=subprocess.STDOUT, check=True)
-                result['compiled_modules'].append(name)
+                return subprocess.run(
+                    [compiler, '-j2', '-DwarningAsError=true', '-o', str(target), name + '.lean'],
+                    cwd=LEAN, env=environment, stdout=subprocess.PIPE,
+                    stderr=subprocess.STDOUT, text=True, check=True).stdout
+
+            with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+                for name in ordered:
+                    deps = []
+                    source = without_comments((LEAN / (name + '.lean')).read_text())
+                    for line in source.splitlines():
+                        if re.match(r'^\s*import\s+', line):
+                            for dep in line.split()[1:]:
+                                if dep.split('.')[0] in namespaces:
+                                    deps.append(futures[dep.replace('.', '/')])
+                    futures[name] = pool.submit(compile_module, name, deps)
+                labels = {job: name for name, job in futures.items()}
+                for index, job in enumerate(as_completed(labels), 1):
+                    name = labels[job]
+                    label = f'[{index}/{len(ordered)}] {name}.lean'
+                    print(label, flush=True)
+                    log.write(label + '\n')
+                    try:
+                        log.write(job.result())
+                    except subprocess.CalledProcessError as error:
+                        log.write(error.stdout or '')
+                        for pending in futures.values():
+                            pending.cancel()
+                        raise
+                    log.flush()
+                    result['compiled_modules'].append(name)
             print('Auditing all theorem axioms...', flush=True)
             audit = subprocess.run([compiler, '-j2', '-DwarningAsError=true', 'Audit.lean'],
                                    cwd=LEAN, env=environment, capture_output=True, text=True, check=True)

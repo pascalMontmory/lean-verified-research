@@ -12,3 +12,8 @@ import EnincaVortex.DryAdmission
 import EnincaVortex.DryPressureCompatibility
 import EnincaVortex.AnnularAdmission
 import EnincaVortex.LatentMechanical
+import EnincaVortex.LatentRotating
+import EnincaVortex.LatentIntegral
+import EnincaVortex.CoreAdmission
+import EnincaVortex.LatentFixed
+import EnincaVortex.CorePath

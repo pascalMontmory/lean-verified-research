@@ -1,6 +1,6 @@
 {
   "schema": "pascal-montmory.public-lean-publication.v1",
-  "publication_date": "2026-12-12",
+  "publication_date": "2026-12-17",
   "programmes": {
     "janus": "JanusAudit",
     "schwarzschild-hilbert": "SchwarzschildHilbert",
@@ -17,10 +17,10 @@
     "collatz-montmory": "CollatzMontmory",
     "ecdlp-obstructions": "ECDLP"
   },
-  "theorem_count": 1239,
+  "theorem_count": 1316,
   "meaning": "Only the precise theorem statements under their explicit hypotheses are certified. The final verification receipt must match these source hashes.",
   "source_sha256": {
-    "lean/Audit.lean": "db8a90a517bfdeaeda4a822e2e67f84367a7be0e100cc7dd53d032ff10482b00",
+    "lean/Audit.lean": "906e5bd105f3d784b609c22550377822a338dce2946e649033c7e6d4f5584ccc",
     "lean/CollatzMontmory/ArithmeticMemory.lean": "0bc794191a1175e999bea8a64fc95435fc41b930dc33cf139fad138452808b41",
     "lean/CollatzMontmory/BoundCertificates.lean": "c7ebfc899ff74a174c7d642a84806a2b093a87bf12f1ba2ff50d48a1a11bf2b6",
     "lean/CollatzMontmory/BoundChange.lean": "9687a9960cef2c47321a21fc931dc4d4bc9f55f1824e7f6671822e69c5c0d0db",
@@ -72,17 +72,22 @@
     "lean/EnincaVortex/BaroclinicGeometry.lean": "1fa7297a10498fcf875063b41d3fab29be4141fb21b55e73972abc65575e93d2",
     "lean/EnincaVortex/CaloricPhase.lean": "75b3d74215aefcb9acaf5cb3831aa8d0d5cbc8e456b2c3951bdd4d07add6c087",
     "lean/EnincaVortex/CaloricTemperature.lean": "c7d525cbcdf9701636d87913a67156479ceb0a252202a64ec3293b6b90d78136",
+    "lean/EnincaVortex/CoreAdmission.lean": "bff080b83b6892b536ab5f5478fb377086892d11800be962022e4d6648d32421",
+    "lean/EnincaVortex/CorePath.lean": "058b7d0b4131056c1608de081c06bb0e69c17626f0348e56697eb8b671d44ce6",
     "lean/EnincaVortex/DryAdmission.lean": "5221f684c079f3cbc68ba15434911b29bf6da45735168dcb5fe8451b6f9b16c9",
     "lean/EnincaVortex/DryPressureCompatibility.lean": "150307db2f7f7f5f594af815ee2c9f1d0d87b65c41620b69c5aa3affa8c08892",
     "lean/EnincaVortex/EnergyEnthalpy.lean": "1670f92f2f1f2640c993d5b9828a87e4785510cf73a3c7000b6cbcf31f572df0",
     "lean/EnincaVortex/EnthalpyTransport.lean": "7d91e9f609811389c0b90f5e115187cfeb03e95a112fbe4a12197dc0cd4cc66e",
     "lean/EnincaVortex/IsochoricEquivalence.lean": "86afc606d49d81cdb8b0c53b194d1e2391fe1131677f0e881e86609a20dfe72c",
     "lean/EnincaVortex/IsochoricOracle.lean": "0fdc833b9fbb2d98f5af7f6ef42f59e41d4cddc0d6f118e71d02903103931600",
+    "lean/EnincaVortex/LatentFixed.lean": "9f1d5013c895add61d2a734a2e55029a921a0f0170fc8a6cba6690640ff8737a",
+    "lean/EnincaVortex/LatentIntegral.lean": "df04ee2f9a8d46aa1ab4a26a9a418ec9b089faa105aee25a1e5e8825e81bf892",
     "lean/EnincaVortex/LatentMechanical.lean": "f2b7a4226f7d5f9de8c447a990e2771918ecb17eda2029d22bed097381332afa",
+    "lean/EnincaVortex/LatentRotating.lean": "757c21c32d554bf861f6531c6b239f69d0d691d1ea7b27a018691094367dc489",
     "lean/EnincaVortex/RadialComparison.lean": "0435cb6f408ee0797ce13e479ec26ea21ff2f11a5c13ae11ddd7f8dadd4f8b57",
     "lean/EnincaVortex/SpeciesBalance.lean": "1b0c80c648b045d92dcf847a7ab143e3795eb9eb30f992b6d6dd19f772ce6689",
     "lean/EnincaVortex/TemperatureEquivalence.lean": "ac6166f7a3c6aabb009fd9453c36a36a09228d6f25d10c70a962035b6619059a",
-    "lean/EnincaVortex.lean": "aa16365b9db1b7609f3b44b42946971c5eb8fe0e8b9a29875ff9386751465bef",
+    "lean/EnincaVortex.lean": "054348413c54b572444dc7cc66274a85315e33b7c14ff1fd95586e23dd7c46ba",
     "lean/Exact.lean": "3fa2e2433815affc3e940db11cd08dc1bc743e5191b18e1fed76a7928d77b4e4",
     "lean/JanusAudit/Acceleration.lean": "c6ee6ff7581418c473789296170c94494c45b8f577bc5358abfed420ce66ef72",
     "lean/JanusAudit/ChargeConjugation.lean": "ec2becb533016c1f9a4b2b2a76c45ea326e333b161bcaf0ed904243e9af0ab6e",
@@ -204,10 +209,10 @@
     "lean/Transfer.lean": "7cb8bb65a87386dd74ea613edd63cc88e0ed3879999b5b00acc4966994137ab1",
     "lean/lakefile.lean": "1a76d505f41bdb9135c489482e0685a5ec422478bfb70f1af2a2f415f96b6e36"
   },
-  "version": "2026.12.12",
-  "module_count": 181,
+  "version": "2026.12.17",
+  "module_count": 186,
   "metadata_sha256": {
-    "lean/declarations.json": "b792d2097d2d08109069ba45bdb3bb8706d804d0e8f4b758816ff09fa48e981c",
+    "lean/declarations.json": "7239971c7b3cf5cb337e073e9dee3c7b76e1e3e132f06d6d6f6188dcf3e7f801",
     "lean/programs.json": "92b018c9410a598e6d142491322772fc7b827276f3b4346d88beab0b11bd9103",
     "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
     "lean/lake-manifest.json": "58d6248bee4445e1e76f0ddbda0e6e8f80b71e350a70b1ff3be9465b2ced2c12"

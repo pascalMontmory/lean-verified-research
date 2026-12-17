@@ -4,9 +4,9 @@
 
 Ce document contient **la source complète**, déclarations, hypothèses et preuves, pour les lecteurs qui accèdent aux fichiers Markdown mais pas aux fichiers `.lean`. Le bloc ci-dessous est une copie exacte du fichier source ; ce changement de format n'ajoute aucune preuve.
 
-- SHA-256 de la source : `aa16365b9db1b7609f3b44b42946971c5eb8fe0e8b9a29875ff9386751465bef`.
+- SHA-256 de la source : `054348413c54b572444dc7cc66274a85315e33b7c14ff1fd95586e23dd7c46ba`.
 - Déclarations de ce fichier dans le catalogue : **0**.
-- Recompilation et audit du projet terminés : `2026-12-12T01:00:57.680202+00:00`.
+- Recompilation et audit du projet terminés : `2026-12-17T23:57:18.664786+00:00`.
 
 Ce fichier est un point d'entrée, une configuration ou le pilote d'audit ; il n'ajoute pas de déclaration au compteur.
 
@@ -29,4 +29,9 @@ import EnincaVortex.DryAdmission
 import EnincaVortex.DryPressureCompatibility
 import EnincaVortex.AnnularAdmission
 import EnincaVortex.LatentMechanical
+import EnincaVortex.LatentRotating
+import EnincaVortex.LatentIntegral
+import EnincaVortex.CoreAdmission
+import EnincaVortex.LatentFixed
+import EnincaVortex.CorePath
 ````

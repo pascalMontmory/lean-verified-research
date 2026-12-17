@@ -2,7 +2,7 @@
 
 [Accueil](../README.fr.md) · [English overview](../README.md) · [Vérification](../verification/latest.json)
 
-168 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
+245 théorèmes. Les formules, domaines et hypothèses exacts figurent dans les déclarations Lean liées ci-dessous.
 
 Les descriptions de portée sont des aides de lecture. Le contrôle Lean porte sur le type exact de chaque théorème. Les numéros d’équations renvoient à leur contexte scientifique, sans certifier intégralement les publications sources.
 
@@ -183,12 +183,78 @@ coïncident. Le débit total de conversion sur $[-1,1]$ reste le même dans
 les trois cas. Les vitesses comparées sont axiales. L’effet de la chaleur
 latente sur la vitesse tangentielle d’un vortex réel reste ouvert.
 
+### 17 décembre 2026
+
+[LatentRotating](../lean/EnincaVortex/LatentRotating.md) · 11 énoncé(s)
+
+[LatentIntegral](../lean/EnincaVortex/LatentIntegral.md) · 7 énoncé(s)
+
+[CoreAdmission](../lean/EnincaVortex/CoreAdmission.md) · 16 énoncé(s)
+
+[LatentFixed](../lean/EnincaVortex/LatentFixed.md) · 18 énoncé(s)
+
+[CorePath](../lean/EnincaVortex/CorePath.md) · 25 énoncé(s)
+
+### Vitesse tangentielle à étiquette matérielle fixée
+
+Dans la [construction en rotation](../lean/EnincaVortex/LatentRotating.md),
+les expériences D et C partagent les mêmes données initiales. D conserve
+l’énergie totale avec travail de pression et C retire le taux de conversion.
+Pour une étiquette $a>0$, les positions radiales et les vitesses vérifient
+
+$$
+r_D=\sqrt{a^2+t^3/3},\qquad r_C=a,\qquad
+|v_D|=1/r_D < 1/r_C=|v_C| \quad (t>0).
+$$
+
+À $t=0$, les vitesses sont égales. Les dérivées des composantes de vitesse
+à étiquette fixée sont distinctes des composantes de l’accélération physique,
+qui comportent aussi les termes géométriques $-v^2/r$ et $uv/r$.
+
+Les bornes thermodynamiques sont établies pour $1\le a\le 2$ et
+$0\le t\le 1/32$. Le taux est prescrit à partir de D, la rotation est
+initiale et les frontières mobiles diffèrent. Le bilan est local.
+L’interprétation causale pour un vortex d’admission réel reste ouverte.
+
+### Bilan sur l’anneau et comparaison à parois fixes
+
+Sur le même intervalle temporel, le [bilan intégré](../lean/EnincaVortex/LatentIntegral.md)
+pondère chaque énergie par la mesure matérielle $a\,da$. Par unité de hauteur et d’angle,
+
+$$
+\mathcal E_i(t)=\int_1^2 a E_i(t,a)\,da,\qquad
+\mathcal E_D'=F_D(t,1)-F_D(t,2),\qquad
+\mathcal E_C'=-\int_1^2 a s(t,a)\,da.
+$$
+
+Le travail des pressions aux deux frontières mobiles intervient dans cette comparaison.
+Une seconde [construction à parois fixes avec glissement](../lean/EnincaVortex/LatentFixed.md)
+pose $0\le k\le 1$, $q(0)=1/4$ et $q'=k(3/4-q)$. Pour $0\le t\le 1/32$,
+
+$$
+\mathcal E_D-\mathcal E_C=\tfrac32(q(t)-\tfrac14),\qquad
+|v_D(t,a)|=|v_C(t,a)|\quad (1\le a\le 2).
+$$
+
+Pour $k>0$ et $t>0$, la pression et l’énergie totale sont plus élevées dans D.
+L’égalité des vitesses tangentielles vaut pour les solutions de la classe définie
+dans ce modèle. Elle explique pourquoi une différence de pression ne suffit
+pas à déduire une accélération tangentielle dans cette configuration.
+
+### Écoulement sec avec cœur et trajectoires
+
+Le [modèle de cœur](../lean/EnincaVortex/CoreAdmission.md) vérifie les équations
+d’Euler dans un cylindre avec glissement au sol. La rotation est fournie au départ
+et à l’entrée. Pour une trajectoire dont le rayon au temps $t$ a pour carré $s$,
+le [calcul matériel](../lean/EnincaVortex/CorePath.md) donne
+$r^2(u)=s\exp(2a(t-u))$. Ces calculs concernent un écoulement sec.
+
 ## Catalogue exhaustif des preuves
 
-Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **168 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
+Les formules ci-dessus donnent une lecture mathématique des résultats principaux. Le catalogue conserve les **245 déclarations**, leurs hypothèses exactes, leurs références et leurs limites. Il comprend aussi les lemmes intermédiaires et les contre-exemples. La notation de cette page ne remplace pas le type Lean.
 
 <details>
-<summary>Ouvrir les 168 déclarations et leurs sources Lean</summary>
+<summary>Ouvrir les 245 déclarations et leurs sources Lean</summary>
 
 ## RadialComparison
 
@@ -917,5 +983,333 @@ Intégrale de E égale à 3/2-chi*t/2+u².
 - [`EnincaVortex.LatentMechanical.integrated_energy_balance`](../lean/EnincaVortex/LatentMechanical.lean#L170)
 
 Dérivée de l’énergie intégrée égale au flux entrant moins le flux sortant et chi fois le taux total de conversion.
+
+## LatentRotating
+
+[Source intégrale](../lean/EnincaVortex/LatentRotating.lean) · [Lecture Markdown](../lean/EnincaVortex/LatentRotating.md)
+
+- [`EnincaVortex.LatentRotating.radius_domain`](../lean/EnincaVortex/LatentRotating.lean#L32)
+
+Positive radius and exact square on a>0,t>=0; no axis limit.
+
+- [`EnincaVortex.LatentRotating.radius_derivatives`](../lean/EnincaVortex/LatentRotating.lean#L37)
+
+Actual temporal and material radial derivatives, without assuming motion equations.
+
+- [`EnincaVortex.LatentRotating.velocity_derivatives`](../lean/EnincaVortex/LatentRotating.lean#L47)
+
+Dérivées temporelles matérielles des composantes radiale et azimutale de la vitesse à étiquette fixée
+
+- [`EnincaVortex.LatentRotating.temperature_derivatives`](../lean/EnincaVortex/LatentRotating.lean#L64)
+
+Actual temperature time derivative equals prescribed phase rate; material gradient is calculated.
+
+- [`EnincaVortex.LatentRotating.coupled_D`](../lean/EnincaVortex/LatentRotating.lean#L84)
+
+Same D witness satisfies radial motion, Jacobian, radial and azimuthal momentum, angular momentum, phase and local total energy with pressure flux.
+
+- [`EnincaVortex.LatentRotating.coupled_C`](../lean/EnincaVortex/LatentRotating.lean#L122)
+
+Constant radius and tangential speed have zero time derivative. Radial pressure balance and energy loss at the shared conversion rate hold for a>0, t>=0. Positivity of 1/a is separate.
+
+- [`EnincaVortex.LatentRotating.common_initial_data`](../lean/EnincaVortex/LatentRotating.lean#L139)
+
+C and D have common initial radius, radial/tangential velocity, temperature/pressure and phase.
+
+- [`EnincaVortex.LatentRotating.strict_material_speed_comparison`](../lean/EnincaVortex/LatentRotating.lean#L145)
+
+For a>0,t>0 the D radius is larger and its absolute tangential material speed is strictly smaller than C, without assuming that ordering.
+
+- [`EnincaVortex.LatentRotating.material_rotation_and_species`](../lean/EnincaVortex/LatentRotating.lean#L157)
+
+Actual zero derivative of angular momentum, vapour source opposite to condensate source, normalized species.
+
+- [`EnincaVortex.LatentRotating.material_boundary_accounting`](../lean/EnincaVortex/LatentRotating.lean#L172)
+
+Exact pressure flux, vanishing radial mass-flux derivative, constant material annular area and both boundary velocities.
+
+- [`EnincaVortex.LatentRotating.bounded_thermodynamic_domain`](../lean/EnincaVortex/LatentRotating.lean#L195)
+
+On 1<=a<=2,0<=t<=1/32: strictly positive conversion, 1/4<=q<=1/2, and both temperatures at least 3/2.
+
+## LatentIntegral
+
+[Source intégrale](../lean/EnincaVortex/LatentIntegral.lean) · [Lecture Markdown](../lean/EnincaVortex/LatentIntegral.md)
+
+- [`EnincaVortex.LatentRotating.annular_transport`](../lean/EnincaVortex/LatentIntegral.lean#L20)
+
+Transport sur [0,1/32] × [1,2] par Fubini et calcul intégral pour une densité continue en étiquette, de dérivée temporelle conjointement continue. Variation, dérivée relative et intégrabilité du taux intégré.
+
+- [`EnincaVortex.LatentRotating.weighted_continuity`](../lean/EnincaVortex/LatentIntegral.lean#L83)
+
+Continuité conjointe des deux taux pondérés et continuité en étiquette des deux densités énergétiques sur le rectangle de P2.
+
+- [`EnincaVortex.LatentRotating.weighted_local`](../lean/EnincaVortex/LatentIntegral.lean#L130)
+
+Dérivées temporelles de a E_D et a E_C et dérivée en étiquette de −F_D sur le rectangle de P2.
+
+- [`EnincaVortex.LatentRotating.integrated_rates`](../lean/EnincaVortex/LatentIntegral.lean#L157)
+
+Intégrales des taux pondérés en étiquette, orientation des flux de D et retrait de C. Intégrabilité des énergies et du retrait pondérés.
+
+- [`EnincaVortex.LatentRotating.annular_measure`](../lean/EnincaVortex/LatentIntegral.lean#L190)
+
+Jacobien radial des deux expériences, flux de pression nul de C et bornes thermodynamiques de P2 sur le rectangle.
+
+- [`EnincaVortex.LatentRotating.initial_integral`](../lean/EnincaVortex/LatentIntegral.lean#L202)
+
+Égalité des énergies intégrées et puissance nette de pression nulle pour D à t = 0.
+
+- [`EnincaVortex.LatentRotating.annular_balance`](../lean/EnincaVortex/LatentIntegral.lean#L211)
+
+Bilans pondérés de C et D par unité d’angle et de hauteur, dérivées relatives, intégrabilité temporelle et écart exact depuis l’état initial commun sur [0,1/32].
+
+## CoreAdmission
+
+[Source intégrale](../lean/EnincaVortex/CoreAdmission.lean) · [Lecture Markdown](../lean/EnincaVortex/CoreAdmission.md)
+
+- [`EnincaVortex.CoreAdmission.den_pos`](../lean/EnincaVortex/CoreAdmission.lean#L35)
+
+Dénominateur strictement positif. d₀>0, s≥0.
+
+- [`EnincaVortex.CoreAdmission.smooth_fields`](../lean/EnincaVortex/CoreAdmission.lean#L42)
+
+Régularité jointe de U,V,W,P au point (t,x,y,z), axe inclus. d₀>0.
+
+- [`EnincaVortex.CoreAdmission.pressure_formula`](../lean/EnincaVortex/CoreAdmission.lean#L59)
+
+Égalité entre la pression codée avec KB/2 et la forme de B1. Identité réelle avec inverse totalisé. Interprétation classique pour D≠0.
+
+- [`EnincaVortex.CoreAdmission.width_deriv`](../lean/EnincaVortex/CoreAdmission.lean#L66)
+
+Dérivée temporelle effective de d. a,d₀,t réels.
+
+- [`EnincaVortex.CoreAdmission.profile_deriv`](../lean/EnincaVortex/CoreAdmission.lean#L71)
+
+Dérivées effectives de B en t et s. d₀>0, s≥0.
+
+- [`EnincaVortex.CoreAdmission.transport`](../lean/EnincaVortex/CoreAdmission.lean#L82)
+
+Équation de transport de B exprimée avec deriv. d₀>0, s≥0.
+
+- [`EnincaVortex.CoreAdmission.planar_deriv`](../lean/EnincaVortex/CoreAdmission.lean#L91)
+
+Dérivées de B(t,x²+y²) en x et y. d₀>0.
+
+- [`EnincaVortex.CoreAdmission.velocity_deriv`](../lean/EnincaVortex/CoreAdmission.lean#L101)
+
+Douze dérivées des trois composantes de vitesse en t,x,y,z. d₀>0.
+
+- [`EnincaVortex.CoreAdmission.pressure_deriv`](../lean/EnincaVortex/CoreAdmission.lean#L135)
+
+Trois composantes du gradient spatial de P. d₀>0.
+
+- [`EnincaVortex.CoreAdmission.euler`](../lean/EnincaVortex/CoreAdmission.lean#L164)
+
+Divergence nulle et trois composantes de la quantité de mouvement instationnaire. d₀>0. Identités pour ρ constant réel, interprétation physique pour ρ>0.
+
+- [`EnincaVortex.CoreAdmission.curl_formula`](../lean/EnincaVortex/CoreAdmission.lean#L177)
+
+Composante axiale du rotationnel calculée par dérivation. d₀>0, K quelconque.
+
+- [`EnincaVortex.CoreAdmission.axis_rotation`](../lean/EnincaVortex/CoreAdmission.lean#L186)
+
+Sur l’axe, U=V=0 et vorticité axiale égale à 2K/d et non nulle. d₀>0, K≠0.
+
+- [`EnincaVortex.CoreAdmission.side_trace`](../lean/EnincaVortex/CoreAdmission.lean#L203)
+
+Composantes radiale et tangentielle au côté, sans conclusion de signe isolée. R>0, x²+y²=R². Quotients classiques pour D≠0.
+
+- [`EnincaVortex.CoreAdmission.initial_data`](../lean/EnincaVortex/CoreAdmission.lean#L225)
+
+Valeurs explicites de la vitesse et de la pression initiales. Identités totalisées à t=0, lecture classique pour s+d₀≠0.
+
+- [`EnincaVortex.CoreAdmission.limits`](../lean/EnincaVortex/CoreAdmission.lean#L231)
+
+K=0 supprime la rotation axiale, a=0 supprime les vitesses normales et d₀=0 annule D sur l’axe. d₀>0 dans les deux premiers tests. Le dernier évalue séparément d(a,0,t).
+
+- [`EnincaVortex.CoreAdmission.cylinder_certificate`](../lean/EnincaVortex/CoreAdmission.lean#L246)
+
+Même témoin sur le cylindre fermé, régularité, Euler, rotation, traces, signes des flux massiques surfaciques et initialisation. a,d₀,ρ,R,H,T>0, K≠0, p₀ réel. Fluide sec incompressible, viscosité et force nulles, sol glissant.
+
+## LatentFixed
+
+[Source intégrale](../lean/EnincaVortex/LatentFixed.lean) · [Lecture Markdown](../lean/EnincaVortex/LatentFixed.md)
+
+- [`EnincaVortex.LatentFixed.kinetics`](../lean/EnincaVortex/LatentFixed.lean#L26)
+
+Solution explicite de la cinétique et valeur initiale, κ et t réels.
+
+- [`EnincaVortex.LatentFixed.fractions`](../lean/EnincaVortex/LatentFixed.lean#L36)
+
+Bornes du liquide et de la vapeur, somme des fractions, signe du taux pour κ > 0 et écart à la valeur initiale pour κ,t > 0. κ,t ≥ 0.
+
+- [`EnincaVortex.LatentFixed.initial`](../lean/EnincaVortex/LatentFixed.lean#L49)
+
+Données initiales du témoin et égalités de température, pression et énergie pour tout κ,a.
+
+- [`EnincaVortex.LatentFixed.thermal_domain`](../lean/EnincaVortex/LatentFixed.lean#L55)
+
+Températures ≥ 3/2 et différence de pression pour κ ≥ 0 sur J × A.
+
+- [`EnincaVortex.LatentFixed.walls`](../lean/EnincaVortex/LatentFixed.lean#L62)
+
+Positions, vitesses normales et flux aux deux parois, différence de pression. Témoin pour tout κ,t.
+
+- [`EnincaVortex.LatentFixed.profile`](../lean/EnincaVortex/LatentFixed.lean#L74)
+
+Profil du témoin sur A pour tout t, dérivabilité, rayon positif, paroi intérieure, jacobien et moment.
+
+- [`EnincaVortex.LatentFixed.motion`](../lean/EnincaVortex/LatentFixed.lean#L81)
+
+Dérivées scalaires, conservation du moment, gradient de pression, accélérations cylindriques −a et 0, vorticité axiale 2. a > 0, b,κ,t réels.
+
+- [`EnincaVortex.LatentFixed.square_offset`](../lean/EnincaVortex/LatentFixed.lean#L121)
+
+R dérivable sur A et R R′ = a. La différence R² − a² est constante sur A, sans condition de bord.
+
+- [`EnincaVortex.LatentFixed.rigid`](../lean/EnincaVortex/LatentFixed.lean#L138)
+
+Un profil positif dérivable avec R R′ = a, R(1) = 1 et RV = a² donne R = V = a sur A.
+
+- [`EnincaVortex.LatentFixed.pair_rigidity`](../lean/EnincaVortex/LatentFixed.lean#L149)
+
+Deux profils satisfaisant Profile sur A ont les mêmes rayons et vitesses tangentielles absolues à étiquette commune.
+
+- [`EnincaVortex.LatentFixed.local_balance`](../lean/EnincaVortex/LatentFixed.lean#L156)
+
+Flux nul et dérivée spatiale nulle du témoin, dérivées temporelles de T et E, écart local. Identité algébrique pour paramètres réels, interprétation seulement sur A.
+
+- [`EnincaVortex.LatentFixed.annular_weight`](../lean/EnincaVortex/LatentFixed.lean#L176)
+
+Intégrale de a c sur [1,2] pour c réel constant.
+
+- [`EnincaVortex.LatentFixed.transport`](../lean/EnincaVortex/LatentFixed.lean#L187)
+
+Intégrabilité de a E, dérivée relative et variation de I_b pour b et κ réels, t dans J. Application de EV-L175.
+
+- [`EnincaVortex.LatentFixed.balance`](../lean/EnincaVortex/LatentFixed.lean#L217)
+
+État énergétique initial commun, dérivées relatives, variations et écart des intégrales du témoin. κ réel, t dans J.
+
+- [`EnincaVortex.LatentFixed.degenerate`](../lean/EnincaVortex/LatentFixed.lean#L239)
+
+À κ nul, conversion nulle, mêmes températures et intégrales énergétiques pour t dans J.
+
+- [`EnincaVortex.LatentFixed.solution_profile`](../lean/EnincaVortex/LatentFixed.lean#L266)
+
+Pour toute Solution de S2 avec données et parois P4, intégrer en temps la dérivée de RV pour retrouver Profile sur A à chaque t dans J.
+
+- [`EnincaVortex.LatentFixed.witness`](../lean/EnincaVortex/LatentFixed.lean#L282)
+
+Solution explicite pour b = 0 ou 1 et κ ≥ 0, avec données initiales, parois, équations du mouvement et bilan local sur J × A.
+
+- [`EnincaVortex.LatentFixed.certificate`](../lean/EnincaVortex/LatentFixed.lean#L317)
+
+κ dans [0,1]. Deux solutions explicites, cinétique, rotation, bilans et écarts stricts de pression et énergie si κ,t > 0 pour le témoin. Égalité des vitesses absolues pour toute paire de solutions sur J × A.
+
+## CorePath
+
+[Source intégrale](../lean/EnincaVortex/CorePath.lean) · [Lecture Markdown](../lean/EnincaVortex/CorePath.md)
+
+- [`EnincaVortex.CorePath.terminal`](../lean/EnincaVortex/CorePath.lean#L31)
+
+X(t)=x, Y(t)=y, Z(t)=H. Réels, égalité algébrique avec les opérations totales de Lean.
+
+- [`EnincaVortex.CorePath.radius`](../lean/EnincaVortex/CorePath.lean#L35)
+
+X²+Y²=s exp(2a(t−u)). Réels, égalité algébrique avec les opérations totales de Lean.
+
+- [`EnincaVortex.CorePath.profile`](../lean/EnincaVortex/CorePath.lean#L49)
+
+B(u,S(u))=B(t,s) exp(2a(u−t)). Réels, égalité algébrique avec les opérations totales de Lean.
+
+- [`EnincaVortex.CorePath.angular_rate`](../lean/EnincaVortex/CorePath.lean#L59)
+
+θ′(u)=B(u,S(u)). a>0, s réel. Lecture classique pour d₀>0 et s≥0.
+
+- [`EnincaVortex.CorePath.motion`](../lean/EnincaVortex/CorePath.lean#L68)
+
+Les trois dérivées cartésiennes vérifient Tracks au temps u. a>0. Lecture classique pour d₀>0.
+
+- [`EnincaVortex.CorePath.zero_final`](../lean/EnincaVortex/CorePath.lean#L209)
+
+F(u)=0 par facteur intégrant. u∈[v,t], F(t)=0, F′=cF sur [v,t], c réel constant.
+
+- [`EnincaVortex.CorePath.norm_rate`](../lean/EnincaVortex/CorePath.lean#L223)
+
+(f²+g²)′=−2a(f²+g²) au point u. Tracks au point u.
+
+- [`EnincaVortex.CorePath.unique_track`](../lean/EnincaVortex/CorePath.lean#L231)
+
+Égalité des trois coordonnées en u. u∈[v,t], deux triplets Tracks sur [v,t], égaux en t.
+
+- [`EnincaVortex.CorePath.unique_from_top`](../lean/EnincaVortex/CorePath.lean#L362)
+
+Identification avec X,Y,Z en u. a>0, u∈[v,t], Tracks sur [v,t], valeur terminale (x,y,H).
+
+- [`EnincaVortex.CorePath.shrink`](../lean/EnincaVortex/CorePath.lean#L90)
+
+S strictement décroissant sur ℝ. a>0, s>0.
+
+- [`EnincaVortex.CorePath.segment`](../lean/EnincaVortex/CorePath.lean#L96)
+
+Appartenance au cylindre, Z>0 et Z=H exp(−2a(t−u)). a,H>0, 0≤v≤u≤t≤T, S(v)≤R².
+
+- [`EnincaVortex.CorePath.initial_iff`](../lean/EnincaVortex/CorePath.lean#L113)
+
+Critère nécessaire et suffisant q≤R² pour le segment initial avec Z>0. a,H>0, 0≤t≤T.
+
+- [`EnincaVortex.CorePath.corner`](../lean/EnincaVortex/CorePath.lean#L125)
+
+τ=0 et S(u)=R² exactement pour u=0. a,R>0, q=R².
+
+- [`EnincaVortex.CorePath.lateral`](../lean/EnincaVortex/CorePath.lean#L137)
+
+q>R² équivaut à s>0, 0<τ≤t, contact unique en τ et S(u)≤R² exactement pour τ≤u. a,R>0 et s≤R².
+
+- [`EnincaVortex.CorePath.rim`](../lean/EnincaVortex/CorePath.lean#L341)
+
+q>R² et τ=t au bord supérieur. a,R,t>0, s=R².
+
+- [`EnincaVortex.CorePath.before_top`](../lean/EnincaVortex/CorePath.lean#L372)
+
+0<Z(u)<H. a,H>0 et u<t.
+
+- [`EnincaVortex.CorePath.moment_formula`](../lean/EnincaVortex/CorePath.lean#L174)
+
+xV−yU=s B(t,s). Réels, égalité algébrique avec les opérations totales de Lean.
+
+- [`EnincaVortex.CorePath.conserved`](../lean/EnincaVortex/CorePath.lean#L179)
+
+Moment cartésien de la courbe au temps u égal au moment terminal. Réels, égalité algébrique avec les opérations totales de Lean.
+
+- [`EnincaVortex.CorePath.origin_value`](../lean/EnincaVortex/CorePath.lean#L189)
+
+Moment terminal égal à qK/(q+d(u)). S(u)=q. Lecture classique pour d₀>0.
+
+- [`EnincaVortex.CorePath.axis`](../lean/EnincaVortex/CorePath.lean#L193)
+
+X=Y=0, moment nul et vorticité axiale non nulle. x=y=0, d₀>0, K≠0.
+
+- [`EnincaVortex.CorePath.off_axis`](../lean/EnincaVortex/CorePath.lean#L200)
+
+S(u)>0 et moment non nul. s>0, d₀>0, K≠0.
+
+- [`EnincaVortex.CorePath.polar_transport`](../lean/EnincaVortex/CorePath.lean#L348)
+
+r=√S>0 et r fois la composante tangentielle est le moment terminal. s>0. Lecture classique pour d₀>0.
+
+- [`EnincaVortex.CorePath.zero_radius`](../lean/EnincaVortex/CorePath.lean#L378)
+
+s=0 si et seulement si x=y=0. x,y réels.
+
+- [`EnincaVortex.CorePath.passage`](../lean/EnincaVortex/CorePath.lean#L274)
+
+Sur [v,t], cylindre, Z>0, Euler, vorticité non nulle, dérivées de trajectoire et conservation. a,d₀,ρ,R,H,T>0, K≠0, 0≤v, t≤T, S(v)≤R². Segment non vide si v≤t.
+
+- [`EnincaVortex.CorePath.provenance`](../lean/EnincaVortex/CorePath.lean#L286)
+
+Classification du disque, données initiales ou entrée latérale, moment à la source et Passage. a,d₀,ρ,R,H,T>0, K≠0, p₀ réel, 0≤t≤T, s=x²+y²≤R². Euler sec incompressible sans viscosité ni force, sol glissant.
 
 </details>

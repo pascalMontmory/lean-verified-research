@@ -45,6 +45,8 @@ Chaque reçu engage le SHA-256 du manifeste de sa version. Le manifeste recense 
 
 - [v2026.12.12](releases/v2026.12.12/manifest.json) · [Reçu](releases/v2026.12.12/manifest.json.ots) · SHA-256 `379f3961c0f4422d8ca51c163010736818c7227e04ab6161df6e1e64e4980502`
 
+- [v2026.12.17](releases/v2026.12.17/manifest.json) · [Reçu](releases/v2026.12.17/manifest.json.ots) · SHA-256 `bfd5096aa740635922155c25e2537a8a6370292bc9743984b3f5fb266f1b91f5`
+
 ## Reçus directs sur les manifestes
 
 Les quatre reçus ci-dessous ont été revérifiés le 9 décembre 2026 auprès de Blockstream et Mempool : engagement SHA-256, chemin OTS, racine de Merkle, en-tête et preuve de travail du bloc. La présence dans la chaîne repose sur ces deux explorateurs publics, sans nœud Bitcoin complet local.
@@ -68,7 +70,7 @@ Le [reçu OTS du bloc TimeChain](batch/7e6a5b7bd1510335527fbeabc3bf580502784b1df
 
 Ce reçu OTS engage le **hash du bloc TimeChain**, pas directement le SHA-256 du manifeste scientifique. Le rattachement du manifeste à l’événement reste une attestation du service Securaw, documentée par les réponses `level2.json`, `level3.json` et `level4.json`. Il ne faut donc pas le présenter comme un horodatage OTS direct des 540 théorèmes.
 
-Les 699 déclarations ajoutées depuis ce lot, dont les 39 déclarations Janus et les 17 lemmes ECDLP publiés le 10 décembre, ne sont pas couvertes par ce lot historique. Aucun reçu ancien ne leur est attribué. Les imports des points d’entrée Janus et EnincaVortex ont changé. L’index les exclut des correspondances avec l’ancien manifeste. Celui-ci et toutes les pièces originales restent inchangés.
+Les 776 déclarations ajoutées depuis ce lot, dont les 39 déclarations Janus et les 17 lemmes ECDLP publiés le 10 décembre, ne sont pas couvertes par ce lot historique. Aucun reçu ancien ne leur est attribué. Les imports des points d’entrée Janus et EnincaVortex ont changé. L’index les exclut des correspondances avec l’ancien manifeste. Celui-ci et toutes les pièces originales restent inchangés.
 
 ## Vérifier soi-même
 

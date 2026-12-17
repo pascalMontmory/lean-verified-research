@@ -3,8 +3,8 @@
 [Accueil](../README.fr.md) · [English overview](../README.md) · [Vérification](../verification/latest.json)
 
 Le chemin standard est donné dans le README. `lake exe cache get` récupère
-les dépendances épinglées ; `python3 scripts/verify.py` compile les 181 modules
-publics dans un répertoire neuf et contrôle les 1239 théorèmes.
+les dépendances épinglées ; `python3 scripts/verify.py` compile les 186 modules
+publics dans un répertoire neuf et contrôle les 1316 théorèmes.
 
 Pour un environnement hors ligne déjà préparé :
 
@@ -39,3 +39,7 @@ neuf, après contrôle des empreintes des sources et inventaire des 123 objets
 déjà produits. Elle a comparé les empreintes de ces objets avant et après
 l’audit complet des axiomes. Le reçu indique le moment de la reprise.
 La commande standard ci-dessus permet de tout recompiler en une seule passe.
+
+## Compilation parallèle
+
+La commande `python3 scripts/verify.py --jobs 5` autorise cinq compilations simultanées. Chaque module attend la réussite de ses dépendances. Le contrôle final des axiomes commence après la dernière compilation. La valeur par défaut reste 1.

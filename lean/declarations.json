@@ -11694,6 +11694,1183 @@
       "declarations": [
         "EnincaVortex.LatentMechanical.integrated_energy_balance"
       ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentRotating.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E072"
+      ],
+      "claim_ids": [
+        "EV-CL055"
+      ],
+      "scope": "Positive radius and exact square on a>0,t>=0; no axis limit.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.radius_domain"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentRotating.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E073"
+      ],
+      "claim_ids": [
+        "EV-CL056"
+      ],
+      "scope": "Actual temporal and material radial derivatives, without assuming motion equations.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.radius_derivatives"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentRotating.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E074"
+      ],
+      "claim_ids": [
+        "EV-CL057"
+      ],
+      "scope": "Dérivées temporelles matérielles des composantes radiale et azimutale de la vitesse à étiquette fixée",
+      "declarations": [
+        "EnincaVortex.LatentRotating.velocity_derivatives"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentRotating.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E075"
+      ],
+      "claim_ids": [
+        "EV-CL058"
+      ],
+      "scope": "Actual temperature time derivative equals prescribed phase rate; material gradient is calculated.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.temperature_derivatives"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentRotating.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E076"
+      ],
+      "claim_ids": [
+        "EV-CL059"
+      ],
+      "scope": "Same D witness satisfies radial motion, Jacobian, radial and azimuthal momentum, angular momentum, phase and local total energy with pressure flux.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.coupled_D"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentRotating.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E077"
+      ],
+      "claim_ids": [
+        "EV-CL060"
+      ],
+      "scope": "Constant radius and tangential speed have zero time derivative. Radial pressure balance and energy loss at the shared conversion rate hold for a>0, t>=0. Positivity of 1/a is separate.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.coupled_C"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentRotating.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E078"
+      ],
+      "claim_ids": [
+        "EV-CL061"
+      ],
+      "scope": "C and D have common initial radius, radial/tangential velocity, temperature/pressure and phase.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.common_initial_data"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentRotating.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E079"
+      ],
+      "claim_ids": [
+        "EV-CL062"
+      ],
+      "scope": "For a>0,t>0 the D radius is larger and its absolute tangential material speed is strictly smaller than C, without assuming that ordering.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.strict_material_speed_comparison"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentRotating.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E080"
+      ],
+      "claim_ids": [
+        "EV-CL063"
+      ],
+      "scope": "Actual zero derivative of angular momentum, vapour source opposite to condensate source, normalized species.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.material_rotation_and_species"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentRotating.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E081"
+      ],
+      "claim_ids": [
+        "EV-CL064"
+      ],
+      "scope": "Exact pressure flux, vanishing radial mass-flux derivative, constant material annular area and both boundary velocities.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.material_boundary_accounting"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentRotating.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E082"
+      ],
+      "claim_ids": [
+        "EV-CL065"
+      ],
+      "scope": "On 1<=a<=2,0<=t<=1/32: strictly positive conversion, 1/4<=q<=1/2, and both temperatures at least 3/2.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.bounded_thermodynamic_domain"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentIntegral.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E083"
+      ],
+      "claim_ids": [
+        "EV-CL066"
+      ],
+      "scope": "Transport sur [0,1/32] × [1,2] par Fubini et calcul intégral pour une densité continue en étiquette, de dérivée temporelle conjointement continue. Variation, dérivée relative et intégrabilité du taux intégré.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.annular_transport"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentIntegral.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E083"
+      ],
+      "claim_ids": [
+        "EV-CL066"
+      ],
+      "scope": "Continuité conjointe des deux taux pondérés et continuité en étiquette des deux densités énergétiques sur le rectangle de P2.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.weighted_continuity"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentIntegral.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E083"
+      ],
+      "claim_ids": [
+        "EV-CL066"
+      ],
+      "scope": "Dérivées temporelles de a E_D et a E_C et dérivée en étiquette de −F_D sur le rectangle de P2.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.weighted_local"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentIntegral.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E083"
+      ],
+      "claim_ids": [
+        "EV-CL066"
+      ],
+      "scope": "Intégrales des taux pondérés en étiquette, orientation des flux de D et retrait de C. Intégrabilité des énergies et du retrait pondérés.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.integrated_rates"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentIntegral.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E083"
+      ],
+      "claim_ids": [
+        "EV-CL066"
+      ],
+      "scope": "Jacobien radial des deux expériences, flux de pression nul de C et bornes thermodynamiques de P2 sur le rectangle.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.annular_measure"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentIntegral.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E083"
+      ],
+      "claim_ids": [
+        "EV-CL066"
+      ],
+      "scope": "Égalité des énergies intégrées et puissance nette de pression nulle pour D à t = 0.",
+      "declarations": [
+        "EnincaVortex.LatentRotating.initial_integral"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentIntegral.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E083"
+      ],
+      "claim_ids": [
+        "EV-CL066"
+      ],
+      "scope": "Bilans pondérés de C et D par unité d’angle et de hauteur, dérivées relatives, intégrabilité temporelle et écart exact depuis l’état initial commun sur [0,1/32].",
+      "declarations": [
+        "EnincaVortex.LatentRotating.annular_balance"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E084"
+      ],
+      "claim_ids": [
+        "EV-CL067"
+      ],
+      "scope": "Dénominateur strictement positif. d₀>0, s≥0.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.den_pos"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E084"
+      ],
+      "claim_ids": [
+        "EV-CL067"
+      ],
+      "scope": "Régularité jointe de U,V,W,P au point (t,x,y,z), axe inclus. d₀>0.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.smooth_fields"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E084"
+      ],
+      "claim_ids": [
+        "EV-CL067"
+      ],
+      "scope": "Égalité entre la pression codée avec KB/2 et la forme de B1. Identité réelle avec inverse totalisé. Interprétation classique pour D≠0.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.pressure_formula"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E085"
+      ],
+      "claim_ids": [
+        "EV-CL068"
+      ],
+      "scope": "Dérivée temporelle effective de d. a,d₀,t réels.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.width_deriv"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E085"
+      ],
+      "claim_ids": [
+        "EV-CL068"
+      ],
+      "scope": "Dérivées effectives de B en t et s. d₀>0, s≥0.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.profile_deriv"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E085"
+      ],
+      "claim_ids": [
+        "EV-CL068"
+      ],
+      "scope": "Équation de transport de B exprimée avec deriv. d₀>0, s≥0.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.transport"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E085"
+      ],
+      "claim_ids": [
+        "EV-CL068"
+      ],
+      "scope": "Dérivées de B(t,x²+y²) en x et y. d₀>0.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.planar_deriv"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E085"
+      ],
+      "claim_ids": [
+        "EV-CL068"
+      ],
+      "scope": "Douze dérivées des trois composantes de vitesse en t,x,y,z. d₀>0.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.velocity_deriv"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E085"
+      ],
+      "claim_ids": [
+        "EV-CL068"
+      ],
+      "scope": "Trois composantes du gradient spatial de P. d₀>0.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.pressure_deriv"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E086"
+      ],
+      "claim_ids": [
+        "EV-CL069"
+      ],
+      "scope": "Divergence nulle et trois composantes de la quantité de mouvement instationnaire. d₀>0. Identités pour ρ constant réel, interprétation physique pour ρ>0.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.euler"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E086"
+      ],
+      "claim_ids": [
+        "EV-CL069"
+      ],
+      "scope": "Composante axiale du rotationnel calculée par dérivation. d₀>0, K quelconque.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.curl_formula"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E086"
+      ],
+      "claim_ids": [
+        "EV-CL069"
+      ],
+      "scope": "Sur l’axe, U=V=0 et vorticité axiale égale à 2K/d et non nulle. d₀>0, K≠0.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.axis_rotation"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E087"
+      ],
+      "claim_ids": [
+        "EV-CL070"
+      ],
+      "scope": "Composantes radiale et tangentielle au côté, sans conclusion de signe isolée. R>0, x²+y²=R². Quotients classiques pour D≠0.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.side_trace"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E087"
+      ],
+      "claim_ids": [
+        "EV-CL070"
+      ],
+      "scope": "Valeurs explicites de la vitesse et de la pression initiales. Identités totalisées à t=0, lecture classique pour s+d₀≠0.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.initial_data"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E088"
+      ],
+      "claim_ids": [
+        "EV-CL071"
+      ],
+      "scope": "K=0 supprime la rotation axiale, a=0 supprime les vitesses normales et d₀=0 annule D sur l’axe. d₀>0 dans les deux premiers tests. Le dernier évalue séparément d(a,0,t).",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.limits"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CoreAdmission.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E089"
+      ],
+      "claim_ids": [
+        "EV-CL072"
+      ],
+      "scope": "Même témoin sur le cylindre fermé, régularité, Euler, rotation, traces, signes des flux massiques surfaciques et initialisation. a,d₀,ρ,R,H,T>0, K≠0, p₀ réel. Fluide sec incompressible, viscosité et force nulles, sol glissant.",
+      "declarations": [
+        "EnincaVortex.CoreAdmission.cylinder_certificate"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E090"
+      ],
+      "claim_ids": [
+        "EV-CL073"
+      ],
+      "scope": "Solution explicite de la cinétique et valeur initiale, κ et t réels.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.kinetics"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E090"
+      ],
+      "claim_ids": [
+        "EV-CL073"
+      ],
+      "scope": "Bornes du liquide et de la vapeur, somme des fractions, signe du taux pour κ > 0 et écart à la valeur initiale pour κ,t > 0. κ,t ≥ 0.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.fractions"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E091"
+      ],
+      "claim_ids": [
+        "EV-CL074"
+      ],
+      "scope": "Données initiales du témoin et égalités de température, pression et énergie pour tout κ,a.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.initial"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E091"
+      ],
+      "claim_ids": [
+        "EV-CL074"
+      ],
+      "scope": "Températures ≥ 3/2 et différence de pression pour κ ≥ 0 sur J × A.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.thermal_domain"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E091"
+      ],
+      "claim_ids": [
+        "EV-CL074"
+      ],
+      "scope": "Positions, vitesses normales et flux aux deux parois, différence de pression. Témoin pour tout κ,t.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.walls"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E092"
+      ],
+      "claim_ids": [
+        "EV-CL075"
+      ],
+      "scope": "Profil du témoin sur A pour tout t, dérivabilité, rayon positif, paroi intérieure, jacobien et moment.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.profile"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E092"
+      ],
+      "claim_ids": [
+        "EV-CL075"
+      ],
+      "scope": "Dérivées scalaires, conservation du moment, gradient de pression, accélérations cylindriques −a et 0, vorticité axiale 2. a > 0, b,κ,t réels.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.motion"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E093"
+      ],
+      "claim_ids": [
+        "EV-CL076"
+      ],
+      "scope": "R dérivable sur A et R R′ = a. La différence R² − a² est constante sur A, sans condition de bord.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.square_offset"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E093"
+      ],
+      "claim_ids": [
+        "EV-CL076"
+      ],
+      "scope": "Un profil positif dérivable avec R R′ = a, R(1) = 1 et RV = a² donne R = V = a sur A.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.rigid"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E093"
+      ],
+      "claim_ids": [
+        "EV-CL076"
+      ],
+      "scope": "Deux profils satisfaisant Profile sur A ont les mêmes rayons et vitesses tangentielles absolues à étiquette commune.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.pair_rigidity"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E094"
+      ],
+      "claim_ids": [
+        "EV-CL077"
+      ],
+      "scope": "Flux nul et dérivée spatiale nulle du témoin, dérivées temporelles de T et E, écart local. Identité algébrique pour paramètres réels, interprétation seulement sur A.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.local_balance"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E095"
+      ],
+      "claim_ids": [
+        "EV-CL078"
+      ],
+      "scope": "Intégrale de a c sur [1,2] pour c réel constant.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.annular_weight"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E095"
+      ],
+      "claim_ids": [
+        "EV-CL078"
+      ],
+      "scope": "Intégrabilité de a E, dérivée relative et variation de I_b pour b et κ réels, t dans J. Application de EV-L175.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.transport"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E095"
+      ],
+      "claim_ids": [
+        "EV-CL078"
+      ],
+      "scope": "État énergétique initial commun, dérivées relatives, variations et écart des intégrales du témoin. κ réel, t dans J.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.balance"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E090",
+        "EV-E091",
+        "EV-E095"
+      ],
+      "claim_ids": [
+        "EV-CL073",
+        "EV-CL074",
+        "EV-CL078"
+      ],
+      "scope": "À κ nul, conversion nulle, mêmes températures et intégrales énergétiques pour t dans J.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.degenerate"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E092",
+        "EV-E093"
+      ],
+      "claim_ids": [
+        "EV-CL075",
+        "EV-CL076"
+      ],
+      "scope": "Pour toute Solution de S2 avec données et parois P4, intégrer en temps la dérivée de RV pour retrouver Profile sur A à chaque t dans J.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.solution_profile"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E090",
+        "EV-E091",
+        "EV-E092",
+        "EV-E094"
+      ],
+      "claim_ids": [
+        "EV-CL073",
+        "EV-CL074",
+        "EV-CL075",
+        "EV-CL077"
+      ],
+      "scope": "Solution explicite pour b = 0 ou 1 et κ ≥ 0, avec données initiales, parois, équations du mouvement et bilan local sur J × A.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.witness"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/LatentFixed.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E090",
+        "EV-E091",
+        "EV-E092",
+        "EV-E093",
+        "EV-E094",
+        "EV-E095"
+      ],
+      "claim_ids": [
+        "EV-CL073",
+        "EV-CL074",
+        "EV-CL075",
+        "EV-CL076",
+        "EV-CL077",
+        "EV-CL078"
+      ],
+      "scope": "κ dans [0,1]. Deux solutions explicites, cinétique, rotation, bilans et écarts stricts de pression et énergie si κ,t > 0 pour le témoin. Égalité des vitesses absolues pour toute paire de solutions sur J × A.",
+      "declarations": [
+        "EnincaVortex.LatentFixed.certificate"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E096"
+      ],
+      "claim_ids": [
+        "EV-CL079"
+      ],
+      "scope": "X(t)=x, Y(t)=y, Z(t)=H. Réels, égalité algébrique avec les opérations totales de Lean.",
+      "declarations": [
+        "EnincaVortex.CorePath.terminal"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E096"
+      ],
+      "claim_ids": [
+        "EV-CL079"
+      ],
+      "scope": "X²+Y²=s exp(2a(t−u)). Réels, égalité algébrique avec les opérations totales de Lean.",
+      "declarations": [
+        "EnincaVortex.CorePath.radius"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E096"
+      ],
+      "claim_ids": [
+        "EV-CL079"
+      ],
+      "scope": "B(u,S(u))=B(t,s) exp(2a(u−t)). Réels, égalité algébrique avec les opérations totales de Lean.",
+      "declarations": [
+        "EnincaVortex.CorePath.profile"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E096"
+      ],
+      "claim_ids": [
+        "EV-CL079"
+      ],
+      "scope": "θ′(u)=B(u,S(u)). a>0, s réel. Lecture classique pour d₀>0 et s≥0.",
+      "declarations": [
+        "EnincaVortex.CorePath.angular_rate"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E096"
+      ],
+      "claim_ids": [
+        "EV-CL079"
+      ],
+      "scope": "Les trois dérivées cartésiennes vérifient Tracks au temps u. a>0. Lecture classique pour d₀>0.",
+      "declarations": [
+        "EnincaVortex.CorePath.motion"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E097"
+      ],
+      "claim_ids": [
+        "EV-CL080"
+      ],
+      "scope": "F(u)=0 par facteur intégrant. u∈[v,t], F(t)=0, F′=cF sur [v,t], c réel constant.",
+      "declarations": [
+        "EnincaVortex.CorePath.zero_final"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E097"
+      ],
+      "claim_ids": [
+        "EV-CL080"
+      ],
+      "scope": "(f²+g²)′=−2a(f²+g²) au point u. Tracks au point u.",
+      "declarations": [
+        "EnincaVortex.CorePath.norm_rate"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E097"
+      ],
+      "claim_ids": [
+        "EV-CL080"
+      ],
+      "scope": "Égalité des trois coordonnées en u. u∈[v,t], deux triplets Tracks sur [v,t], égaux en t.",
+      "declarations": [
+        "EnincaVortex.CorePath.unique_track"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E097"
+      ],
+      "claim_ids": [
+        "EV-CL080"
+      ],
+      "scope": "Identification avec X,Y,Z en u. a>0, u∈[v,t], Tracks sur [v,t], valeur terminale (x,y,H).",
+      "declarations": [
+        "EnincaVortex.CorePath.unique_from_top"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E098"
+      ],
+      "claim_ids": [
+        "EV-CL081"
+      ],
+      "scope": "S strictement décroissant sur ℝ. a>0, s>0.",
+      "declarations": [
+        "EnincaVortex.CorePath.shrink"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E098"
+      ],
+      "claim_ids": [
+        "EV-CL081"
+      ],
+      "scope": "Appartenance au cylindre, Z>0 et Z=H exp(−2a(t−u)). a,H>0, 0≤v≤u≤t≤T, S(v)≤R².",
+      "declarations": [
+        "EnincaVortex.CorePath.segment"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E098"
+      ],
+      "claim_ids": [
+        "EV-CL081"
+      ],
+      "scope": "Critère nécessaire et suffisant q≤R² pour le segment initial avec Z>0. a,H>0, 0≤t≤T.",
+      "declarations": [
+        "EnincaVortex.CorePath.initial_iff"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E098"
+      ],
+      "claim_ids": [
+        "EV-CL081"
+      ],
+      "scope": "τ=0 et S(u)=R² exactement pour u=0. a,R>0, q=R².",
+      "declarations": [
+        "EnincaVortex.CorePath.corner"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E098"
+      ],
+      "claim_ids": [
+        "EV-CL081"
+      ],
+      "scope": "q>R² équivaut à s>0, 0<τ≤t, contact unique en τ et S(u)≤R² exactement pour τ≤u. a,R>0 et s≤R².",
+      "declarations": [
+        "EnincaVortex.CorePath.lateral"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E098"
+      ],
+      "claim_ids": [
+        "EV-CL081"
+      ],
+      "scope": "q>R² et τ=t au bord supérieur. a,R,t>0, s=R².",
+      "declarations": [
+        "EnincaVortex.CorePath.rim"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E098"
+      ],
+      "claim_ids": [
+        "EV-CL081"
+      ],
+      "scope": "0<Z(u)<H. a,H>0 et u<t.",
+      "declarations": [
+        "EnincaVortex.CorePath.before_top"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E099"
+      ],
+      "claim_ids": [
+        "EV-CL082"
+      ],
+      "scope": "xV−yU=s B(t,s). Réels, égalité algébrique avec les opérations totales de Lean.",
+      "declarations": [
+        "EnincaVortex.CorePath.moment_formula"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E099"
+      ],
+      "claim_ids": [
+        "EV-CL082"
+      ],
+      "scope": "Moment cartésien de la courbe au temps u égal au moment terminal. Réels, égalité algébrique avec les opérations totales de Lean.",
+      "declarations": [
+        "EnincaVortex.CorePath.conserved"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E099"
+      ],
+      "claim_ids": [
+        "EV-CL082"
+      ],
+      "scope": "Moment terminal égal à qK/(q+d(u)). S(u)=q. Lecture classique pour d₀>0.",
+      "declarations": [
+        "EnincaVortex.CorePath.origin_value"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E099"
+      ],
+      "claim_ids": [
+        "EV-CL082"
+      ],
+      "scope": "X=Y=0, moment nul et vorticité axiale non nulle. x=y=0, d₀>0, K≠0.",
+      "declarations": [
+        "EnincaVortex.CorePath.axis"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E099"
+      ],
+      "claim_ids": [
+        "EV-CL082"
+      ],
+      "scope": "S(u)>0 et moment non nul. s>0, d₀>0, K≠0.",
+      "declarations": [
+        "EnincaVortex.CorePath.off_axis"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E099"
+      ],
+      "claim_ids": [
+        "EV-CL082"
+      ],
+      "scope": "r=√S>0 et r fois la composante tangentielle est le moment terminal. s>0. Lecture classique pour d₀>0.",
+      "declarations": [
+        "EnincaVortex.CorePath.polar_transport"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E099"
+      ],
+      "claim_ids": [
+        "EV-CL082"
+      ],
+      "scope": "s=0 si et seulement si x=y=0. x,y réels.",
+      "declarations": [
+        "EnincaVortex.CorePath.zero_radius"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E100"
+      ],
+      "claim_ids": [
+        "EV-CL083"
+      ],
+      "scope": "Sur [v,t], cylindre, Z>0, Euler, vorticité non nulle, dérivées de trajectoire et conservation. a,d₀,ρ,R,H,T>0, K≠0, 0≤v, t≤T, S(v)≤R². Segment non vide si v≤t.",
+      "declarations": [
+        "EnincaVortex.CorePath.passage"
+      ]
+    },
+    {
+      "file": "lean/EnincaVortex/CorePath.lean",
+      "program_id": "enincavortex",
+      "pages": [],
+      "equation_ids": [
+        "EV-E100"
+      ],
+      "claim_ids": [
+        "EV-CL083"
+      ],
+      "scope": "Classification du disque, données initiales ou entrée latérale, moment à la source et Passage. a,d₀,ρ,R,H,T>0, K≠0, p₀ réel, 0≤t≤T, s=x²+y²≤R². Euler sec incompressible sans viscosité ni force, sol glissant.",
+      "declarations": [
+        "EnincaVortex.CorePath.provenance"
+      ]
     }
   ],
   "scope_note": "Only the precise Lean declarations are kernel-checked; equation references are contextual and do not certify every statement in the referenced source."

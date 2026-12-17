@@ -1,25 +1,25 @@
 # Verified Lean Research
 
-**1239 theorems · 181 modules · 14 research areas**
+**1316 theorems · 186 modules · 14 research areas**
 
 [Français](README.fr.md) · [Verification report](verification/latest.json) · [Timestamp evidence](timestamps/README.md) · [Citation](CITATION.cff)
 
 A versioned collection of mathematical statements and proofs developed in
 Pascal Montmory’s research projects. Each published theorem was recompiled with
-Lean 4.8.0 and audited for its axiom dependencies on **12 December 2026**.
+Lean 4.8.0 and audited for its axiom dependencies on **17 December 2026**.
 
 The statements, domains and hypotheses in the Lean sources define the exact
 scope of each result. Formal verification alone does not establish physical
 validity, experimental confirmation, financial profitability or originality.
 
-**16 December 2026 supplement** — [Twenty-seven additional Lean theorems on expected and worst-case costs, cost transfer, logarithmic growth and optimal bounds](docs/ecdlp-obstructions.md) have a [separate verification report](supplements/ecdlp/verification/latest.json). They are outside the 1,239-theorem snapshot.
+**16 December 2026 supplement** — [Twenty-seven additional Lean theorems on expected and worst-case costs, cost transfer, logarithmic growth and optimal bounds](docs/ecdlp-obstructions.md) have a [separate verification report](supplements/ecdlp/verification/latest.json). They are outside the main collection.
 
 ## Verification status
 
 | Check | Result and evidence |
 | --- | --- |
-| Project compilation | **181 / 181 modules passed**, in a fresh build directory — [log](verification/build.log) |
-| Theorem audit | **1239 / 1239 passed** — [axiom reports](verification/axioms.txt) |
+| Project compilation | **186 / 186 modules passed**, in a fresh build directory — [log](verification/build.log) |
+| Theorem audit | **1316 / 1316 passed** — [axiom reports](verification/axioms.txt) |
 | Allowed axioms | Only `propext`, `Classical.choice` and `Quot.sound` |
 | Lean | `4.8.0`, compiler commit `df668f00e6c0` |
 | Mathlib | Pinned to `b5eba595428809e96f3ed113bc7ba776c5f801ac` |
@@ -37,7 +37,7 @@ source hashes, dependency revisions, compiler identity and per-theorem axioms.
 | Schwarzschild–Hilbert | 77 | [Statements and sources](docs/schwarzschild-hilbert.md) |
 | EnincaMath | 52 | [Statements and sources](docs/enincamath.md) |
 | EnincaFinance | 54 | [Statements and sources](docs/eninca-finance.md) |
-| EnincaVortex | 168 | [Statements and sources](docs/enincavortex.md) |
+| EnincaVortex | 245 | [Statements and sources](docs/enincavortex.md) |
 | Open contributions | 1 | [Statements and sources](docs/open-contributions.md) |
 | Arithmetic series — Montmory/Riemann research | 30 | [Statements and sources](docs/montmory-riemann.md) |
 | Spectral certificates | 25 | [Statements and sources](docs/spectral-transfer.md) |
@@ -58,6 +58,10 @@ Every project page now displays its main equations in mathematical notation, wit
 **Research supplement** · [Circulation, latent heat and saturation](supplements/enincavortex/README.md) includes 143 separately checked Lean statements across six studies. These counts are separate from the tagged collection.
 
 [Inlet vortex models, equations and Lean checks](supplements/enincavortex/coupled/README.md) · [One-page summary in French](supplements/enincavortex/coupled/ami-1.pdf). Independent research supplement.
+
+## Vortex boundary conditions
+
+The [77 additional results](docs/enincavortex.md) include a moving-boundary comparison with unequal tangential speeds and a fixed-wall model with equal tangential speeds despite differences in energy and pressure. The two models have different assumptions.
 
 ## Jeans time and vortex models
 
@@ -103,7 +107,7 @@ Lean or all of Mathlib from scratch. See the [offline procedure and trust scope]
 
 ## Securaw, OpenTimestamps and Bitcoin
 
-The [release manifest](timestamps/releases/v2026.12.12/manifest.json) has an [OpenTimestamps receipt](timestamps/releases/v2026.12.12/manifest.json.ots). Bitcoin confirmation requires separate verification.
+The [release manifest](timestamps/releases/v2026.12.17/manifest.json) has an [OpenTimestamps receipt](timestamps/releases/v2026.12.17/manifest.json.ots). Bitcoin confirmation requires separate verification.
 
 Existing manifests, certificates and `.ots` receipts are preserved with their
 original bytes. Their correspondence with the public files is independently
@@ -117,7 +121,7 @@ and Mempool on 9 December 2026.
 
 For the batch, OTS commits to the **TimeChain block hash**. The association between
 that block and the scientific manifest is attested by Securaw. It is not a direct
-OTS commitment to the manifest. The additional 699 theorems are not covered by
+OTS commitment to the manifest. The additional 776 theorems are not covered by
 that historical batch.
 
 The [evidence index and verification instructions](timestamps/README.md) state
@@ -148,10 +152,10 @@ for Markdown source copies, third-party material and historical records.
 
 [Source provenance](provenance/source-files.json) records imported revisions and
 file hashes. Historical Git dates are metadata, not independent public timestamp
-attestations. The initial archive was published on 9 December 2026; this snapshot is dated 12 December 2026 without backdating.
+attestations. The initial archive was published on 9 December 2026; this snapshot is dated 17 December 2026 without backdating.
 
 Use [CITATION.cff](CITATION.cff) and include the version or commit consulted when
-citing a result. This snapshot is tagged `v2026.12.12`; the initial snapshot remains at `v2026.12.09`.
+citing a result. This snapshot is tagged `v2026.12.17`; the initial snapshot remains at `v2026.12.09`.
 See [CONTRIBUTING.md](CONTRIBUTING.md) for proof and documentation requirements.
 
 | Directory | Contents |

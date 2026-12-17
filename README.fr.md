@@ -2,18 +2,18 @@
 
 [English](README.md) · [Reçu de vérification](verification/latest.json) · [Horodatages](timestamps/README.md) · [Citation](CITATION.cff)
 
-Publication : **Pascal Montmory** · instantané du **12 décembre 2026**.
+Publication : **Pascal Montmory** · instantané du **17 décembre 2026**.
 
 Cette collection réunit les énoncés formels, leurs preuves, leurs hypothèses,
 les références de portée et les contrôles reproductibles de nos recherches.
-Elle contient **1239 théorèmes dans 181 modules**, avec Lean **4.8.0** et Mathlib
+Elle contient **1316 théorèmes dans 186 modules**, avec Lean **4.8.0** et Mathlib
 fixé au commit `b5eba595428809e96f3ed113bc7ba776c5f801ac`.
 
 Le contrôle formel atteste chaque énoncé **sous ses hypothèses explicites**.
 Il ne certifie pas à lui seul une théorie physique, une transcription de publication,
 une découverte originale, un résultat expérimental ou une rentabilité financière.
 
-**Complément du 16 décembre 2026** — [Vingt-sept théorèmes Lean sur le coût moyen et le pire cas, les transferts de coût, les taux de croissance et les bornes optimales](docs/ecdlp-obstructions.md) ont un [reçu distinct](supplements/ecdlp/verification/latest.json). Ils sont comptés séparément des 1 239 théorèmes du 12 décembre.
+**Complément du 16 décembre 2026** — [Vingt-sept théorèmes Lean sur le coût moyen et le pire cas, les transferts de coût, les taux de croissance et les bornes optimales](docs/ecdlp-obstructions.md) ont un [reçu distinct](supplements/ecdlp/verification/latest.json). Ils sont comptés séparément des 1 239 théorèmes du 12 déc..
 
 ## Collection
 
@@ -23,7 +23,7 @@ une découverte originale, un résultat expérimental ou une rentabilité financ
 | Schwarzschild–Hilbert | 77 | [Lire](docs/schwarzschild-hilbert.md) |
 | EnincaMath | 52 | [Lire](docs/enincamath.md) |
 | EnincaFinance | 54 | [Lire](docs/eninca-finance.md) |
-| EnincaVortex | 168 | [Lire](docs/enincavortex.md) |
+| EnincaVortex | 245 | [Lire](docs/enincavortex.md) |
 | Contributions ouvertes | 1 | [Lire](docs/open-contributions.md) |
 | Séries arithmétiques — dossier Montmory/Riemann | 30 | [Lire](docs/montmory-riemann.md) |
 | Certificats spectraux | 25 | [Lire](docs/spectral-transfer.md) |
@@ -41,6 +41,10 @@ Les définitions et lemmes auxiliaires nécessaires sont inclus dans les sources
 Chaque page de projet présente les équations principales en notation mathématique, leurs hypothèses et les liens vers les preuves. Les catalogues complets restent accessibles dans les volets dépliables. [Chaque dossier de preuves dispose d'un guide Markdown et chaque fichier Lean d'un compagnon Markdown intégral](lean/README.md) : les énoncés et les preuves peuvent être relus sans ouvrir de `.lean`. Le [vérificateur](scripts/README.md), les [journaux et le reçu](verification/README.md) sont également lisibles en Markdown. Voir [la fidélité des énoncés, les témoins et les limites des contrôles](docs/proof-scope.md).
 
 **Supplément de recherche** · [Circulation, chaleur latente et saturation](supplements/enincavortex/README.md) rassemble 143 énoncés Lean vérifiés séparément dans six études. Les effectifs de la version étiquetée restent inchangés.
+
+## Vortex et conditions aux frontières
+
+Les [77 énoncés supplémentaires](docs/enincavortex.md) comparent notamment deux modèles. Les vitesses tangentielles diffèrent à frontières mobiles. À parois fixes, la classe étudiée permet un écart de pression et d’énergie avec des vitesses tangentielles égales. Les deux constructions reposent sur des hypothèses différentes.
 
 ## Temps de Jeans et modèles de vortex
 
@@ -68,7 +72,7 @@ La version du 10 décembre ajoute 39 déclarations Janus intégrées au laborato
 
 ## Vérification
 
-**Contrôle réussi le 12 décembre 2026 : 181 modules recompilés et 1239 théorèmes audités.**
+**Contrôle réussi le 17 décembre 2026 : 186 modules recompilés et 1316 théorèmes audités.**
 
 Le [reçu complet](verification/latest.json) indique les heures, les modules
 recompilés, les empreintes des sources, les versions et les axiomes de chaque
@@ -98,7 +102,7 @@ Une [procédure hors ligne](docs/reproduction.md) est également fournie.
 
 ## Securaw, OpenTimestamps et Bitcoin
 
-Les [empreintes de cette version](timestamps/releases/v2026.12.12/manifest.json) disposent d’un [reçu OpenTimestamps](timestamps/releases/v2026.12.12/manifest.json.ots). La confirmation Bitcoin est à vérifier séparément.
+Les [empreintes de cette version](timestamps/releases/v2026.12.17/manifest.json) disposent d’un [reçu OpenTimestamps](timestamps/releases/v2026.12.17/manifest.json.ots). La confirmation Bitcoin est à vérifier séparément.
 
 Les [preuves d’horodatage disponibles](timestamps/README.md) sont jointes avec
 leurs manifestes originaux, reçus `.ots`, certificats et correspondances
@@ -125,7 +129,7 @@ ait été démontrée.
 Les [empreintes et métadonnées des sources](provenance/source-files.json)
 identifient les versions importées. Les dates historiques copiées de Git sont
 des métadonnées locales, pas des attestations publiques indépendantes.
-La publication initiale date du 9 décembre 2026 ; cet instantané est daté du 12 décembre 2026, sans rétrodatation.
+La publication initiale date du 9 décembre 2026 ; cet instantané est daté du 17 décembre 2026, sans rétrodatation.
 
 Les crédits et limites sont précisés dans [ATTRIBUTION.md](ATTRIBUTION.md).
 Le code original est sous [Apache-2.0](LICENSE), et la documentation originale
@@ -134,7 +138,7 @@ précise le traitement des copies Markdown, contenus tiers et pièces historique
 Les dépôts de recherche privés et leurs historiques opérationnels ne sont pas
 nécessaires pour reproduire les preuves publiées.
 
-Cette version porte le tag `v2026.12.12`. La version initiale reste identifiée par `v2026.12.09`.
+Cette version porte le tag `v2026.12.17`. La version initiale reste identifiée par `v2026.12.09`.
 Pour citer un résultat, utiliser [CITATION.cff](CITATION.cff) en précisant la version
 ou le commit consulté. Les [consignes de contribution](CONTRIBUTING.md) décrivent
 les exigences de preuve, de documentation et de conservation des pièces historiques.
