@@ -4,6 +4,8 @@ Ces pièces horodatent des contenus précis. Elles sont distinctes du contrôle 
 
 ## ECDLP · 44 théorèmes au 16 décembre 2026
 
+**Confirmation Bitcoin du manifeste des 44 théorèmes** · [Reçu enrichi](releases/ecdlp-2866287/bitcoin/manifest.json.ots) · [Blocs vérifiés](releases/ecdlp-2866287/bitcoin/manifest-verification.json) · 980475, 980494. [Reçu du bloc TimeChain](releases/ecdlp-2866287/bitcoin/timechain-block.ots) · [Contrôle](releases/ecdlp-2866287/bitcoin/timechain-block.json).
+
 Le [manifeste](releases/ecdlp-2866287/manifest.json) fixe 38 fichiers de
 la [révision 2866287](https://github.com/pascalMontmory/lean-verified-research/tree/286628795789b1c82ffa25890097d7aeac23d00a)
 et identifie 17 déclarations du corpus initial et 27 du complément. Depuis
