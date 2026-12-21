@@ -1,8 +1,12 @@
 # Positive radial minima of three exponentials
 
-**Pascal Montmory · Research note · 21 December 2026 · v1.0**
+**Pascal Montmory · Research note · 21 December 2026 · v1.1**
 
 [Read the three-page PDF](positive-radial-minima.pdf) · [LaTeX source](note.tex) · [Symbolic checks](check.py)
+
+**[Original interpolation argument · Argument d’origine en français](origin/)**
+
+Equations (4) and (5) adapt Section 3 of Pascal Montmory’s working note *Stabiliser simultanément un couplage et un vide positif*, dated 20 September 2026. The general stability interval, the curvature parametrization and the comparison with Eq. (4.23) were developed on 21 December 2026. The date on the manuscript does not establish public priority.
 
 When can three decaying exponentials of alternating sign produce a positive local minimum? Two weighted geometric means give sharp thresholds for arbitrary distinct positive slopes. A third quantity, the ratio of curvature to energy at the minimum, parametrizes the entire allowed interval in a fixed coordinate.
 

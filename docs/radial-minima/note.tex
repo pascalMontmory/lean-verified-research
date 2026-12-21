@@ -11,7 +11,7 @@
 \pagestyle{fancy}\fancyhf{}
 \lhead{\small\sffamily\color{sea} MATHEMATICAL PHYSICS\quad /\quad RESEARCH NOTE}
 \rhead{\small\sffamily P. Montmory}
-\lfoot{\small\sffamily 21 December 2026\quad $\cdot$\quad Version 1.0}
+\lfoot{\small\sffamily 21 December 2026\quad $\cdot$\quad Version 1.1}
 \rfoot{\small\sffamily\thepage\ / 3}
 \renewcommand{\headrulewidth}{0.3pt}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
@@ -56,6 +56,8 @@ since the two weighted arguments agree at $s=\log(vq/(up))/(c-a)$. Now
 The derivative has two simple zeros precisely when $\R<\D$. Its signs are then $-,+,-$. The first zero is the minimum. Its value is positive precisely when $U$ is positive everywhere, by monotonicity on the three intervals and the positive tail. The first identity gives exactly $\R>1$. At $\R=\D$ the derivative only touches zero.\hfill$\square$
 \newpage
 \head{2\quad Recovering the shape from local data}
+\textbf{Origin of the interpolation.} Equations (4)--(5) restate the construction in P. Montmory, \href{https://github.com/pascalMontmory/lean-verified-research/tree/main/docs/radial-minima/origin}{\textit{Stabiliser simultanément un couplage et un vide positif}}, Sec.~3 (working note dated 20 September 2026). The invariant criterion and the application to [1] were developed in December 2026.
+
 Prescribe a position $S$, an energy $E>0$ and a coordinate curvature $K>0$. Write $(a_1,a_2,a_3)=(a,b,c)$ and let $X_i$ denote the signed contributions to $U(S)$ in (1). The conditions on the value and first two derivatives are
 \begin{equation}
  \sum_i X_i=E,\qquad \sum_i a_iX_i=0,\qquad \sum_i a_i^2X_i=K.
@@ -89,7 +91,7 @@ Take $(a,b,c)=h(n,n+1,n+2)$, where $h,n>0$, and $x=e^{-hs}$. Then $U=x^n(A-Bx+Cx
 The width is exactly $1/[4n(n+2)]$. The upper endpoint corresponds to vanishing curvature at fixed positive energy. At the lower endpoint the finite minimum has zero energy for finite positive coefficients. Equation (9) describes the approach from inside the window, where $t$ is defined.
 
 \textbf{Coordinate dependence.} Under $s'=\lambda s$, $\lambda>0$, both $t$ and $ac$ scale by $\lambda^{-2}$. The fraction in (9) is invariant. Computing a physical mass would additionally require the field-space kinetic metric.
-\textbf{Exact example.} Set $(a,b,c)=(1,2,3)$ and $(A,B,C)=(6,9,4)$. Then $S=0$, $E=1$ and $K=6$, so (9) gives $r=8/27$. The second stationary point is $s=\log 2$, where $U=5/4$. The barrier height above the minimum is therefore $1/4$.
+\par\textbf{Exact example.} Set $(a,b,c)=(1,2,3)$ and $(A,B,C)=(6,9,4)$. Then $S=0$, $E=1$ and $K=6$, so (9) gives $r=8/27$. The second stationary point is $s=\log 2$, where $U=5/4$. The barrier height above the minimum is therefore $1/4$.
 \newpage
 \head{4\quad The radial slice of De Luca, Silverstein and Torroba}
 In [1, Eqs.~(4.18)--(4.23)] two lengths scale as $\rho^{5/2}$ and five as $\rho$. With metric shears neglected and the wall amplitude set to zero, write $s=\log\rho$ and rename the three positive coefficients $A,B,C$. The reference potential on this slice reads
