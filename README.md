@@ -12,6 +12,8 @@ The statements, domains and hypotheses in the Lean sources define the exact
 scope of each result. Formal verification alone does not establish physical
 validity, experimental confirmation, financial profitability or originality.
 
+**Research note · 21 December 2026** — [Positive radial minima of three exponentials](docs/radial-minima/positive-radial-minima.pdf) · [Source and SymPy checks](docs/radial-minima/). This note is separate from the Lean catalogue.
+
 **16 December 2026 supplement** — [Twenty-seven additional Lean theorems on expected and worst-case costs, cost transfer, logarithmic growth and optimal bounds](docs/ecdlp-obstructions.md) have a [separate verification report](supplements/ecdlp/verification/latest.json). They are outside the main collection.
 
 ## Verification status

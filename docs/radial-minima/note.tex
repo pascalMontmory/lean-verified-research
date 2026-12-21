@@ -1,0 +1,130 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,mathpazo,amsmath,amssymb,microtype,booktabs,fancyhdr,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{152F46}
+\definecolor{sea}{HTML}{006F71}
+\definecolor{warm}{HTML}{A24220}
+\hypersetup{colorlinks,urlcolor=sea,linkcolor=sea,pdftitle={Positive radial minima of three exponentials},pdfauthor={Pascal Montmory},pdfsubject={An exact criterion and a curvature parametrization}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\sffamily\color{sea} MATHEMATICAL PHYSICS\quad /\quad RESEARCH NOTE}
+\rhead{\small\sffamily P. Montmory}
+\lfoot{\small\sffamily 21 December 2026\quad $\cdot$\quad Version 1.0}
+\rfoot{\small\sffamily\thepage\ / 3}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\head}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par\smallskip}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\R}{\mathcal R}
+\newcommand{\D}{\mathcal D}
+\begin{document}
+{\fontsize{20}{25}\selectfont\bfseries\color{ink}Positive radial minima of three exponentials\par}
+{\large\color{sea}An exact criterion and a curvature parametrization\par}
+\medskip
+\textbf{Pascal Montmory}\quad\textit{Independent research note}\par
+\medskip
+\begingroup\small
+\textbf{Abstract.} For a signed sum of three decaying exponentials with distinct positive slopes, we characterize the existence of a positive, nondegenerate local minimum by two sharp inequalities. A single dimensionless coefficient ratio determines the curvature divided by the energy in the chosen coordinate. The proof compares the weighted geometric means associated with the potential and its derivative. For slopes $(18,21,24)$ the criterion recovers the radial window of De Luca, Silverstein and Torroba [1, Eq.~(4.23)]. We also give the inverse map from local data to amplitudes and identify the two different endpoint behaviors.\par
+\endgroup
+\head{1\quad Two thresholds for one minimum}
+Let $s\in\mathbb R$, $0<a<b<c$ and $A,B,C>0$. Consider
+\begin{equation}
+ U(s)=Ae^{-as}-Be^{-bs}+Ce^{-cs}.
+\end{equation}
+Set $p=(b-a)/(c-a)$ and $q=1-p$, so $b=qa+pc$. Define
+\begin{equation}
+ \R=\frac{(A/q)^q(C/p)^p}{B},\qquad \D=\frac{b}{a^q c^p}>1 .
+\end{equation}
+Both ratios are invariant under a translation of $s$ and a common positive rescaling of the amplitudes. The strict inequality follows from weighted AM--GM.
+
+\textbf{Proposition 1.} A point $S$ with $U(S)>0$, $U'(S)=0$ and $U''(S)>0$ exists if and only if
+\begin{equation}
+ \boxed{\quad 1<\R<\D.\quad}
+\end{equation}
+It is unique. A local maximum to its right separates it from the tail $U(s)\to0^+$.
+
+\textit{Proof.} For $u,v>0$ put $F_{u,v}(s)=u e^{(b-a)s}+v e^{-(c-b)s}$. This strictly convex function diverges at both ends. Weighted AM--GM gives
+\[
+ \min_s F_{u,v}(s)=(u/q)^q(v/p)^p,
+\]
+since the two weighted arguments agree at $s=\log(vq/(up))/(c-a)$. Now
+\[
+ e^{bs}U=F_{A,C}-B,\qquad e^{bs}U'=bB-F_{aA,cC}.
+\]
+The derivative has two simple zeros precisely when $\R<\D$. Its signs are then $-,+,-$. The first zero is the minimum. Its value is positive precisely when $U$ is positive everywhere, by monotonicity on the three intervals and the positive tail. The first identity gives exactly $\R>1$. At $\R=\D$ the derivative only touches zero.\hfill$\square$
+\newpage
+\head{2\quad Recovering the shape from local data}
+Prescribe a position $S$, an energy $E>0$ and a coordinate curvature $K>0$. Write $(a_1,a_2,a_3)=(a,b,c)$ and let $X_i$ denote the signed contributions to $U(S)$ in (1). The conditions on the value and first two derivatives are
+\begin{equation}
+ \sum_i X_i=E,\qquad \sum_i a_iX_i=0,\qquad \sum_i a_i^2X_i=K.
+\end{equation}
+For $\{i,j,k\}=\{1,2,3\}$, summing $(a_\ell-a_j)(a_\ell-a_k)X_\ell$ over $\ell$ leaves a single term. Thus the unique solution is
+\begin{equation}
+ X_i=\frac{K+a_ja_k E}{(a_i-a_j)(a_i-a_k)},\qquad
+ (A,B,C)=(e^{aS}X_1,-e^{bS}X_2,e^{cS}X_3).
+\end{equation}
+The alternating signs follow from the denominators. In particular any positive $E,K$ can be realized when all three amplitudes are free.
+
+\textbf{Proposition 2.} Fix the slopes and the coordinate $s$. The map from $t=K/E$ to the invariant $\R$ is a strictly decreasing bijection from $(0,\infty)$ onto $(1,\D)$, given by
+\begin{equation}
+ \R(t)=\frac{(t+bc)^q(t+ab)^p}{t+ac}.
+\end{equation}
+\textit{Proof.} Substitute (5) in (2). The position cancels because $qa+pc=b$. Logarithmic differentiation gives
+\begin{equation}
+ \frac{d\log\R}{dt}
+ =\frac{q}{t+bc}+\frac{p}{t+ab}-\frac{1}{t+ac}
+ =-\frac{(b-a)(c-b)t}{(t+bc)(t+ab)(t+ac)}.
+\end{equation}
+The limits at zero and infinity are respectively $\D$ and $1$.\hfill$\square$
+
+\head{3\quad Equally spaced slopes}
+Take $(a,b,c)=h(n,n+1,n+2)$, where $h,n>0$, and $x=e^{-hs}$. Then $U=x^n(A-Bx+Cx^2)$. With $r=AC/B^2$ we have $\R=2\sqrt r$. Equations (3) and (6) yield
+\begin{align}
+ \frac14 < r &< \frac{(n+1)^2}{4n(n+2)},\\
+ r &= \frac14+\frac{1}{4n(n+2)}
+ \left[1-\left(\frac{t}{t+ac}\right)^2\right].
+\end{align}
+The width is exactly $1/[4n(n+2)]$. The upper endpoint corresponds to vanishing curvature at fixed positive energy. At the lower endpoint the finite minimum has zero energy for finite positive coefficients. Equation (9) describes the approach from inside the window, where $t$ is defined.
+
+\textbf{Coordinate dependence.} Under $s'=\lambda s$, $\lambda>0$, both $t$ and $ac$ scale by $\lambda^{-2}$. The fraction in (9) is invariant. Computing a physical mass would additionally require the field-space kinetic metric.
+\textbf{Exact example.} Set $(a,b,c)=(1,2,3)$ and $(A,B,C)=(6,9,4)$. Then $S=0$, $E=1$ and $K=6$, so (9) gives $r=8/27$. The second stationary point is $s=\log 2$, where $U=5/4$. The barrier height above the minimum is therefore $1/4$.
+\newpage
+\head{4\quad The radial slice of De Luca, Silverstein and Torroba}
+In [1, Eqs.~(4.18)--(4.23)] two lengths scale as $\rho^{5/2}$ and five as $\rho$. With metric shears neglected and the wall amplitude set to zero, write $s=\log\rho$ and rename the three positive coefficients $A,B,C$. The reference potential on this slice reads
+\begin{equation}
+ U=V_{\rm ref}/M_4^2=A\rho^{-18}-B\rho^{-21}+C\rho^{-24}.
+\end{equation}
+Now $h=3$, $n=6$, $ac=432$. The interval in [1, Eq.~(4.23)] and its curvature parametrization are
+\begin{equation}
+ \boxed{\frac14<r<\frac{49}{192}},\qquad
+ r=\frac{49}{192}-\frac1{192}\left(\frac{t}{t+432}\right)^2.
+\end{equation}
+Directly, with $x=\rho^{-3}$, $U_x=x^5(6A-7Bx+8Cx^2)$. The larger root of the quadratic gives the minimum. The discriminant requires $49B^2>192AC$ and positivity there requires $4AC>B^2$, providing a separate check.
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[width=.92\linewidth,height=5.1cm,xmin=0,xmax=1,ymin=.2495,ymax=.2557,
+ xlabel={$z=t/(t+432)$},ylabel={$r=AC/B^2$},axis lines=left,grid=major,grid style={black!10},tick label style={font=\small},ytick={.25,.2526041667,.2552083333},yticklabels={$1/4$,$97/384$,$49/192$},xtick={0,.25,.5,.75,1}]
+\addplot[sea,very thick,domain=0:1,samples=101]{(49-x^2)/192};
+\addplot[only marks,mark=*,mark options={draw=warm,fill=white},mark size=2.3pt] coordinates {(0,.2552083333)(1,.25)};
+\node[anchor=west,font=\footnotesize] at (axis cs:.025,.2539){Extrema merge};
+\node[anchor=east,font=\footnotesize] at (axis cs:.94,.25045){Zero energy};
+\end{axis}
+\end{tikzpicture}\par
+\small\textbf{Figure 1.} The open arc gives all positive radial minima for (10), up to translation and overall normalization. The endpoints are excluded.
+\end{center}
+\textbf{Scope and context.} Three-term stabilization has a long history [2,3]. The weighted threshold is related to the circuit number for polynomials [4]. Here the slopes may be arbitrary positive reals. The calculation does not determine quantized fluxes, control transverse fluctuations or establish a vacuum of M theory. The application follows [1] and makes no priority claim.
+\head{References}
+\begingroup\small\setlength{\parskip}{3pt}
+[1] G. B. De Luca, E. Silverstein and G. Torroba, \textit{A Frontier de Sitter model in M theory}, \arx{2612.30255v1} (2026), Sec.~4.3.
+
+[2] E. Silverstein, \textit{Simple de Sitter Solutions}, \arx{0712.1196} (2007), Sec.~2.
+
+[3] S. S. Haque, G. Shiu, B. Underwood and T. Van Riet, \textit{Minimal Simple de Sitter Solutions}, \arx{0810.5328} (2008).
+
+[4] S. Iliman and T. de Wolff, \textit{Amoebas, Nonnegative Polynomials and Sums of Squares Supported on Circuits}, \arx{1402.0462} (2014).
+\par\medskip\footnotesize
+\textbf{Reproducibility.} \href{https://github.com/pascalMontmory/lean-verified-research/tree/main/docs/radial-minima}{Source and symbolic checks}. AI assistance (OpenAI Codex) was used for derivation, writing and checks. This note is unrefereed and outside the Lean-verified catalogue.
+\endgroup
+\end{document}

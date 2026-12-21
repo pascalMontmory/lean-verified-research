@@ -13,6 +13,8 @@ Le contrôle formel atteste chaque énoncé **sous ses hypothèses explicites**.
 Il ne certifie pas à lui seul une théorie physique, une transcription de publication,
 une découverte originale, un résultat expérimental ou une rentabilité financière.
 
+**Note de recherche · 21 décembre 2026** — [Minima radiaux positifs de trois exponentielles (PDF en anglais)](docs/radial-minima/positive-radial-minima.pdf) · [Source et contrôles SymPy](docs/radial-minima/). Cette note est indépendante du catalogue Lean.
+
 **Complément du 16 décembre 2026** — [Vingt-sept théorèmes Lean sur le coût moyen et le pire cas, les transferts de coût, les taux de croissance et les bornes optimales](docs/ecdlp-obstructions.md) ont un [reçu distinct](supplements/ecdlp/verification/latest.json). Ils sont comptés séparément des 1 239 théorèmes du 12 déc..
 
 ## Collection
