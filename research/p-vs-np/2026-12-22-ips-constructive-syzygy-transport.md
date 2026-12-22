@@ -1,0 +1,66 @@
+# 2026-12-22 — Transport constructif des syzygies et quotient des observations sur les faces
+Statut : démonstrations écrites, tests exacts exécutés, originalité non établie, pas de compilation Lean. Suite directe de 2026-12-22-ips-triangular-lift-barrier.md. Aucune séparation P/NP ou VP/VNP revendiquée.
+
+## Audit et littérature
+Relus sur research/p-vs-np : README.md, docs/complexity.md (62 déclarations), lean/Complexity/DirectionObstruction.lean (cd142f560d90b36500a2729513aeccdc863dcef1), AdaptiveBranchCounterexample.lean (581edc2793977fddac45297f441c8e1f24930e99), TransferEncodingObstructions.lean (187268314042a664080c447f4dc2a140f13afde6), SparseZeroCutoff.lean (c5e8b46b2417942218a5327c97db716f0b132544), diff du commit cee50932184204f31f5347b1e4234f3611c56a98 et notes rank-branching, ips-adic-flattening, ips-triangular-lift-barrier. Les chemins research/p-vs-np/README.md et JOURNAL.md renvoient 404; les notes datées servent ici de journal cumulatif. DirectionObstruction est le contre-exemple cubique, AdaptiveBranchCounterexample concerne les listes de questions sur une branche non prise, les deux derniers modules concernent des échecs de compression bien délimités.
+- Grochow–Pitassi, JACM 2018, https://arxiv.org/abs/1404.3820, §6, lemme 6.1 : l'espace des certificats linéaires est un translaté du module des syzygies. Ce cadre est connu.
+- Stacks Project, lemme 15.31.2, https://stacks.math.columbia.edu/tag/062F : exactitude du complexe de Koszul d'une suite régulière. La partie abstraite du quotient ci-dessous est une application de ce fait classique, pas une découverte d'algèbre commutative.
+- Hakoniemi–Limaye–Tzameret, STOC 2024, ECCC TR24-079 https://eccc.weizmann.ac.il/report/2024/079/ : barrière fonctionnelle pour les instances booléennes.
+- Mêmes auteurs, Hard CNF Instances for Ideal Proof Systems, ECCC TR26-070 (publication 10 mai 2026), https://eccc.weizmann.ac.il/report/2026/070/ et https://arxiv.org/html/2605.04544v1 : interpolation via la structure roABP, non applicable à tous les circuits.
+- Forbes–Shpilka–Volk, STOC 2017, https://eccc.weizmann.ac.il/report/2017/007/ : cadre des preuves naturelles algébriques et lien aux hitting sets succincts. La présente obstruction est différente et ne franchit pas cette barrière.
+Recherches ciblées sur syzygies, Koszul, complexité de leur calcul, appartenance à l'idéal booléen et IPS. Aucun énoncé identique à la construction de transport ci-dessous identifié dans cette recherche limitée. Ne pas revendiquer de priorité.
+
+## Question
+La dernière note établit conditionnellement la difficulté de toute jauge triangulaire; il faut donc prendre le quotient par les syzygies. Peut-on extraire une difficulté en observant chaque coefficient Q_i sur les hyperplans x_i=0 ou 1, même hors du cube et en autorisant des jets joints? La conjecture que toute représentation compacte d'un relèvement doit présenter des données difficiles sur ces faces est réfutée dans le sens précis ci-dessous. On construit non seulement un représentant adapté, mais une transformation explicite de coût polynomial dans le module de Koszul. Ce n'est pas une nouvelle borne par rang, degré ou rareté.
+
+## 1. Théorème de transport (taille seulement, tout corps)
+R=K[x_1,...,x_n], b_i=x_i^2-x_i, I=(b_1,...,b_n). Soient P dans I calculé par un circuit de taille p, et Q=(Q_i) un relèvement exact P=sum_i b_i Q_i, calculé par un circuit multi-sorties de taille s (les entrées comptent). Les portes +,-,* peuvent être réutilisées arbitrairement. Fixer des entiers k_i>=0, et L=sum_i ceil(log2(k_i+1)).
+Il existe un vecteur T, calculable à partir du seul circuit de P et des k_i, de taille O(n*p+n+L), et une matrice alternée H, calculable à partir du circuit de Q, de taille O(n*s+n^2+L), tels que
+    Q'_i = Q_i + sum_j b_j H_ij
+    Q'_i = T_i + B_i Q_i(r)
+    B_i appartient à (b_i^k_i).
+Ici H_ji=-H_ij, H_ii=0 (aussi en caractéristique 2), r=(r_i(x_i)) explicite, et Q' est un relèvement exact de P. La taille de Q' est O(n*p+s+n+L) par la seconde formule, sans matérialiser H. Si le relèvement est donné sous la forme D(X,Z)=sum Z_i Q_i(X), on extrait les n sorties par D(X,e_i), avec un facteur n au plus; les bornes restent polynomiales.
+Conséquence : simultanément pour chaque i, Q'_i congru T_i modulo b_i^k_i, donc tous les jets normaux en x_i d'ordre strictement inférieur à k_i, en x_i=0 ET x_i=1, coïncident avec ceux de T_i, comme polynômes en toutes les autres variables, sans les fixer au cube. Cela inclut les dérivations mixtes dans les autres variables. On parle de représentation compacte des données par T, pas d'un algorithme polynomial pour extraire une liste exponentielle de coefficients.
+
+## 2. Construction division-free
+Poser h(u)=3u^2-2u^3. Les identités exactes
+    h(u)-u=(1-2u)b(u),  b(h(u))=b(u)^2(4b(u)-3)
+sont valables en toute caractéristique. Pour chaque i, itérer h à partir de x_i exactement ell_i=ceil(log2(k_i+1)) fois. Maintenir r_i, B_i, a_i tels que b(r_i)=b_i B_i et x_i-r_i=b_i a_i. Initialement r_i=x_i,B_i=1,a_i=0. Une itération simultanée donne
+    a_new=a-(1-2r)B; B_new=b_i B^2(4b_i B-3); r_new=h(r).
+Alors B_i est divisible par b_i^(2^ell_i-1), donc par b_i^k_i. Coût O(n+L) et aucun inverse de constante, y compris en caractéristiques 2,3.
+
+Pour i=0,...,n, X^(i) désigne le vecteur où les i premières coordonnées ont été remplacées par r_j. Définir l'opérateur (exact, sans division dans le circuit)
+    d_i F = [F(X^(i-1))-F(X^(i))]/b_i.
+Pour chaque porte F on calcule ses deux valeurs F^- et F^+ et d_i F. Les entrées x_i donnent a_i, les autres entrées et constantes zéro pour d_i. Pour un produit uv,
+    d_i(uv)=u^- d_i v+v^+ d_i u.
+Les sommes et différences se propagent linéairement. Le coût est constant par porte et par i, avec conservation du partage. Cela prouve également que d_i F ne dépend pas du choix de circuit pour F, puisque le quotient exact est unique dans R.
+
+Prendre T_i=d_i P. Le télescopage donne P-sum b_i T_i=P(r). En substituant r dans l'identité originale, P(r)=sum b_i B_i Q_i(r). D'où le relèvement Q' annoncé et ses congruences. Cette construction n'est pas une normalisation triangulaire : aucune exigence de multilinéarité n'est faite.
+
+## 3. Transport dans les syzygies, formule explicite
+Pour i<j, poser
+    H_ij=d_i Q_j - B_i d_j Q_i,  H_ji=-H_ij, H_ii=0.
+Vérifions que Q'-Q=H b. Dans d_i P, la contribution du terme j=i est Q_i(X^(i-1))-B_i Q_i(X^(i)). Pour j<i la contribution est b_j B_j d_i Q_j, pour j>i elle est b_j d_i Q_j. Par ailleurs
+    Q_i(X^(i-1))-Q_i(X)=-sum_{j<i} b_j d_j Q_i;
+    B_i[Q_i(r)-Q_i(X^(i))]=-sum_{j>i} b_j B_i d_j Q_i.
+Additionner donne Q'_i-Q_i=sum_j b_j H_ij. Ce calcul est valable même pour n=1 (matrice nulle, relèvement unique), k_i=0, b_i évalué à zéro, et en caractéristique 2. Le coût de toutes les sorties d_i Q_j est O(n*s), puis O(n^2) pour H, les r_i et B_i étant partagés. On a ainsi un transport compact effectivement constructible, et pas seulement l'existence abstraite d'une syzygie potentiellement gigantesque. Il ne prouve PAS qu'une paire quelconque de relèvements compacts soit reliée par une matrice H compacte.
+
+## 4. Classification complète des observations autorisées (sans limite de taille)
+Poser M=direct_sum_i R/(b_i^k_i), J=(b_1^(k_1+1),...,b_n^(k_n+1)). Définir l'application R-linéaire surjective
+    lambda: M -> I/J,   [W] -> [sum b_i W_i].
+Elle est bien définie. Les transformations alternées H agissent par [W] -> [W+H b]. Le quotient de M par ces transformations est exactement I/J.
+Preuve : l'image de chaque H b est dans ker(lambda). Réciproquement, si lambda([W])=0, choisir des représentants et écrire sum b_i W_i=sum b_i^(k_i+1) V_i. Alors S_i=W_i-b_i^k_i V_i satisfait sum b_i S_i=0. Les b_i forment une suite régulière (chaque b_i est monique dans une nouvelle variable, même après quotient par les précédents). L'exactitude de Koszul donne S=H b avec H alternée. Comme [S]=[W], ker(lambda) est exactement l'image annoncée.
+En particulier, pour un P fixé, les vecteurs observables qui se réalisent par un relèvement exact sont précisément la fibre lambda^-1([P]). Pour l'inclusion non triviale, prendre un relèvement existant Q et appliquer l'argument du noyau à W-Q. Cette classification vaut pour les invariants non linéaires des données jointes, pas seulement les invariants linéaires : tout invariant de l'orbite des observations factorise ensemblistement par I/J. Le théorème constructif du §1 fournit un représentant compact T de la fibre, calculé sans utiliser Q. Cela ne borne pas le coût de calcul d'une fonction arbitraire du quotient. En particulier, un invariant exigeant une extraction #P-difficile à partir de T n'est pas exclu par cette seule borne de taille.
+
+## 5. Extension à des définitions de circuits, avec partage
+Ajouter z_1,...,z_m avec axiomes e_j=z_j-g_j(X,z_<j), où les g_j sont des circuits arithmétiques. Le changement de coordonnées w_j=e_j est un automorphisme polynomial triangulaire; son inverse calcule z_j=w_j+g_j(X,z_<j) dans l'ordre, en partageant les portes. Dans les coordonnées (X,w), les générateurs deviennent b_i(X),w_j. Appliquer exactement la construction aux générateurs séparés, en utilisant r(w_j)=0, B(w_j)=0, a(w_j)=1. Les identités des différences et de H restent valables car chaque générateur ne dépend que de sa coordonnée. Revenir aux coordonnées initiales par substitution w_j=e_j.
+Résultat : pour tout relèvement dans (b(X),e), on peut normaliser les coefficients des e_j EN ENTIER à un modèle compact calculé à partir de P et des définitions, et simultanément rendre les corrections des coefficients b_i divisibles par les puissances individuelles b_i^k_i. Les coûts sont polynomiaux en les tailles des circuits, le nombre de variables et L; l'inverse triangulaire n'est pas développé en monômes.
+Si les définitions sont des portes booléennes AND/NOT, les axiomes b(z_j) supplémentaires sont redondants avec des relèvements compacts : b(z_j)=b(g_j)+e_j(z_j+g_j-1), b(uv)=v^2 b(u)+u b(v), b(1-u)=b(u). On peut d'abord transférer leurs coefficients vers (b(X),e) par ces relations explicites, puis appliquer le résultat. Cette première opération est une syzygie de la liste redondante, pas nécessairement une syzygie de Koszul de cette liste. Pas de prétention à une interpolation générale pour Extended Frege.
+
+## 6. Tests effectivement exécutés
+Script Python/SymPy ips_syzygy_transport_check.py, seed 20261222. Quatre cas symboliques sur Z (8 composantes), n=1,2,3 et ordres différents, y compris zéro : divisibilité B_i, identité exacte Q', congruences, formule H vérifiées par développement et division polynomiale. 600 essais de DAG à portes +,-,* (10 portes aléatoires avant les produits b_i Q_i), sur Q et F_2,F_3,F_5,F_7,F_101, n=1..5, 1816 composantes, 825 restrictions à coordonnée booléenne avec k_i>0, 203 ordres supérieurs à 10^9, calculés modulo p sans développement de degré gigantesque. Pour chaque porte, vérifié F^- - F^+=b_i d_iF, même à b_i=0. Pour chaque composante, vérifié Q'-Q=H b et les identités de relèvement. Un exemple symbolique supplémentaire à deux variables booléennes et deux définitions z=xy, t=1-z vérifie le transport dans (b(x),b(y),w,v) et le retour dans les coordonnées originales. Toutes les assertions ont réussi. Ces tests finis ne sont pas des preuves. lean et lake absents, aucune compilation.
+
+## 7. Portée et verrou restant
+Deux mécanismes distincts : classification exacte du quotient, puis transport explicite de circuits par différences divisées, sans invoquer un algorithme général de calcul de syzygies. C'est plus fort que la note adique précédente sur le plan des observations : la linéarité en placeholders est conservée et on couvre des hyperplans entiers hors du cube, pour le coefficient correspondant, avec transport compact dans les syzygies et extension triangulaire. Ne pas confondre avec l'observation de tous les coefficients sur chacun des hyperplans; elle n'est pas couverte.
+La congruence P-sum b_i T_i dans J équivaut à P dans I pour cette construction, car r(a)=a sur le cube, et si P dans I on a la représentation P(r)=sum b_i B_i Q_i(r). La construction de T n'est donc pas un test efficient d'insatisfaisabilité. L'exactification requiert encore Q. Les degrés peuvent croître exponentiellement avec L : le théorème est en taille de circuits, pas une simulation en degré borné. Aucun résultat de relativisation, natural proofs ou algébrisation n'est franchi; même une borne IPS générale impliquerait une séparation VP/VNP, non directement P/NP.
+Le verrou précis restant est la complexité de remplissage : si S est un vecteur de petits circuits vérifiant sum b_i S_i=0, existe-t-il toujours une matrice alternée H de taille polynomiale avec S=H b ? L'exactitude abstraite ne contrôle pas les circuits. Le transport démontré ici ne répond que pour la transformation particulière Q -> Q'. Il serait erroné d'annoncer un algorithme général à partir de la seule formule H. Une tentative de contraction vers un sommet fixe introduit des inverses locaux de 1-x_i ou x_i et requiert de recoller les autres sommets; elle ne donne pas une borne globale. Ce problème de transport entre deux certificats arbitraires est la cible suivante, et non une augmentation des ordres d'observation.
