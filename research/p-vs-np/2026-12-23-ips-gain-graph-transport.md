@@ -8,7 +8,7 @@ Mission et historique relus. Tête de départ f17f3f55208450d670291295316b51699a
 
 Sources recherchées et vérifiées (métadonnées et résumés, non revue exhaustive) :
 - Zaslavsky, Biased Graphs I. Bias, Balance, and Gains, JCTB 47 (1989), 32–52, DOI 10.1016/0095-8956(89)90063-4. Le passage par un arbre et la notion de gain sont classiques.
-- Raz–Shpilka, Deterministic Polynomial Identity Testing in Non-Commutative Models, CCC 2004, pp. 215–222, DOI 10.1109/CCC.2004.1313848 (identité/espaces arrière sur un corps ; la présente question porte sur un anneau cyclique succinct, pas un espace sur un corps).
+- Raz–Shpilka, Deterministic Polynomial Identity Testing in Non-Commutative Models, CCC 2004, pp. 215–222, notice institutionnelle https://collaborate.princeton.edu/en/publications/deterministic-polynomial-identity-testing-in-non-commutative-mode-2/ (identité/espaces arrière sur un corps ; la présente question porte sur un anneau cyclique succinct, pas un espace sur un corps).
 - Giorgi–Grenet–Perret du Cray, On exact division and divisibility testing for sparse polynomials, arXiv:2102.04826 (2021) ; Nahshon–Shpilka, New Bounds on Quotient Polynomials with Applications to Exact Divisibility and Divisibility Testing of Sparse Polynomials, arXiv:2308.03885 (2023). Ici les quotients peuvent être très denses, on demande des circuits et non une liste de monômes.
 - Dutta–Jindal–Pandey–Sinhababu, CCC 2021, DOI 10.4230/LIPIcs.CCC.2021.25, ECCC TR21-072 : borne poly(s,deg(h)), non suffisante pour h=t^N-1 avec N exponentiel.
 - Grochow–Pitassi, FOCS 2014, arXiv:1404.3820, ECCC TR14-052 ; Forbes–Shpilka–Volk, STOC 2017, Theory of Computing 14(18), 2018 ; Aaronson–Wigderson, STOC 2008, DOI 10.1145/1374376.1374481, ECCC TR08-005.
