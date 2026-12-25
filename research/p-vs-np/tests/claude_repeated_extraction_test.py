@@ -80,7 +80,7 @@ for N,c,m,p in [(3,1,5,0b100101),(3,2,7,0b10000011),(3,3,9,0b1000010001),(4,2,7,
                     if z>>j&1:a^=pw[i*N+j]
                 v.append(a)
             count+=1<<(m-rank(v))
-            for w in range(1,1<<c):
+            for w in range(1<<c):
                 a=0
                 for i in range(c):
                     if w>>i&1:a^=v[i]
