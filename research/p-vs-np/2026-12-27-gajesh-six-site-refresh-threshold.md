@@ -1,0 +1,57 @@
+# 27 décembre 2026 — Masses rationnelles à six sites et seuil de croissance pour la restauration du degré
+
+Statut : preuve mathématique écrite du lemme métrique et de l'implication conditionnelle de budget ; tests exacts séparés ; non formalisé en Lean, priorité scientifique non établie. Aucun nouveau minorant inconditionnel. Prose originale CC BY 4.0, script original Apache-2.0 suivant LICENSING.md. Branche research/p-vs-np exclusivement. Parent vérifié : 838c3ecf7f113ede3504ab8041301e38491ade55.
+
+## 1. Difficulté unique : affaiblir l'hypothèse d'expansion pour le bloc de compression
+
+Dans compression.md §§2,5–7 de la soumission exacte Gajesh, une contraction d'énergie par empaquetage de facteur 126/127 est suivie d'une restauration du degré de coût multiplicatif 64(1+2K_*), avec K_*>Gamma/4. On exige des graphes d'ordres arbitrairement grands avec une comparaison Gamma commune. Chercher à rendre cette dernière exigence moins forte, sans modifier la récurrence des ports ni présumer que toute géométrie CAT(0) est admissible au sens des sommes de fils F2.
+
+## 2. Lemme métrique (preuve écrite)
+
+Six sites A,B,C,D,M,N. Demandes AB et CD de masses 1/3 et 1. Sur les paires de fournitures (AC,BC), (AM,BN), (CM,CN), (DM,DN), donner aux deux membres les mêmes masses respectives q=(30,20,59,71)/135. Leur somme pour un membre de chaque paire est 4/3. Dans tout espace CAT(0) :
+
+  AB²/3 + CD² <= (135/71) sum_e q_e d_e².
+
+Preuve : noter U=[C,M]_{2/5}, V=[C,N]_{2/5}, S=50/71. La convexité quadratique donne (30/71)AC²+(20/71)AM² >= S AU²+(12/71)CM², et de même pour B,N,V. En ajoutant les autres fournitures, le membre droit est donc >= S(AU²+BV²)+CM²+CN²+DM²+DN². Soit O le milieu de MN. Les deux inégalités de milieu donnent les quatre derniers termes >=2CO²+2DO²+MN²>=CD²+MN². La convexité des distances donne UV<=2MN/5 ; donc AB<=AU+BV+2MN/5. Cauchy pondéré et 2/S+4/25=3 impliquent AB²/3<=S(AU²+BV²)+MN². Conclusion.
+
+Le coefficient 135/71 est optimal pour CES masses sur tous les CAT(0), puisque l'égalité est atteinte sur R pour C=0,D=1,M=N=1/2,A=B=1/5 ; un autre témoin est C=D=0,M=1/5,N=-1/5,A=3/2,B=-3/2. Nous ne prouvons pas ici que ces placements appartiennent à toute classe de métriques admissibles au sens exact de geometry.md (3). Une famille de certificats s'obtient avec S=2/(3-t²), poids non normalisés ((1-t)S,tS,1-St(1-t),1). En les normalisant pour une somme de 4/3 on obtient H(t)=3/2+(3/2)(1-t+t²)/(3-t²), minimisé pour 0<t<1 à t=4-sqrt(13). Le rationnel 2/5 est proche ; aucune optimalité globale sur toutes les topologies n'est revendiquée.
+
+## 3. Conséquence conditionnelle sur les empaquetages
+
+En supposant les lemmes de conversion exacte de compression.md §1 et de géométrie de geometry.md, prendre H'=951/500>135/71 et zeta=1/1024. Les deux groupes de fournitures S1,S2 du §5 gardent chacun la masse 4/3 ; les comptes de rôles et les deux dispositions sont inchangés. Le choix du groupe survivant d'énergie minimale puis l'arrondi des masses donne, pour chaque historique admis,
+
+  L_new <= rho L + O_{d,d'}(P²),   rho=H'/(2(1-zeta))=40576/42625.
+
+On reprend le degré d'=plus petite puissance de deux >= Kd/(zeta min q), K=4d². Comme min q=4/27, le seuil est 27648 d³ et d'=2^15 d³ pour d puissance de deux. Avec d0=64, e_s=log2 d_s=(27*3^s-15)/2. Le coefficient de contraction est ~0.95193, contre 126/127~0.99213 dans le manuscrit. Ce gain est un paramètre de preuve, pas un speedup expérimental. Les lemmes de conversion, les tables finies et l'évaluation locale ne sont pas prouvés à nouveau ici.
+
+## 4. Nouveau seuil suffisant de restauration (preuve conditionnelle)
+
+Noter Gamma(D) la comparaison uniforme sur TOUS les espaces tests satisfaisant (3), pour un graphe connexe de degré quatre et d'ordre D puissance de deux. Fixer s>=1, puis UN tel graphe avec D>=d_s. Porter uniquement le dernier degré à D comme au §7 ; restaurer avec K_*=floor(Gamma(D)/4)+1. Alors le facteur du bloc est <=64(1+2K_*)rho^s <=64(3+Gamma(D)/2)rho^s. Il suffit que
+
+  Gamma(D) <= rho^(-s)/128 - 6.
+
+Les constantes additives peuvent dépendre de D puisque le graphe est fixé avant la longueur d'entrée. Avec kappa=prod_i K_i>2, la récurrence L_{j+1}<=L_j/4+c P_j², P_j=P_0/kappa^j donne encore F_t=O(2^(-t)P_0(W_0+1)) par Cauchy et somme géométrique.
+
+Il suffit donc, au lieu d'une comparaison bornée uniformément, d'une suite non bornée d'ordres D (puissances de deux) avec Gamma(D)=O((log2 D)^a), pour tout a< -ln(rho)/ln(3) = 0.04484218... . En effet choisir s maximal avec d_s<=D ; log2 D<e_{s+1}=O(3^s) et s tend vers l'infini. Alors (Gamma(D)+1)rho^s=O((3^a rho)^s) tend vers zéro. Le choix rationnel a=1/23 suffit (3 rho^23<1, vérifié exactement). Avec rho ancien, le même argument donne un seuil -ln(126/127)/ln 3 ~0.00720. Le gain est donc d'environ 6.2 sur le seuil de croissance toléré ; le paramètre de degré lui-même croît plus vite. Le seuil est une condition suffisante, pas nécessaire.
+
+Si ce graphe était obtenu indépendamment des hypothèses de petits circuits, et SI la chaîne complète de la soumission est correcte, diagonal.md donne C_B2(H_M)>n^(1+nu) pour n=floor(M/2) et nu>0 fixe. La restriction et transfer.md donnent C_B2(H_M)<=C_B2(L_N)+2 sous le seuil M^(3/2), M=N-floor(sqrt N). Donc pour tout 0<epsilon<min(nu,1/2), C_B2(L_N)>N^(1+epsilon) pour toutes longueurs assez grandes. Ce raisonnement ne démontre ni l'existence du graphe, ni les prémisses amont, ni P!=NP. Même un minorant à exposant polynomial fixé n'exclut pas P/poly.
+
+## 5. Deux tentatives non équivalentes et limites
+
+A. Déduire une comparaison Gamma(D) par le seul trou spectral scalaire : insuffisant (voir la note bank-routing-cat0-obstruction du 26 décembre, relue). La géométrie de test est plus exigeante qu'une inégalité pour les placements réels.
+B. Se contenter d'une comparaison d'ordre log D sur la classe CAT(0) entière : cette majoration ne garantit pas le budget de la récurrence, car rho^s log D est au moins de l'ordre de (3 rho)^s lorsque D>=d_s. Cela ne réfute ni un témoin fini exceptionnel ni une autre restauration. La note walk-sparse-repair-obstruction, relue, exclut déjà certains allongements de marches par tronquage et petite réparation. Le coefficient métrique proposé ici ne peut être baissé à masses fixes sur tous les CAT(0) (témoins d'égalité).
+Conjecture non validée : produire des graphes de degré quatre d'ordres D puissances de deux arbitrairement grands avec Gamma_test(D)=O((log2 D)^(1/23)), ou un seul témoin de l'inégalité finie de §4. Exploiter les identités de sommes de fils (3) plutôt que la seule courbure. Autre verrou : réduire l'exponentiation du degré par étape. Aucune construction de tels graphes n'est fournie.
+
+## 6. Tests effectivement exécutés
+
+Python 3.13.5, python -W error, gajesh_six_site_refresh_threshold_test.py, SHA256 1436c9875e2928f3b49685e03a382695ba28a1920b1d80db61b1dfc97a48b219. 15 625 placements sur une droite entière, 117 649 placements sur un arbre métrique de 7 sommets, 2 égalités, 10 contrôles de degrés, 4 contrôles de budget. Total 133 290 assertions de cas (toutes réussies) ; premier s pour Gamma=4 dans le budget exact : 146. Le script teste des instances métriques et les inégalités numériques, pas la synthèse des tenseurs, ni l'ensemble des géométries tests. Script joint au rapport, non inclus dans le commit.
+
+## 7. Audit et provenance
+
+Mission relue, README et docs/complexity consultés sur research/p-vs-np, inventaire comparatif depuis cee50932184204f31f5347b1e4234f3611c56a98 (128 commits en avance avant ce travail), relecture ciblée et non exhaustive du journal : distributed-trace-normalizer, bank-routing-cat0-obstruction, walk-sparse-repair-obstruction, integral-degree-restoration, unequal-crossing-stage-audit. Commit historique retrouvé avec diff rank-branching. Quatre sources Lean récupérées intégralement : DirectionObstruction cd142f560d90b36500a2729513aeccdc863dcef1 ; AdaptiveBranchCounterexample 581edc2793977fddac45297f441c8e1f24930e99 ; TransferEncodingObstructions 187268314042a664080c447f4dc2a140f13afde6 ; SparseZeroCutoff c5e8b46b2417942218a5327c97db716f0b132544.
+
+Claude 000139 : https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000139-p-needs-superlinear-circuits ; MIT ou CC0 1.0 sauf tiers selon README. Sept sources TeX demandées et quatre modules Lean/Superlinear demandés récupérés, lecture ciblée. Main et DataMovement relus ; la disjonction sur Stage est une preuve par contradiction, pas un axiome externe de translations bon marché. Coûts : énergie quadratique, restauration du degré et conversion de tables avec erreur absolue ; la comparaison de sommes F2 ne transfère pas automatiquement ces estimations de sommes réelles modulo 1. Le README Lean annonce 4.34.1 et propext, Classical.choice, Quot.sound seuls, non audités transitivement ici. Aucun lean/lake/elan dans l'environnement ; aucune compilation. Deux ouvertures du PDF (raw et blob) échouées, aucune page analysée. Claude revendique n(log n)^c pour P, y compris quantique et prédiction ; la borne supérieure O(n log n) pour sa tâche exclut d'y prouver n^(1+epsilon).
+
+Gajesh : https://github.com/Layr-Labs/circuitbreaker-llm-verifier/pull/1152 ; commit vérifié 6cec711c03c2c0ed2acd857c193e5049b9487b74, soumission rejouée 71949bec-ddc8-4933-96ca-42263a7ed15f, replay db91ec1c-6ea5-4798-bae0-24a49353c4b0. PR fermée non fusionnée. Huit fichiers récupérés, aucun Lean, licence spécifique non établie, aucun code externe copié. geometry.md 2a901929ab277f0edad4be5fc9e8e76bbc9b6d99 ; compression.md 5f2b679a2ccaa9813bd4fa5f6660b50dce6f37a4 ; walks.md a044dcbf0336d9142b82dcb3c96c34790b4cad65 ; diagonal.md b2e1a5cc4163215168b1de3cfcc795a850ed6b9b ; transfer.md 0988fc48f1e42508fcb9bb4735dc8ebc8c10a258 ; proof.md e021c6147735330f1974d8b9979746878b805aff. Borne déclarée N sqrt(log2 N)/5, remainder.terms=[], lane_endpoint 1/1 : métadonnées, non validation. Langage NP à programme public et témoin séparé, W=(N+2)^500, T=(N+2)^10000, B2 exact avec fanout libre. Audit ciblé des §§1–7 de compression, géométrie et marche ; pas de validation exhaustive de la réduction de transfer.md.
+
+Antériorités : Wang–Wu, The Nonexistence of Hadamard Expanders, 16 décembre 2026, v1, prépublication AI-assisted déclarée partiellement vérifiée. Son résumé annonce Gamma=Omega(log D/log(2d)) dans un espace CAT(0) commun. Même si exact, ce résultat ne suffit pas à réfuter notre conjecture : les espaces satisfaisant (3) sont CAT(0) selon geometry.md, mais l'implication inverse n'est pas donnée ; il faudrait auditer le témoin précis et ses identités de fils F2. L'argument de dualité de communication linéaire annoncé ne vaut pas automatiquement pour les tableaux locaux arbitraires. Pas d'audit complet de cette prépublication. Mendel–Naor, Nonlinear spectral calculus and super-expanders, Publ. Math. IHES 119 (2014), arXiv:1207.4705 : superexpansion dans des classes géométriques spécifiques, non garantie ici. Grochow–Pitassi FOCS 2014 arXiv:1404.3820 ; Santhanam–Tzameret STOC 2021/ECCC TR21-138 ; recherches ciblées ECCC/arXiv/STOC/FOCS/CCC. Pas de transfert IPS/EF arbitraire : des égalités de contractions sur le cube booléen ne constituent pas des identités de polynômes avec extensions libres. La méthode dépend du graphe de portes explicite, ne se relativise pas automatiquement ; elle ne construit ni propriété naturelle ni preuve de non-algébrisation. Aucun franchissement des trois barrières démontré. Originalité du rééquilibrage des masses et du nouveau seuil non établie.
