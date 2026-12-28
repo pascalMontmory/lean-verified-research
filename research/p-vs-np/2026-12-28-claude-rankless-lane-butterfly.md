@@ -11,7 +11,7 @@ La note pruned-butterfly-correction transporte un rang de m=ceil(log2 t) bits av
 Pour 1<=t<=P et b>=1, poser m=ceil(log2 t), U=2^m, B=b+1 (présence comprise). Il existe un réseau statique de degré borné, qui rejette plus de t marques actives et compacte exactement les mots actifs, dans l'ordre initial, aux t premières sorties nommées, avec bourrage zéro. Pour tout entier 1<=u<=B, découper le mot en L=ceil(B/u) tranches de tailles d_j<=u et somme B. Supposer que les ports de données de chaque tranche sont déjà accessibles aux noeuds d'entrée correspondants et que les sorties peuvent rester en tranches. Alors :
 
 * A=2Pm+2(P-U) arcs de données avant duplication en tranches, A L après duplication ; énergie de ces arcs exactement A sum_j d_j^2 <= A B u ;
-* contrôles (compteurs, décisions et leur copie aux tranches) : O(P+Pm L) d'énergie et de taille de portes, avec degré borné ;
+* contrôles (compteurs, décisions et leur copie aux tranches) : O(P+P(m+1)L) d'énergie et de taille de portes, avec degré borné ;
 * au total O(P B(m+1)) portes et bits d'arcs, O(P L(m+1)) noeuds de degré borné, largeur O(max(u,m+1)), énergie O(P(m+1)(Bu+1)) ;
 * sans découpage (u=B) énergie O(P B^2(m+1)), et coût O(P B(m+1)) portes. Le terme log t dans la largeur de CHAQUE paquet disparaît.
 
