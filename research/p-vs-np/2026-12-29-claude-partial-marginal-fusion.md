@@ -1,0 +1,64 @@
+# 29 décembre 2026 — Marginales signées des erreurs ancrées après fusion et suppression de boucles
+
+Statut : preuve mathématique écrite d'un lemme intermédiaire et contre-exemple, tests exacts exécutés, nouveauté non établie, pas de compilation Lean. Hors catalogue des preuves formelles. Prose CC BY 4.0, script Apache-2.0. Parent observé 0485672456eb09c5283a62710aa55c7c9454b4b2.
+
+## 1. Difficulté unique
+
+Suite de anchored-pool-propagation : préserver les poids des interactions ancrées quand des arguments sont fusionnés. Dans networks.tex, l'opération merge est un produit des tenseurs invités par hôte ; loops somme sur les étiquettes des boucles supprimées. Saving, étape 5, utilise les deux. Une simple fusion ne détruit pas nécessairement la précision : il faut garder le nombre d'invités marqués, distinct du nombre d'hôtes touchés. En revanche une contraction signée peut amplifier une erreur de grand ordre même si le tenseur contracté exact est borné. Résultat ci-dessous : norme exacte de l'opérateur sur la classe des erreurs ancrées pondérées, puis contre-exemple à une borne ne dépendant que de la taille de l'interface exposée.
+
+## 2. Théorème (preuve écrite)
+
+Partitionner les N invités en blocs B_h, h=1..M. Chaque alphabet fini X_j a une ancre 0, I_j(0)=1, |I_j|<=1. Soit P(y)=prod_j I_j(y_j). Considérer une perturbation
+
+    E(y)=sum_(A subset [N], |A|>t) H_A(y_A) prod_(j notin A) I_j(y_j),
+
+où H_A s'annule dès qu'une coordonnée vaut 0 et |H_A|<=eta^|A|, 0<eta<=1. Aucun lien supplémentaire entre les H_A n'est imposé. L'opérateur local L_h à l'entrée externe x_h est une somme finie sur y_Bh avec coefficients réels K_h(x_h,y_Bh). L=produit tensoriel des L_h, c.-à-d. somme sur y avec coefficient produit des K_h. Pour préserver l'ancrage des hôtes, on suppose que K_h(0,.) est la masse unité au tuple tout-zéro (une hypothèse explicite, non vérifiée pour tous les historiques de Saving).
+
+Pour S inclus dans B_h, et u tuple de valeurs non nulles sur S, définir
+
+    w_(h,S)(x_h,u)=sum_(y_Bh : y_S=u) K_h(x_h,y_Bh) prod_(j in B_h minus S) I_j(y_j),
+    kappa_(h,S)(x_h)=sum_u |w_(h,S)(x_h,u)|.
+
+S vide : il y a un seul u vide, w est le tenseur de référence contracté J_h=L_h(prod I_j), kappa=|J_h|. Noter P_h(z)=sum_(S subset B_h) kappa_(h,S)(x_h) z^|S|. À chaque x fixé, la norme exacte est
+
+    sup_(H_A admissibles) |(LE)(x)| =
+        sum_(s>t)^N eta^s [z^s] prod_h P_h(z).                         (1)
+
+Preuve. Pour A fixé, grouper les sommes sur y par u=y_A, tous u actifs puisque H_A est ancré. Le coefficient de H_A(u) est exactement prod_h w_(h,A intersect B_h)(x_h,u_(A intersect B_h)). La somme des modules de ces coefficients est prod_h kappa_(h,A intersect B_h)(x_h), par distributivité. La borne triangulaire est atteinte simultanément pour tous les A : choisir H_A(u)=eta^|A| fois le signe du coefficient à ce x (et zéro sur les tuples non actifs). Ce choix dépend de x fixé ; il ne prétend pas maximiser à tous les x simultanément, ce qui n'est pas nécessaire pour la norme uniforme. L'extraction du coefficient en z regroupe les A de même cardinalité. QED écrit.
+
+Décomposition ancrée après fusion : poser U={h : A intersect B_h non vide} et regrouper les contributions de ces A sous G_U(x_U), en retirant les facteurs J_h des h hors de U. Chaque G_U est ancré par l'hypothèse sur K_h(0,.). On a
+
+    LE=sum_U G_U(x_U) prod_(h notin U) J_h(x_h),
+    |G_U(x_U)| <= sum_(s>t) eta^s [z^s] prod_(h in U)(P_h(z)-P_h(0)).  (2)
+
+Même argument, sans sommation sur les h non touchés. Le compteur z garde l'ordre original en invités, même si plusieurs invités sont désormais à un seul hôte. Ne pas remplacer s par |U| : cela perdrait les poids eta^s. Ce développement est analytique ; il n'est pas une implantation par circuits.
+
+Corollaire : si |J_h|<=1 et kappa_(h,S)<=C^|S| pour tous S non vides et toutes entrées, alors (1) <= sum_(s>t) binom(N,s)(C eta)^s, indépendamment de la multiplicité des fusions. Pour une fusion déterministe par regroupement pur des arguments (sans somme), K est une masse de Dirac, kappa<=1 ; C=1 convient. La borne sur G_U se compose avec le lemme de propagation précédent si l'interface suivante emploie les J_h comme références normalisées (ou une référence commune après ajout de tags) et satisfait les autres hypothèses de ce lemme. Aucune hypothèse de non-annulation de I_j n'est nécessaire.
+
+## 3. Obstruction pour loops : un seul bit exposé ne suffit pas
+
+Fixer b>=2 et B=2^b. Un hôte possède s invités marqués (I=1) et un invité non marqué. Il somme sur une boucle de b bits z. Le premier invité marqué ne lit que r=bit de poids fort de z, encodé par les deux symboles actifs 1 et 2 ; les autres invités marqués lisent chacun un symbole actif fixe. L'invité non marqué lit z et fournit q(z)=+1 si r=0, -1 si r=1 sauf au dernier z, où q=0. L'ancre externe inactive utilise le tuple tout-zéro et une seule affectation de poids 1 ; I_j(0)=1. On peut réaliser cette contraction par une boucle entre le premier invité marqué et l'invité non marqué après fusion, avec la convention d'indicateur d'activité (modèle local, pas preuve de génération par l'historique complet de Saving).
+
+Le tenseur exact J=1 sur les deux entrées externes. Mais la marginale signée sur le seul bit exposé par les invités marqués vaut (B/2, -(B/2-1)). Sa norme est B-1. Prendre l'unique erreur ancrée sur les s invités marqués de module eta^s, avec signe opposé à celui de cette marginale. Alors l'erreur contractée est -(B-1) eta^s. En répétant k hôtes indépendants, une interaction d'ordre sk peut être amplifiée par (2^b-1)^k. Même le nombre total de bits exposés (k) ne contrôle pas le coût de la contraction.
+
+Témoin exact de la demi-unité : eta=2^-p, b=ps>=2, et choisir H_A=-eta^s uniquement sur le tuple actif r=0, nul ailleurs. Alors LE=-2^(b-1)*2^(-ps)=-1/2, malgré une erreur initiale d'ordre s et de module 2^(-ps). La référence exacte vaut 1. Toutes les valeurs et erreurs sont dyadiques. Ceci réfute une conservation universelle de la précision fondée sur le seul nombre de bits lus par l'erreur, la multiplicité des invités ou la hauteur du tenseur APRÈS contraction. Ne réfute ni le théorème de Claude ni son contrôle original du coût/hauteur : les erreurs réelles pourraient ne pas appartenir à cette famille adversariale, et la hauteur intermédiaire tient compte de b.
+
+Deux tentatives non équivalentes : (a) compter les hôtes marqués seulement — la fusion pure peut faire tomber l'ordre s à 1 sans modifier eta^s ; (b) compter les bits de boucle exposés aux erreurs — le contre-exemple ci-dessus montre que les signes des affectations cachées peuvent s'accumuler sans s'annuler conditionnellement. La troisième voie (1)-(2) somme d'abord les affectations invisibles, puis prend le module ; elle est optimale sur la classe déclarée.
+
+## 4. Verrou restant (conjecture non validée)
+
+Pour les historiques réels de Saving suivis de Conversion, montrer une borne sur les marginales signées conditionnelles des erreurs R-I effectivement accessibles, ou une transformation qui rende ces marginales peu coûteuses, par exemple kappa_(h,S)<=2^(c|S|) avec c=o(P) à précision locale P, après toutes les normalisations licites. Cette condition est fausse sans restriction structurelle comme le montre la section 3. Une condition suffisante locale plus précise : si pour chaque affectation des bits de boucle lus par S le poids signé total après sommation des autres bits est de module <=1, et si les autres données sont fixées, alors kappa<=2^(nombre de bits exposés), en regroupant les affectations produisant le même tuple. Le point difficile est donc l'annulation conditionnelle, pas seulement la conservation de la valeur globale. Il faut aussi compter gates et témoins, en particulier le terme Gamma_0 de Conversion qui provient du nombre total des termes. Les choix globaux de branche par conditions et les transformations des tenseurs de référence ne sont pas inclus dans le théorème. Il n'y a pas de réduction du coût circuit démontrée ni de nouveau minorant.
+
+## 5. Tests réellement exécutés
+
+Python 3, fractions exactes, seed 20261229. Script livré séparément claude_partial_marginal_fusion_test.py, SHA256 b79e01cfeee6e18035bf003f7737d156ef538563f17fad553604cbc314b4a1f7. 90 tirages de systèmes à 2 ou 3 hôtes, jusqu'à 5 invités, alphabets ternaires, noyaux signés dyadiques (références pouvant s'annuler). 480 contrôles de la norme exacte avec construction de l'extrémiseur et évaluation indépendante de la somme originale ; 4032 termes marginaux, 106101 termes originaux, 1344 contrôles de supports d'hôtes ; 264 contrôles de famille asymptotique par produit de marginales, 35 égalités arithmétiques de demi-unité. Tous les tests réussis. Les grands b de la famille de demi-unité sont contrôlés par formule, non énumérés. Ces tests ne constituent pas une compilation Lean.
+
+## 6. Audit, provenance et limites
+
+Mission relue dans la consigne. Branche personnelle research/p-vs-np, tête initiale ci-dessus. Journal recensé (149 entrées Contents, dont tests) ; dernière note anchored-pool-propagation relue intégralement, recursive-weighted-rehosting consultée, pas de relecture exhaustive. README, docs/complexity et LICENSING récupérés, lecture ciblée. Quatre sources Lean intégrales récupérées, inspection des déclarations : DirectionObstruction, AdaptiveBranchCounterexample, TransferEncodingObstructions, SparseZeroCutoff. Commit historique cee50932184204f31f5347b1e4234f3611c56a98 retrouvé (rank-branching.md) ; pas d'audit complet de son diff cette fois.
+
+Claude : https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000139-p-needs-superlinear-circuits ; README racine confirme MIT ou CC0 1.0, tiers exclus. Sept TeX prioritaires récupérés (diagonal fe58bacea7d610b36c2717eeeaedc864ff636745, crossing c5ffc7df780c2f424207183c8bc5c569fd30a3c7, saving bc297a6f7408439b61a6318b90ee5e6b71c3c149, invariant 2cbc186cd6dad95a74692782b93436ea294cfcd1, halving 41ea3683479d840f6d52de5ef8d165841d006a5b, conversion 89bd6ff5b882c7079ed35564f19dd0308d0e32d9, context 72df9d0602eeb72371a07f65afc913d5e46955af). Lecture ciblée, surtout Saving étapes 3-6 et networks.tex merge, loops, bits, shift, cond ; diagonal.tex lu. PDF blob c9a23a3045a8b77f737150d491e11475c74202ab, deux accès web raw et GitHub échoués : aucune inspection PDF. Quatre modules Lean récupérés et déclarations inspectées (Main 27beba2cb492c7ade3aecbf3b598063ac65009b5, DataMovement 77648d81edb1bdabe6f4c1bf9123960d0dddffc2, Predictors b3baa77183f7866417de4e35420002ae51f16b71, Language d11ad80cc80abcf0b684f9e1ded4d5f83c77082b). Pas de contrôle transitif des axiomes, README annonce Lean 4.34.1 et propext, Classical.choice, Quot.sound. Lean/lake/elan absents de PATH, aucun build ni #print axioms. Le théorème annoncé concerne P, circuits binaires arbitraires (aussi extension quantique), n(log n)^c pour un c>0. Saving réduit l'énergie ; halving doit conserver la taille par terme et la précision modulo 1 ; aucun contrôle de norme réelle n'implique à lui seul un nouveau minorant.
+
+Gajesh : https://github.com/Layr-Labs/circuitbreaker-llm-verifier/pull/1152 ; 15 décembre 2026, replay 71949bec-ddc8-4933-96ca-42263a7ed15f, commit 6cec711c03c2c0ed2acd857c193e5049b9487b74 retrouvé dans Layr-Labs (404 dans le fork demandé). Huit fichiers modifiés dans ce commit, aucun Lean dans cette soumission. bound.json blob 75232945858c65531da6f4660e181c23b19df088, reste vide explicite, lane_endpoint d'exposant 1. PR et patches consultés ; preuve non auditée intégralement. B2 exact non uniforme, profondeur/fan-out libres, seize fonctions binaires, langage total NP annoncé, témoin (N+2)^500 et horloge (N+2)^10000. Borne annoncée N sqrt(log2 N)/5. Le cœur géométrique revendique des identités sur F2, et le transfert des prédicteurs signés et tables de corps fini ; pas de transfert automatique du lemme (1) sur R vers F2. Licence non établie (LICENSE 404 au commit). Aucun usage de capture Valid comme preuve. Ces deux minorants même vrais ne séparent pas P de NP.
+
+Antériorités recherchées : Dick–Gnewuch https://arxiv.org/abs/1210.4223 (ancrage pondéré), Chen–Jiang–Hangleiter–Schuch https://arxiv.org/abs/2404.19023 (problème des signes des contractions), Hsieh et al. STOC 2024 DOI 10.1145/3618260.3649705, Grochow–Pitassi FOCS 2014 ECCC TR14-052 arXiv:1404.3820, Forbes et al. CCC 2016 DOI 10.4230/LIPIcs.CCC.2016.32. La dualité norme sup/variation totale est classique ; nouveauté du traitement précis fusion+ordre ancré de Claude non établie. Barrières : Baker–Gill–Solovay, Razborov–Rudich https://eccc.weizmann.ac.il/report/1994/010/ et Aaronson–Wigderson ECCC TR08-005. La preuve locale est algébrique et ne montre aucun franchissement de ces barrières. IPS exige une identité exacte et les extensions arbitraires d'EF peuvent casser la partition locale ; ce lemme ne fournit pas de borne IPS/EF. Aucune séparation P/NP.
