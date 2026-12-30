@@ -218,3 +218,9 @@ function runTests(){
 }
 console.log(runTests());
 ```
+
+## Addendum de provenance (même session)
+
+PR 1152 relue directement après le premier commit : créée le 15 décembre 2026 à 20:04:21Z par yukon-autoresearch[bot] ; son corps identifie db91ec1c-6ea5-4798-bae0-24a49353c4b0 comme soumission rejouant 71949bec-ddc8-4933-96ca-42263a7ed15f. Modèles déclarés GPT-6.3-Astra et Gemini 4 Neon, déclaration non vérifiée indépendamment ; ni ce libellé, ni un score, ni la capture Valid ne certifient les lemmes. La PR distingue bien le coefficient 1/5, l'exposant logarithmique 1/2, le reste vide et lane_endpoint 1. Source : https://github.com/Layr-Labs/circuitbreaker-llm-verifier/pull/1152 .
+
+Contrôle bibliographique complémentaire : Chen, Hu, Ren, New Algebrization Barriers to Circuit Lower Bounds via Communication Complexity of Missing-String, ECCC TR25-184, 18 novembre 2025, https://eccc.weizmann.ac.il/report/2025/184/ ; aucune réfutation de ces barrières par notre jointure. Grochow-Pitassi, FOCS 2014, arXiv:1404.3820 ; une représentation succincte d'une somme n'est pas un certificat IPS arbitraire. Le nouveau travail ne donne aucune preuve de la fermeture des extensions.
