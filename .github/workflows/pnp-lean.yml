@@ -1,0 +1,42 @@
+name: P vs NP - Lean research checks
+on:
+  push:
+    branches: ['research/p-vs-np']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/research/p-vs-np'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: lean
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'true'
+          use-github-cache: 'true'
+      - name: Typecheck research proof and inspect axioms
+        working-directory: lean
+        shell: bash
+        run: |
+          set -euo pipefail
+          f=../research/p-vs-np/lean/DefectChain.lean
+          if grep -En '\b(sorry|admit|native_decide|axiom)\b' "$f"; then exit 1; fi
+          lake env lean "$f" 2>&1 | tee /tmp/pnp-lean.log
+          python3 - <<'PY'
+          import re
+          s = open('/tmp/pnp-lean.log').read()
+          allowed = {'propext', 'Classical.choice', 'Quot.sound'}
+          reports = re.findall(r"'(PNPDefectChain\.[^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", s)
+          expected = {'step_bound', 'exception_bound_strong', 'exception_bound', 'decodeStep_encodeStep', 'decode_encode', 'markCount_encode', 'sparse_reconstruction'}
+          assert {name.split('.')[-1] for name, _ in reports} == expected, reports
+          for name, axioms in reports:
+              assert set(x.strip() for x in axioms.split(',') if x.strip()) <= allowed, (name, axioms)
+          print('Seven declarations: axiom allowlist passed')
+          PY
