@@ -40,3 +40,18 @@ jobs:
               assert set(x.strip() for x in axioms.split(',') if x.strip()) <= allowed, (name, axioms)
           print('Seven declarations: axiom allowlist passed')
           PY
+      - name: Typecheck weighted expansion
+        working-directory: lean
+        shell: bash
+        run: |
+          set -euo pipefail
+          f=../research/p-vs-np/lean/AffineBook.lean
+          if grep -En '\b(sorry|admit|native_decide|axiom)\b' "$f"; then exit 1; fi
+          lake env lean "$f" 2>&1 | tee /tmp/pnp-book.log
+          python3 - <<'PY'
+          import re
+          s = open('/tmp/pnp-book.log').read()
+          m = re.search(r"'PNPAffineBook.trunc_exact_mod' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", s)
+          assert m, s
+          assert set(x.strip() for x in (m.group(1) or '').split(',') if x.strip()) <= {'propext','Classical.choice','Quot.sound'}
+          PY
