@@ -26,7 +26,7 @@ Pour un masque de désaccord D fixé, et les valeurs diagonales des ports hors D
 
 ## 4. Théorème B — obstruction constructive, degré 3, avec répétition non triviale
 
-Pour toute CNF F sur n variables, m_c clauses, construire un réseau à facteurs booléens d'arité ≤3, invariant sous complément global de tous les bits. Il a une seule arête binaire par port, un graphe connecté, aucun oracle, et une bibliothèque fixe de facteurs : égalités d'arité 1,2,3, facteurs constants 1 et deux facteurs ternaires. Pour tout k≥0, on peut réaliser sa répétition sur F2^k avec O((n+m_c)(k+1)+nombre de littéraux) sommets et arêtes DE BASE, degré ≤3, déplacements 0 ou vecteurs unitaires. Pour une CNF sans variable et sans clause, une arête libre suffit ; la borne peut inclure +1.
+Pour toute CNF F sur n variables, m_c clauses, construire un réseau à facteurs booléens d'arité ≤3, invariant sous complément global de tous les bits. Il a une seule arête binaire par port, un graphe connecté, aucun oracle, et une bibliothèque fixe de facteurs : égalités d'arité 1,2,3, facteurs constants 1 et deux facteurs ternaires. Pour tout k≥0, on peut réaliser sa répétition sur F2^k avec O((n+m_c)(k+1)+nombre de littéraux) sommets et arêtes DE BASE, degré ≤3, déplacements 0 ou vecteurs unitaires. Pour une CNF sans variable et sans clause, partir d'une arête libre au niveau de base, puis synchroniser ses copies par le même chemin d'égalités et les k liaisons déplacées de la référence. La borne inclut +1.
 
 Introduire un bit de référence r, les variables x_i, et un auxiliaire z_j par clause. Les valeurs logiques sont x_i XOR r et z_j XOR r. Pour chaque littéral ℓ de la clause j, imposer le facteur ternaire
 
@@ -59,6 +59,7 @@ Python 3, arithmétique exacte, graines 20261231 et 139. Script junction_parity_
 - 256 tables ternaires examinées, dont 12 donnent un support de six points non affine.
 - 177 CNF, 531 réseaux levés (k=0,1,2), 19 668 affectations acceptées reconstruites ; 7 236 affectations brutes d'arêtes vérifiées indépendamment sur les petits réseaux ; 340 histogrammes de masques et 539 296 paires ordonnées énumérées ; maximum 572 arêtes.
 - 151 réseaux à deux sommets de base avec facteurs signés et déplacements variables, 80 434 affectations brutes, 4 413 candidats (caractère, paire de base) ; vérification indépendante de P²−Q modulo 4, y compris le cas où χ non trivial est indispensable.
+- En complément, 6 cas dégénérés (zéro variable, avec zéro ou une clause vide, k=0,1,2) ont été testés par appel direct à make/lift/solutions : P=2 ou P=4 respectivement, tous corrects.
 - Toutes assertions réussies. Les grands cas de la réduction utilisent une contraction des égalités par union-find, vérifiée exhaustivement sur les petits cas ; pas de benchmark de portes des constructions complètes. Aucune compilation Lean : lean/lake/elan absents.
 
 ## 7. Audit des sources, versions et antériorités
