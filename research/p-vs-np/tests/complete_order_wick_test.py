@@ -197,7 +197,10 @@ def main():
     # Omitting normal order produces a spurious vacuum contraction.
     assert wick([(0,1)],(),(),2)=={}
     assert wick([(0,1)],(),(),2,forbid=False)=={0:1}
-    # Even though the individual shell (0,1) is absent, total energy 1 survives.
+    # From left to right the actual shells are (0,1); (1,0) is absent.
+    # The unweighted total cannot distinguish the two ordered shell vectors.
     assert wick([(0,),(0,),(0,)],(0,),(),1,[1,1])=={1:1}
+    assert direct_field((0,),(0,),(0,))*direct_field((0,),(0,),())*direct_field((0,),(),())==0
+    assert direct_field((0,),(0,),())*direct_field((0,),(),(0,))*direct_field((0,),(0,),())==1
     print('two negative tests passed')
 if __name__=='__main__':main()
