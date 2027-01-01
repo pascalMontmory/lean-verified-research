@@ -30,6 +30,7 @@ def f(J,A,B):
 
 def C(I,J):
     return sum(all(bin2(i+j,i) for i,j in zip(I,p)) for p in permutations(J))%2
+
 def invert(mat):
     n=len(mat);rows=[sum(x<<j for j,x in enumerate(r))|(1<<(n+i)) for i,r in enumerate(mat)]
     for j in range(n):
