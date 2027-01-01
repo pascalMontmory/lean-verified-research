@@ -26,18 +26,20 @@ def direct(gates, xs):
 def check(n,gates):
     # All gate outputs are now independent variables, not evaluated.
     g=sum(op=='AND' for op,_,_ in gates)
-    m=4*g
+    t=n+len(gates)
+    m=4*g+2*t
     baseline=2*m*m-m
-    target=baseline+2*g
+    target=baseline+2*(g+t)
     hist=Counter()
     count=0
     accepted=0
+    seen=set()
     odd_by_prefix=Counter()
     prefix_ref=Counter()
     for v in product((0,1), repeat=n+len(gates)):
         if v[-1]!=1:
             continue
-        bits=[]
+        bits=[p for b in v for p in (b,1^b)]
         violations=0
         affine_ok=True
         for i,(op,a,b) in enumerate(gates):
@@ -49,6 +51,8 @@ def check(n,gates):
                 bits.extend(affine_bits(x,y,z))
         if not affine_ok:
             continue
+        assert tuple(bits) not in seen
+        seen.add(tuple(bits))
         E=energy(bits)
         assert len(bits)==m and E==target+4*violations
         hist[E]+=1
