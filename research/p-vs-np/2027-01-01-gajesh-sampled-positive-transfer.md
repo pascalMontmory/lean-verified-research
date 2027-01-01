@@ -1,0 +1,103 @@
+# 1er janvier 2027 — Décodeur positif échantillonné : relever le plafond du transfert à M^120
+
+Statut : preuve mathématique écrite d'un décodeur modifié et bilan de ressources ; réutilisation conditionnelle de l'extraction existentielle et de l'induction de transfer.md de Gajesh (pas de vérification Lean indépendante). Aucun nouveau minorant inconditionnel, aucune priorité internationale établie. Texte original CC BY 4.0, crédit Pascal Montmory ; script original Apache-2.0. Branche research/p-vs-np uniquement. Tête initiale vérifiée 29056b81fd2555544ec2674be8e73c6d3418c254 ; script publié au commit 59e84f6c4634a7ae3bd631d114e902de43185a9a, blob 91ccf1dd190fbe529a7ac91995d18a65f76f440c.
+
+## Difficulté unique
+
+La note 2026-12-31-gajesh-fixed-universal-clock-transfer.md relève à M^64 le seuil du transfert vers le langage universel FIXÉ L de Gajesh, mais le tableau de q² certificats positifs par essai consomme presque tout le témoin (N+2)^500. Peut-on éviter ce tableau, tout en préservant la correction sur TOUTES les adresses, y compris les appels adaptatifs, et sans changer L ni fournir d'oracle au vérificateur NP ? Oui : remplacer le score moyen des valeurs absolues par une corrélation signée globale, puis échantillonner simultanément toutes les corrélations des polynômes univariés candidats avec une graine courte. Les témoins ne choisissent ni la graine ni l'ancre.
+
+## 1. Lemme de décodage positif échantillonné (preuve écrite)
+
+F=F_q, q=2^m ; P:F^b→F de degré total ≤b ; lambda:F→F2 une forme linéaire non nulle ; U:F^b×F→{0,1} un prédicat à certificats positifs, et g=(-1)^U. Suppose
+
+    |E_(y,u) g(y,u)(-1)^lambda(uP(y))| ≥ delta >0.
+
+Prendre rho=delta/128, mu=E U, et une valeur muhat épinglée telle que mu-rho≤muhat≤mu (arrondi inférieur par pas rho). Pour une demande x, reprendre les paramètres indépendants de transfer.md §3 : A uniforme non nul, Z,V1 uniformes indépendants dans F^b, P(Z) authentique épinglé, V2=(Z-x-A V1)/A². Y(t)=x+t V1+t² V2. Conditionnellement à x, (V1,V2) est uniforme et indépendant de A. Les Y(t) pour deux t non nuls distincts sont indépendants uniformes (déterminant tt'(t'-t) non nul). Cette propriété concerne la distribution du choix des paramètres, non la capacité du vérificateur à décider leur qualité.
+
+Définir, pour chaque polynôme univarié G de degré ≤2b,
+
+    c_G = E_(t,u) g(Y(t),u)(-1)^lambda(uG(t)),
+    d_Y = E_(t,u) U(Y(t),u).
+
+On n'a pas besoin de la moyenne des modules des scores par t. Pour G0=P∘Y, les fonctions de Y(t) qui donnent la densité et la corrélation signée, après moyenne en u, sont dans [0,1] et [-1,1]. Le t=0 fixé change la moyenne d'au plus 1/q et 2/q respectivement ; les autres termes sont deux à deux indépendants, variance ≤1/q. Si 2/q≤min(rho/2,delta/8), Chebyshev donne simultanément
+
+    |d_Y-mu|≤rho et |c_G0|≥3delta/4
+
+sauf probabilité au plus 4/(q rho²)+64/(q delta²). L'usage du module GLOBAL est essentiel si la corrélation de départ est négative.
+
+Échantillon. Choisir un entier pair r≥(2b+1)m+10, minimal parmi les pairs satisfaisant cette borne. S est la plus petite puissance de 2 ≥ (8r/rho)². Supposer S≤q. La graine consiste en les coefficients de DEUX polynômes indépendants uniformes de degré <r sur F. Évaluer les deux à chacun des S éléments distincts de F d'indices canoniques 0,…,S-1 ; obtenir (t_i,u_i). La liste des couples est r-à-r indépendante uniforme dans F² : la matrice d'évaluation de r coefficients sur r points distincts est une Vandermonde inversible. Si moins de r positions sont prises, compléter à r points (S≥r). Des couples peuvent se répéter ; les occurrences sont comptées, non dédupliquées. La graine est indépendante de A,V1,V2 et appartient aux paramètres ORDINAIRES, non au témoin.
+
+Pour une fonction fixée f:F²→[-1,1], conditionnellement à la courbe, les variables centrées X_i=f(t_i,u_i)-E f ont |X_i|≤2 et sont r-à-r indépendantes. Dans le développement de E(sum_i X_i)^r, les termes avec un indice apparaissant une seule fois sont nuls. Les autres séquences ont ≤r/2 indices distincts. Leur nombre est ≤r^r S^(r/2) (choisir le nombre j≤r/2, les indices et une affectation des r positions ; utiliser sum_j S^j j^r≤r^r S^(r/2)). Donc
+
+    Pr[|S^(-1)sum_i X_i|>rho] ≤ (2r/(rho sqrt(S)))^r ≤ 4^(-r).
+
+Appliquer à la densité U(Y(t),u) et aux q^(2b+1) fonctions signées indexées par TOUS les G. La probabilité que l'une des estimations dévie de plus de rho est ≤(1+q^(2b+1))4^(-r)≤2^(-r). Ceci permet au témoin de choisir G après avoir vu les paramètres : une concentration seulement pour G0 ne suffirait pas.
+
+Certificat pour v. Donner G de degré ≤2b avec G(0)=v et G(A)=P(Z), puis S bits B_i avec certificat de U(Y(t_i),u_i)=1 pour tout B_i=1. Les zéros n'ont pas besoin de preuve. Vérifier
+
+    S^(-1)sum_i B_i ≥ muhat-2rho,
+    |S^(-1)sum_i (-1)^B_i (-1)^lambda(u_i G(t_i))| ≥ delta/2.
+
+Tous les tests sont des comparaisons entières après mise au même dénominateur. Pas d'approximation flottante. Si courbe et échantillon bons, G0 avec les vrais bits passe : densité ≥mu-2rho et module du score ≥3delta/4-rho. Tout certificat passant omet au plus 5rho de la masse (la vraie densité échantillonnée est ≤mu+2rho et la densité certifiée ≥mu-3rho). Les faux positifs sont interdits par les certificats. Une omission change un signe de 2 ; le module du score ne diminue ou n'augmente donc que d'au plus 10rho, et le passage de l'empirique au vrai ajoute au plus rho. Ainsi tout G passant appartient à la liste intrinsèque
+
+    L_Y={G : deg G≤2b et |c_G|≥delta/4},
+
+puisque delta/2-11rho>delta/4.
+
+Borne de liste : dans l'espace euclidien normalisé des fonctions sur F², h_G(t,u)=(-1)^lambda(uG(t)) a norme 1. Pour G≠H, <h_G,h_H>=Pr_t[G(t)=H(t)]≤2b/q, par orthogonalité des caractères en u puis borne de racines. Prendre le signe de chaque c_G pour aligner les corrélations avec g(Y(t),u), de norme 1. Cauchy sur la somme des vecteurs signés donne, si ell=|L_Y|,
+
+    (ell delta/4)² ≤ ell + ell(ell-1)2b/q.
+
+Si 2b/q≤delta²/32, alors ell≤32 delta^-2. Cette liste n'est PAS énumérée par le vérificateur et ne dépend pas de A. Pour chaque G≠G0 dans la liste, chance de satisfaire l'ancre ≤2b/(q-1). La probabilité totale qu'un essai ne garantisse pas existence d'un certificat de P(x) et absence de certificat de toute autre valeur est donc au plus
+
+    4/(q rho²)+64/(q delta²)+2^(-r)+32 delta^-2 (2b)/(q-1).
+
+Cette preuve ne conditionne pas la distribution de A à l'événement de réussite de l'échantillon ; elle majore séparément les mauvais événements puis prend leur union. Lorsque la borne est ≤1/64, T=a+ceil(log2(J+1))+2 essais indépendants, avec a=(b+1)m, permettent de fixer simultanément leurs paramètres pour les J2^a requêtes de la source : probabilité d'au moins T/2 mauvais essais ≤2^T(1/64)^(T/2)=2^(-2T), union strictement <1. Une majorité stricte de certificats de même valeur est alors exacte. Les paramètres fixés incluent les graines et les ancres ; l'existence ne requiert pas de les trouver efficacement. Le nombre de bits de graine par essai est 2rm=O(am), à ajouter au budget. Le flux de certificats par essai a S slots de 1+D bits, au lieu de q². QED pour le lemme.
+
+## 2. Application au langage universel inchangé
+
+Reprendre L EXACTEMENT tel que défini dans proof.md de Gajesh (r_programme=floor(sqrt N), M=N-r_programme, témoin (N+2)^500, horloge (N+2)^10000). H_M est le trace checker ORIGINAL de diagonal.md §§1–2, n=floor(M/2), k=floor(M^(1/200)), requête Q_k à horloge 2^k. Le même paramétrage fonctionne pour la variante à horloge de parité polynomiale pour chaque exposant fixé, si ses règles et ses bornes restent celles vérifiées dans la note précédente ; cette variante n'est pas nécessaire ici.
+
+Sous les lemmes d'extraction et d'induction de transfer.md §§2,4, avec les paramètres vérifiés ci-après, on obtient
+
+    C_B2(L_N) ≥ min(M^120, C_B2(H_M)-2)
+
+pour N assez grand. On ne suppose aucune géométrie de walks.md pour ce transfert ; on ne donne aucune borne sur C(H_M) dans cette session. Cette proposition est un relèvement du plafond fixe M^64, pas une nouvelle borne inférieure sur L.
+
+Paramètres du transfert : L0=ceil(log2 M), D=M^121, m=300L0, q=2^m, delta=M^-123, rho=delta/128, w=400L0+2m+1. Refaire les extensions multilinéaires sur CE corps. Les règles de base de diagonal.md/transfer.md §5 ont J=O(k^5), b=O(k), a=(b+1)m, donc a,J≤M^.1 éventuellement ; règles de valeur ≤M portes et au plus deux appels antérieurs selon le même générateur. Une restriction préfixe de ≤M^120+1 portes permet une description du test f_j(y,u)=lambda(uP_j(y)) en D bits (deux lots de m copies du circuit, règle et multiplication, O(M+m(M^120+1)+m²) portes, indices O(log M)). Les programmes D bits ne sont pas transmis comme paramètres épinglés ; ils sont les témoins locaux.
+
+Extraction (§2, preuve source paramétrée) : pour une population V de programmes survivants de taille ≤M^160, l'entraînement avec 400L0 labels rafraîchis indépendants réussit avec probabilité ≤M^160 2^(-400L0)≤M^-240. Au-delà, les contraintes triangulaires séparent les queues, la variance de la population retenue par le hachage donne probabilité de vide ≤M^-160+D/q≤2M^-160. Au dernier bloc il reste au plus un programme. Pour les vrais labels les différences des prédicats télescopent à 1. Le bloc puis la position où le rafraîchissement perd la corrélation donnent le prédicat existentiel U de corrélation absolue ≥2(1/(D+1)-2M^-160)/w≥delta finalement. Cette étape est celle de Gajesh, non une nouvelle preuve de son extraction.
+
+Design : Q=2^ceil(L0/10)≥a, degré constant 1230 pour les polynômes d'adresse. Q^1231≥(D+1)w finalement ; deux occurrences partagent ≤1230 cellules, préaudit ≤2^1230(D+1)w≤M^122 finalement. Les constantes énormes sont payées dans le seuil. Les labels sont calculés par les règles avec réponses certifiées aux étages précédents, non donnés gratuitement. Notre nouveauté candidate est la substitution du décodeur, pas ce design.
+
+Conditions du lemme : q≥M^300 ; r=O(a)≤O(M^.1), S=O(r² rho^-2)=O(M^246.2), donc S≤q ; 2b/q≤delta²/32 et la somme des quatre probabilités ≤1/64 éventuellement. Les graines ajoutent O(J T r m) bits aux records, donc avec a,J≤M^.1 et T=O(a+log(J+1)), le total devient O(M^.3 log M)=o(M), gardant la moitié utile, le mode et le padding. Ne pas fournir une liste explicite de S couples sur l'entrée : elle exploserait le budget. Tous les coefficients de graine sont de vrais bits d'entrée.
+
+Induction (§4 source) : pour chaque étage couvert, la description D bits existe, et l'extraction puis le nouveau lemme donnent des paramètres simultanément exacts. L'audit en ordre croissant calcule les vrais labels ; toute réponse certifiée, y compris à une seconde adresse choisie selon la première, est forcée par la propriété pour TOUTES les adresses. Une restriction mode zéro du petit circuit de B'_M étend le segment couvert, contradiction s'il existait un premier étage non couvert. La même restriction mode un donne H_M sans ajouter de bits utiles. Ainsi si C(B'_M)≤M^120 alors C(H_M)≤C(B'_M)+1. B'_M est un nouveau programme de restriction, et non le B_M initial. Aucune hypothèse de petitesse des circuits du vrai langage n'est prise comme acquise.
+
+## 3. Coûts du témoin et de l'horloge fixés
+
+Nombre de valeurs certifiées ≤2J M^122+R+1=O(M^122.1), R=(M+2)^100. Par certification, T=O(M^.1) essais, S=O(M^246.2), D=M^121 bits par programme, plus coefficients et masques de taille inférieure. Flux total O(M^(122.1+.1+246.2+121))=O(M^489.4), donc ≤(M+2)^499 finalement. Le vérificateur fixe impose un plafond (M+2)^499 et rejette les petits M ou formats incohérents. Aucun accès négatif à U, ni énumération des q^(2b+1) candidats. La vérification est déterministe ; la graine n'est pas du hasard du vérificateur.
+
+Temps : le générateur du corps peut tester les polynômes moniques irréductibles par division en au plus q² polylog M=O(M^601) opérations élémentaires. Les échantillons sont calculés par Horner avec O(r) multiplications de mots O(log M) bits. Il y a O(M^368.4) slots. Par slot, vérifier U à partir d'un programme D bits coûte au plus O(M^122 D² polylog M) opérations indexées, même en parcourant les occurrences et en évaluant le programme par scans ; inclure les lectures de listes, tests triangulaires et arithmétique. Le total est enveloppé par O(M^1000) opérations et mots O(log M), avec marge. Les contrôles de format précèdent toutes les boucles ; leur horloge peut être bornée explicitement. Compiler les opérations indexées en scans et copies sur la machine à alphabet fixe de proof.md, à coût au plus quadratique en la zone O(M^1000 log M) par opération ; O(M^3200) transitions et O(M^1001) cellules suffisent pour M assez grand. Cette borne est une analyse écrite conservatrice, pas une compilation effective en table d'états. Le programme fixe tient finalement dans floor(sqrt N) bits et le témoin et le temps tiennent dans les plafonds de L, sans changer L. Si s=C(L_N)<M^120, épingler ce programme donne C(B'_M)≤s+1≤M^120 ; donc C(H_M)≤s+2. Sinon l'inégalité annoncée est immédiate.
+
+## 4. Échecs et verrou exact
+
+(i) Un échantillon court choisi par le témoin ne suffit pas : dans F_8, P=0, U=0, prendre tous les u_i=0. G(T)=T+1 en caractéristique 2 donne G(1)=P(1), G(0)≠P(0), densité exacte et score 1. Même une ancre authentique fixée à A=1 échoue pour cette mauvaise graine. La preuve porte sur l'existence de paramètres simultanément bons, PAS sur tous leurs réglages. (ii) Un test de concentration pour le seul G0 ne garantit pas la solidité : le témoin choisit G après la graine. (iii) Ne remplacer pas l'ancien score par une corrélation signée sans valeur absolue : U complémentaire du bit recherché donne -1. (iv) Échantillonner uniquement t en gardant tous les u coûte encore q slots par t ; le gain ici est conjoint. Il ne faut pas assimiler la liste d'analyse à une liste calculée.
+
+Conjecture pour l'étape suivante : construire inconditionnellement un bloc satisfaisant compression.md (18)-(19), avec ses contraintes de charge et d'évaluation, ou prouver directement C(H_M)>M^(1+epsilon) pour epsilon>0 éventuellement sans hypothèse sur le décalage. Le transfert est maintenant capable d'absorber une borne fixe de puissance p<120 pour le même L ; il n'en crée aucune. Même un minorant N^119 pour L ne sépare pas P de NP. Pour IPS/EF, l'existence de bons paramètres non uniformes ne fournit pas une identité polynomiale de certificat sur tous les réglages, encore moins la stabilité sous extensions arbitraires. La preuve ne se transporte pas automatiquement des contractions F2 aux sommes réelles modulo 1 de Claude. Ne pas prendre ce gain du témoin NP pour une réduction des croisements.
+
+## 5. Tests finis réellement exécutés
+
+Python 3 ; script tests/sampled_transfer_test.py, SHA256 f1f0a6e9aa4f1c0af76ab8a7c9cea1e0e000f966d8bdc55b714129d228955728 ; durée 0.670 s. F4, r=2 et 3 : 4352 graines exhaustives, 17920 tuples de valeurs vérifiés à multiplicité 1 (toutes les positions distinctes de taille r). F8, 24 tables signées miniatures × 512 polynômes de degré ≤2 : 12288 comparaisons exactes de scores, autant de bornes d'omission et d'identités de Gram ; 12264 comparaisons de racines de polynômes distincts. Contre-exemple de mauvaise graine vérifié. Les tests de score utilisent des listes de couples miniatures, pas les grands paramètres asymptotiques ; ils ne prouvent ni concentration simultanée à ces paramètres ni correction du compilateur complet. Aucun benchmark Ganak.
+
+## 6. Provenance, antériorités, limites d'audit
+
+Mission de la conversation et README.md, docs/complexity.md, LICENSING.md de la branche consultés ; quatre modules Lean lus intégralement : DirectionObstruction cd142f560d90b36500a2729513aeccdc863dcef1 ; AdaptiveBranchCounterexample 581edc2793977fddac45297f441c8e1f24930e99 ; TransferEncodingObstructions 187268314042a664080c447f4dc2a140f13afde6 ; SparseZeroCutoff c5e8b46b2417942218a5327c97db716f0b132544. Ce sont des obstructions algébriques finies, pas des preuves générales. Commit cee50932184204f31f5347b1e4234f3611c56a98 et note sur branchements paritaires consultés. Journal chronologique : relecture ciblée des notes parity-clock, fixed-universal-clock-transfer, parametric-short-query-transfer, private-query-shared-table, adaptive-wpp-diagonal, modular-scale-repair et distributed-signed-ring-product ; pas de relecture exhaustive de l'historique.
+
+Claude, version a9d52cd52f439085d5bcb306a8c318cd258878e9 (tête confirmée), https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000139-p-needs-superlinear-circuits ; double licence MIT/CC0-1.0, README racine. Sept TeX et Main, DataMovement, Predictors, Language récupérés ; extraits ciblés relus. Diagonal : une somme universelle vaut total des descriptions +1/2 ; crossing/saving : réduction des fils avec deux bipartitions et énergie, pas une propriété de rang statique ; invariant/halving : deux contraintes de taille et approximation modulo 1, regroupement des sites et restauration du degré ; conversion : coût de tables, correction des erreurs et transport des échelles ; context : bornes et barrières. Lean Main chaîne signed_predictor_bound → quantum_predictor_bound → guessing_is_hard → lookupParity_is_hard → superlinear_bound ; DataMovement invoque les stages et la diagonale ; Predictors quantifie les niveaux J après un exposant d'overhead fixé ; Language réalise le langage dans P. Lean 4.34.1 ; README annonce propext, Classical.choice, Quot.sound, aucune hypothèse externe. Audit transitif non exécuté. Commandes command -v lean/lake/elan exécutées : aucun trouvé. PDF blob c9a23a3045a8b77f737150d491e11475c74202ab, deux tentatives d'ouverture brute web échouées cette session ; non inspecté/rendu. Le théorème annoncé par Claude porte sur un langage P et une puissance positive de log, non sur P vs NP.
+
+Gajesh2007 : https://github.com/Layr-Labs/circuitbreaker-llm-verifier/commit/6cec711c03c2c0ed2acd857c193e5049b9487b74, huit fichiers récupérés au commit ; transfer.md blob 0988fc48f1e42508fcb9bb4735dc8ebc8c10a258, proof.md e021c6147735330f1974d8b9979746878b805aff, diagonal.md b2e1a5cc4163215168b1de3cfcc795a850ed6b9b. Relecture §§1–4 du transfert, langage universel, et extraits des autres fichiers. Aucun Lean dans les huit fichiers, pas de fichier LICENSE à la racine au commit ; droits de la soumission non établis, aucune copie substantielle. bound.json et submission.json annoncent N sqrt(log2 N)/5, reste vide et lane_endpoint 1 pour un langage total NP, B2 exact sans témoins en entrée ; le commit indique db91ec1c-6ea5-4798-bae0-24a49353c4b0 et non 71949bec-ddc8-4933-96ca-42263a7ed15f ; correspondance non établie après recherches. Valid n'est pas une preuve. La diagonale conditionnelle est une machine à requêtes privées PSPACE dans l'original, ou parity-P dans la variante de notre note précédente ; les lemmes de transfert sont ce qui donne NP, pas l'oracle seul.
+
+Antériorités : Bellare–Rompel, Randomness-Efficient Oblivious Sampling, FOCS 1994, https://research.ibm.com/publications/randomness-efficient-oblivious-sampling ; Schmidt–Siegel–Srinivasan, SIAM J Discrete Math 1995, DOI 10.1137/S089548019223872X ; local list decoding Reed-Muller/Hadamard (Sudan–Trevisan–Vadhan, JCSS 2001 ; Goldreich–Levin STOC 1989) ; Cook–Moshkovitz, Time and Space Efficient Deterministic Decoders, ECCC TR24-110, https://eccc.weizmann.ac.il/report/2024/110/ ; Guruswami–Mosheiff, Punctured Large Distance Codes, ECCC TR21-139 rev.1, https://eccc.weizmann.ac.il/report/2021/139/ (la version initiale a une revendication retirée). Recherche ciblée ECCC/arXiv/STOC/FOCS/CCC ; le fait de choisir peu d'échantillons avec indépendance limitée est classique. L'apport candidat est le décodeur positif à corrélation globale, avec garantie simultanée contre les omissions et coût dans LE langage universel fixe. Nouveauté non établie. Grochow–Pitassi FOCS 2014, arXiv:1404.3820/ECCC TR14-052, et Forbes–Shpilka–Tzameret–Wigderson CCC 2016, arXiv:1606.05050, pour IPS. Baker–Gill–Solovay 1975, Razborov–Rudich STOC 1994/ECCC TR94-010, Aaronson–Wigderson STOC 2008/ECCC TR08-005 : le transfert exploite des descriptions explicites de règles et circuits, ne s'applique pas gratuitement à des portes oracle arbitraires ; il ne propose pas de propriété large constructive de tables de vérité ; il ne démontre aucun franchissement de l'algébrisation. Ne pas inclure dans le catalogue Lean vérifié.
+
+Conclusion : remplacer les q² slots par S=O(r² delta^-2) donne une amélioration réelle du budget de certification, sans changement de la longueur d'entrée ni du langage L. Le verrou géométrique de compression reste entièrement ouvert.
