@@ -62,14 +62,14 @@ Conjecture de travail falsifiable : pour les histoires de substitutions complèt
 
 ## 6. Contrôles effectivement exécutés
 
-tests/complete_order_wick_test.py, Python 3.13.5, 3,83 s mesurées, arithmétique entière exacte. Comparaisons avec un évaluateur par choix d'opérateurs obligatoires/facultatifs et déterminants, puis énumération des états intermédiaires :
+tests/complete_order_wick_test.py, Python 3.13.5, 5,10 s mesurées (version finale), arithmétique entière exacte. Comparaisons avec un évaluateur par choix d'opérateurs obligatoires/facultatifs et déterminants, puis énumération des états intermédiaires :
 - 576 polynômes complets de deux blocs sur trois modes ;
 - 128 polynômes de trois blocs avec poids d'énergie 2 et 3 ;
 - 256 polynômes après double filtre de Pascal DANS le pfaffien (deux positions du bloc) ;
 - 96 coefficients d'ordres signés complets après le multiplicateur, comparés à l'énumération par secteurs ; vérification indépendante des 4 entrées de la ligne de C^{-1}, puis des 16 différences et portes binaires ;
 - deux tests négatifs sur la suppression des zéros internes et l'agrégation des contraintes. Le test initial de coupure insuffisante de Pascal a effectivement échoué et a été analysé séparément ci-dessus.
 
-Ligne entière de C^{-1} pour I=(0,1,2,5), dans l'ordre des quatre états du bloc précédent : [10,5,1,0]. Elle se réduit à [0,1,1,0] sur F2. Tous les tests du script final réussissent. SHA256 3e593b8509724fae26221a4819de91be8518cadb0ec6016134d6d5d7c2d803a9 ; blob Git d1eb2ec611475f7391e55f2c1d50bbcad20a2f43, contenu contrôlé après commit b6195a6ddcdb8edac7275b11da850266afc9eef1. Ces tests finis ne prouvent pas le coût asymptotique ; le lemme écrit et l'algorithme de pfaffien sans division en fournissent l'argument.
+Ligne entière de C^{-1} pour I=(0,1,2,5), dans l'ordre des quatre états du bloc précédent : [10,5,1,0]. Elle se réduit à [0,1,1,0] sur F2. Tous les tests du script final réussissent. SHA256 8ff851e89712c5714d7262e2468ae77062885975909a6b0c973e52ee26cf7a6c ; blob Git 2061495e7b0b7a1f0aacb5ae9046614bc65ea136, contenu contrôlé après commit de3d31a5285786ba1d4cb91ec0492093e4bc7957 (correction du commentaire et contrôle explicite des deux secteurs ordonnés, sans modifier les autres tests). Ces tests finis ne prouvent pas le coût asymptotique ; le lemme écrit et l'algorithme de pfaffien sans division en fournissent l'argument.
 
 ## 7. Provenance et audit de cette session
 
